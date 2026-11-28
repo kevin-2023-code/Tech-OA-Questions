@@ -2,7 +2,7 @@
 
 # Amazon OA Questions
 
-59 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+58 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -33,7 +33,6 @@
 | [Inventory Allocation by Bid Priority](https://trueinterview.io/questions/inventory-allocation-bid-priority) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-08 |
 | [K Highest Probability Winners in Lottery System](https://trueinterview.io/questions/amazon-k-highest-probability-winners-in-lottery-system) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
 | [Make Array Bitonic](https://trueinterview.io/questions/make-array-bitonic) | Coding | - | Hard | Intern, New grad, Mid | Software Engineer | 2026-08 |
-| [Merge Three Sorted Arrays with Deduplication](https://trueinterview.io/questions/amazon-merge-three-sorted-arrays-with-deduplication) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
 | [Detect Overlapping Time Intervals](https://trueinterview.io/questions/amazon-detect-overlapping-time-intervals) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
 | [Keyword List Membership Check](https://trueinterview.io/questions/amazon-keyword-list-membership-check) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
 | [Minimum Operations to Sort by Rotate and Flip](https://trueinterview.io/questions/minimum-operations-to-sort-by-rotate-and-flip) | Coding | - | Medium | Mid | Software Engineer | 2026-06 |

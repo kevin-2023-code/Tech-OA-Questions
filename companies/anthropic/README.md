@@ -2,7 +2,7 @@
 
 # Anthropic OA Questions
 
-16 online assessment questions reported at Anthropic, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+15 online assessment questions reported at Anthropic, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -17,7 +17,6 @@
 | [Route Multiple Prompt Calls to Multiple GPT Servers Using a Hash Table](https://trueinterview.io/questions/anthropic-route-multiple-prompt-calls-to-multiple-gpt-servers-using-a-hash-table) | Coding | - | Easy | New grad | Backend Engineer | 2026-06 |
 | [DNS Resolver (Fellows CodeSignal, Round 1)](https://trueinterview.io/questions/oa-fellows-dns-resolver) | OOD / LLD | CodeSignal | Hard | Mid | Software Engineer | 2026-05 |
 | [Design a Task Assignment System](https://trueinterview.io/questions/design-a-task-assignment-system) | OOD / LLD | - | Medium | Mid, Senior | - | 2026-05 |
-| [Task Management System](https://trueinterview.io/questions/task-management-system-online-assessment) | Coding | - | Hard | New grad, Mid | Backend Engineer | 2026-05 |
 | [In-Memory Database](https://trueinterview.io/questions/in-memory-database) | OOD / LLD | CodeSignal | Medium | New grad, Mid, Senior | Software Engineer | 2026-04 |
 | [File Profiler](https://trueinterview.io/questions/anthropic-file-profiler) | Coding | - | Easy | Senior | Backend Engineer | 2025-03 |
 | [Basic SQL Exercise + Learning/Skill-Growth Discussion](https://trueinterview.io/questions/anthropic-basic-sql-exercise-learning-skill-growth-discussion) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |

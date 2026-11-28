@@ -2,13 +2,12 @@
 
 # Meta OA Questions
 
-31 online assessment questions reported at Meta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+30 online assessment questions reported at Meta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Find Values Unique to the Current User](https://trueinterview.io/questions/meta-find-values-unique-to-the-current-user) | Coding | - | Easy | Staff+ | Software Engineer | 2026-09 |
 | [Check for Duplicate within Range](https://trueinterview.io/questions/meta-check-for-duplicate-within-range) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
-| [Merge Three Sorted Arrays with Deduplication](https://trueinterview.io/questions/amazon-merge-three-sorted-arrays-with-deduplication) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
 | [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-08 |
 | [Sum of BST Nodes Within Given Range](https://trueinterview.io/questions/meta-sum-of-bst-nodes-within-given-range) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-08 |
 | [Page With No Likes](https://trueinterview.io/questions/page-with-no-likes) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | 2026-07 |

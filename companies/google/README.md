@@ -2,7 +2,7 @@
 
 # Google OA Questions
 
-34 online assessment questions reported at Google, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+33 online assessment questions reported at Google, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -27,7 +27,6 @@
 | [Largest Group Sharing a Digit](https://trueinterview.io/questions/oa-group-two-digit-numbers-shared-digit) | Coding | - | Medium | New grad | Software Engineer | 2026-05 |
 | [Minimum Distance Between People and Cakes](https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
 | [Choose Your Workplace Style](https://trueinterview.io/questions/choose-your-workplace-style) | Behavioral / concept | - | - | Intern, New grad, Mid | Software Engineer | 2026-04 |
-| [Minimum Operations to Reduce an Integer to 0](https://trueinterview.io/questions/minimum-operations-to-reduce-an-integer-to-0) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-04 |
 | [Choose best/worst actions in workplace ethics scenarios](https://trueinterview.io/questions/choose-best-worst-actions-in-workplace-ethics-scenarios) | Behavioral / concept | - | - | New grad, Mid, Senior | Software Engineer | 2026-04 |
 | [Range Updates Using Difference Array (Template Problem)](https://trueinterview.io/questions/google-range-updates-using-difference-array-template-problem) | Coding | - | Easy | New grad | Software Engineer | 2026-04 |
 | [Chunking with an Unsplittable Header](https://trueinterview.io/questions/google-chunking-with-an-unsplittable-header) | Coding | - | Easy | New grad | Software Engineer | 2026-03 |

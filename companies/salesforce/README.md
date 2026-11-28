@@ -2,7 +2,7 @@
 
 # Salesforce OA Questions
 
-27 online assessment questions reported at Salesforce, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+26 online assessment questions reported at Salesforce, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -14,7 +14,6 @@
 | [Minimum Knight Moves](https://trueinterview.io/questions/minimum-knight-moves) | Coding | - | Medium | Senior | Software Engineer | 2026-07 |
 | [Solve Two Coding Problems](https://trueinterview.io/questions/solve-two-oa-coding-problems) | Coding | - | Medium | Senior | Software Engineer | 2026-04 |
 | [String Compression](https://trueinterview.io/questions/string-compression-oa) | Coding | HackerRank | Medium | Mid | Software Engineer | 2026-04 |
-| [Minimum Operations to Reduce an Integer to 0](https://trueinterview.io/questions/minimum-operations-to-reduce-an-integer-to-0) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-04 |
 | [Maximum Number of Palindromic Strings](https://trueinterview.io/questions/maximum-palindromic-strings) | Coding | HackerRank | Medium | New grad | Software Engineer | 2026-03 |
 | [Code Review of a Python Repository](https://trueinterview.io/questions/code-review-oa) | AI coding | - | Medium | New grad | Software Engineer | 2026-03 |
 | [Delete Every Value That Repeats in an Unsorted Singly Linked List](https://trueinterview.io/questions/delete-every-value-that-repeats-in-an-unsorted-singly-linked-list) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-02 |

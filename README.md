@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions candidates reported at tech companies, one folder per company.
 
-**Snapshot as of 2026-11-28: 832 OA questions from 110 companies.**
+**Snapshot as of 2026-11-28: 828 OA questions from 110 companies.**
 
 The question pages are on [TrueInterview](https://trueinterview.io).
 
@@ -31,26 +31,26 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 
 | Company | OA questions | Newest OA |
 | :-- | --: | :-- |
-| [Amazon](companies/amazon/README.md) | 59 | 2026-10 |
+| [Amazon](companies/amazon/README.md) | 58 | 2026-10 |
 | [Capital One](companies/capital-one/README.md) | 54 | 2026-10 |
-| [Google](companies/google/README.md) | 34 | 2026-10 |
+| [Google](companies/google/README.md) | 33 | 2026-10 |
 | [ByteDance](companies/bytedance/README.md) | 32 | 2026-10 |
 | [Microsoft](companies/microsoft/README.md) | 32 | 2026-10 |
-| [Meta](companies/meta/README.md) | 31 | 2026-09 |
+| [Meta](companies/meta/README.md) | 30 | 2026-09 |
 | [Stripe](companies/stripe/README.md) | 29 | 2026-10 |
-| [Uber](companies/uber/README.md) | 28 | 2026-09 |
 | [Goldman Sachs](companies/goldman-sachs/README.md) | 27 | 2026-10 |
-| [Salesforce](companies/salesforce/README.md) | 27 | 2026-09 |
+| [Uber](companies/uber/README.md) | 27 | 2026-09 |
+| [Salesforce](companies/salesforce/README.md) | 26 | 2026-09 |
 | [Akuna Capital](companies/akuna-capital/README.md) | 23 | 2026-08 |
 | [IBM](companies/ibm/README.md) | 23 | 2026-10 |
 | [Optiver](companies/optiver/README.md) | 19 | 2026-08 |
-| [Cisco](companies/cisco/README.md) | 18 | 2026-02 |
 | [Coinbase](companies/coinbase/README.md) | 18 | 2026-09 |
 | [Pinterest](companies/pinterest/README.md) | 18 | 2026-10 |
+| [Cisco](companies/cisco/README.md) | 17 | 2025-09 |
 | [SIG](companies/sig/README.md) | 17 | 2026-09 |
 | [Two Sigma](companies/two-sigma/README.md) | 17 | 2026-10 |
-| [Anthropic](companies/anthropic/README.md) | 16 | 2026-09 |
 | [Upstart](companies/upstart/README.md) | 16 | 2026-09 |
+| [Anthropic](companies/anthropic/README.md) | 15 | 2026-09 |
 | [Bitkernel](companies/bitkernel/README.md) | 15 | 2025-10 |
 | [Citadel](companies/citadel/README.md) | 15 | 2026-10 |
 | [Snowflake](companies/snowflake/README.md) | 15 | 2026-08 |

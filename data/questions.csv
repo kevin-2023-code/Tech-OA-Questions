@@ -95,7 +95,6 @@ Amazon,Use LEFT JOIN to Find Missing Relationships,SQL,,Medium,New grad; Mid; Se
 Amazon,VM Inventory Rental — Heap Simulation,Coding,,Medium,Intern,Software Engineer,2026-01,https://trueinterview.io/questions/vm-inventory-rental-heap
 Amazon,Window Function to Rank Within Group,SQL,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/amazon-window-function-to-rank-within-group
 Amazon,Work Simulation & Work Style Assessment,Behavioral / concept,,,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/work-style-simulation-assessment
-Amazon; Meta,Merge Three Sorted Arrays with Deduplication,Coding,,Easy,Senior,Software Engineer,2026-08,https://trueinterview.io/questions/amazon-merge-three-sorted-arrays-with-deduplication
 Amazon; Scale AI,Smaller Angle Between Clock Hands,Coding,,Easy,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/amazon-smaller-angle-between-clock-hands
 Anthropic,Bank System with Transfer/Accept and Merge,OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-06,https://trueinterview.io/questions/oa-bank-system
 Anthropic,Basic SQL Exercise + Learning/Skill-Growth Discussion,SQL,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/anthropic-basic-sql-exercise-learning-skill-growth-discussion
@@ -103,7 +102,6 @@ Anthropic,"DNS Resolver (Fellows CodeSignal, Round 1)",OOD / LLD,CodeSignal,Hard
 Anthropic,File Profiler,Coding,,Easy,Senior,Backend Engineer,2025-03,https://trueinterview.io/questions/anthropic-file-profiler
 Anthropic,File Systems,OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-07,https://trueinterview.io/questions/oa-file-systems
 Anthropic,Route Multiple Prompt Calls to Multiple GPT Servers Using a Hash Table,Coding,,Easy,New grad,Backend Engineer,2026-06,https://trueinterview.io/questions/anthropic-route-multiple-prompt-calls-to-multiple-gpt-servers-using-a-hash-table
-Anthropic,Task Management System,Coding,,Hard,New grad; Mid,Backend Engineer,2026-05,https://trueinterview.io/questions/task-management-system-online-assessment
 Anthropic,Task Manager (TTL + Snapshot),OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-08,https://trueinterview.io/questions/oa-task-management
 Anthropic,Token Usage Calculation,Coding,,Easy,Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/anthropic-token-usage-calculation
 Anthropic,Worker / Employee Grant Management,OOD / LLD,CodeSignal,Medium,New grad; Senior; Manager,Software Engineer,2026-07,https://trueinterview.io/questions/oa-worker-management
@@ -247,7 +245,6 @@ Cisco,Add Two Reversed Digit Lists,Coding,,Easy,Intern; New grad; Mid,Software E
 Cisco,Alternating String Merge,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2025-09,https://trueinterview.io/questions/alternating-string-merge
 Cisco,Compress Consecutive Ranges,Coding,,Easy,Mid,Software Engineer,2025-08,https://trueinterview.io/questions/compress-consecutive-ranges
 Cisco,Count Numbers with Sum of Digits,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/cisco-count-numbers-with-sum-of-digits
-Cisco,Find Largest Sum Contiguous Subarray,Coding,,Easy,Intern; New grad,Software Engineer,2026-02,https://trueinterview.io/questions/cisco-find-largest-sum-contiguous-subarray
 Cisco,Find Out Prime or Composite,Coding,,Easy,Mid,Software Engineer,2025-08,https://trueinterview.io/questions/cisco-find-out-prime-or-composite
 Cisco,Identify the Non-Twin Person,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/cisco-identify-the-non-twin-person
 Cisco,Linked List Binary to Decimal,Coding,,Easy,Intern; New grad,Software Engineer,2025-09,https://trueinterview.io/questions/linked-list-binary-to-decimal
@@ -779,7 +776,6 @@ Uber,Round-Trip Mission Schedule,Coding,CodeSignal,Medium,New grad,Software Engi
 Uber,Sort Clothing Sizes,Coding,,Easy,New grad,Software Engineer,2026-07,https://trueinterview.io/questions/uber-sort-clothing-sizes
 Uber,Zero Array Transformation,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-03,https://trueinterview.io/questions/zero-array-transformation
 Uber; Google,Count Paths That Can Form a Palindrome in a Tree,Coding,HackerRank,Hard,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree
-Uber; Google; Salesforce,Minimum Operations to Reduce an Integer to 0,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-04,https://trueinterview.io/questions/minimum-operations-to-reduce-an-integer-to-0
 Uber; Meta,Making a Large Island,Coding,,Medium,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/making-a-large-island
 Uber; Meta; Salesforce,Minimum Knight Moves,Coding,,Medium,Senior,Software Engineer,2026-07,https://trueinterview.io/questions/minimum-knight-moves
 Uber; Microsoft,Check Prefix Permutation,Coding,,Easy,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/oa-permutation-prefix-balanced

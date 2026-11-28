@@ -2,11 +2,10 @@
 
 # Cisco OA Questions
 
-18 online assessment questions reported at Cisco, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+17 online assessment questions reported at Cisco, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Largest Sum Contiguous Subarray](https://trueinterview.io/questions/cisco-find-largest-sum-contiguous-subarray) | Coding | - | Easy | Intern, New grad | Software Engineer | 2026-02 |
 | [Look-and-Say Sequence](https://trueinterview.io/questions/look-and-say-sequence) | Coding | - | Easy | Mid | Software Engineer | 2025-09 |
 | [Add Two Reversed Digit Lists](https://trueinterview.io/questions/add-two-reversed-digit-lists) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2025-09 |
 | [Linked List Binary to Decimal](https://trueinterview.io/questions/linked-list-binary-to-decimal) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-09 |
