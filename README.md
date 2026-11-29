@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions candidates reported at tech companies, one folder per company.
 
-**Snapshot as of 2026-11-29: 828 OA questions from 110 companies.**
+**Snapshot as of 2026-11-29: 824 OA questions from 110 companies.**
 
 The question pages are on [TrueInterview](https://trueinterview.io).
 
@@ -35,7 +35,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Capital One](companies/capital-one/README.md) | 54 | 2026-10 |
 | [Google](companies/google/README.md) | 33 | 2026-10 |
 | [ByteDance](companies/bytedance/README.md) | 32 | 2026-10 |
-| [Microsoft](companies/microsoft/README.md) | 32 | 2026-10 |
+| [Microsoft](companies/microsoft/README.md) | 31 | 2026-10 |
 | [Meta](companies/meta/README.md) | 30 | 2026-09 |
 | [Stripe](companies/stripe/README.md) | 29 | 2026-10 |
 | [Goldman Sachs](companies/goldman-sachs/README.md) | 27 | 2026-10 |
@@ -47,7 +47,6 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Coinbase](companies/coinbase/README.md) | 18 | 2026-09 |
 | [Pinterest](companies/pinterest/README.md) | 18 | 2026-10 |
 | [Cisco](companies/cisco/README.md) | 17 | 2025-09 |
-| [SIG](companies/sig/README.md) | 17 | 2026-09 |
 | [Two Sigma](companies/two-sigma/README.md) | 17 | 2026-10 |
 | [Upstart](companies/upstart/README.md) | 16 | 2026-09 |
 | [Anthropic](companies/anthropic/README.md) | 15 | 2026-09 |
@@ -56,6 +55,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Snowflake](companies/snowflake/README.md) | 15 | 2026-08 |
 | [Apple](companies/apple/README.md) | 14 | 2026-09 |
 | [Ramp](companies/ramp/README.md) | 14 | 2026-09 |
+| [SIG](companies/sig/README.md) | 14 | 2026-09 |
 | [Airbnb](companies/airbnb/README.md) | 13 | 2026-10 |
 | [eBay](companies/ebay/README.md) | 13 | 2026-06 |
 | [Netflix](companies/netflix/README.md) | 13 | 2026-09 |

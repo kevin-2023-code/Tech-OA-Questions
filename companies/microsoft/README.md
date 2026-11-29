@@ -2,7 +2,7 @@
 
 # Microsoft OA Questions
 
-32 online assessment questions reported at Microsoft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+31 online assessment questions reported at Microsoft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -33,7 +33,6 @@
 | [Temporal Key-Value Store](https://trueinterview.io/questions/temporal-key-value-store-online-assessment) | Coding | CoderPad | Hard | Mid | Software Engineer | 2026-02 |
 | [Purchase Optimization](https://trueinterview.io/questions/purchase-optimization) | Coding | - | Easy | New grad | Software Engineer | 2026-02 |
 | [Longest Subsequence of X That Is a Substring of Y](https://trueinterview.io/questions/longest-subsequence-substring) | Coding | HackerRank | Medium | Mid, Senior | Software Engineer | 2026-01 |
-| [Debug distributed-system performance problems](https://trueinterview.io/questions/debug-distributed-system-performance-problems) | System design | - | Hard | Senior, Staff+ | Platform Engineer | 2025-12 |
 | [Invert Binary Tree](https://trueinterview.io/questions/microsoft-invert-binary-tree) | Coding | - | Easy | Mid | Software Engineer | 2025-12 |
 | [Maximize Edge Sum in Graph](https://trueinterview.io/questions/microsoft-maximize-edge-sum-in-graph) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | - |
 | [Minimal Board Length for Holes](https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | - |

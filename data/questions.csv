@@ -489,7 +489,6 @@ Meta; Uber,Majority Element,Coding,,Easy,Mid,Software Engineer,2026-01,https://t
 Microsoft,Count Non-Decreasing Arrays with Target Digit Sums,Coding,,Hard,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/non-decreasing-digit-sum-array-count
 Microsoft,Count Positive Pairs Satisfying 1/x + 1/y = 1/N,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/equations-reciprocal-pair-count
 Microsoft,Count Subarrays Whose Product Has an Odd Divisor Count,Coding,,Hard,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/count-subarrays-whose-product-has-an-odd-divisor-count
-Microsoft,Debug distributed-system performance problems,System design,,Hard,Senior; Staff+,Platform Engineer,2025-12,https://trueinterview.io/questions/debug-distributed-system-performance-problems
 Microsoft,Delete and Earn (LC 740),Coding,,Medium,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/delete-and-earn
 Microsoft,Design a replicated key-value store with quorums,System design,,Medium,Senior; Staff+,Backend Engineer,2026-06,https://trueinterview.io/questions/design-a-replicated-key-value-store-with-quorums
 Microsoft,Design device telemetry pipeline for real-time and batch,System design,,Hard,Senior; Staff+,Backend Engineer,2026-06,https://trueinterview.io/questions/design-device-telemetry-pipeline-for-real-time-and-batch
@@ -656,15 +655,12 @@ Shopify,"Dynamic programming, ~45 min, any language",Coding,,Medium,Intern; New 
 Shopify,Paint House,Coding,CoderPad,Medium,New grad; Mid; Senior,Software Engineer,2025-08,https://trueinterview.io/questions/swe-intern-coding-oa
 Shopify,"Ruby only, ~10 min",Coding,,Easy,Intern; New grad,Software Engineer,2025-08,https://trueinterview.io/questions/swe-intern-coding-oa-ruby-only-10-min
 Shopify,Simulate a Robot Following Commands on a Grid,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/shopify-simulate-a-robot-following-commands-on-a-grid
-SIG,Bayesian Posterior That k Red Parts Came From Factory A,Behavioral / concept,,,Intern; New grad,Quantitative Finance,2026-09,https://trueinterview.io/questions/bayesian-posterior-that-k-red-parts-came-from-factory-a
 SIG,Calculate Expected Payoff from Two Dice,Behavioral / concept,,,Intern; New grad; Mid,Quantitative Finance,2026-08,https://trueinterview.io/questions/calculate-expected-payoff-from-two-dice
 SIG,Compute the Probability Two Bloom Intervals Overlap,Behavioral / concept,,,Intern; New grad,Quantitative Finance,2026-08,https://trueinterview.io/questions/compute-the-probability-two-bloom-intervals-overlap
 SIG,Count Cookie Flavor Combinations,Behavioral / concept,,,Intern; New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/count-cookie-flavor-combinations
 SIG,Count Equal-Difference Triples After Each Add or Remove-All Operation,Coding,,Hard,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/count-equal-difference-triples-after-each-add-or-remove-all-operation
 SIG,Count Grid Paths with No Three Equal Moves,Coding,,Hard,Intern; New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/count-grid-paths-with-no-three-equal-moves
 SIG,Counting Rows Formed From Two Kinds of Identical Items,Behavioral / concept,,,Intern; New grad,Quantitative Finance,2026-09,https://trueinterview.io/questions/counting-rows-formed-from-two-kinds-of-identical-items
-SIG,Expected Number of Same-Rank Pairs in a Hand Dealt Without Replacement,Behavioral / concept,,,Intern; New grad,Quantitative Finance,2026-09,https://trueinterview.io/questions/expected-number-of-same-rank-pairs-in-a-hand-dealt-without-replacement
-SIG,Expected Payoff of a Three N-Sided Dice Matching Game,Behavioral / concept,,,New grad; Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/expected-payoff-of-a-three-n-sided-dice-matching-game
 SIG,Expected Spins of an Unequal Spinner to Land in K Distinct Regions,Behavioral / concept,,,Mid; Senior,Quantitative Finance,2026-09,https://trueinterview.io/questions/expected-spins-of-an-unequal-spinner-to-land-in-k-distinct-regions
 SIG,Find a Green Triangle's Weight in a Balanced Mobile,Behavioral / concept,,,Intern; New grad,Quantitative Finance,2026-08,https://trueinterview.io/questions/find-a-green-triangles-weight-in-a-balanced-mobile
 SIG,Find the Expected Number of Consecutive Chosen Pairs,Behavioral / concept,,,Intern; New grad; Mid,Quantitative Finance,2026-08,https://trueinterview.io/questions/find-the-expected-number-of-consecutive-chosen-pairs
