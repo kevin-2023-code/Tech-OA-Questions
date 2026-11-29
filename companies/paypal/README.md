@@ -7,5 +7,5 @@
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Bank System](https://trueinterview.io/questions/bank-system) | OOD / LLD | - | Hard | Mid | Backend Engineer | 2026-09 |
+| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
 | [Graph Traversal using BFS/DFS](https://trueinterview.io/questions/paypal-graph-traversal-using-bfs-dfs) | Coding | - | Easy | Mid | Software Engineer | 2025-03 |
-| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | - |

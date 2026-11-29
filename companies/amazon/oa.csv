@@ -40,16 +40,15 @@ Frequency-Priority Error Code Sort,Coding,,Easy,New grad,Software Engineer,2026-
 Lexicographically Minimal BoxIds via +1/9 Op,Coding,,Hard,Mid,Software Engineer,2026-03,https://trueinterview.io/questions/lex-min-box-ids-plus-one-mod-nine
 Design a TTL-Aware LRU Cache Without Full Expiration Scans,OOD / LLD,,Medium,Mid; Senior,Software Engineer,2026-03,https://trueinterview.io/questions/design-a-ttl-aware-lru-cache-without-full-expiration-scans
 Deduplicate Events List (with Sorting + Map/Stack),Coding,,Easy,Senior,Software Engineer,2026-03,https://trueinterview.io/questions/amazon-deduplicate-events-list-with-sorting-map-stack
-In-place Array Reordering (0/1/2 sort variant),Coding,,Easy,Mid,Software Engineer,2026-03,https://trueinterview.io/questions/amazon-in-place-array-reordering-0-1-2-sort-variant
 Find a valid dependency order,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-02,https://trueinterview.io/questions/find-a-valid-dependency-order
 Count Unique Morse Translations,Coding,,Easy,Intern,Software Engineer,2026-02,https://trueinterview.io/questions/amazon-count-unique-morse-translations
+Maximum Subarray,Coding,,Easy,New grad; Mid,Software Engineer,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
 Prefix Frequency Partition,Coding,,Medium,Intern,Software Engineer,2026-01,https://trueinterview.io/questions/equal-block-prefix-via-prefix-hash
 VM Inventory Rental — Heap Simulation,Coding,,Medium,Intern,Software Engineer,2026-01,https://trueinterview.io/questions/vm-inventory-rental-heap
 Minimize Branch Merge Conflicts,Coding,,Hard,Mid; Senior,Software Engineer,2026-01,https://trueinterview.io/questions/minimize-branch-merge-conflicts
 Find the First Corrupted Character,Coding,,Easy,Senior,Software Engineer,2025-12,https://trueinterview.io/questions/walmart-labs-find-the-first-corrupted-character
 Drive stakeholder alignment under trade-offs,Behavioral / concept,,,Senior; Staff+; Manager,Data Scientist,,https://trueinterview.io/questions/drive-stakeholder-alignment-under-trade-offs
 Find Minimum Operations,Coding,,Hard,New grad,Software Engineer,,https://trueinterview.io/questions/amazon-find-minimum-operations
-Maximum Subarray,Coding,,Easy,New grad; Mid,Software Engineer,,https://trueinterview.io/questions/apple-maximum-subarray
 Pizza Slices Calculator Program,Coding,,Easy,Mid,Software Engineer,,https://trueinterview.io/questions/amazon-pizza-slices-calculator-program
 Quantify build-vs-buy training decision,Behavioral / concept,,,Senior; Staff+,Data Scientist,,https://trueinterview.io/questions/quantify-build-vs-buy-training-decision
 Retrieve Every Merchant ID the First Order for Each Date,SQL,,Easy,Intern; New grad; Mid,Data Scientist,,https://trueinterview.io/questions/amazon-retrieve-every-merchant-id-the-first-order-for-each-date

@@ -2,7 +2,7 @@
 
 # Snowflake OA Questions
 
-15 online assessment questions reported at Snowflake, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+14 online assessment questions reported at Snowflake, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -11,7 +11,6 @@
 | [Work Schedule](https://trueinterview.io/questions/work-schedule) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
 | [Maximize Pipeline Throughput](https://trueinterview.io/questions/oa-pipeline-throughput) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-06 |
 | [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
-| [Minimum Clicks Between Wiki Pages](https://trueinterview.io/questions/solve-array-distance-and-wiki-navigation-minimum-clicks-between-wiki-pages) | Coding | - | Medium | Mid | Software | 2026-05 |
 | [Minimum Distance Between People and Cakes](https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
 | [Root Equals Average of All Subtrees](https://trueinterview.io/questions/snowflake-root-equals-average-of-all-subtrees) | Coding | - | Easy | Senior | Software Engineer | 2026-05 |
 | [Unequal Elements](https://trueinterview.io/questions/unequal-elements) | Coding | - | Medium | New grad | Software Engineer | 2025-07 |

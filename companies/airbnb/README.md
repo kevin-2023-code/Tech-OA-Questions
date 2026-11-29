@@ -17,5 +17,5 @@
 | [FIFO Order Allocator](https://trueinterview.io/questions/airbnb-fifo-order-allocator) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
 | [Recipe Management System](https://trueinterview.io/questions/oa-recipe-management-system) | OOD / LLD | - | Medium | New grad | Software Engineer | 2026-07 |
 | [Parcel Tracking System](https://trueinterview.io/questions/oa-parcel-tracking-system) | OOD / LLD | CodeSignal | Medium | Mid, Senior | Software Engineer | 2026-07 |
-| [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work) | Behavioral / concept | - | - | Mid, Senior | Software Engineer | 2026-05 |
+| [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work) | Behavioral / concept | - | - | Mid, Senior | Software Engineer | 2026-07 |
 | [Replace Text for Review](https://trueinterview.io/questions/airbnb-replace-text-for-review) | Coding | - | Easy | Intern, New grad | Software Engineer | 2026-02 |

@@ -16,6 +16,7 @@
 | [Highest Average Score Per Person](https://trueinterview.io/questions/max-average-score-per-person) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-07 |
 | [Math and Probability Multiple Choice Bank](https://trueinterview.io/questions/quant-oa-math-probability-bank) | Behavioral / concept | - | - | Intern, New grad | Quantitative Finance | 2026-05 |
 | [String Compression](https://trueinterview.io/questions/string-compression-oa) | Coding | HackerRank | Medium | Mid | Software Engineer | 2026-04 |
+| [Decode Ways / Alphanumeric Combination](https://trueinterview.io/questions/decode-ways) | Coding | - | Medium | New grad | Software Engineer | 2025-12 |
 | [Efficient Tasks / Three-Server Difficulty Split](https://trueinterview.io/questions/efficient-tasks-three-server-difficulty) | Coding | - | Medium | New grad, Mid | Software Engineer | 2025-11 |
 | [Transaction Segments / Increasing Subarrays of Length K](https://trueinterview.io/questions/transaction-segments-increasing-subarrays) | Coding | - | Easy | Mid | Software Engineer | 2025-11 |
 | [Preprocess Dates](https://trueinterview.io/questions/goldman-sachs-preprocess-dates) | Coding | - | Easy | Intern | Software Engineer | 2025-11 |
@@ -24,7 +25,6 @@
 | [Process Starvation Time](https://trueinterview.io/questions/process-starvation-time) | Coding | - | Medium | New grad, Mid | Software Engineer | 2025-09 |
 | [Equalize Letter Frequencies With Add / Remove](https://trueinterview.io/questions/equalize-letter-frequencies) | Coding | - | Medium | New grad | Software Engineer | 2025-09 |
 | [Encyclopedia Removal Grid](https://trueinterview.io/questions/encyclopedia-removal-grid) | Coding | - | Medium | New grad | Software Engineer | 2025-09 |
-| [Decode Ways / Alphanumeric Combination](https://trueinterview.io/questions/decode-ways) | Coding | - | Medium | New grad | Software Engineer | 2025-07 |
 | [Anagram Queries on Word List](https://trueinterview.io/questions/anagram-queries) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2024-10 |
 | [Chairs / Restaurant Order Simulation](https://trueinterview.io/questions/chairs-restaurant-simulation) | Coding | - | Easy | Intern, New grad | Software Engineer | 2024-10 |
 | [Compliance Alert / Trailing-Average Sliding Window](https://trueinterview.io/questions/compliance-alert-sliding-window) | Coding | - | Easy | Intern, New grad | Software Engineer | 2024-10 |

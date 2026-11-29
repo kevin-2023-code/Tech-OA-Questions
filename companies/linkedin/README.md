@@ -2,7 +2,7 @@
 
 # LinkedIn OA Questions
 
-5 online assessment questions reported at LinkedIn, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at LinkedIn, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -11,3 +11,4 @@
 | [Validate a Decimal Number String](https://trueinterview.io/questions/linkedin-validate-a-decimal-number-string) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
 | [Tree Depth Calculation](https://trueinterview.io/questions/netflix-tree-depth-calculation) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
 | [Degree of Connection Between LinkedIn Users](https://trueinterview.io/questions/linkedin-degree-of-connection-between-linkedin-users) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |

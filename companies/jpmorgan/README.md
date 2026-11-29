@@ -2,11 +2,10 @@
 
 # JPMorgan OA Questions
 
-12 online assessment questions reported at JPMorgan, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+11 online assessment questions reported at JPMorgan, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Grouped Binary Substrings](https://trueinterview.io/questions/grouped-binary-substrings) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-09 |
 | [Interval Consolidation](https://trueinterview.io/questions/interval-consolidation-oa) | Coding | - | Medium | Senior | Software Engineer | 2026-06 |
 | [Process Scheduler II](https://trueinterview.io/questions/minimum-cpu-cores) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-03 |
 | [Minimize Operations to Balance Shipments](https://trueinterview.io/questions/minimize-operations-to-balance-shipments) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-03 |

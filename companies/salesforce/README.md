@@ -6,6 +6,7 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Deployment Window Scheduler II](https://trueinterview.io/questions/deployment-window-scheduler-oa) | Coding | - | Hard | New grad | Software Engineer | 2026-10 |
 | [Maximum Requests in a Time Window](https://trueinterview.io/questions/maximum-requests-in-time-window) | Coding | HackerRank | Easy | New grad | Software Engineer | 2026-09 |
 | [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-08 |
 | [Determine Whether a Date Falls on a Weekend](https://trueinterview.io/questions/salesforce-determine-whether-a-date-falls-on-a-weekend) | Coding | HackerRank | Easy | New grad | Software Engineer | 2026-08 |
@@ -20,7 +21,6 @@
 | [TypeScript Test and Code Refactor](https://trueinterview.io/questions/typescript-refactor-oa) | AI coding | HackerRank | Medium | Senior | Frontend Engineer | 2026-02 |
 | [Singly Linked List — Remove Duplicate Values](https://trueinterview.io/questions/linked-list-remove-duplicates) | Coding | HackerRank | Easy | Mid, Senior | Software Engineer | 2026-01 |
 | [Longest Subsequence of X That Is a Substring of Y](https://trueinterview.io/questions/longest-subsequence-substring) | Coding | HackerRank | Medium | Mid, Senior | Software Engineer | 2026-01 |
-| [Top K Points](https://trueinterview.io/questions/salesforce-top-k-points) | Coding | - | Easy | Senior | Software Engineer | 2026-01 |
 | [Array Left / Right Duplicate Check (Binary Strings)](https://trueinterview.io/questions/array-left-right-duplicate-check) | Coding | - | Easy | New grad | Software Engineer | 2025-12 |
 | [Binary String Synchronous '01' → '10' Replacement](https://trueinterview.io/questions/binary-string-01-10-swap) | Coding | - | Hard | New grad | Software Engineer | 2025-12 |
 | [Solve array duplicate flags and binary swaps](https://trueinterview.io/questions/solve-array-duplicate-flags-and-binary-swaps) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2025-12 |

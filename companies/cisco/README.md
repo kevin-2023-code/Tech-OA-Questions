@@ -6,6 +6,7 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
 | [Look-and-Say Sequence](https://trueinterview.io/questions/look-and-say-sequence) | Coding | - | Easy | Mid | Software Engineer | 2025-09 |
 | [Add Two Reversed Digit Lists](https://trueinterview.io/questions/add-two-reversed-digit-lists) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2025-09 |
 | [Linked List Binary to Decimal](https://trueinterview.io/questions/linked-list-binary-to-decimal) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-09 |
@@ -22,4 +23,3 @@
 | [Word Search in Rows and Columns](https://trueinterview.io/questions/word-search-rows-columns) | Coding | - | Medium | New grad | Software Engineer | 2025-07 |
 | [Count Numbers with Sum of Digits](https://trueinterview.io/questions/cisco-count-numbers-with-sum-of-digits) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
 | [Identify the Non-Twin Person](https://trueinterview.io/questions/cisco-identify-the-non-twin-person) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
-| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | - |

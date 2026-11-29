@@ -6,7 +6,7 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
 | [Second Most Frequent Tag from Flattened Triples](https://trueinterview.io/questions/sofi-second-most-frequent-tag-from-flattened-triples) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-03 |
 | [Count Same-Bit Numbers](https://trueinterview.io/questions/count-same-bit-numbers) | Coding | - | Medium | New grad | Software Engineer | 2026-01 |
 | [Maximum Positive Prefixes](https://trueinterview.io/questions/maximum-positive-prefixes) | Coding | - | Medium | New grad | Software Engineer | 2026-01 |
-| [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character) | Coding | - | Easy | New grad | Software Engineer | 2026-01 |

@@ -1,15 +1,16 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Check Whether a String Is a Palindrome,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/apple-check-whether-a-string-is-a-palindrome
 Merge Two Strings by Maximum Edge Overlap,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/apple-merge-two-strings-by-maximum-edge-overlap
+Palindrome Detection,Coding,HackerRank,Easy,Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
 Reverse a Linked List,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
 Trade In Payouts,SQL,,Easy,Intern; New grad; Mid,Data Scientist,2026-08,https://trueinterview.io/questions/trade-in-payouts
 Swap Two Variables Without Using Temporary Variable,Coding,,Easy,Senior,Software Engineer,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable
 Constrain an Increasing Array With Minimum Adjacent Difference,Coding,,Easy,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/apple-constrain-an-increasing-array-with-minimum-adjacent-difference
+Number of 1 Bits,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2026-07,https://trueinterview.io/questions/number-of-1-bits
 Write a One-Hot SystemVerilog Constraint Without $onehot,Coding,,Easy,Mid,Software,2026-07,https://trueinterview.io/questions/apple-write-a-one-hot-systemverilog-constraint-without-onehot
 Design a Concurrent Image Upload System,System design,,Medium,Mid; Senior,Backend Engineer,2026-04,https://trueinterview.io/questions/design-a-concurrent-image-upload-system
 Generate all permutations of a list,Coding,,Easy,Mid,Software Engineer,2026-02,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list
+Maximum Subarray,Coding,,Easy,New grad; Mid,Software Engineer,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
 Classify the Difference Between Two Calendar Dates,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/apple-classify-the-difference-between-two-calendar-dates
 First Unique Element IV,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/apple-first-unique-element-iv
-Maximum Subarray,Coding,,Easy,New grad; Mid,Software Engineer,,https://trueinterview.io/questions/apple-maximum-subarray
 Python Debugging — Fix a Loop Condition Bug,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/apple-python-debugging-fix-a-loop-condition-bug
 Reverse String Using Stream,Coding,,Easy,,,,https://trueinterview.io/questions/apple-reverse-string-using-stream

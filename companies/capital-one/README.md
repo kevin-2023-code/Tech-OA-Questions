@@ -2,7 +2,7 @@
 
 # Capital One OA Questions
 
-54 online assessment questions reported at Capital One, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+56 online assessment questions reported at Capital One, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -10,6 +10,7 @@
 | [Count Three-Digit Numbers With All-Distinct Digits in a Range](https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range) | Coding | - | Easy | Intern, New grad | Software Engineer | 2026-10 |
 | [Matrix Pattern Matching](https://trueinterview.io/questions/matrix-pattern-matching) | Coding | - | Medium | Mid | Software Engineer | 2026-10 |
 | [Number-Line Block Placement](https://trueinterview.io/questions/number-line-block-placement) | Coding | - | Hard | New grad | Software Engineer | 2026-10 |
+| [Count Equal-Difference Triples After Each Add or Remove-All Operation](https://trueinterview.io/questions/count-equal-difference-triples-after-each-add-or-remove-all-operation) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-10 |
 | [Driver Dataset Exploratory Analysis](https://trueinterview.io/questions/capital-one-driver-dataset-exploratory-analysis) | Coding | - | Easy | New grad | Data Scientist | 2026-10 |
 | [Evaluate Arithmetic Equations](https://trueinterview.io/questions/capital-one-evaluate-arithmetic-equations) | Coding | - | Easy | Staff+ | Software Engineer | 2026-10 |
 | [Find the Branch with the Most Files](https://trueinterview.io/questions/capital-one-find-the-branch-with-the-most-files) | Coding | - | Easy | Staff+ | Software Engineer | 2026-10 |
@@ -20,6 +21,7 @@
 | [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference) | Coding | - | Medium | Mid | Software Engineer | 2026-09 |
 | [Find Repeated-Value Patterns in a Matrix](https://trueinterview.io/questions/find-repeated-value-patterns-in-a-matrix) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |
 | [Check Alternating Peaks and Valleys in a Circular Array](https://trueinterview.io/questions/capital-one-check-alternating-peaks-and-valleys-in-a-circular-array) | Coding | CodeSignal | Easy | New grad | Software Engineer | 2026-09 |
+| [Max Matrix Border Distinct Sum](https://trueinterview.io/questions/max-matrix-border-distinct-sum) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-09 |
 | [Outside-In String Reordering](https://trueinterview.io/questions/outside-in-string-reordering) | Coding | - | Easy | New grad | Software Engineer | 2026-09 |
 | [Sort Adjacent Pairs](https://trueinterview.io/questions/capital-one-sort-adjacent-pairs) | Coding | - | Easy | New grad | Software Engineer | 2026-09 |
 | [Train Schedule Nearest Departure](https://trueinterview.io/questions/train-schedule-nearest-departure) | Coding | CodeSignal | Easy | New grad | Software Engineer | 2026-09 |
@@ -27,10 +29,10 @@
 | [Apply Leakage-Safe Imputation and Ordinal Encoding](https://trueinterview.io/questions/apply-leakage-safe-imputation-and-ordinal-encoding) | Behavioral / concept | - | - | Mid, Senior | Data Scientist | 2026-08 |
 | [Resolve a Mismatch Between Regression and Classification Metrics](https://trueinterview.io/questions/resolve-a-mismatch-between-regression-and-classification-metrics) | Behavioral / concept | - | - | Mid, Senior | Data Scientist | 2026-08 |
 | [Even Digit Count](https://trueinterview.io/questions/even-digit-count) | Coding | CodeSignal | Easy | Mid | Software Engineer | 2026-08 |
+| [House Segments After Deletions](https://trueinterview.io/questions/house-segments-after-deletions) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2026-08 |
+| [Matrix Border Sort & Clockwise Fill](https://trueinterview.io/questions/matrix-border-sort-clockwise-fill) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2026-08 |
 | [W-D-L Outcome Reordering](https://trueinterview.io/questions/wdl-cyclic-reordering) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
-| [Matrix Border Sort & Clockwise Fill](https://trueinterview.io/questions/matrix-border-sort-clockwise-fill) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2026-07 |
 | [Dynamic Two-Array Pair Sum Queries](https://trueinterview.io/questions/dynamic-two-array-pair-sum-queries) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2026-06 |
-| [House Segments After Deletions](https://trueinterview.io/questions/house-segments-after-deletions) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2026-05 |
 | [Longest Same-Character Run](https://trueinterview.io/questions/longest-same-character-run) | Coding | CodeSignal | Easy | New grad | Software Engineer | 2026-05 |
 | [Tetris-Style Figure Placement](https://trueinterview.io/questions/tetris-figure-placement) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2026-04 |
 | [Beautify Houses to Strict Monotone](https://trueinterview.io/questions/beautify-houses-monotone) | Coding | CodeSignal | Medium | New grad | Machine Learning Engineer | 2026-04 |

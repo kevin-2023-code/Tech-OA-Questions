@@ -7,15 +7,15 @@
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Filter Numbers Greater Than the Average](https://trueinterview.io/questions/squarepoint-filter-numbers-greater-than-the-average) | Coding | - | Easy | Mid | Quantitative Finance | 2026-07 |
-| [Most Frequent Character with Lexicographical Tie-Breaking](https://trueinterview.io/questions/squarepoint-most-frequent-character-with-lexicographical-tie-breaking) | Coding | - | Easy | Mid | Quantitative Finance | 2026-07 |
+| [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
 | [Auction Lots with Highest Bids](https://trueinterview.io/questions/auction-lots-with-highest-bids) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | 2026-05 |
 | [Compute EMA Indicators and Detect Crossovers in Pandas](https://trueinterview.io/questions/squarepoint-compute-ema-indicators-and-detect-crossovers-in-pandas) | Coding | - | Easy | Mid | Quantitative Finance | 2026-05 |
 | [Minimum Idleness After K Flips](https://trueinterview.io/questions/minimum-idleness-after-k-flips) | Coding | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-04 |
 | [Counting Words in a Text](https://trueinterview.io/questions/squarepoint-counting-words-in-a-text) | Coding | - | Easy | New grad | Software Engineer | 2026-04 |
 | [Solve two coding assessment tasks](https://trueinterview.io/questions/solve-two-coding-assessment-tasks) | Coding | - | Medium | Intern, New grad, Mid | Quantitative Finance | 2026-02 |
 | [Minimum Length Subarray with K Distinct Numbers](https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct) | Coding | - | Medium | New grad | Software Engineer | 2026-02 |
+| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
 | [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors) | Coding | - | Easy | Mid | Quantitative Finance | 2025-05 |
 | [Generate Unique Usernames](https://trueinterview.io/questions/squarepoint-generate-unique-usernames) | Coding | - | Medium | New grad | Software Engineer | 2025-03 |
 | [Grasshopper Problem](https://trueinterview.io/questions/squarepoint-grasshopper-problem) | Coding | - | Easy | Mid | Quantitative Finance | 2025-03 |
-| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | - |
 | [Parse payroll file and answer queries](https://trueinterview.io/questions/parse-payroll-file-and-answer-queries) | Coding | - | Hard | New grad, Mid, Senior | Quantitative Finance | - |

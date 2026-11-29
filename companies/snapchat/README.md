@@ -6,6 +6,6 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Decode Ways / Alphanumeric Combination](https://trueinterview.io/questions/decode-ways) | Coding | - | Medium | New grad | Software Engineer | 2025-07 |
+| [Decode Ways / Alphanumeric Combination](https://trueinterview.io/questions/decode-ways) | Coding | - | Medium | New grad | Software Engineer | 2025-12 |
 | [Count Events Before Timestamp](https://trueinterview.io/questions/snapchat-count-events-before-timestamp) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
 | [LeetCode 626](https://trueinterview.io/questions/snapchat-leetcode-626) | SQL | - | Easy | New grad, Mid, Senior | Data Scientist | - |

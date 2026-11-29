@@ -7,5 +7,5 @@
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Calculate and Sort Customer Ratings](https://trueinterview.io/questions/atlassian-calculate-and-sort-customer-ratings) | Coding | - | Easy | Senior | Software Engineer | 2026-02 |
+| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
 | [Is one string a subsequence of another?](https://trueinterview.io/questions/atlassian-is-one-string-a-subsequence-of-another) | Coding | - | Easy | Senior | Software Engineer | 2026-01 |
-| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | - |

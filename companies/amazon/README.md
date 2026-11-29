@@ -2,7 +2,7 @@
 
 # Amazon OA Questions
 
-58 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+57 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -47,16 +47,15 @@
 | [Lexicographically Minimal BoxIds via +1/9 Op](https://trueinterview.io/questions/lex-min-box-ids-plus-one-mod-nine) | Coding | - | Hard | Mid | Software Engineer | 2026-03 |
 | [Design a TTL-Aware LRU Cache Without Full Expiration Scans](https://trueinterview.io/questions/design-a-ttl-aware-lru-cache-without-full-expiration-scans) | OOD / LLD | - | Medium | Mid, Senior | Software Engineer | 2026-03 |
 | [Deduplicate Events List (with Sorting + Map/Stack)](https://trueinterview.io/questions/amazon-deduplicate-events-list-with-sorting-map-stack) | Coding | - | Easy | Senior | Software Engineer | 2026-03 |
-| [In-place Array Reordering (0/1/2 sort variant)](https://trueinterview.io/questions/amazon-in-place-array-reordering-0-1-2-sort-variant) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
 | [Find a valid dependency order](https://trueinterview.io/questions/find-a-valid-dependency-order) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-02 |
 | [Count Unique Morse Translations](https://trueinterview.io/questions/amazon-count-unique-morse-translations) | Coding | - | Easy | Intern | Software Engineer | 2026-02 |
+| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
 | [Prefix Frequency Partition](https://trueinterview.io/questions/equal-block-prefix-via-prefix-hash) | Coding | - | Medium | Intern | Software Engineer | 2026-01 |
 | [VM Inventory Rental — Heap Simulation](https://trueinterview.io/questions/vm-inventory-rental-heap) | Coding | - | Medium | Intern | Software Engineer | 2026-01 |
 | [Minimize Branch Merge Conflicts](https://trueinterview.io/questions/minimize-branch-merge-conflicts) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-01 |
 | [Find the First Corrupted Character](https://trueinterview.io/questions/walmart-labs-find-the-first-corrupted-character) | Coding | - | Easy | Senior | Software Engineer | 2025-12 |
 | [Drive stakeholder alignment under trade-offs](https://trueinterview.io/questions/drive-stakeholder-alignment-under-trade-offs) | Behavioral / concept | - | - | Senior, Staff+, Manager | Data Scientist | - |
 | [Find Minimum Operations](https://trueinterview.io/questions/amazon-find-minimum-operations) | Coding | - | Hard | New grad | Software Engineer | - |
-| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | - |
 | [Pizza Slices Calculator Program](https://trueinterview.io/questions/amazon-pizza-slices-calculator-program) | Coding | - | Easy | Mid | Software Engineer | - |
 | [Quantify build-vs-buy training decision](https://trueinterview.io/questions/quantify-build-vs-buy-training-decision) | Behavioral / concept | - | - | Senior, Staff+ | Data Scientist | - |
 | [Retrieve Every Merchant ID the First Order for Each Date](https://trueinterview.io/questions/amazon-retrieve-every-merchant-id-the-first-order-for-each-date) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |

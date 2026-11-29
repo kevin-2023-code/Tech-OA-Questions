@@ -2,11 +2,10 @@
 
 # Boston Consulting Group OA Questions
 
-8 online assessment questions reported at Boston Consulting Group, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+7 online assessment questions reported at Boston Consulting Group, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection) | Coding | HackerRank | Easy | Mid | Quantitative Finance | 2026-09 |
 | [Palindrome String Check (Handle Empty and Null)](https://trueinterview.io/questions/arista-palindrome-string-check-handle-empty-and-null) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
 | [Build and evaluate imbalanced binary classifier](https://trueinterview.io/questions/build-and-evaluate-imbalanced-binary-classifier) | Behavioral / concept | - | - | Mid, Senior, Staff+ | Data Scientist | 2025-11 |
 | [Achieve 0.95 precision via thresholding](https://trueinterview.io/questions/achieve-0-95-precision-via-thresholding) | Coding | - | Medium | New grad, Mid, Senior | Data Scientist | - |

@@ -2,7 +2,7 @@
 
 # Microsoft OA Questions
 
-31 online assessment questions reported at Microsoft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+29 online assessment questions reported at Microsoft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -13,13 +13,11 @@
 | [House Robber IV (LC 2560)](https://trueinterview.io/questions/house-robber-iv) | Coding | HackerRank | Hard | Mid | Software Engineer | 2026-10 |
 | [Maximum Number of Occurrences of a Substring (LC 1297)](https://trueinterview.io/questions/maximum-number-of-occurrences-of-a-substring) | Coding | HackerRank | Medium | Mid | Software Engineer | 2026-10 |
 | [Delete and Earn (LC 740)](https://trueinterview.io/questions/delete-and-earn) | Coding | - | Medium | Mid | Software Engineer | 2026-09 |
-| [Grouped Binary Substrings](https://trueinterview.io/questions/grouped-binary-substrings) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-09 |
 | [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
 | [Minimum Fuel Cost Across a Road Network](https://trueinterview.io/questions/minimum-fuel-cost-road-network) | Coding | - | Hard | New grad | Software Engineer | 2026-08 |
 | [Find Common Free Days](https://trueinterview.io/questions/find-common-free-days-2) | Coding | - | Medium | Mid | Software Engineer | 2026-08 |
 | [Generate Lexicographically Sorted String Subsets](https://trueinterview.io/questions/microsoft-generate-lexicographically-sorted-string-subsets) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
 | [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-08 |
-| [Stock Max Profit (Single or Multiple Transactions)](https://trueinterview.io/questions/two-sigma-stock-max-profit-single-or-multiple-transactions) | Coding | - | Easy | Senior | Quantitative Finance | 2026-08 |
 | [Valid Time Combinations](https://trueinterview.io/questions/valid-time-combinations) | Coding | - | Medium | New grad | Software Engineer | 2026-07 |
 | [Design a replicated key-value store with quorums](https://trueinterview.io/questions/design-a-replicated-key-value-store-with-quorums) | System design | - | Medium | Senior, Staff+ | Backend Engineer | 2026-06 |
 | [Design device telemetry pipeline for real-time and batch](https://trueinterview.io/questions/design-device-telemetry-pipeline-for-real-time-and-batch) | System design | - | Hard | Senior, Staff+ | Backend Engineer | 2026-06 |
