@@ -2,16 +2,15 @@
 
 # Microsoft OA Questions
 
-29 online assessment questions reported at Microsoft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+26 online assessment questions reported at Microsoft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Subarrays Whose Product Has an Odd Divisor Count](https://trueinterview.io/questions/count-subarrays-whose-product-has-an-odd-divisor-count) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-10 |
-| [Maximum Team Size with an Overlapping Hub](https://trueinterview.io/questions/maximum-team-size-with-an-overlapping-hub) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-10 |
 | [Count Non-Decreasing Arrays with Target Digit Sums](https://trueinterview.io/questions/non-decreasing-digit-sum-array-count) | Coding | - | Hard | New grad | Software Engineer | 2026-10 |
 | [Employee Attrition Prediction](https://trueinterview.io/questions/employee-attrition-prediction) | Coding | CodeSignal | Medium | Staff+ | Machine Learning Engineer | 2026-10 |
 | [House Robber IV (LC 2560)](https://trueinterview.io/questions/house-robber-iv) | Coding | HackerRank | Hard | Mid | Software Engineer | 2026-10 |
 | [Maximum Number of Occurrences of a Substring (LC 1297)](https://trueinterview.io/questions/maximum-number-of-occurrences-of-a-substring) | Coding | HackerRank | Medium | Mid | Software Engineer | 2026-10 |
+| [Purchase Optimization](https://trueinterview.io/questions/purchase-optimization) | Coding | - | Easy | New grad | Software Engineer | 2026-10 |
 | [Delete and Earn (LC 740)](https://trueinterview.io/questions/delete-and-earn) | Coding | - | Medium | Mid | Software Engineer | 2026-09 |
 | [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
 | [Minimum Fuel Cost Across a Road Network](https://trueinterview.io/questions/minimum-fuel-cost-road-network) | Coding | - | Hard | New grad | Software Engineer | 2026-08 |
@@ -23,13 +22,11 @@
 | [Design device telemetry pipeline for real-time and batch](https://trueinterview.io/questions/design-device-telemetry-pipeline-for-real-time-and-batch) | System design | - | Hard | Senior, Staff+ | Backend Engineer | 2026-06 |
 | [Hash Map Counting / Lookup Problem](https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem) | Coding | - | Easy | Mid | Software Engineer | 2026-06 |
 | [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-05 |
-| [Move every zero to the end of an array while preserving the order of other values](https://trueinterview.io/questions/move-every-zero-to-the-end-of-an-array-while-preserving-the-order-of-other-values) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-04 |
 | [Final Prices With a Special Discount in a Shop](https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop) | Coding | - | Easy | New grad | Software Engineer | 2026-04 |
 | [Rotate String (variant with two string arrays)](https://trueinterview.io/questions/microsoft-rotate-string-variant-with-two-string-arrays) | Coding | - | Easy | Mid | Software Engineer | 2026-04 |
 | [Count Positive Pairs Satisfying 1/x + 1/y = 1/N](https://trueinterview.io/questions/equations-reciprocal-pair-count) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-03 |
 | [Check Prefix Permutation](https://trueinterview.io/questions/oa-permutation-prefix-balanced) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-03 |
 | [Temporal Key-Value Store](https://trueinterview.io/questions/temporal-key-value-store-online-assessment) | Coding | CoderPad | Hard | Mid | Software Engineer | 2026-02 |
-| [Purchase Optimization](https://trueinterview.io/questions/purchase-optimization) | Coding | - | Easy | New grad | Software Engineer | 2026-02 |
 | [Longest Subsequence of X That Is a Substring of Y](https://trueinterview.io/questions/longest-subsequence-substring) | Coding | HackerRank | Medium | Mid, Senior | Software Engineer | 2026-01 |
 | [Invert Binary Tree](https://trueinterview.io/questions/microsoft-invert-binary-tree) | Coding | - | Easy | Mid | Software Engineer | 2025-12 |
 | [Maximize Edge Sum in Graph](https://trueinterview.io/questions/microsoft-maximize-edge-sum-in-graph) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | - |

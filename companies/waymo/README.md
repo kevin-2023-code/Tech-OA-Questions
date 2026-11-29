@@ -15,5 +15,5 @@
 | [Implement Safe Average Function](https://trueinterview.io/questions/implement-safe-average-function) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
 | [Low-Frequency Users By City](https://trueinterview.io/questions/low-frequency-users-by-city) | SQL | - | Easy | New grad | Data Scientist | 2026-07 |
 | [Monthly Ride Aggregation](https://trueinterview.io/questions/monthly-ride-aggregation) | SQL | - | Easy | New grad | Data Scientist | 2026-07 |
+| [Ratings in the First and Third Active Months](https://trueinterview.io/questions/analyze-user-ride-activity-with-sql-ratings-in-the-first-and-third-active-months) | SQL | - | Hard | Mid, Senior | Data Scientist | 2026-07 |
 | [Retention Rating By Active Month](https://trueinterview.io/questions/retention-rating-by-active-month) | SQL | - | Medium | New grad | Data Scientist | 2026-07 |
-| [Ratings in the First and Third Active Months](https://trueinterview.io/questions/analyze-user-ride-activity-with-sql-ratings-in-the-first-and-third-active-months) | SQL | - | Hard | Mid, Senior | Data Scientist | 2026-03 |

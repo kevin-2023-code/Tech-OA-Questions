@@ -2,7 +2,7 @@
 
 # Capital One OA Questions
 
-56 online assessment questions reported at Capital One, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+55 online assessment questions reported at Capital One, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -17,7 +17,6 @@
 | [First Element With Two Strictly Larger Neighbors](https://trueinterview.io/questions/capital-one-first-element-with-two-strictly-larger-neighbors) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
 | [Laser Grid Robot Max Safe Run](https://trueinterview.io/questions/laser-grid-robot-max-safe-run) | Coding | CodeSignal | Medium | Intern, New grad, Mid | Software Engineer | 2026-10 |
 | [Sort Cyclic Shift Absolute-Difference Costs](https://trueinterview.io/questions/bytedance-sort-cyclic-shift-absolute-difference-costs) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-10 |
-| [Return a Matrix's Elements in Clockwise Spiral Order](https://trueinterview.io/questions/return-a-matrixs-elements-in-clockwise-spiral-order) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-09 |
 | [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference) | Coding | - | Medium | Mid | Software Engineer | 2026-09 |
 | [Find Repeated-Value Patterns in a Matrix](https://trueinterview.io/questions/find-repeated-value-patterns-in-a-matrix) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |
 | [Check Alternating Peaks and Valleys in a Circular Array](https://trueinterview.io/questions/capital-one-check-alternating-peaks-and-valleys-in-a-circular-array) | Coding | CodeSignal | Easy | New grad | Software Engineer | 2026-09 |

@@ -9,11 +9,11 @@
 | [Payment State Machine](https://trueinterview.io/questions/payment-state-machine-oa) | OOD / LLD | - | Medium | New grad | Backend Engineer | 2026-10 |
 | [Business Account Data Verification](https://trueinterview.io/questions/business-account-data-verification) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-10 |
 | [Deployment Window Scheduler II](https://trueinterview.io/questions/deployment-window-scheduler-oa) | Coding | - | Hard | New grad | Software Engineer | 2026-10 |
+| [Subtract Blocked Periods from Allowed Deployment Windows](https://trueinterview.io/questions/subtract-blocked-periods-from-allowed-deployment-windows) | Coding | - | Medium | New grad | Software Engineer | 2026-10 |
 | [Request Routing System](https://trueinterview.io/questions/request-routing-system) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-09 |
 | [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |
 | [Specify Proximity-Based Request Routing](https://trueinterview.io/questions/specify-proximity-based-request-routing) | System design | - | Medium | New grad, Mid | Backend Engineer | 2026-09 |
 | [Transaction Logs — Trigger / Resolve](https://trueinterview.io/questions/transaction-logs-trigger-resolve) | Coding | HackerRank | Medium | New grad, Mid, Senior | Software Engineer | 2026-09 |
-| [Subtract Blocked Periods from Allowed Deployment Windows](https://trueinterview.io/questions/subtract-blocked-periods-from-allowed-deployment-windows) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |
 | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation) | Coding | HackerRank | Medium | Mid, Senior | Backend Engineer | 2026-09 |
 | [Find Directly Linked Merchants by Shared Attributes](https://trueinterview.io/questions/stripe-find-directly-linked-merchants-by-shared-attributes) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-09 |
 | [Find the Latest Bank Account Balance](https://trueinterview.io/questions/stripe-find-the-latest-bank-account-balance) | Coding | - | Easy | New grad | Data Scientist | 2026-09 |

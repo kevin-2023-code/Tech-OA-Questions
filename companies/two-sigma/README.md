@@ -7,16 +7,16 @@
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Linear Interpolation](https://trueinterview.io/questions/qr-oa-linear-interpolator) | Coding | HackerRank | Medium | New grad, Mid, Senior | Data Scientist | 2026-10 |
+| [No-intercept linear regression](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-no-intercept-linear-regression) | Coding | - | Medium | New grad, Mid, Senior | Data & AI | 2026-08 |
+| [NYC Temperature Regression Analysis](https://trueinterview.io/questions/qr-oa-nyc-temperature-regression) | Coding | HackerRank | Medium | New grad, Mid, Senior | Data Scientist | 2026-08 |
 | [Prediction task](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task) | Coding | - | Medium | New grad, Mid, Senior | Data & AI | 2026-08 |
 | [Univariate OLS Regression Through Origin](https://trueinterview.io/questions/qr-oa-efficient-univariate-ols) | Coding | - | Medium | New grad, Mid, Senior | Data Scientist | 2026-08 |
 | [Exchange Order Matching Engine](https://trueinterview.io/questions/exchange-order-matching-engine) | OOD / LLD | HackerRank | Medium | New grad, Mid, Senior | Quantitative Finance | 2026-06 |
 | [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
-| [NYC Temperature Regression Analysis](https://trueinterview.io/questions/qr-oa-nyc-temperature-regression) | Coding | HackerRank | Medium | New grad, Mid, Senior | Data Scientist | 2026-05 |
 | [Evaluate piecewise linear function at x](https://trueinterview.io/questions/evaluate-piecewise-linear-function-at-x) | Coding | - | Medium | New grad | Quantitative Finance | 2026-05 |
 | [Greedy feature selection](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-greedy-feature-selection) | Coding | - | Medium | New grad | Data & AI | 2026-05 |
 | [Similarity analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-similarity-analysis) | Coding | - | Medium | New grad | Data & AI | 2026-05 |
 | [Volatility analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-volatility-analysis) | Coding | - | Medium | New grad | Data & AI | 2026-05 |
-| [No-intercept linear regression](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-no-intercept-linear-regression) | Coding | - | Medium | New grad, Mid, Senior | Data & AI | 2026-04 |
 | [IPO Share Allocation](https://trueinterview.io/questions/swe-oa-ipo-share-allocation) | Coding | - | Hard | New grad, Mid | Quantitative Finance | 2026-04 |
 | [Split Drainage Tree](https://trueinterview.io/questions/swe-oa-sewer-tree-partition) | Coding | - | Medium | New grad, Mid | Quantitative Finance | 2026-03 |
 | [Minimum Operations to Reduce to Zero](https://trueinterview.io/questions/minimum-operations-to-reduce-to-zero) | Coding | - | Hard | New grad, Mid, Senior | Quantitative Finance | 2026-03 |

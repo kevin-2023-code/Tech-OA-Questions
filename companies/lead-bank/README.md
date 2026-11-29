@@ -6,5 +6,5 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Social Network Likes Count](https://trueinterview.io/questions/lead-bank-social-network-likes-count) | Coding | - | Easy | Mid | Software Engineer | 2025-02 |
-| [Social Network Recommendation](https://trueinterview.io/questions/lead-bank-social-network-recommendation) | Coding | - | Easy | Mid | Software Engineer | 2025-02 |
+| [Social Network Likes Count](https://trueinterview.io/questions/lead-bank-social-network-likes-count) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
+| [Social Network Recommendation](https://trueinterview.io/questions/lead-bank-social-network-recommendation) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |

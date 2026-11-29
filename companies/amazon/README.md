@@ -6,48 +6,49 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Work Simulation & Work Style Assessment](https://trueinterview.io/questions/work-style-simulation-assessment) | Behavioral / concept | - | - | Intern, New grad | Software Engineer | 2026-11 |
 | [Design a Food Order and Delivery Tracking System](https://trueinterview.io/questions/design-a-food-order-and-delivery-tracking-system) | System design | - | Medium | Mid, Senior | Backend Engineer | 2026-10 |
 | [Service Instance Rating Threshold](https://trueinterview.io/questions/max-k-instances-rated-at-least-k) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
 | [AI Assistant Repo Bug-Fix](https://trueinterview.io/questions/ai-assistant-repo-bug-fix) | AI coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-10 |
+| [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits) | Coding | - | Medium | New grad | Backend Engineer | 2026-10 |
 | [Delivery-Center Grid — Minimum Inconvenience](https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience) | Coding | - | Hard | New grad, Mid | Software Engineer | 2026-10 |
+| [Design a TTL-Aware LRU Cache Without Full Expiration Scans](https://trueinterview.io/questions/design-a-ttl-aware-lru-cache-without-full-expiration-scans) | OOD / LLD | - | Medium | Mid, Senior | Software Engineer | 2026-10 |
 | [Diagnose Return Eligibility Scoring Bugs](https://trueinterview.io/questions/diagnose-return-eligibility-scoring-bugs) | Behavioral / concept | - | - | Intern, New grad | Backend Engineer | 2026-10 |
 | [Max Money from K Consecutive Bags](https://trueinterview.io/questions/amazon-max-money-from-k-consecutive-bags) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-10 |
 | [Maximize Bitwise AND Under a Budget](https://trueinterview.io/questions/max-bitwise-and-k-elements-budget) | Coding | - | Hard | New grad, Mid | Software Engineer | 2026-10 |
 | [Maximum Concurrent Processes / Meeting Rooms](https://trueinterview.io/questions/maximum-concurrent-processes) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-10 |
 | [Maximum Island Area](https://trueinterview.io/questions/amazon-maximum-island-area) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-10 |
 | [Smaller Angle Between Clock Hands](https://trueinterview.io/questions/amazon-smaller-angle-between-clock-hands) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-10 |
-| [Work Simulation & Work Style Assessment](https://trueinterview.io/questions/work-style-simulation-assessment) | Behavioral / concept | - | - | Intern, New grad | Software Engineer | 2026-10 |
 | [Fix a Buggy Spring Boot Movie Search Against Five Search Rules](https://trueinterview.io/questions/fix-a-buggy-spring-boot-movie-search-against-five-search-rules) | Coding | - | Medium | New grad, Mid | Backend Engineer | 2026-09 |
 | [Othello Move — Flip Captured Pieces](https://trueinterview.io/questions/othello-move-flip-simulation) | Coding | - | Medium | Mid | Software Engineer | 2026-09 |
-| [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits) | Coding | - | Medium | New grad | Backend Engineer | 2026-09 |
 | [Debug Failing Tests in a Django Movie Search and Filter API](https://trueinterview.io/questions/debug-failing-tests-in-a-django-movie-search-and-filter-api) | AI coding | - | Medium | Mid | Backend Engineer | 2026-09 |
 | [Binary Array Rearrangement](https://trueinterview.io/questions/binary-array-minimum-adjacent-swaps) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |
 | [Drone Delivery on a Hub Ring — Minimum Travel](https://trueinterview.io/questions/drone-hub-ring-min-travel) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-09 |
 | [Frequent Page Visit Pattern](https://trueinterview.io/questions/amazon-frequent-page-visit-pattern) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
+| [Inventory Allocation by Bid Priority](https://trueinterview.io/questions/inventory-allocation-bid-priority) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-09 |
 | [Make Power Non-decreasing](https://trueinterview.io/questions/make-power-non-decreasing) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |
 | [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection) | Coding | HackerRank | Easy | Mid | Quantitative Finance | 2026-09 |
 | [Plus One](https://trueinterview.io/questions/bytedance-plus-one) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
 | [Reachability in a Grid Without Turning](https://trueinterview.io/questions/amazon-reachability-in-a-grid-without-turning) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
+| [Reversi Move Simulation](https://trueinterview.io/questions/reversi-move-simulation-2) | Coding | - | Medium | Intern, New grad, Mid | Quantitative Finance | 2026-09 |
 | [Package Tracking & Status Aggregator Engine](https://trueinterview.io/questions/package-tracking-status-aggregator) | Coding | - | Easy | Mid | Backend Engineer | 2026-08 |
+| [Find a valid dependency order](https://trueinterview.io/questions/find-a-valid-dependency-order) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-08 |
 | [Find Duplicates in Integer List](https://trueinterview.io/questions/amazon-find-duplicates-in-integer-list) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
-| [Inventory Allocation by Bid Priority](https://trueinterview.io/questions/inventory-allocation-bid-priority) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-08 |
 | [K Highest Probability Winners in Lottery System](https://trueinterview.io/questions/amazon-k-highest-probability-winners-in-lottery-system) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
 | [Make Array Bitonic](https://trueinterview.io/questions/make-array-bitonic) | Coding | - | Hard | Intern, New grad, Mid | Software Engineer | 2026-08 |
 | [Detect Overlapping Time Intervals](https://trueinterview.io/questions/amazon-detect-overlapping-time-intervals) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
 | [Keyword List Membership Check](https://trueinterview.io/questions/amazon-keyword-list-membership-check) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
+| [Merge Values into Blocks](https://trueinterview.io/questions/min-ops-to-make-array-contiguous) | Coding | - | Hard | - | Software | 2026-07 |
 | [Minimum Operations to Sort by Rotate and Flip](https://trueinterview.io/questions/minimum-operations-to-sort-by-rotate-and-flip) | Coding | - | Medium | Mid | Software Engineer | 2026-06 |
 | [Minimum Redistribution Cost](https://trueinterview.io/questions/min-redistribution-cost-ring) | Coding | - | Hard | New grad, Mid | Software Engineer | 2026-06 |
 | [Circular Array — Multi-Query Distance Accumulation](https://trueinterview.io/questions/circular-array-prefix-sum-multi-query) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-06 |
 | [Implement Softmax](https://trueinterview.io/questions/luma-ai-implement-softmax) | Coding | - | Easy | New grad | Machine Learning Engineer | 2026-06 |
 | [Array Generation Service](https://trueinterview.io/questions/lex-largest-string-via-state-flips) | Coding | - | Medium | Mid | Software Engineer | 2026-04 |
 | [Min Errors in 0/1/! Subsequence DP](https://trueinterview.io/questions/errors-in-zero-one-bang-subsequence-dp) | Coding | - | Hard | Mid | Software Engineer | 2026-04 |
-| [Merge Values into Blocks](https://trueinterview.io/questions/min-ops-to-make-array-contiguous) | Coding | - | Hard | - | Software | 2026-04 |
-| [Solve Two Array Optimization Problems](https://trueinterview.io/questions/solve-two-array-optimization-problems) | Coding | - | Hard | New grad, Mid | Software Engineer | 2026-04 |
+| [Guarded-City Population and Clearing All 1s (Two-Part OA)](https://trueinterview.io/questions/solve-two-array-optimization-problems) | Coding | - | Hard | New grad, Mid | Software Engineer | 2026-04 |
 | [Frequency-Priority Error Code Sort](https://trueinterview.io/questions/frequency-priority-error-code-sort) | Coding | - | Easy | New grad | Software Engineer | 2026-03 |
 | [Lexicographically Minimal BoxIds via +1/9 Op](https://trueinterview.io/questions/lex-min-box-ids-plus-one-mod-nine) | Coding | - | Hard | Mid | Software Engineer | 2026-03 |
-| [Design a TTL-Aware LRU Cache Without Full Expiration Scans](https://trueinterview.io/questions/design-a-ttl-aware-lru-cache-without-full-expiration-scans) | OOD / LLD | - | Medium | Mid, Senior | Software Engineer | 2026-03 |
 | [Deduplicate Events List (with Sorting + Map/Stack)](https://trueinterview.io/questions/amazon-deduplicate-events-list-with-sorting-map-stack) | Coding | - | Easy | Senior | Software Engineer | 2026-03 |
-| [Find a valid dependency order](https://trueinterview.io/questions/find-a-valid-dependency-order) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-02 |
 | [Count Unique Morse Translations](https://trueinterview.io/questions/amazon-count-unique-morse-translations) | Coding | - | Easy | Intern | Software Engineer | 2026-02 |
 | [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
 | [Prefix Frequency Partition](https://trueinterview.io/questions/equal-block-prefix-via-prefix-hash) | Coding | - | Medium | Intern | Software Engineer | 2026-01 |
@@ -59,7 +60,6 @@
 | [Pizza Slices Calculator Program](https://trueinterview.io/questions/amazon-pizza-slices-calculator-program) | Coding | - | Easy | Mid | Software Engineer | - |
 | [Quantify build-vs-buy training decision](https://trueinterview.io/questions/quantify-build-vs-buy-training-decision) | Behavioral / concept | - | - | Senior, Staff+ | Data Scientist | - |
 | [Retrieve Every Merchant ID the First Order for Each Date](https://trueinterview.io/questions/amazon-retrieve-every-merchant-id-the-first-order-for-each-date) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
-| [Reversi Move Simulation](https://trueinterview.io/questions/reversi-move-simulation-2) | Coding | - | Medium | Intern, New grad, Mid | Quantitative Finance | - |
 | [SQL Interview Questions (Window Functions and CTE)](https://trueinterview.io/questions/amazon-sql-interview-questions-window-functions-and-cte) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |
 | [Use LEFT JOIN to Find Missing Relationships](https://trueinterview.io/questions/amazon-use-left-join-to-find-missing-relationships) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |
 | [Window Function to Rank Within Group](https://trueinterview.io/questions/amazon-window-function-to-rank-within-group) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |

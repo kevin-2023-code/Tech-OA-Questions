@@ -1,46 +1,47 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Work Simulation & Work Style Assessment,Behavioral / concept,,,Intern; New grad,Software Engineer,2026-11,https://trueinterview.io/questions/work-style-simulation-assessment
 Design a Food Order and Delivery Tracking System,System design,,Medium,Mid; Senior,Backend Engineer,2026-10,https://trueinterview.io/questions/design-a-food-order-and-delivery-tracking-system
 Service Instance Rating Threshold,Coding,,Easy,Mid,Software Engineer,2026-10,https://trueinterview.io/questions/max-k-instances-rated-at-least-k
 AI Assistant Repo Bug-Fix,AI coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/ai-assistant-repo-bug-fix
+"Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits",Coding,,Medium,New grad,Backend Engineer,2026-10,https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits
 Delivery-Center Grid — Minimum Inconvenience,Coding,,Hard,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience
+Design a TTL-Aware LRU Cache Without Full Expiration Scans,OOD / LLD,,Medium,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/design-a-ttl-aware-lru-cache-without-full-expiration-scans
 Diagnose Return Eligibility Scoring Bugs,Behavioral / concept,,,Intern; New grad,Backend Engineer,2026-10,https://trueinterview.io/questions/diagnose-return-eligibility-scoring-bugs
 Max Money from K Consecutive Bags,Coding,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/amazon-max-money-from-k-consecutive-bags
 Maximize Bitwise AND Under a Budget,Coding,,Hard,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/max-bitwise-and-k-elements-budget
 Maximum Concurrent Processes / Meeting Rooms,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
 Maximum Island Area,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/amazon-maximum-island-area
 Smaller Angle Between Clock Hands,Coding,,Easy,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/amazon-smaller-angle-between-clock-hands
-Work Simulation & Work Style Assessment,Behavioral / concept,,,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/work-style-simulation-assessment
 Fix a Buggy Spring Boot Movie Search Against Five Search Rules,Coding,,Medium,New grad; Mid,Backend Engineer,2026-09,https://trueinterview.io/questions/fix-a-buggy-spring-boot-movie-search-against-five-search-rules
 Othello Move — Flip Captured Pieces,Coding,,Medium,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/othello-move-flip-simulation
-"Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits",Coding,,Medium,New grad,Backend Engineer,2026-09,https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits
 Debug Failing Tests in a Django Movie Search and Filter API,AI coding,,Medium,Mid,Backend Engineer,2026-09,https://trueinterview.io/questions/debug-failing-tests-in-a-django-movie-search-and-filter-api
 Binary Array Rearrangement,Coding,,Medium,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/binary-array-minimum-adjacent-swaps
 Drone Delivery on a Hub Ring — Minimum Travel,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/drone-hub-ring-min-travel
 Frequent Page Visit Pattern,Coding,,Easy,Senior,Software Engineer,2026-09,https://trueinterview.io/questions/amazon-frequent-page-visit-pattern
+Inventory Allocation by Bid Priority,Coding,,Medium,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/inventory-allocation-bid-priority
 Make Power Non-decreasing,Coding,,Medium,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/make-power-non-decreasing
 Palindrome Detection,Coding,HackerRank,Easy,Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
 Plus One,Coding,,Easy,Senior,Software Engineer,2026-09,https://trueinterview.io/questions/bytedance-plus-one
 Reachability in a Grid Without Turning,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/amazon-reachability-in-a-grid-without-turning
+Reversi Move Simulation,Coding,,Medium,Intern; New grad; Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/reversi-move-simulation-2
 Package Tracking & Status Aggregator Engine,Coding,,Easy,Mid,Backend Engineer,2026-08,https://trueinterview.io/questions/package-tracking-status-aggregator
+Find a valid dependency order,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/find-a-valid-dependency-order
 Find Duplicates in Integer List,Coding,,Easy,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/amazon-find-duplicates-in-integer-list
-Inventory Allocation by Bid Priority,Coding,,Medium,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/inventory-allocation-bid-priority
 K Highest Probability Winners in Lottery System,Coding,,Easy,Senior,Software Engineer,2026-08,https://trueinterview.io/questions/amazon-k-highest-probability-winners-in-lottery-system
 Make Array Bitonic,Coding,,Hard,Intern; New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/make-array-bitonic
 Detect Overlapping Time Intervals,Coding,,Easy,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/amazon-detect-overlapping-time-intervals
 Keyword List Membership Check,Coding,,Easy,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/amazon-keyword-list-membership-check
+Merge Values into Blocks,Coding,,Hard,,Software,2026-07,https://trueinterview.io/questions/min-ops-to-make-array-contiguous
 Minimum Operations to Sort by Rotate and Flip,Coding,,Medium,Mid,Software Engineer,2026-06,https://trueinterview.io/questions/minimum-operations-to-sort-by-rotate-and-flip
 Minimum Redistribution Cost,Coding,,Hard,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/min-redistribution-cost-ring
 Circular Array — Multi-Query Distance Accumulation,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/circular-array-prefix-sum-multi-query
 Implement Softmax,Coding,,Easy,New grad,Machine Learning Engineer,2026-06,https://trueinterview.io/questions/luma-ai-implement-softmax
 Array Generation Service,Coding,,Medium,Mid,Software Engineer,2026-04,https://trueinterview.io/questions/lex-largest-string-via-state-flips
 Min Errors in 0/1/! Subsequence DP,Coding,,Hard,Mid,Software Engineer,2026-04,https://trueinterview.io/questions/errors-in-zero-one-bang-subsequence-dp
-Merge Values into Blocks,Coding,,Hard,,Software,2026-04,https://trueinterview.io/questions/min-ops-to-make-array-contiguous
-Solve Two Array Optimization Problems,Coding,,Hard,New grad; Mid,Software Engineer,2026-04,https://trueinterview.io/questions/solve-two-array-optimization-problems
+Guarded-City Population and Clearing All 1s (Two-Part OA),Coding,,Hard,New grad; Mid,Software Engineer,2026-04,https://trueinterview.io/questions/solve-two-array-optimization-problems
 Frequency-Priority Error Code Sort,Coding,,Easy,New grad,Software Engineer,2026-03,https://trueinterview.io/questions/frequency-priority-error-code-sort
 Lexicographically Minimal BoxIds via +1/9 Op,Coding,,Hard,Mid,Software Engineer,2026-03,https://trueinterview.io/questions/lex-min-box-ids-plus-one-mod-nine
-Design a TTL-Aware LRU Cache Without Full Expiration Scans,OOD / LLD,,Medium,Mid; Senior,Software Engineer,2026-03,https://trueinterview.io/questions/design-a-ttl-aware-lru-cache-without-full-expiration-scans
 Deduplicate Events List (with Sorting + Map/Stack),Coding,,Easy,Senior,Software Engineer,2026-03,https://trueinterview.io/questions/amazon-deduplicate-events-list-with-sorting-map-stack
-Find a valid dependency order,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-02,https://trueinterview.io/questions/find-a-valid-dependency-order
 Count Unique Morse Translations,Coding,,Easy,Intern,Software Engineer,2026-02,https://trueinterview.io/questions/amazon-count-unique-morse-translations
 Maximum Subarray,Coding,,Easy,New grad; Mid,Software Engineer,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
 Prefix Frequency Partition,Coding,,Medium,Intern,Software Engineer,2026-01,https://trueinterview.io/questions/equal-block-prefix-via-prefix-hash
@@ -52,7 +53,6 @@ Find Minimum Operations,Coding,,Hard,New grad,Software Engineer,,https://trueint
 Pizza Slices Calculator Program,Coding,,Easy,Mid,Software Engineer,,https://trueinterview.io/questions/amazon-pizza-slices-calculator-program
 Quantify build-vs-buy training decision,Behavioral / concept,,,Senior; Staff+,Data Scientist,,https://trueinterview.io/questions/quantify-build-vs-buy-training-decision
 Retrieve Every Merchant ID the First Order for Each Date,SQL,,Easy,Intern; New grad; Mid,Data Scientist,,https://trueinterview.io/questions/amazon-retrieve-every-merchant-id-the-first-order-for-each-date
-Reversi Move Simulation,Coding,,Medium,Intern; New grad; Mid,Quantitative Finance,,https://trueinterview.io/questions/reversi-move-simulation-2
 SQL Interview Questions (Window Functions and CTE),SQL,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/amazon-sql-interview-questions-window-functions-and-cte
 Use LEFT JOIN to Find Missing Relationships,SQL,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/amazon-use-left-join-to-find-missing-relationships
 Window Function to Rank Within Group,SQL,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/amazon-window-function-to-rank-within-group

@@ -21,5 +21,5 @@
 | [Solve Reported Coding Problems](https://trueinterview.io/questions/solve-reported-oa-coding-problems) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-04 |
 | [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
 | [Solve Remembered Coding Tasks](https://trueinterview.io/questions/solve-remembered-oa-coding-tasks) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-01 |
+| [addDrama](https://trueinterview.io/questions/upstart-adddrama) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
 | [Decipher using two hashmaps](https://trueinterview.io/questions/upstart-decipher-using-two-hashmaps) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
-| [addDrama](https://trueinterview.io/questions/upstart-adddrama) | Coding | - | Easy | Mid | Software Engineer | 2025-11 |

@@ -1,12 +1,13 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Purchase Optimization,Coding,,Easy,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/purchase-optimization
 Time-Based Key-Value Store with Production Testing,AI coding,,Hard,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/time-based-kv-store
 Count Paths That Can Form a Palindrome in a Tree,Coding,HackerRank,Hard,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree
+Jump Game Prime,Coding,,Medium,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/jump-game-prime
 Making a Large Island,Coding,,Medium,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/making-a-large-island
 Minimum Knight Moves,Coding,,Medium,Senior,Software Engineer,2026-07,https://trueinterview.io/questions/minimum-knight-moves
 Sort Clothing Sizes,Coding,,Easy,New grad,Software Engineer,2026-07,https://trueinterview.io/questions/uber-sort-clothing-sizes
 Construct Quad Tree,Coding,,Medium,Mid; Senior,Software Engineer,2026-06,https://trueinterview.io/questions/construct-quad-tree
 Maximize Pipeline Throughput,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/oa-pipeline-throughput
-Jump Game Prime,Coding,,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/jump-game-prime
 Maximum Throughput,Coding,,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/maximum-throughput
 Minimum Triggers to Absorb All Balls,Coding,,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/minimum-triggers-to-absorb-all-balls
 Minimum Root Edges Reversal,Coding,,Medium,New grad; Mid,Software Engineer,2026-05,https://trueinterview.io/questions/uber-minimum-root-edges-reversal
@@ -16,10 +17,9 @@ Zero Array Transformation,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2
 Check Prefix Permutation,Coding,,Easy,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/oa-permutation-prefix-balanced
 Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-02,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
 Check if each prefix forms 1..k permutation,Coding,,Medium,New grad,Software Engineer,2026-02,https://trueinterview.io/questions/check-if-each-prefix-forms-1-k-permutation
-Purchase Optimization,Coding,,Easy,New grad,Software Engineer,2026-02,https://trueinterview.io/questions/purchase-optimization
 Optimize Transition from Elevator to Stairs,Coding,,Medium,New grad,Software Engineer,2026-02,https://trueinterview.io/questions/oa-stairs-elevator-energy-tradeoff
 Majority Element,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/meta-majority-element
-Max Levels from Each Index,Coding,,Medium,New grad,Software Engineer,2025-11,https://trueinterview.io/questions/uber-max-levels-from-each-index
+Max Levels from Each Index,Coding,,Medium,New grad,Software Engineer,2026-01,https://trueinterview.io/questions/uber-max-levels-from-each-index
 Round-Trip Mission Schedule,Coding,CodeSignal,Medium,New grad,Software Engineer,2025-07,https://trueinterview.io/questions/oa-codesignal-multi-mission-routing
 Find Index of Max Rate to Price Ratio,Coding,,Easy,Mid,Software Engineer,2025-03,https://trueinterview.io/questions/uber-find-index-of-max-rate-to-price-ratio
 Meeting Rooms Allocation with Delay,Coding,,Easy,Senior,Software Engineer,2025-03,https://trueinterview.io/questions/uber-meeting-rooms-allocation-with-delay

@@ -8,6 +8,6 @@
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Laser Grid Robot Max Safe Run](https://trueinterview.io/questions/laser-grid-robot-max-safe-run) | Coding | CodeSignal | Medium | Intern, New grad, Mid | Software Engineer | 2026-10 |
 | [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-09 |
-| [IP CIDR Range Query](https://trueinterview.io/questions/databricks-ip-cidr-range-query) | Coding | - | Easy | - | Software | - |
+| [IP CIDR Range Query](https://trueinterview.io/questions/databricks-ip-cidr-range-query) | Coding | - | Easy | - | Software | 2026-06 |
 | [SQL for Data Analysis](https://trueinterview.io/questions/databricks-sql-for-data-analysis) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
 | [Top-5 Most Similar Rows Using MSE Across Multiple Features](https://trueinterview.io/questions/databricks-top-5-most-similar-rows-using-mse-across-multiple-features) | SQL | - | Medium | Mid, Senior | Data Scientist | - |

@@ -8,6 +8,7 @@
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Memory Blocks — Reachable MEX After One Increment](https://trueinterview.io/questions/oa-memory-block-mex-one-increment) | Coding | - | Medium | New grad | Quantitative Finance | 2026-10 |
 | [SDE OA Fundamentals Quiz](https://trueinterview.io/questions/sde-oa-fundamentals-quiz) | Behavioral / concept | - | - | New grad | Quantitative Finance | 2026-09 |
+| [Minimum Character Changes to Make Every k-Length Block a Palindrome](https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |
 | [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection) | Coding | HackerRank | Easy | Mid | Quantitative Finance | 2026-09 |
 | [Count Palindromic Substrings](https://trueinterview.io/questions/palindromic-substrings) | Coding | - | Medium | Mid | Software Engineer | 2026-08 |
 | [Print a Message Repeatedly with Blank Lines](https://trueinterview.io/questions/citadel-print-a-message-repeatedly-with-blank-lines) | Coding | - | Easy | Senior | Quantitative Finance | 2026-08 |
@@ -16,7 +17,6 @@
 | [Square and Reverse a List](https://trueinterview.io/questions/citadel-square-and-reverse-a-list) | Coding | - | Easy | Senior | Quantitative Finance | 2026-08 |
 | [Word Frequency Counter](https://trueinterview.io/questions/citadel-word-frequency-counter) | Coding | - | Easy | Senior | Quantitative Finance | 2026-08 |
 | [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
-| [Minimum Character Changes to Make Every k-Length Block a Palindrome](https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome) | Coding | - | Medium | New grad | Software Engineer | 2026-03 |
 | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team) | Coding | HackerRank | Medium | New grad | Quantitative Finance | 2026-03 |
 | [Refactor Obfuscated C++ Code (Hidden Best-Time-To-Buy-Sell)](https://trueinterview.io/questions/obfuscated-code-refactor) | Coding | - | Medium | Mid | Quantitative Finance | 2026-02 |
 | [Find Earliest Available Meeting Slot](https://trueinterview.io/questions/find-earliest-available-meeting-slot) | Coding | - | Medium | New grad, Mid, Senior | Quantitative Finance | 2026-01 |

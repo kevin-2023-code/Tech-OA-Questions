@@ -2,12 +2,11 @@
 
 # SIG OA Questions
 
-14 online assessment questions reported at SIG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+13 online assessment questions reported at SIG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Count Equal-Difference Triples After Each Add or Remove-All Operation](https://trueinterview.io/questions/count-equal-difference-triples-after-each-add-or-remove-all-operation) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-10 |
-| [Counting Rows Formed From Two Kinds of Identical Items](https://trueinterview.io/questions/counting-rows-formed-from-two-kinds-of-identical-items) | Behavioral / concept | - | - | Intern, New grad | Quantitative Finance | 2026-09 |
 | [Expected Spins of an Unequal Spinner to Land in K Distinct Regions](https://trueinterview.io/questions/expected-spins-of-an-unequal-spinner-to-land-in-k-distinct-regions) | Behavioral / concept | - | - | Mid, Senior | Quantitative Finance | 2026-09 |
 | [Probability Limited Stock Covers Every Customer in a Queue](https://trueinterview.io/questions/probability-limited-stock-covers-every-customer-in-a-queue) | Behavioral / concept | - | - | New grad, Mid | Quantitative Finance | 2026-09 |
 | [Probability of Reaching a Chip Target Under Bold Betting](https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting) | Behavioral / concept | - | - | New grad, Mid | Quantitative Finance | 2026-09 |

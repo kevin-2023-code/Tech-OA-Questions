@@ -6,7 +6,7 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Rate Limiter](https://trueinterview.io/questions/snowflake-rate-limiter) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
 | [Wiki Hopper: Crawl All Reachable Pages](https://trueinterview.io/questions/snowflake-wiki-hopper-crawl-all-reachable-pages) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
 | [Work Schedule](https://trueinterview.io/questions/work-schedule) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
 | [Maximize Pipeline Throughput](https://trueinterview.io/questions/oa-pipeline-throughput) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-06 |

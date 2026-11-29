@@ -6,14 +6,15 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Purchase Optimization](https://trueinterview.io/questions/purchase-optimization) | Coding | - | Easy | New grad | Software Engineer | 2026-10 |
 | [Time-Based Key-Value Store with Production Testing](https://trueinterview.io/questions/time-based-kv-store) | AI coding | - | Hard | Mid | Software Engineer | 2026-09 |
 | [Count Paths That Can Form a Palindrome in a Tree](https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree) | Coding | HackerRank | Hard | New grad | Software Engineer | 2026-08 |
+| [Jump Game Prime](https://trueinterview.io/questions/jump-game-prime) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-08 |
 | [Making a Large Island](https://trueinterview.io/questions/making-a-large-island) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
 | [Minimum Knight Moves](https://trueinterview.io/questions/minimum-knight-moves) | Coding | - | Medium | Senior | Software Engineer | 2026-07 |
 | [Sort Clothing Sizes](https://trueinterview.io/questions/uber-sort-clothing-sizes) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
 | [Construct Quad Tree](https://trueinterview.io/questions/construct-quad-tree) | Coding | - | Medium | Mid, Senior | Software Engineer | 2026-06 |
 | [Maximize Pipeline Throughput](https://trueinterview.io/questions/oa-pipeline-throughput) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-06 |
-| [Jump Game Prime](https://trueinterview.io/questions/jump-game-prime) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
 | [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
 | [Minimum Triggers to Absorb All Balls](https://trueinterview.io/questions/minimum-triggers-to-absorb-all-balls) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
 | [Minimum Root Edges Reversal](https://trueinterview.io/questions/uber-minimum-root-edges-reversal) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-05 |
@@ -23,10 +24,9 @@
 | [Check Prefix Permutation](https://trueinterview.io/questions/oa-permutation-prefix-balanced) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-03 |
 | [Minimum Length Subarray with K Distinct Numbers](https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct) | Coding | - | Medium | New grad | Software Engineer | 2026-02 |
 | [Check if each prefix forms 1..k permutation](https://trueinterview.io/questions/check-if-each-prefix-forms-1-k-permutation) | Coding | - | Medium | New grad | Software Engineer | 2026-02 |
-| [Purchase Optimization](https://trueinterview.io/questions/purchase-optimization) | Coding | - | Easy | New grad | Software Engineer | 2026-02 |
 | [Optimize Transition from Elevator to Stairs](https://trueinterview.io/questions/oa-stairs-elevator-energy-tradeoff) | Coding | - | Medium | New grad | Software Engineer | 2026-02 |
 | [Majority Element](https://trueinterview.io/questions/meta-majority-element) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
-| [Max Levels from Each Index](https://trueinterview.io/questions/uber-max-levels-from-each-index) | Coding | - | Medium | New grad | Software Engineer | 2025-11 |
+| [Max Levels from Each Index](https://trueinterview.io/questions/uber-max-levels-from-each-index) | Coding | - | Medium | New grad | Software Engineer | 2026-01 |
 | [Round-Trip Mission Schedule](https://trueinterview.io/questions/oa-codesignal-multi-mission-routing) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2025-07 |
 | [Find Index of Max Rate to Price Ratio](https://trueinterview.io/questions/uber-find-index-of-max-rate-to-price-ratio) | Coding | - | Easy | Mid | Software Engineer | 2025-03 |
 | [Meeting Rooms Allocation with Delay](https://trueinterview.io/questions/uber-meeting-rooms-allocation-with-delay) | Coding | - | Easy | Senior | Software Engineer | 2025-03 |

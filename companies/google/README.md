@@ -12,6 +12,7 @@
 | [Answer Google Behavioral Questions](https://trueinterview.io/questions/answer-google-behavioral-questions) | Behavioral / concept | - | - | New grad, Mid, Senior | Data Scientist | 2026-10 |
 | [Google Hiring Assessment (GHA / Work Styles)](https://trueinterview.io/questions/google-hiring-assessment-gha) | Behavioral / concept | - | - | New grad, Mid | Software Engineer | 2026-10 |
 | [Maximum Concurrent Processes / Meeting Rooms](https://trueinterview.io/questions/maximum-concurrent-processes) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-10 |
+| [Choose best/worst actions in workplace ethics scenarios](https://trueinterview.io/questions/choose-best-worst-actions-in-workplace-ethics-scenarios) | Behavioral / concept | - | - | New grad, Mid, Senior | Software Engineer | 2026-09 |
 | [Contains Duplicate II](https://trueinterview.io/questions/contains-duplicate-ii) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-09 |
 | [Shortest Hexadecimal Color Shorthand](https://trueinterview.io/questions/google-shortest-hexadecimal-color-shorthand) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
 | [Top K Most Active Users](https://trueinterview.io/questions/google-top-k-most-active-users) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
@@ -25,9 +26,8 @@
 | [Feature Rollout with Dependency Cycle Detection](https://trueinterview.io/questions/oa-feature-rollout-dependency-cycle-report) | Coding | HackerRank | Medium | New grad | Software Engineer | 2026-05 |
 | [Collect Coins on 1D Board](https://trueinterview.io/questions/oa-collect-coins-1d-board) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-05 |
 | [Largest Group Sharing a Digit](https://trueinterview.io/questions/oa-group-two-digit-numbers-shared-digit) | Coding | - | Medium | New grad | Software Engineer | 2026-05 |
+| [Choose Your Workplace Style](https://trueinterview.io/questions/choose-your-workplace-style) | Behavioral / concept | - | - | Intern, New grad, Mid | Software Engineer | 2026-05 |
 | [Minimum Distance Between People and Cakes](https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
-| [Choose Your Workplace Style](https://trueinterview.io/questions/choose-your-workplace-style) | Behavioral / concept | - | - | Intern, New grad, Mid | Software Engineer | 2026-04 |
-| [Choose best/worst actions in workplace ethics scenarios](https://trueinterview.io/questions/choose-best-worst-actions-in-workplace-ethics-scenarios) | Behavioral / concept | - | - | New grad, Mid, Senior | Software Engineer | 2026-04 |
 | [Range Updates Using Difference Array (Template Problem)](https://trueinterview.io/questions/google-range-updates-using-difference-array-template-problem) | Coding | - | Easy | New grad | Software Engineer | 2026-04 |
 | [Chunking with an Unsplittable Header](https://trueinterview.io/questions/google-chunking-with-an-unsplittable-header) | Coding | - | Easy | New grad | Software Engineer | 2026-03 |
 | [Minimum Length Subarray with K Distinct Numbers](https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct) | Coding | - | Medium | New grad | Software Engineer | 2026-02 |

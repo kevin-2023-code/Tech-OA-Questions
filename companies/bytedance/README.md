@@ -29,7 +29,7 @@
 | [Bagging from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-bagging-from-scratch) | Coding | - | Easy | New grad | Machine Learning Engineer | 2026-01 |
 | [k-Means from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch) | Coding | - | Medium | New grad | Machine Learning Engineer | 2026-01 |
 | [Local maximum on a 1-D stream](https://trueinterview.io/questions/codesignal-ml-rs-oa-local-maximum-on-a-1-d-stream) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-01 |
-| [ML Concepts and Coding Assessment](https://trueinterview.io/questions/codesignal-ml-rs-oa) | Coding | CodeSignal | Hard | New grad | Machine Learning Engineer | 2026-01 |
+| [ML Multiple-Choice + Coding OA (Confusion Matrix, Tree Impurity, GBM vs RF)](https://trueinterview.io/questions/codesignal-ml-rs-oa) | Coding | CodeSignal | Hard | New grad | Machine Learning Engineer | 2026-01 |
 | [Minimum Cost to Reach Last Index (1 or 2 steps)](https://trueinterview.io/questions/bytedance-minimum-cost-to-reach-last-index-1-or-2-steps) | Coding | - | Easy | New grad | Software Engineer | 2026-01 |
 | [Array Partition](https://trueinterview.io/questions/bytedance-array-partition) | Coding | - | Easy | Mid | Software Engineer | 2025-12 |
 | [Remove Duplicates from Sorted Linked List](https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list) | Coding | - | Easy | Mid | Software Engineer | 2025-02 |
