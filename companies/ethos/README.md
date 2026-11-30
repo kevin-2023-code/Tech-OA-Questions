@@ -2,8 +2,10 @@
 
 # Ethos OA Questions
 
+[Practice Ethos OA questions on TrueInterview →](https://trueinterview.io/problems/company/ethos?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at Ethos, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Array Elements Uniquely Determined by Known Range Sums](https://trueinterview.io/questions/find-array-elements-uniquely-determined-by-known-range-sums) | Coding | - | Hard | New grad, Mid | Software Engineer | 2026-08 |
+| [Find Array Elements Uniquely Determined by Known Range Sums](https://trueinterview.io/questions/find-array-elements-uniquely-determined-by-known-range-sums?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | Software Engineer | 2026-08 |

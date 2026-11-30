@@ -2,15 +2,17 @@
 
 # Boston Consulting Group OA Questions
 
+[Practice Boston Consulting Group OA questions on TrueInterview →](https://trueinterview.io/problems/company/boston-consulting-group?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 8 online assessment questions reported at Boston Consulting Group, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection) | Coding | HackerRank | Easy | Mid | Quantitative Finance | 2026-09 |
-| [Palindrome String Check (Handle Empty and Null)](https://trueinterview.io/questions/arista-palindrome-string-check-handle-empty-and-null) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
-| [Build and evaluate imbalanced binary classifier](https://trueinterview.io/questions/build-and-evaluate-imbalanced-binary-classifier) | Behavioral / concept | - | - | Mid, Senior, Staff+ | Data Scientist | 2025-11 |
-| [Achieve 0.95 precision via thresholding](https://trueinterview.io/questions/achieve-0-95-precision-via-thresholding) | Coding | - | Medium | New grad, Mid, Senior | Data Scientist | - |
-| [Compute averages and binomial/Poisson probabilities](https://trueinterview.io/questions/compute-averages-and-binomial-poisson-probabilities) | Behavioral / concept | - | - | Intern, New grad, Mid | Data Scientist | - |
-| [Compute posterior and predictive coin probabilities](https://trueinterview.io/questions/compute-posterior-and-predictive-coin-probabilities) | Behavioral / concept | - | - | Intern, New grad, Mid | Data Scientist | - |
-| [Explain AUC, activations, ensembles, and imbalance](https://trueinterview.io/questions/explain-auc-activations-ensembles-and-imbalance) | Behavioral / concept | - | - | New grad, Mid, Senior | Data Scientist | - |
-| [Transform and aggregate messy event data](https://trueinterview.io/questions/transform-and-aggregate-messy-event-data) | Coding | - | Hard | Intern, New grad, Mid | Data Scientist | - |
+| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid | Quantitative Finance | 2026-09 |
+| [Palindrome String Check (Handle Empty and Null)](https://trueinterview.io/questions/arista-palindrome-string-check-handle-empty-and-null?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
+| [Build and evaluate imbalanced binary classifier](https://trueinterview.io/questions/build-and-evaluate-imbalanced-binary-classifier?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior, Staff+ | Data Scientist | 2025-11 |
+| [Achieve 0.95 precision via thresholding](https://trueinterview.io/questions/achieve-0-95-precision-via-thresholding?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Data Scientist | - |
+| [Compute averages and binomial/Poisson probabilities](https://trueinterview.io/questions/compute-averages-and-binomial-poisson-probabilities?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Intern, New grad, Mid | Data Scientist | - |
+| [Compute posterior and predictive coin probabilities](https://trueinterview.io/questions/compute-posterior-and-predictive-coin-probabilities?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Intern, New grad, Mid | Data Scientist | - |
+| [Explain AUC, activations, ensembles, and imbalance](https://trueinterview.io/questions/explain-auc-activations-ensembles-and-imbalance?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | New grad, Mid, Senior | Data Scientist | - |
+| [Transform and aggregate messy event data](https://trueinterview.io/questions/transform-and-aggregate-messy-event-data?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad, Mid | Data Scientist | - |

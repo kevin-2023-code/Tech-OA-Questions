@@ -2,34 +2,36 @@
 
 # Uber OA Questions
 
+[Practice Uber OA questions on TrueInterview →](https://trueinterview.io/problems/company/uber?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 27 online assessment questions reported at Uber, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Purchase Optimization](https://trueinterview.io/questions/purchase-optimization) | Coding | - | Easy | New grad | Software Engineer | 2026-10 |
-| [Time-Based Key-Value Store with Production Testing](https://trueinterview.io/questions/time-based-kv-store) | AI coding | - | Hard | Mid | Software Engineer | 2026-09 |
-| [Count Paths That Can Form a Palindrome in a Tree](https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree) | Coding | HackerRank | Hard | New grad | Software Engineer | 2026-08 |
-| [Jump Game Prime](https://trueinterview.io/questions/jump-game-prime) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-08 |
-| [Making a Large Island](https://trueinterview.io/questions/making-a-large-island) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
-| [Minimum Knight Moves](https://trueinterview.io/questions/minimum-knight-moves) | Coding | - | Medium | Senior | Software Engineer | 2026-07 |
-| [Sort Clothing Sizes](https://trueinterview.io/questions/uber-sort-clothing-sizes) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
-| [Construct Quad Tree](https://trueinterview.io/questions/construct-quad-tree) | Coding | - | Medium | Mid, Senior | Software Engineer | 2026-06 |
-| [Maximize Pipeline Throughput](https://trueinterview.io/questions/oa-pipeline-throughput) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-06 |
-| [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
-| [Minimum Triggers to Absorb All Balls](https://trueinterview.io/questions/minimum-triggers-to-absorb-all-balls) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
-| [Minimum Root Edges Reversal](https://trueinterview.io/questions/uber-minimum-root-edges-reversal) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-05 |
-| [Maximize Portfolio Floor Value](https://trueinterview.io/questions/maximize-portfolio-floor-value) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-05 |
-| [Final Prices With a Special Discount in a Shop](https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop) | Coding | - | Easy | New grad | Software Engineer | 2026-04 |
-| [Zero Array Transformation](https://trueinterview.io/questions/zero-array-transformation) | Coding | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-03 |
-| [Check Prefix Permutation](https://trueinterview.io/questions/oa-permutation-prefix-balanced) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-03 |
-| [Minimum Length Subarray with K Distinct Numbers](https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct) | Coding | - | Medium | New grad | Software Engineer | 2026-02 |
-| [Check if each prefix forms 1..k permutation](https://trueinterview.io/questions/check-if-each-prefix-forms-1-k-permutation) | Coding | - | Medium | New grad | Software Engineer | 2026-02 |
-| [Optimize Transition from Elevator to Stairs](https://trueinterview.io/questions/oa-stairs-elevator-energy-tradeoff) | Coding | - | Medium | New grad | Software Engineer | 2026-02 |
-| [Majority Element](https://trueinterview.io/questions/meta-majority-element) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
-| [Max Levels from Each Index](https://trueinterview.io/questions/uber-max-levels-from-each-index) | Coding | - | Medium | New grad | Software Engineer | 2026-01 |
-| [Round-Trip Mission Schedule](https://trueinterview.io/questions/oa-codesignal-multi-mission-routing) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2025-07 |
-| [Find Index of Max Rate to Price Ratio](https://trueinterview.io/questions/uber-find-index-of-max-rate-to-price-ratio) | Coding | - | Easy | Mid | Software Engineer | 2025-03 |
-| [Meeting Rooms Allocation with Delay](https://trueinterview.io/questions/uber-meeting-rooms-allocation-with-delay) | Coding | - | Easy | Senior | Software Engineer | 2025-03 |
-| [Find Combinations After Flip](https://trueinterview.io/questions/uber-find-combinations-after-flip) | Coding | - | Easy | New grad | Software Engineer | 2025-02 |
-| [Find Target with Rotation](https://trueinterview.io/questions/uber-find-target-with-rotation) | Coding | - | Easy | New grad | Software Engineer | 2025-02 |
-| [Paint Line and Count Adjacent Same Colors](https://trueinterview.io/questions/uber-paint-line-and-count-adjacent-same-colors) | Coding | - | Easy | New grad | Software Engineer | 2025-02 |
+| [Purchase Optimization](https://trueinterview.io/questions/purchase-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-10 |
+| [Time-Based Key-Value Store with Production Testing](https://trueinterview.io/questions/time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Hard | Mid | Software Engineer | 2026-09 |
+| [Count Paths That Can Form a Palindrome in a Tree](https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Hard | New grad | Software Engineer | 2026-08 |
+| [Jump Game Prime](https://trueinterview.io/questions/jump-game-prime?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-08 |
+| [Making a Large Island](https://trueinterview.io/questions/making-a-large-island?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
+| [Minimum Knight Moves](https://trueinterview.io/questions/minimum-knight-moves?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Senior | Software Engineer | 2026-07 |
+| [Sort Clothing Sizes](https://trueinterview.io/questions/uber-sort-clothing-sizes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
+| [Construct Quad Tree](https://trueinterview.io/questions/construct-quad-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | Software Engineer | 2026-06 |
+| [Maximize Pipeline Throughput](https://trueinterview.io/questions/oa-pipeline-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-06 |
+| [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
+| [Minimum Triggers to Absorb All Balls](https://trueinterview.io/questions/minimum-triggers-to-absorb-all-balls?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
+| [Minimum Root Edges Reversal](https://trueinterview.io/questions/uber-minimum-root-edges-reversal?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-05 |
+| [Maximize Portfolio Floor Value](https://trueinterview.io/questions/maximize-portfolio-floor-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-05 |
+| [Final Prices With a Special Discount in a Shop](https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-04 |
+| [Zero Array Transformation](https://trueinterview.io/questions/zero-array-transformation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-03 |
+| [Check Prefix Permutation](https://trueinterview.io/questions/oa-permutation-prefix-balanced?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-03 |
+| [Minimum Length Subarray with K Distinct Numbers](https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-02 |
+| [Check if each prefix forms 1..k permutation](https://trueinterview.io/questions/check-if-each-prefix-forms-1-k-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-02 |
+| [Optimize Transition from Elevator to Stairs](https://trueinterview.io/questions/oa-stairs-elevator-energy-tradeoff?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-02 |
+| [Majority Element](https://trueinterview.io/questions/meta-majority-element?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
+| [Max Levels from Each Index](https://trueinterview.io/questions/uber-max-levels-from-each-index?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-01 |
+| [Round-Trip Mission Schedule](https://trueinterview.io/questions/oa-codesignal-multi-mission-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2025-07 |
+| [Find Index of Max Rate to Price Ratio](https://trueinterview.io/questions/uber-find-index-of-max-rate-to-price-ratio?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-03 |
+| [Meeting Rooms Allocation with Delay](https://trueinterview.io/questions/uber-meeting-rooms-allocation-with-delay?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2025-03 |
+| [Find Combinations After Flip](https://trueinterview.io/questions/uber-find-combinations-after-flip?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-02 |
+| [Find Target with Rotation](https://trueinterview.io/questions/uber-find-target-with-rotation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-02 |
+| [Paint Line and Count Adjacent Same Colors](https://trueinterview.io/questions/uber-paint-line-and-count-adjacent-same-colors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-02 |

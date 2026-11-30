@@ -2,9 +2,11 @@
 
 # Affirm OA Questions
 
+[Practice Affirm OA questions on TrueInterview →](https://trueinterview.io/problems/company/affirm?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 2 online assessment questions reported at Affirm, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Reversing Triples](https://trueinterview.io/questions/count-reversing-triples) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | - |
-| [Prefix to Postfix](https://trueinterview.io/questions/prefix-to-postfix) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | - |
+| [Count Reversing Triples](https://trueinterview.io/questions/count-reversing-triples?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | - |
+| [Prefix to Postfix](https://trueinterview.io/questions/prefix-to-postfix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | - |

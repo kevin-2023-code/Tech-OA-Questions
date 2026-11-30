@@ -2,10 +2,12 @@
 
 # Snapchat OA Questions
 
+[Practice Snapchat OA questions on TrueInterview →](https://trueinterview.io/problems/company/snapchat?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 3 online assessment questions reported at Snapchat, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Decode Ways / Alphanumeric Combination](https://trueinterview.io/questions/decode-ways) | Coding | - | Medium | New grad | Software Engineer | 2025-12 |
-| [Count Events Before Timestamp](https://trueinterview.io/questions/snapchat-count-events-before-timestamp) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [LeetCode 626](https://trueinterview.io/questions/snapchat-leetcode-626) | SQL | - | Easy | New grad, Mid, Senior | Data Scientist | - |
+| [Decode Ways / Alphanumeric Combination](https://trueinterview.io/questions/decode-ways?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-12 |
+| [Count Events Before Timestamp](https://trueinterview.io/questions/snapchat-count-events-before-timestamp?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [LeetCode 626](https://trueinterview.io/questions/snapchat-leetcode-626?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad, Mid, Senior | Data Scientist | - |

@@ -2,9 +2,11 @@
 
 # Okta OA Questions
 
+[Practice Okta OA questions on TrueInterview →](https://trueinterview.io/problems/company/okta?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 2 online assessment questions reported at Okta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Build an Auth0-based MCP Server (Hands-on)](https://trueinterview.io/questions/oa-mcp-auth0-server) | AI coding | CodeSignal | Hard | New grad | Backend Engineer | 2025-11 |
-| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Build an Auth0-based MCP Server (Hands-on)](https://trueinterview.io/questions/oa-mcp-auth0-server?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | CodeSignal | Hard | New grad | Backend Engineer | 2025-11 |
+| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |

@@ -2,38 +2,40 @@
 
 # ByteDance OA Questions
 
+[Practice ByteDance OA questions on TrueInterview →](https://trueinterview.io/problems/company/bytedance?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 31 online assessment questions reported at ByteDance, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Concurrent Processes / Meeting Rooms](https://trueinterview.io/questions/maximum-concurrent-processes) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-10 |
-| [Sort Cyclic Shift Absolute-Difference Costs](https://trueinterview.io/questions/bytedance-sort-cyclic-shift-absolute-difference-costs) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-10 |
-| [Convert Identifier Naming in Docstrings](https://trueinterview.io/questions/bytedance-convert-identifier-naming-in-docstrings) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |
-| [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-09 |
-| [Find if a Path Exists in an Undirected Graph](https://trueinterview.io/questions/bytedance-find-if-a-path-exists-in-an-undirected-graph) | Coding | - | Medium | Senior | Software Engineer | 2026-09 |
-| [Plus One](https://trueinterview.io/questions/bytedance-plus-one) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
-| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
-| [Time-Based Key-Value Store with Production Testing](https://trueinterview.io/questions/time-based-kv-store) | AI coding | - | Hard | Mid | Software Engineer | 2026-09 |
-| [Even Digit Count](https://trueinterview.io/questions/even-digit-count) | Coding | CodeSignal | Easy | Mid | Software Engineer | 2026-08 |
-| [House Segments After Deletions](https://trueinterview.io/questions/house-segments-after-deletions) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2026-08 |
-| [Matrix Border Sort & Clockwise Fill](https://trueinterview.io/questions/matrix-border-sort-clockwise-fill) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2026-08 |
-| [Determine Whether an Integer Is a Palindrome](https://trueinterview.io/questions/bytedance-determine-whether-an-integer-is-a-palindrome) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
-| [Equalize Server Latency](https://trueinterview.io/questions/bytedance-equalize-server-latency) | Coding | - | Hard | Mid | Software Engineer | 2026-07 |
-| [Longest Consecutive Login Days per User](https://trueinterview.io/questions/bytedance-longest-consecutive-login-days-per-user) | SQL | - | Medium | Mid | Data Scientist | 2026-07 |
-| [Semantic Similarity (Text Embedding + Cosine Similarity)](https://trueinterview.io/questions/bytedance-semantic-similarity-text-embedding-cosine-similarity) | Coding | - | Easy | Mid | AI Engineer | 2026-04 |
-| [Aligned Memory Allocator and Related Tasks](https://trueinterview.io/questions/codesignal-swe-oa-spring-2026) | Coding | CodeSignal | Hard | New grad, Mid | Software Engineer | 2026-03 |
-| [Drone Relay to Target](https://trueinterview.io/questions/codesignal-swe-oa-spring-2026-drone-relay-to-target) | Coding | - | Easy | Intern, New grad | Software Engineer | 2026-03 |
-| [Two-Direction Justified Newspaper Layout](https://trueinterview.io/questions/codesignal-swe-oa-spring-2026-two-direction-justified-newspaper-layout) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-03 |
-| [Case-insensitive adjacent differences](https://trueinterview.io/questions/implement-several-oa-simulation-problems-case-insensitive-adjacent-differences) | Coding | - | Easy | Intern, New grad, Mid | Data & AI | 2026-03 |
-| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
-| [Bagging from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-bagging-from-scratch) | Coding | - | Easy | New grad | Machine Learning Engineer | 2026-01 |
-| [k-Means from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch) | Coding | - | Medium | New grad | Machine Learning Engineer | 2026-01 |
-| [Local maximum on a 1-D stream](https://trueinterview.io/questions/codesignal-ml-rs-oa-local-maximum-on-a-1-d-stream) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-01 |
-| [ML Multiple-Choice + Coding OA (Confusion Matrix, Tree Impurity, GBM vs RF)](https://trueinterview.io/questions/codesignal-ml-rs-oa) | Coding | CodeSignal | Hard | New grad | Machine Learning Engineer | 2026-01 |
-| [Minimum Cost to Reach Last Index (1 or 2 steps)](https://trueinterview.io/questions/bytedance-minimum-cost-to-reach-last-index-1-or-2-steps) | Coding | - | Easy | New grad | Software Engineer | 2026-01 |
-| [Array Partition](https://trueinterview.io/questions/bytedance-array-partition) | Coding | - | Easy | Mid | Software Engineer | 2025-12 |
-| [Remove Duplicates from Sorted Linked List](https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list) | Coding | - | Easy | Mid | Software Engineer | 2025-02 |
-| [Count buggy vs non-buggy by employer](https://trueinterview.io/questions/count-buggy-vs-non-buggy-by-employer) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |
-| [Find Highest Salary In Each Department](https://trueinterview.io/questions/bytedance-find-highest-salary-in-each-department) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |
-| [SQL Query Session](https://trueinterview.io/questions/bytedance-sql-query-session) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
-| [Task Scheduling](https://trueinterview.io/questions/bytedance-task-scheduling) | Coding | - | Easy | Intern, New grad | Backend Engineer | - |
+| [Maximum Concurrent Processes / Meeting Rooms](https://trueinterview.io/questions/maximum-concurrent-processes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-10 |
+| [Sort Cyclic Shift Absolute-Difference Costs](https://trueinterview.io/questions/bytedance-sort-cyclic-shift-absolute-difference-costs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-10 |
+| [Convert Identifier Naming in Docstrings](https://trueinterview.io/questions/bytedance-convert-identifier-naming-in-docstrings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |
+| [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-09 |
+| [Find if a Path Exists in an Undirected Graph](https://trueinterview.io/questions/bytedance-find-if-a-path-exists-in-an-undirected-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Senior | Software Engineer | 2026-09 |
+| [Plus One](https://trueinterview.io/questions/bytedance-plus-one?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
+| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
+| [Time-Based Key-Value Store with Production Testing](https://trueinterview.io/questions/time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Hard | Mid | Software Engineer | 2026-09 |
+| [Even Digit Count](https://trueinterview.io/questions/even-digit-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Easy | Mid | Software Engineer | 2026-08 |
+| [House Segments After Deletions](https://trueinterview.io/questions/house-segments-after-deletions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2026-08 |
+| [Matrix Border Sort & Clockwise Fill](https://trueinterview.io/questions/matrix-border-sort-clockwise-fill?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | New grad | Software Engineer | 2026-08 |
+| [Determine Whether an Integer Is a Palindrome](https://trueinterview.io/questions/bytedance-determine-whether-an-integer-is-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
+| [Equalize Server Latency](https://trueinterview.io/questions/bytedance-equalize-server-latency?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid | Software Engineer | 2026-07 |
+| [Longest Consecutive Login Days per User](https://trueinterview.io/questions/bytedance-longest-consecutive-login-days-per-user?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Mid | Data Scientist | 2026-07 |
+| [Semantic Similarity (Text Embedding + Cosine Similarity)](https://trueinterview.io/questions/bytedance-semantic-similarity-text-embedding-cosine-similarity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | AI Engineer | 2026-04 |
+| [Aligned Memory Allocator and Related Tasks](https://trueinterview.io/questions/codesignal-swe-oa-spring-2026?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Hard | New grad, Mid | Software Engineer | 2026-03 |
+| [Drone Relay to Target](https://trueinterview.io/questions/codesignal-swe-oa-spring-2026-drone-relay-to-target?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | 2026-03 |
+| [Two-Direction Justified Newspaper Layout](https://trueinterview.io/questions/codesignal-swe-oa-spring-2026-two-direction-justified-newspaper-layout?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-03 |
+| [Case-insensitive adjacent differences](https://trueinterview.io/questions/implement-several-oa-simulation-problems-case-insensitive-adjacent-differences?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Data & AI | 2026-03 |
+| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
+| [Bagging from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-bagging-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Machine Learning Engineer | 2026-01 |
+| [k-Means from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Machine Learning Engineer | 2026-01 |
+| [Local maximum on a 1-D stream](https://trueinterview.io/questions/codesignal-ml-rs-oa-local-maximum-on-a-1-d-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-01 |
+| [ML Multiple-Choice + Coding OA (Confusion Matrix, Tree Impurity, GBM vs RF)](https://trueinterview.io/questions/codesignal-ml-rs-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Hard | New grad | Machine Learning Engineer | 2026-01 |
+| [Minimum Cost to Reach Last Index (1 or 2 steps)](https://trueinterview.io/questions/bytedance-minimum-cost-to-reach-last-index-1-or-2-steps?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-01 |
+| [Array Partition](https://trueinterview.io/questions/bytedance-array-partition?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-12 |
+| [Remove Duplicates from Sorted Linked List](https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-02 |
+| [Count buggy vs non-buggy by employer](https://trueinterview.io/questions/count-buggy-vs-non-buggy-by-employer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |
+| [Find Highest Salary In Each Department](https://trueinterview.io/questions/bytedance-find-highest-salary-in-each-department?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |
+| [SQL Query Session](https://trueinterview.io/questions/bytedance-sql-query-session?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
+| [Task Scheduling](https://trueinterview.io/questions/bytedance-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Backend Engineer | - |

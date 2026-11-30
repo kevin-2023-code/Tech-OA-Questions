@@ -2,9 +2,11 @@
 
 # Arista OA Questions
 
+[Practice Arista OA questions on TrueInterview →](https://trueinterview.io/problems/company/arista?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 2 online assessment questions reported at Arista, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Palindrome String Check (Handle Empty and Null)](https://trueinterview.io/questions/arista-palindrome-string-check-handle-empty-and-null) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
-| [Remove all occurrences of a target value from a linked list](https://trueinterview.io/questions/arista-remove-all-occurrences-of-a-target-value-from-a-linked-list) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
+| [Palindrome String Check (Handle Empty and Null)](https://trueinterview.io/questions/arista-palindrome-string-check-handle-empty-and-null?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
+| [Remove all occurrences of a target value from a linked list](https://trueinterview.io/questions/arista-remove-all-occurrences-of-a-target-value-from-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |

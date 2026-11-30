@@ -2,32 +2,34 @@
 
 # Salesforce OA Questions
 
+[Practice Salesforce OA questions on TrueInterview →](https://trueinterview.io/problems/company/salesforce?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 25 online assessment questions reported at Salesforce, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Deployment Window Scheduler II](https://trueinterview.io/questions/deployment-window-scheduler-oa) | Coding | - | Hard | New grad | Software Engineer | 2026-10 |
-| [Maximum Requests in a Time Window](https://trueinterview.io/questions/maximum-requests-in-time-window) | Coding | HackerRank | Easy | New grad | Software Engineer | 2026-09 |
-| [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-08 |
-| [Determine Whether a Date Falls on a Weekend](https://trueinterview.io/questions/salesforce-determine-whether-a-date-falls-on-a-weekend) | Coding | HackerRank | Easy | New grad | Software Engineer | 2026-08 |
-| [Path Sum in a Binary Tree](https://trueinterview.io/questions/salesforce-path-sum-in-a-binary-tree) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
-| [Delete One Character Type, Minimize Unique-Character Segments](https://trueinterview.io/questions/delete-character-minimize-unique-segments) | Coding | - | Medium | New grad | Software Engineer | 2026-07 |
-| [Minimum Knight Moves](https://trueinterview.io/questions/minimum-knight-moves) | Coding | - | Medium | Senior | Software Engineer | 2026-07 |
-| [Solve Two Coding Problems](https://trueinterview.io/questions/solve-two-oa-coding-problems) | Coding | - | Medium | Senior | Software Engineer | 2026-04 |
-| [String Compression](https://trueinterview.io/questions/string-compression-oa) | Coding | HackerRank | Medium | Mid | Software Engineer | 2026-04 |
-| [Maximum Number of Palindromic Strings](https://trueinterview.io/questions/maximum-palindromic-strings) | Coding | HackerRank | Medium | New grad | Software Engineer | 2026-03 |
-| [Code Review of a Python Repository](https://trueinterview.io/questions/code-review-oa) | AI coding | - | Medium | New grad | Software Engineer | 2026-03 |
-| [TypeScript Test and Code Refactor](https://trueinterview.io/questions/typescript-refactor-oa) | AI coding | HackerRank | Medium | Senior | Frontend Engineer | 2026-02 |
-| [Singly Linked List — Remove Duplicate Values](https://trueinterview.io/questions/linked-list-remove-duplicates) | Coding | HackerRank | Easy | Mid, Senior | Software Engineer | 2026-01 |
-| [Longest Subsequence of X That Is a Substring of Y](https://trueinterview.io/questions/longest-subsequence-substring) | Coding | HackerRank | Medium | Mid, Senior | Software Engineer | 2026-01 |
-| [Array Left / Right Duplicate Check (Binary Strings)](https://trueinterview.io/questions/array-left-right-duplicate-check) | Coding | - | Easy | New grad | Software Engineer | 2025-12 |
-| [Binary String Synchronous '01' → '10' Replacement](https://trueinterview.io/questions/binary-string-01-10-swap) | Coding | - | Hard | New grad | Software Engineer | 2025-12 |
-| [Solve array duplicate flags and binary swaps](https://trueinterview.io/questions/solve-array-duplicate-flags-and-binary-swaps) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2025-12 |
-| [Bit Pattern (MTS)](https://trueinterview.io/questions/salesforce-bit-pattern-mts) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [Count Numbers with Unique Digits](https://trueinterview.io/questions/salesforce-count-numbers-with-unique-digits) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [Find Words in String Not in Subsequence](https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [Min Cost to Complete All Projects](https://trueinterview.io/questions/salesforce-min-cost-to-complete-all-projects) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [Most Visited Marker in Sprint Training](https://trueinterview.io/questions/salesforce-most-visited-marker-in-sprint-training) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [Schedule Batch Difference](https://trueinterview.io/questions/salesforce-schedule-batch-difference) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
-| [Spam Classification](https://trueinterview.io/questions/salesforce-spam-classification) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [Tool Changer](https://trueinterview.io/questions/salesforce-tool-changer) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Deployment Window Scheduler II](https://trueinterview.io/questions/deployment-window-scheduler-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | Software Engineer | 2026-10 |
+| [Maximum Requests in a Time Window](https://trueinterview.io/questions/maximum-requests-in-time-window?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | New grad | Software Engineer | 2026-09 |
+| [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-08 |
+| [Determine Whether a Date Falls on a Weekend](https://trueinterview.io/questions/salesforce-determine-whether-a-date-falls-on-a-weekend?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | New grad | Software Engineer | 2026-08 |
+| [Path Sum in a Binary Tree](https://trueinterview.io/questions/salesforce-path-sum-in-a-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Delete One Character Type, Minimize Unique-Character Segments](https://trueinterview.io/questions/delete-character-minimize-unique-segments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-07 |
+| [Minimum Knight Moves](https://trueinterview.io/questions/minimum-knight-moves?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Senior | Software Engineer | 2026-07 |
+| [Solve Two Coding Problems](https://trueinterview.io/questions/solve-two-oa-coding-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Senior | Software Engineer | 2026-04 |
+| [String Compression](https://trueinterview.io/questions/string-compression-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | Mid | Software Engineer | 2026-04 |
+| [Maximum Number of Palindromic Strings](https://trueinterview.io/questions/maximum-palindromic-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad | Software Engineer | 2026-03 |
+| [Code Review of a Python Repository](https://trueinterview.io/questions/code-review-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | New grad | Software Engineer | 2026-03 |
+| [TypeScript Test and Code Refactor](https://trueinterview.io/questions/typescript-refactor-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | HackerRank | Medium | Senior | Frontend Engineer | 2026-02 |
+| [Singly Linked List — Remove Duplicate Values](https://trueinterview.io/questions/linked-list-remove-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid, Senior | Software Engineer | 2026-01 |
+| [Longest Subsequence of X That Is a Substring of Y](https://trueinterview.io/questions/longest-subsequence-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | Mid, Senior | Software Engineer | 2026-01 |
+| [Array Left / Right Duplicate Check (Binary Strings)](https://trueinterview.io/questions/array-left-right-duplicate-check?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-12 |
+| [Binary String Synchronous '01' → '10' Replacement](https://trueinterview.io/questions/binary-string-01-10-swap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | Software Engineer | 2025-12 |
+| [Solve array duplicate flags and binary swaps](https://trueinterview.io/questions/solve-array-duplicate-flags-and-binary-swaps?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2025-12 |
+| [Bit Pattern (MTS)](https://trueinterview.io/questions/salesforce-bit-pattern-mts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Count Numbers with Unique Digits](https://trueinterview.io/questions/salesforce-count-numbers-with-unique-digits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Find Words in String Not in Subsequence](https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Min Cost to Complete All Projects](https://trueinterview.io/questions/salesforce-min-cost-to-complete-all-projects?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Most Visited Marker in Sprint Training](https://trueinterview.io/questions/salesforce-most-visited-marker-in-sprint-training?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Schedule Batch Difference](https://trueinterview.io/questions/salesforce-schedule-batch-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
+| [Spam Classification](https://trueinterview.io/questions/salesforce-spam-classification?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Tool Changer](https://trueinterview.io/questions/salesforce-tool-changer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |

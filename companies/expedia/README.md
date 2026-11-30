@@ -2,14 +2,16 @@
 
 # Expedia OA Questions
 
+[Practice Expedia OA questions on TrueInterview →](https://trueinterview.io/problems/company/expedia?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 7 online assessment questions reported at Expedia, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Machines for Task Scheduling](https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
-| [Card Packets with Identical Distribution](https://trueinterview.io/questions/card-packets-with-identical-distribution) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-05 |
-| [Range Negate Data Updates](https://trueinterview.io/questions/range-negate-data-updates) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-05 |
-| [Longest Subsequence of X That Is a Substring of Y](https://trueinterview.io/questions/longest-subsequence-substring) | Coding | HackerRank | Medium | Mid, Senior | Software Engineer | 2026-01 |
-| [Calculate Triangle Area from Three Coordinate Points](https://trueinterview.io/questions/expedia-calculate-triangle-area-from-three-coordinate-points) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [Minimum Steps to Reorder Layers](https://trueinterview.io/questions/expedia-minimum-steps-to-reorder-layers) | Coding | - | Hard | Mid, Senior | Software Engineer | - |
-| [Rank Songs by Popularity](https://trueinterview.io/questions/expedia-rank-songs-by-popularity) | Coding | - | Medium | New grad, Mid | Software Engineer | - |
+| [Minimum Machines for Task Scheduling](https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
+| [Card Packets with Identical Distribution](https://trueinterview.io/questions/card-packets-with-identical-distribution?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-05 |
+| [Range Negate Data Updates](https://trueinterview.io/questions/range-negate-data-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-05 |
+| [Longest Subsequence of X That Is a Substring of Y](https://trueinterview.io/questions/longest-subsequence-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | Mid, Senior | Software Engineer | 2026-01 |
+| [Calculate Triangle Area from Three Coordinate Points](https://trueinterview.io/questions/expedia-calculate-triangle-area-from-three-coordinate-points?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Minimum Steps to Reorder Layers](https://trueinterview.io/questions/expedia-minimum-steps-to-reorder-layers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | - |
+| [Rank Songs by Popularity](https://trueinterview.io/questions/expedia-rank-songs-by-popularity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | - |

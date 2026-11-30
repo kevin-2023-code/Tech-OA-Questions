@@ -2,8 +2,10 @@
 
 # Jane Street OA Questions
 
+[Practice Jane Street OA questions on TrueInterview →](https://trueinterview.io/problems/company/jane-street?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at Jane Street, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Solve queue switch and coin change puzzles](https://trueinterview.io/questions/solve-queue-switch-and-coin-change-puzzles) | Coding | - | Hard | New grad, Mid, Senior | Quantitative Finance | 2026-08 |
+| [Solve queue switch and coin change puzzles](https://trueinterview.io/questions/solve-queue-switch-and-coin-change-puzzles?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | Quantitative Finance | 2026-08 |

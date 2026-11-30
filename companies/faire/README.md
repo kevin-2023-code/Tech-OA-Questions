@@ -2,8 +2,10 @@
 
 # Faire OA Questions
 
+[Practice Faire OA questions on TrueInterview →](https://trueinterview.io/problems/company/faire?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at Faire, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Sliding Window Problem](https://trueinterview.io/questions/faire-sliding-window-problem) | Coding | - | Easy | Mid | Software Engineer | 2022-04 |
+| [Sliding Window Problem](https://trueinterview.io/questions/faire-sliding-window-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2022-04 |

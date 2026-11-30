@@ -2,22 +2,24 @@
 
 # Anthropic OA Questions
 
+[Practice Anthropic OA questions on TrueInterview →](https://trueinterview.io/problems/company/anthropic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 15 online assessment questions reported at Anthropic, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Bank System](https://trueinterview.io/questions/bank-system) | OOD / LLD | - | Hard | Mid | Backend Engineer | 2026-09 |
-| [File Deduplication](https://trueinterview.io/questions/anthropic-file-deduplication) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-09 |
-| [Task Manager (TTL + Snapshot)](https://trueinterview.io/questions/oa-task-management) | OOD / LLD | CodeSignal | Medium | New grad, Mid | Backend Engineer | 2026-08 |
-| [File Systems](https://trueinterview.io/questions/oa-file-systems) | OOD / LLD | CodeSignal | Medium | New grad, Mid | Backend Engineer | 2026-07 |
-| [In-Memory Database](https://trueinterview.io/questions/in-memory-database) | OOD / LLD | CodeSignal | Medium | New grad, Mid, Senior | Software Engineer | 2026-07 |
-| [Token Usage Calculation](https://trueinterview.io/questions/anthropic-token-usage-calculation) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-07 |
-| [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management) | OOD / LLD | CodeSignal | Medium | New grad, Senior, Manager | Software Engineer | 2026-07 |
-| [Bank System with Transfer/Accept and Merge](https://trueinterview.io/questions/oa-bank-system) | OOD / LLD | CodeSignal | Medium | New grad, Mid | Backend Engineer | 2026-06 |
-| [Design In-memory Database with Backup](https://trueinterview.io/questions/design-in-memory-database-with-backup-2) | OOD / LLD | - | Easy | Intern, New grad, Mid | Backend Engineer | 2026-06 |
-| [Recipe Manager](https://trueinterview.io/questions/recipe-manager) | OOD / LLD | CodeSignal | Medium | New grad, Mid, Senior | Software Engineer | 2026-06 |
-| [Route Multiple Prompt Calls to Multiple GPT Servers Using a Hash Table](https://trueinterview.io/questions/anthropic-route-multiple-prompt-calls-to-multiple-gpt-servers-using-a-hash-table) | Coding | - | Easy | New grad | Backend Engineer | 2026-06 |
-| [DNS Resolver (Fellows CodeSignal, Round 1)](https://trueinterview.io/questions/oa-fellows-dns-resolver) | OOD / LLD | CodeSignal | Hard | Mid | Software Engineer | 2026-05 |
-| [Design a Task Assignment System](https://trueinterview.io/questions/design-a-task-assignment-system) | OOD / LLD | - | Medium | Mid, Senior | - | 2026-05 |
-| [File Profiler](https://trueinterview.io/questions/anthropic-file-profiler) | Coding | - | Easy | Senior | Backend Engineer | 2025-03 |
-| [Basic SQL Exercise + Learning/Skill-Growth Discussion](https://trueinterview.io/questions/anthropic-basic-sql-exercise-learning-skill-growth-discussion) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |
+| [Bank System](https://trueinterview.io/questions/bank-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | Mid | Backend Engineer | 2026-09 |
+| [File Deduplication](https://trueinterview.io/questions/anthropic-file-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-09 |
+| [Task Manager (TTL + Snapshot)](https://trueinterview.io/questions/oa-task-management?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Mid | Backend Engineer | 2026-08 |
+| [File Systems](https://trueinterview.io/questions/oa-file-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Mid | Backend Engineer | 2026-07 |
+| [In-Memory Database](https://trueinterview.io/questions/in-memory-database?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Mid, Senior | Software Engineer | 2026-07 |
+| [Token Usage Calculation](https://trueinterview.io/questions/anthropic-token-usage-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-07 |
+| [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Senior, Manager | Software Engineer | 2026-07 |
+| [Bank System with Transfer/Accept and Merge](https://trueinterview.io/questions/oa-bank-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Mid | Backend Engineer | 2026-06 |
+| [Design In-memory Database with Backup](https://trueinterview.io/questions/design-in-memory-database-with-backup-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Easy | Intern, New grad, Mid | Backend Engineer | 2026-06 |
+| [Recipe Manager](https://trueinterview.io/questions/recipe-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Mid, Senior | Software Engineer | 2026-06 |
+| [Route Multiple Prompt Calls to Multiple GPT Servers Using a Hash Table](https://trueinterview.io/questions/anthropic-route-multiple-prompt-calls-to-multiple-gpt-servers-using-a-hash-table?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Backend Engineer | 2026-06 |
+| [DNS Resolver (Fellows CodeSignal, Round 1)](https://trueinterview.io/questions/oa-fellows-dns-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Hard | Mid | Software Engineer | 2026-05 |
+| [Design a Task Assignment System](https://trueinterview.io/questions/design-a-task-assignment-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid, Senior | - | 2026-05 |
+| [File Profiler](https://trueinterview.io/questions/anthropic-file-profiler?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2025-03 |
+| [Basic SQL Exercise + Learning/Skill-Growth Discussion](https://trueinterview.io/questions/anthropic-basic-sql-exercise-learning-skill-growth-discussion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |

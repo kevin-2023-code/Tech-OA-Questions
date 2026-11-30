@@ -2,14 +2,16 @@
 
 # Tesla OA Questions
 
+[Practice Tesla OA questions on TrueInterview →](https://trueinterview.io/problems/company/tesla?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 7 online assessment questions reported at Tesla, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Size of Largest Subset](https://trueinterview.io/questions/find-size-of-largest-subset) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-06 |
-| [Fuel Station Queue Simulation](https://trueinterview.io/questions/fuel-station-queue-simulation) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-04 |
-| [Cumulative Monthly Sales by Store with Month Reset](https://trueinterview.io/questions/tesla-cumulative-monthly-sales-by-store-with-month-reset) | SQL | - | Medium | Mid | Data Scientist | 2026-04 |
-| [Daily Metrics by Order Status in a Single SQL Pass](https://trueinterview.io/questions/tesla-daily-metrics-by-order-status-in-a-single-sql-pass) | SQL | - | Easy | Mid | Data Scientist | 2026-04 |
-| [Find All Reports Under a Manager (n-level) and Return Hierarchy Path](https://trueinterview.io/questions/tesla-find-all-reports-under-a-manager-n-level-and-return-hierarchy-path) | SQL | - | Medium | Mid | Data Scientist | 2026-04 |
-| [Decode Ways / Alphanumeric Combination](https://trueinterview.io/questions/decode-ways) | Coding | - | Medium | New grad | Software Engineer | 2025-12 |
-| [Distance from 3D Points to a Plane](https://trueinterview.io/questions/620c1fa8-d382-516a-b061-a8312acd11ec) | Coding | - | Easy | Mid, Senior | Software Engineer | - |
+| [Find Size of Largest Subset](https://trueinterview.io/questions/find-size-of-largest-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-06 |
+| [Fuel Station Queue Simulation](https://trueinterview.io/questions/fuel-station-queue-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-04 |
+| [Cumulative Monthly Sales by Store with Month Reset](https://trueinterview.io/questions/tesla-cumulative-monthly-sales-by-store-with-month-reset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Mid | Data Scientist | 2026-04 |
+| [Daily Metrics by Order Status in a Single SQL Pass](https://trueinterview.io/questions/tesla-daily-metrics-by-order-status-in-a-single-sql-pass?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Mid | Data Scientist | 2026-04 |
+| [Find All Reports Under a Manager (n-level) and Return Hierarchy Path](https://trueinterview.io/questions/tesla-find-all-reports-under-a-manager-n-level-and-return-hierarchy-path?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Mid | Data Scientist | 2026-04 |
+| [Decode Ways / Alphanumeric Combination](https://trueinterview.io/questions/decode-ways?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-12 |
+| [Distance from 3D Points to a Plane](https://trueinterview.io/questions/620c1fa8-d382-516a-b061-a8312acd11ec?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | - |

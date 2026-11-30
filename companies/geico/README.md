@@ -2,10 +2,12 @@
 
 # GEICO OA Questions
 
+[Practice GEICO OA questions on TrueInterview →](https://trueinterview.io/problems/company/geico?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 3 online assessment questions reported at GEICO, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-05 |
-| [Airplane Seat Parsing and Availability Computation](https://trueinterview.io/questions/geico-airplane-seat-parsing-and-availability-computation) | Coding | - | Easy | Senior | Software Engineer | 2026-02 |
-| [Text Editor String Operations: Insert, Delete, Get Character](https://trueinterview.io/questions/geico-text-editor-string-operations-insert-delete-get-character) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-05 |
+| [Airplane Seat Parsing and Availability Computation](https://trueinterview.io/questions/geico-airplane-seat-parsing-and-availability-computation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-02 |
+| [Text Editor String Operations: Insert, Delete, Get Character](https://trueinterview.io/questions/geico-text-editor-string-operations-insert-delete-get-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |

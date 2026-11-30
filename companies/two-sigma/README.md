@@ -2,23 +2,25 @@
 
 # Two Sigma OA Questions
 
+[Practice Two Sigma OA questions on TrueInterview →](https://trueinterview.io/problems/company/two-sigma?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 16 online assessment questions reported at Two Sigma, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Linear Interpolation](https://trueinterview.io/questions/qr-oa-linear-interpolator) | Coding | HackerRank | Medium | New grad, Mid, Senior | Data Scientist | 2026-10 |
-| [No-intercept linear regression](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-no-intercept-linear-regression) | Coding | - | Medium | New grad, Mid, Senior | Data & AI | 2026-08 |
-| [NYC Temperature Regression Analysis](https://trueinterview.io/questions/qr-oa-nyc-temperature-regression) | Coding | HackerRank | Medium | New grad, Mid, Senior | Data Scientist | 2026-08 |
-| [Prediction task](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task) | Coding | - | Medium | New grad, Mid, Senior | Data & AI | 2026-08 |
-| [Univariate OLS Regression Through Origin](https://trueinterview.io/questions/qr-oa-efficient-univariate-ols) | Coding | - | Medium | New grad, Mid, Senior | Data Scientist | 2026-08 |
-| [Exchange Order Matching Engine](https://trueinterview.io/questions/exchange-order-matching-engine) | OOD / LLD | HackerRank | Medium | New grad, Mid, Senior | Quantitative Finance | 2026-06 |
-| [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
-| [Evaluate piecewise linear function at x](https://trueinterview.io/questions/evaluate-piecewise-linear-function-at-x) | Coding | - | Medium | New grad | Quantitative Finance | 2026-05 |
-| [Greedy feature selection](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-greedy-feature-selection) | Coding | - | Medium | New grad | Data & AI | 2026-05 |
-| [Similarity analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-similarity-analysis) | Coding | - | Medium | New grad | Data & AI | 2026-05 |
-| [Volatility analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-volatility-analysis) | Coding | - | Medium | New grad | Data & AI | 2026-05 |
-| [IPO Share Allocation](https://trueinterview.io/questions/swe-oa-ipo-share-allocation) | Coding | - | Hard | New grad, Mid | Quantitative Finance | 2026-04 |
-| [Split Drainage Tree](https://trueinterview.io/questions/swe-oa-sewer-tree-partition) | Coding | - | Medium | New grad, Mid | Quantitative Finance | 2026-03 |
-| [Minimum Operations to Reduce to Zero](https://trueinterview.io/questions/minimum-operations-to-reduce-to-zero) | Coding | - | Hard | New grad, Mid, Senior | Quantitative Finance | 2026-03 |
-| [Calculate y/x using Patch](https://trueinterview.io/questions/two-sigma-calculate-y-x-using-patch) | Coding | - | Easy | Senior | Quantitative Finance | 2025-11 |
-| [Analyze NYC taxi trips efficiently over last 7 days](https://trueinterview.io/questions/analyze-nyc-taxi-trips-efficiently-over-last-7-days) | SQL | - | Medium | Mid, Senior | Quantitative Finance | - |
+| [Linear Interpolation](https://trueinterview.io/questions/qr-oa-linear-interpolator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid, Senior | Data Scientist | 2026-10 |
+| [No-intercept linear regression](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-no-intercept-linear-regression?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Data & AI | 2026-08 |
+| [NYC Temperature Regression Analysis](https://trueinterview.io/questions/qr-oa-nyc-temperature-regression?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid, Senior | Data Scientist | 2026-08 |
+| [Prediction task](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Data & AI | 2026-08 |
+| [Univariate OLS Regression Through Origin](https://trueinterview.io/questions/qr-oa-efficient-univariate-ols?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Data Scientist | 2026-08 |
+| [Exchange Order Matching Engine](https://trueinterview.io/questions/exchange-order-matching-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | HackerRank | Medium | New grad, Mid, Senior | Quantitative Finance | 2026-06 |
+| [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
+| [Evaluate piecewise linear function at x](https://trueinterview.io/questions/evaluate-piecewise-linear-function-at-x?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Quantitative Finance | 2026-05 |
+| [Greedy feature selection](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-greedy-feature-selection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Data & AI | 2026-05 |
+| [Similarity analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-similarity-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Data & AI | 2026-05 |
+| [Volatility analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-volatility-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Data & AI | 2026-05 |
+| [IPO Share Allocation](https://trueinterview.io/questions/swe-oa-ipo-share-allocation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | Quantitative Finance | 2026-04 |
+| [Split Drainage Tree](https://trueinterview.io/questions/swe-oa-sewer-tree-partition?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Quantitative Finance | 2026-03 |
+| [Minimum Operations to Reduce to Zero](https://trueinterview.io/questions/minimum-operations-to-reduce-to-zero?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | Quantitative Finance | 2026-03 |
+| [Calculate y/x using Patch](https://trueinterview.io/questions/two-sigma-calculate-y-x-using-patch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Quantitative Finance | 2025-11 |
+| [Analyze NYC taxi trips efficiently over last 7 days](https://trueinterview.io/questions/analyze-nyc-taxi-trips-efficiently-over-last-7-days?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Mid, Senior | Quantitative Finance | - |

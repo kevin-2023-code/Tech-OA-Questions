@@ -2,8 +2,10 @@
 
 # Bobyard OA Questions
 
+[Practice Bobyard OA questions on TrueInterview →](https://trueinterview.io/problems/company/bobyard?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at Bobyard, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Add sorting to a comment list with persistence across refresh](https://trueinterview.io/questions/bobyard-add-sorting-to-a-comment-list-with-persistence-across-refresh) | Coding | - | Easy | Senior | Frontend Engineer | 2026-04 |
+| [Add sorting to a comment list with persistence across refresh](https://trueinterview.io/questions/bobyard-add-sorting-to-a-comment-list-with-persistence-across-refresh?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Frontend Engineer | 2026-04 |

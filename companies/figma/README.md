@@ -2,8 +2,10 @@
 
 # Figma OA Questions
 
+[Practice Figma OA questions on TrueInterview →](https://trueinterview.io/problems/company/figma?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at Figma, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Validate INDENT/DEDENT Token Sequence](https://trueinterview.io/questions/figma-validate-indent-dedent-token-sequence) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Validate INDENT/DEDENT Token Sequence](https://trueinterview.io/questions/figma-validate-indent-dedent-token-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |

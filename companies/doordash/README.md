@@ -2,14 +2,16 @@
 
 # DoorDash OA Questions
 
+[Practice DoorDash OA questions on TrueInterview →](https://trueinterview.io/problems/company/doordash?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 7 online assessment questions reported at DoorDash, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Calculate Dasher Pay](https://trueinterview.io/questions/doordash-calculate-dasher-pay) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-09 |
-| [Design an API for pay computation with retries](https://trueinterview.io/questions/design-an-api-for-pay-computation-with-retries) | System design | - | Medium | Senior | Backend Engineer | 2026-03 |
-| [Max Sum Sliding Window and Return Start Days (1-based)](https://trueinterview.io/questions/doordash-max-sum-sliding-window-and-return-start-days-1-based) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-03 |
-| [Design a multi-channel notification system](https://trueinterview.io/questions/design-a-multi-channel-notification-system-2) | System design | - | Medium | Senior | Backend Engineer | 2026-01 |
-| [Count and Say](https://trueinterview.io/questions/doordash-count-and-say) | Coding | - | Easy | Staff+ | Software Engineer | 2026-01 |
-| [Basic SQL Queries for Orders](https://trueinterview.io/questions/doordash-basic-sql-queries-for-orders) | SQL | - | Easy | Intern, New grad | Data Scientist | - |
-| [Restaurant query (classic)](https://trueinterview.io/questions/doordash-restaurant-query-classic) | SQL | - | Easy | New grad, Mid, Senior | Data Scientist | - |
+| [Calculate Dasher Pay](https://trueinterview.io/questions/doordash-calculate-dasher-pay?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-09 |
+| [Design an API for pay computation with retries](https://trueinterview.io/questions/design-an-api-for-pay-computation-with-retries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | System design | - | Medium | Senior | Backend Engineer | 2026-03 |
+| [Max Sum Sliding Window and Return Start Days (1-based)](https://trueinterview.io/questions/doordash-max-sum-sliding-window-and-return-start-days-1-based?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-03 |
+| [Design a multi-channel notification system](https://trueinterview.io/questions/design-a-multi-channel-notification-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | System design | - | Medium | Senior | Backend Engineer | 2026-01 |
+| [Count and Say](https://trueinterview.io/questions/doordash-count-and-say?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Staff+ | Software Engineer | 2026-01 |
+| [Basic SQL Queries for Orders](https://trueinterview.io/questions/doordash-basic-sql-queries-for-orders?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad | Data Scientist | - |
+| [Restaurant query (classic)](https://trueinterview.io/questions/doordash-restaurant-query-classic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad, Mid, Senior | Data Scientist | - |

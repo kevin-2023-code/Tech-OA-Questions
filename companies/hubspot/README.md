@@ -2,14 +2,16 @@
 
 # HubSpot OA Questions
 
+[Practice HubSpot OA questions on TrueInterview →](https://trueinterview.io/problems/company/hubspot?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 7 online assessment questions reported at HubSpot, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design In-memory Database with Backup](https://trueinterview.io/questions/design-in-memory-database-with-backup-2) | OOD / LLD | - | Easy | Intern, New grad, Mid | Backend Engineer | 2026-06 |
-| [Recipe Manager](https://trueinterview.io/questions/recipe-manager) | OOD / LLD | CodeSignal | Medium | New grad, Mid, Senior | Software Engineer | 2026-06 |
-| [Design a Task Assignment System](https://trueinterview.io/questions/design-a-task-assignment-system) | OOD / LLD | - | Medium | Mid, Senior | - | 2026-05 |
-| [Best Meeting Date by Country](https://trueinterview.io/questions/best-meeting-date-by-country) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-01 |
-| [Company Role Assignment](https://trueinterview.io/questions/company-role-assignment) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-01 |
-| [Maximum Concurrent Calls](https://trueinterview.io/questions/maximum-concurrent-calls) | Coding | - | Medium | New grad, Mid, Senior | Data Scientist | 2026-01 |
-| [Snippet Vault](https://trueinterview.io/questions/snippet-vault) | OOD / LLD | - | Medium | New grad | Backend Engineer | 2025-12 |
+| [Design In-memory Database with Backup](https://trueinterview.io/questions/design-in-memory-database-with-backup-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Easy | Intern, New grad, Mid | Backend Engineer | 2026-06 |
+| [Recipe Manager](https://trueinterview.io/questions/recipe-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Mid, Senior | Software Engineer | 2026-06 |
+| [Design a Task Assignment System](https://trueinterview.io/questions/design-a-task-assignment-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid, Senior | - | 2026-05 |
+| [Best Meeting Date by Country](https://trueinterview.io/questions/best-meeting-date-by-country?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-01 |
+| [Company Role Assignment](https://trueinterview.io/questions/company-role-assignment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-01 |
+| [Maximum Concurrent Calls](https://trueinterview.io/questions/maximum-concurrent-calls?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Data Scientist | 2026-01 |
+| [Snippet Vault](https://trueinterview.io/questions/snippet-vault?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad | Backend Engineer | 2025-12 |

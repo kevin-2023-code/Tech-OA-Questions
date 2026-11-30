@@ -2,9 +2,11 @@
 
 # Disney OA Questions
 
+[Practice Disney OA questions on TrueInterview →](https://trueinterview.io/problems/company/disney?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 2 online assessment questions reported at Disney, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Python Basics, Moving Points, Naive Bayes Spam Classifier](https://trueinterview.io/questions/mle-oa-python-moving-points-naive-bayes) | Coding | - | Hard | New grad | Machine Learning Engineer | 2025-12 |
-| [Convert an Integer to Binary](https://trueinterview.io/questions/integer-to-binary-hackerrank) | Coding | HackerRank | Easy | Mid | Software Engineer | 2025-10 |
+| [Python Basics, Moving Points, Naive Bayes Spam Classifier](https://trueinterview.io/questions/mle-oa-python-moving-points-naive-bayes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | Machine Learning Engineer | 2025-12 |
+| [Convert an Integer to Binary](https://trueinterview.io/questions/integer-to-binary-hackerrank?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid | Software Engineer | 2025-10 |

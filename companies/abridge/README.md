@@ -2,11 +2,13 @@
 
 # Abridge OA Questions
 
+[Practice Abridge OA questions on TrueInterview →](https://trueinterview.io/problems/company/abridge?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 4 online assessment questions reported at Abridge, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Return Word Frequencies in Alphabetical Word Order](https://trueinterview.io/questions/return-word-frequencies-in-alphabetical-word-order) | Coding | - | Easy | Intern, New grad | Software Engineer | 2026-10 |
-| [Count the Leaves Left on a Grid After a Sequence of Wind Gusts](https://trueinterview.io/questions/count-the-leaves-left-on-a-grid-after-a-sequence-of-wind-gusts) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-10 |
-| [Run-Length Compress a Character List With Multi-Digit Counts](https://trueinterview.io/questions/run-length-compress-a-character-list-with-multi-digit-counts) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-09 |
-| [Sum of Integers Up to n Divisible by 3, 5, or 7](https://trueinterview.io/questions/sum-of-integers-up-to-n-divisible-by-3-5-or-7) | Coding | - | Easy | Intern, New grad | Software Engineer | 2026-09 |
+| [Return Word Frequencies in Alphabetical Word Order](https://trueinterview.io/questions/return-word-frequencies-in-alphabetical-word-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | 2026-10 |
+| [Count the Leaves Left on a Grid After a Sequence of Wind Gusts](https://trueinterview.io/questions/count-the-leaves-left-on-a-grid-after-a-sequence-of-wind-gusts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-10 |
+| [Run-Length Compress a Character List With Multi-Digit Counts](https://trueinterview.io/questions/run-length-compress-a-character-list-with-multi-digit-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-09 |
+| [Sum of Integers Up to n Divisible by 3, 5, or 7](https://trueinterview.io/questions/sum-of-integers-up-to-n-divisible-by-3-5-or-7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | 2026-09 |

@@ -2,24 +2,26 @@
 
 # Upstart OA Questions
 
+[Practice Upstart OA questions on TrueInterview →](https://trueinterview.io/problems/company/upstart?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 17 online assessment questions reported at Upstart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Check Whether Two Words Are Case-Insensitive Anagrams](https://trueinterview.io/questions/check-whether-two-words-are-case-insensitive-anagrams) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2026-09 |
-| [Compute File Size on Disk](https://trueinterview.io/questions/upstart-compute-file-size-on-disk) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
-| [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-08 |
-| [Bounding Rectangle of Points](https://trueinterview.io/questions/upstart-bounding-rectangle-of-points) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
-| [Check Value Occurrence by Position and Half](https://trueinterview.io/questions/upstart-check-value-occurrence-by-position-and-half) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
-| [Increase Exclamation Marks and Replace Periods](https://trueinterview.io/questions/upstart-increase-exclamation-marks-and-replace-periods) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-07 |
-| [Interleave Three Equal-Length Strings](https://trueinterview.io/questions/upstart-interleave-three-equal-length-strings) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
-| [Scale Ingredient Quantities](https://trueinterview.io/questions/upstart-scale-ingredient-quantities) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
-| [Buffet Restaurant Entry/Exit Billing with Capacity Constraints](https://trueinterview.io/questions/upstart-buffet-restaurant-entry-exit-billing-with-capacity-constraints) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
-| [Format Bytes into Human-Readable String (B/KB/MB)](https://trueinterview.io/questions/upstart-format-bytes-into-human-readable-string-b-kb-mb) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
-| [Extract disallowed URLs for bot user agents](https://trueinterview.io/questions/solve-five-oa-coding-tasks-extract-disallowed-urls-for-bot-user-agents) | Coding | - | Medium | Intern, New grad, Mid | Software | 2026-04 |
-| [Find incorrect digit positions in a sum](https://trueinterview.io/questions/solve-five-oa-coding-tasks-find-incorrect-digit-positions-in-a-sum) | Coding | - | Medium | New grad, Mid, Senior | Software | 2026-04 |
-| [Solve Reported Coding Problems](https://trueinterview.io/questions/solve-reported-oa-coding-problems) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-04 |
-| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
-| [Solve Remembered Coding Tasks](https://trueinterview.io/questions/solve-remembered-oa-coding-tasks) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-01 |
-| [addDrama](https://trueinterview.io/questions/upstart-adddrama) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
-| [Decipher using two hashmaps](https://trueinterview.io/questions/upstart-decipher-using-two-hashmaps) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
+| [Check Whether Two Words Are Case-Insensitive Anagrams](https://trueinterview.io/questions/check-whether-two-words-are-case-insensitive-anagrams?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2026-09 |
+| [Compute File Size on Disk](https://trueinterview.io/questions/upstart-compute-file-size-on-disk?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
+| [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-08 |
+| [Bounding Rectangle of Points](https://trueinterview.io/questions/upstart-bounding-rectangle-of-points?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
+| [Check Value Occurrence by Position and Half](https://trueinterview.io/questions/upstart-check-value-occurrence-by-position-and-half?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
+| [Increase Exclamation Marks and Replace Periods](https://trueinterview.io/questions/upstart-increase-exclamation-marks-and-replace-periods?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-07 |
+| [Interleave Three Equal-Length Strings](https://trueinterview.io/questions/upstart-interleave-three-equal-length-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
+| [Scale Ingredient Quantities](https://trueinterview.io/questions/upstart-scale-ingredient-quantities?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
+| [Buffet Restaurant Entry/Exit Billing with Capacity Constraints](https://trueinterview.io/questions/upstart-buffet-restaurant-entry-exit-billing-with-capacity-constraints?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
+| [Format Bytes into Human-Readable String (B/KB/MB)](https://trueinterview.io/questions/upstart-format-bytes-into-human-readable-string-b-kb-mb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
+| [Extract disallowed URLs for bot user agents](https://trueinterview.io/questions/solve-five-oa-coding-tasks-extract-disallowed-urls-for-bot-user-agents?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Software | 2026-04 |
+| [Find incorrect digit positions in a sum](https://trueinterview.io/questions/solve-five-oa-coding-tasks-find-incorrect-digit-positions-in-a-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software | 2026-04 |
+| [Solve Reported Coding Problems](https://trueinterview.io/questions/solve-reported-oa-coding-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-04 |
+| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
+| [Solve Remembered Coding Tasks](https://trueinterview.io/questions/solve-remembered-oa-coding-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-01 |
+| [addDrama](https://trueinterview.io/questions/upstart-adddrama?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
+| [Decipher using two hashmaps](https://trueinterview.io/questions/upstart-decipher-using-two-hashmaps?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |

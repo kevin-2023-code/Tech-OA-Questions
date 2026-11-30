@@ -2,14 +2,16 @@
 
 # Intuit OA Questions
 
+[Practice Intuit OA questions on TrueInterview →](https://trueinterview.io/problems/company/intuit?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 7 online assessment questions reported at Intuit, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Bash Largest File from Listing Output](https://trueinterview.io/questions/bash-largest-file-from-ls-output) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-01 |
-| [DNA Substring Palindrome Cost Sum](https://trueinterview.io/questions/dna-substring-palindrome-cost-sum) | Coding | - | Medium | New grad | Software Engineer | 2025-12 |
-| [Transactions Status Report SQL](https://trueinterview.io/questions/transactions-status-report-sql) | SQL | - | Medium | New grad | Data Scientist | 2025-12 |
-| [Clean String: Remove Punctuation and Stop Words](https://trueinterview.io/questions/clean-string-remove-punctuation-stop-words) | Coding | - | Easy | New grad | Software Engineer | 2025-11 |
-| [Three-Column Grid Coloring Count](https://trueinterview.io/questions/three-column-grid-coloring-count) | Coding | - | Medium | New grad | Software Engineer | 2025-11 |
-| [Look-and-Say Sequence](https://trueinterview.io/questions/look-and-say-sequence) | Coding | - | Easy | Mid | Software Engineer | 2025-09 |
-| [SQL Related Multiple Choice](https://trueinterview.io/questions/intuit-sql-related-multiple-choice) | SQL | - | Easy | Intern, New grad | Data Scientist | - |
+| [Bash Largest File from Listing Output](https://trueinterview.io/questions/bash-largest-file-from-ls-output?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-01 |
+| [DNA Substring Palindrome Cost Sum](https://trueinterview.io/questions/dna-substring-palindrome-cost-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-12 |
+| [Transactions Status Report SQL](https://trueinterview.io/questions/transactions-status-report-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad | Data Scientist | 2025-12 |
+| [Clean String: Remove Punctuation and Stop Words](https://trueinterview.io/questions/clean-string-remove-punctuation-stop-words?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-11 |
+| [Three-Column Grid Coloring Count](https://trueinterview.io/questions/three-column-grid-coloring-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-11 |
+| [Look-and-Say Sequence](https://trueinterview.io/questions/look-and-say-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-09 |
+| [SQL Related Multiple Choice](https://trueinterview.io/questions/intuit-sql-related-multiple-choice?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad | Data Scientist | - |

@@ -2,21 +2,23 @@
 
 # Snowflake OA Questions
 
+[Practice Snowflake OA questions on TrueInterview →](https://trueinterview.io/problems/company/snowflake?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 14 online assessment questions reported at Snowflake, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
-| [Wiki Hopper: Crawl All Reachable Pages](https://trueinterview.io/questions/snowflake-wiki-hopper-crawl-all-reachable-pages) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
-| [Work Schedule](https://trueinterview.io/questions/work-schedule) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
-| [Maximize Pipeline Throughput](https://trueinterview.io/questions/oa-pipeline-throughput) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-06 |
-| [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
-| [Minimum Distance Between People and Cakes](https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
-| [Root Equals Average of All Subtrees](https://trueinterview.io/questions/snowflake-root-equals-average-of-all-subtrees) | Coding | - | Easy | Senior | Software Engineer | 2026-05 |
-| [Unequal Elements](https://trueinterview.io/questions/unequal-elements) | Coding | - | Medium | New grad | Software Engineer | 2025-07 |
-| [Vowels Substring](https://trueinterview.io/questions/vowels-substring) | Coding | - | Medium | New grad | Software Engineer | 2025-07 |
-| [Calculate Fibonacci Number](https://trueinterview.io/questions/snowflake-calculate-fibonacci-number) | Coding | - | Easy | Mid | Software Engineer | 2025-04 |
-| [Simple TypeScript Program](https://trueinterview.io/questions/snowflake-simple-typescript-program) | Coding | - | Easy | Mid | Software Engineer | 2025-04 |
-| [Check Validity of Input String](https://trueinterview.io/questions/snowflake-check-validity-of-input-string) | Coding | - | Easy | Mid | Software Engineer | 2025-03 |
-| [Determine Employees to Promote](https://trueinterview.io/questions/snowflake-determine-employees-to-promote) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
-| [Vowel Substring](https://trueinterview.io/questions/snowflake-vowel-substring) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
+| [Wiki Hopper: Crawl All Reachable Pages](https://trueinterview.io/questions/snowflake-wiki-hopper-crawl-all-reachable-pages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
+| [Work Schedule](https://trueinterview.io/questions/work-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
+| [Maximize Pipeline Throughput](https://trueinterview.io/questions/oa-pipeline-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-06 |
+| [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
+| [Minimum Distance Between People and Cakes](https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
+| [Root Equals Average of All Subtrees](https://trueinterview.io/questions/snowflake-root-equals-average-of-all-subtrees?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-05 |
+| [Unequal Elements](https://trueinterview.io/questions/unequal-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-07 |
+| [Vowels Substring](https://trueinterview.io/questions/vowels-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-07 |
+| [Calculate Fibonacci Number](https://trueinterview.io/questions/snowflake-calculate-fibonacci-number?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-04 |
+| [Simple TypeScript Program](https://trueinterview.io/questions/snowflake-simple-typescript-program?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-04 |
+| [Check Validity of Input String](https://trueinterview.io/questions/snowflake-check-validity-of-input-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-03 |
+| [Determine Employees to Promote](https://trueinterview.io/questions/snowflake-determine-employees-to-promote?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
+| [Vowel Substring](https://trueinterview.io/questions/snowflake-vowel-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |

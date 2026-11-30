@@ -2,18 +2,20 @@
 
 # JPMorgan OA Questions
 
+[Practice JPMorgan OA questions on TrueInterview →](https://trueinterview.io/problems/company/jpmorgan?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 11 online assessment questions reported at JPMorgan, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Interval Consolidation](https://trueinterview.io/questions/interval-consolidation-oa) | Coding | - | Medium | Senior | Software Engineer | 2026-06 |
-| [Process Scheduler II](https://trueinterview.io/questions/minimum-cpu-cores) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-03 |
-| [Minimize Operations to Balance Shipments](https://trueinterview.io/questions/minimize-operations-to-balance-shipments) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-03 |
-| [Minimum Anagram Edits](https://trueinterview.io/questions/minimum-anagram-edits) | Coding | - | Hard | Mid | Software Engineer | 2026-03 |
-| [Table of Contents from Markdown Headings II](https://trueinterview.io/questions/markdown-table-of-contents) | Coding | - | Easy | New grad | Software Engineer | 2026-03 |
-| [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle) | Coding | HackerRank | Medium | New grad, Mid | Quantitative Finance | 2025-12 |
-| [Circular Active Computers Window](https://trueinterview.io/questions/circular-active-computers-window) | Coding | - | Medium | Mid, Senior | Software Engineer | 2025-12 |
-| [Interval Sign Flips](https://trueinterview.io/questions/interval-sign-flips) | Coding | - | Medium | Mid | Software Engineer | 2025-11 |
-| [Split Array: Left Sum Greater](https://trueinterview.io/questions/split-array-left-sum-greater) | Coding | - | Easy | New grad | Software Engineer | 2025-09 |
-| [Delete-One-Character Positions](https://trueinterview.io/questions/delete-one-character-positions) | Coding | - | Easy | Mid | Software Engineer | 2025-07 |
-| [Alphanumeric Vowel / Consonant Count](https://trueinterview.io/questions/alphanumeric-vowel-consonant-count) | Coding | HackerRank | Easy | New grad | Software Engineer | 2025-06 |
+| [Interval Consolidation](https://trueinterview.io/questions/interval-consolidation-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Senior | Software Engineer | 2026-06 |
+| [Process Scheduler II](https://trueinterview.io/questions/minimum-cpu-cores?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-03 |
+| [Minimize Operations to Balance Shipments](https://trueinterview.io/questions/minimize-operations-to-balance-shipments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-03 |
+| [Minimum Anagram Edits](https://trueinterview.io/questions/minimum-anagram-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid | Software Engineer | 2026-03 |
+| [Table of Contents from Markdown Headings II](https://trueinterview.io/questions/markdown-table-of-contents?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-03 |
+| [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid | Quantitative Finance | 2025-12 |
+| [Circular Active Computers Window](https://trueinterview.io/questions/circular-active-computers-window?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | Software Engineer | 2025-12 |
+| [Interval Sign Flips](https://trueinterview.io/questions/interval-sign-flips?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2025-11 |
+| [Split Array: Left Sum Greater](https://trueinterview.io/questions/split-array-left-sum-greater?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-09 |
+| [Delete-One-Character Positions](https://trueinterview.io/questions/delete-one-character-positions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-07 |
+| [Alphanumeric Vowel / Consonant Count](https://trueinterview.io/questions/alphanumeric-vowel-consonant-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | New grad | Software Engineer | 2025-06 |

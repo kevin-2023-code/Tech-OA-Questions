@@ -2,11 +2,13 @@
 
 # Applied Intuition OA Questions
 
+[Practice Applied Intuition OA questions on TrueInterview →](https://trueinterview.io/problems/company/applied-intuition?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 4 online assessment questions reported at Applied Intuition, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [File Deduplication](https://trueinterview.io/questions/anthropic-file-deduplication) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-09 |
-| [In-Memory Database](https://trueinterview.io/questions/in-memory-database) | OOD / LLD | CodeSignal | Medium | New grad, Mid, Senior | Software Engineer | 2026-07 |
-| [Analyze Vehicle JSON Log](https://trueinterview.io/questions/applied-intuition-analyze-vehicle-json-log) | Coding | - | Easy | Mid | Software Engineer | 2025-03 |
-| [Parse String](https://trueinterview.io/questions/applied-intuition-parse-string) | Coding | - | Easy | Mid | Software Engineer | 2025-03 |
+| [File Deduplication](https://trueinterview.io/questions/anthropic-file-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-09 |
+| [In-Memory Database](https://trueinterview.io/questions/in-memory-database?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Mid, Senior | Software Engineer | 2026-07 |
+| [Analyze Vehicle JSON Log](https://trueinterview.io/questions/applied-intuition-analyze-vehicle-json-log?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-03 |
+| [Parse String](https://trueinterview.io/questions/applied-intuition-parse-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-03 |

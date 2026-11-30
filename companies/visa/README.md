@@ -2,10 +2,12 @@
 
 # Visa OA Questions
 
+[Practice Visa OA questions on TrueInterview →](https://trueinterview.io/problems/company/visa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 3 online assessment questions reported at Visa, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
-| [Connected Groups](https://trueinterview.io/questions/visa-connected-groups) | Coding | - | Easy | Staff+ | Software Engineer | 2026-07 |
-| [Hash Map Counting / Lookup Problem](https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem) | Coding | - | Easy | Mid | Software Engineer | 2026-06 |
+| [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Connected Groups](https://trueinterview.io/questions/visa-connected-groups?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Staff+ | Software Engineer | 2026-07 |
+| [Hash Map Counting / Lookup Problem](https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-06 |

@@ -2,8 +2,10 @@
 
 # OKX OA Questions
 
+[Practice OKX OA questions on TrueInterview →](https://trueinterview.io/problems/company/okx?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at OKX, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Basic coding to validate syntax and data structure familiarity](https://trueinterview.io/questions/okx-basic-coding-to-validate-syntax-and-data-structure-familiarity) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
+| [Basic coding to validate syntax and data structure familiarity](https://trueinterview.io/questions/okx-basic-coding-to-validate-syntax-and-data-structure-familiarity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |

@@ -2,9 +2,11 @@
 
 # Rubrik OA Questions
 
+[Practice Rubrik OA questions on TrueInterview →](https://trueinterview.io/problems/company/rubrik?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 2 online assessment questions reported at Rubrik, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Remove Duplicates from Sorted Linked List](https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list) | Coding | - | Easy | Mid | Software Engineer | 2025-02 |
-| [String Shift](https://trueinterview.io/questions/rubrik-string-shift) | Coding | - | Easy | Mid | Software Engineer | 2025-02 |
+| [Remove Duplicates from Sorted Linked List](https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-02 |
+| [String Shift](https://trueinterview.io/questions/rubrik-string-shift?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-02 |

@@ -2,16 +2,18 @@
 
 # OpenAI OA Questions
 
+[Practice OpenAI OA questions on TrueInterview →](https://trueinterview.io/problems/company/openai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 9 online assessment questions reported at OpenAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Simple Network: Endpoint or Cycle-Closing Node](https://trueinterview.io/questions/openai-simple-network-endpoint-or-cycle-closing-node) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
-| [1-Nearest Neighbor Classification with Manhattan Distance](https://trueinterview.io/questions/openai-1-nearest-neighbor-classification-with-manhattan-distance) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
-| [Event Counting in a 15-Minute Sliding Window](https://trueinterview.io/questions/openai-event-counting-in-a-15-minute-sliding-window) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
-| [Time-Based Key-Value Store with Production Testing](https://trueinterview.io/questions/time-based-kv-store) | AI coding | - | Hard | Mid | Software Engineer | 2026-09 |
-| [GPU Credit Calculator](https://trueinterview.io/questions/openai-gpu-credit-calculator) | Coding | - | Easy | Senior | Software Engineer | 2026-06 |
-| [Toy Language Interpreter](https://trueinterview.io/questions/openai-toy-language-interpreter) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-05 |
-| [Basic SQL Querying (Filtering, Aggregation, Join, Window Functions)](https://trueinterview.io/questions/openai-basic-sql-querying-filtering-aggregation-join-window-functions) | SQL | - | Medium | Senior | Data Scientist | 2026-02 |
-| [General Coding Interview](https://trueinterview.io/questions/openai-general-coding-interview) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
-| [ML Coding with NP and NN Layers](https://trueinterview.io/questions/openai-ml-coding-with-np-and-nn-layers) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
+| [Simple Network: Endpoint or Cycle-Closing Node](https://trueinterview.io/questions/openai-simple-network-endpoint-or-cycle-closing-node?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
+| [1-Nearest Neighbor Classification with Manhattan Distance](https://trueinterview.io/questions/openai-1-nearest-neighbor-classification-with-manhattan-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
+| [Event Counting in a 15-Minute Sliding Window](https://trueinterview.io/questions/openai-event-counting-in-a-15-minute-sliding-window?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
+| [Time-Based Key-Value Store with Production Testing](https://trueinterview.io/questions/time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Hard | Mid | Software Engineer | 2026-09 |
+| [GPU Credit Calculator](https://trueinterview.io/questions/openai-gpu-credit-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-06 |
+| [Toy Language Interpreter](https://trueinterview.io/questions/openai-toy-language-interpreter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-05 |
+| [Basic SQL Querying (Filtering, Aggregation, Join, Window Functions)](https://trueinterview.io/questions/openai-basic-sql-querying-filtering-aggregation-join-window-functions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Senior | Data Scientist | 2026-02 |
+| [General Coding Interview](https://trueinterview.io/questions/openai-general-coding-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
+| [ML Coding with NP and NN Layers](https://trueinterview.io/questions/openai-ml-coding-with-np-and-nn-layers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |

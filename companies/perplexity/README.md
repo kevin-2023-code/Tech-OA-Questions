@@ -2,10 +2,12 @@
 
 # Perplexity OA Questions
 
+[Practice Perplexity OA questions on TrueInterview →](https://trueinterview.io/problems/company/perplexity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 3 online assessment questions reported at Perplexity, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Frontend Discover Infinite Scroll](https://trueinterview.io/questions/perplexity-frontend-discover-infinite-scroll) | AI coding | - | Medium | New grad, Mid, Senior | Frontend Engineer | 2026-04 |
-| [Temporal Key-Value Store](https://trueinterview.io/questions/temporal-key-value-store-online-assessment) | Coding | CoderPad | Hard | Mid | Software Engineer | 2026-02 |
-| [Byte Tokenizer](https://trueinterview.io/questions/perplexity-byte-tokenizer) | Coding | - | Medium | New grad | AI Engineer | 2026-01 |
+| [Frontend Discover Infinite Scroll](https://trueinterview.io/questions/perplexity-frontend-discover-infinite-scroll?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | New grad, Mid, Senior | Frontend Engineer | 2026-04 |
+| [Temporal Key-Value Store](https://trueinterview.io/questions/temporal-key-value-store-online-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CoderPad | Hard | Mid | Software Engineer | 2026-02 |
+| [Byte Tokenizer](https://trueinterview.io/questions/perplexity-byte-tokenizer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | AI Engineer | 2026-01 |

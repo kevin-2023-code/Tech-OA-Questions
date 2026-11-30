@@ -2,10 +2,12 @@
 
 # MathWorks OA Questions
 
+[Practice MathWorks OA questions on TrueInterview →](https://trueinterview.io/problems/company/mathworks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 3 online assessment questions reported at MathWorks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Describe How You Assessed Code Quality and Added Tests](https://trueinterview.io/questions/describe-how-you-assessed-code-quality-and-added-tests) | Behavioral / concept | - | - | New grad, Mid | Software Engineer | 2026-10 |
-| [Optimize Repeated Mirrored XOR Updates](https://trueinterview.io/questions/optimize-repeated-mirrored-xor-updates) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-10 |
-| [Why Does Software Development in Test Interest You?](https://trueinterview.io/questions/why-does-software-development-in-test-interest-you) | Behavioral / concept | - | - | New grad, Mid | Software Engineer | 2026-10 |
+| [Describe How You Assessed Code Quality and Added Tests](https://trueinterview.io/questions/describe-how-you-assessed-code-quality-and-added-tests?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | New grad, Mid | Software Engineer | 2026-10 |
+| [Optimize Repeated Mirrored XOR Updates](https://trueinterview.io/questions/optimize-repeated-mirrored-xor-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-10 |
+| [Why Does Software Development in Test Interest You?](https://trueinterview.io/questions/why-does-software-development-in-test-interest-you?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | New grad, Mid | Software Engineer | 2026-10 |

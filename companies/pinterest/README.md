@@ -2,19 +2,21 @@
 
 # Pinterest OA Questions
 
+[Practice Pinterest OA questions on TrueInterview →](https://trueinterview.io/problems/company/pinterest?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 12 online assessment questions reported at Pinterest, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Compute Recall and FPR from Confusion Matrices to Select Classifiers](https://trueinterview.io/questions/compute-recall-and-fpr-from-confusion-matrices-to-select-classifiers) | Coding | - | Easy | Intern, New grad | Machine Learning Engineer | 2026-10 |
-| [Ensemble Learning Trade-offs and Why Bagging Reduces Overfitting](https://trueinterview.io/questions/ensemble-learning-trade-offs-and-why-bagging-reduces-overfitting) | Behavioral / concept | - | - | New grad, Mid | Machine Learning Engineer | 2026-10 |
-| [Highly Active User Percentage by Country](https://trueinterview.io/questions/pinterest-highly-active-user-percentage-by-country) | SQL | - | Medium | Mid | Data Scientist | 2026-09 |
-| [Top Two Categories by Engagement Rate per Country](https://trueinterview.io/questions/pinterest-top-two-categories-by-engagement-rate-per-country) | SQL | - | Medium | Mid | Data Scientist | 2026-09 |
-| [MCQ + NN Forward + Coding + ML Implementations)](https://trueinterview.io/questions/mle-intern-codesignal-oa) | Behavioral / concept | CodeSignal | - | New grad | Machine Learning Engineer | 2026-06 |
-| [Check If All Numbers in a Window Are Monotonic](https://trueinterview.io/questions/pinterest-check-if-all-numbers-in-a-window-are-monotonic) | Coding | - | Easy | New grad | Software Engineer | 2026-06 |
-| [Longest Run of Identical Characters](https://trueinterview.io/questions/netflix-longest-run-of-identical-characters) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-05 |
-| [Answer core ML fundamentals questions](https://trueinterview.io/questions/answer-core-ml-fundamentals-questions) | Behavioral / concept | - | - | Mid, Senior | Machine Learning Engineer | 2026-02 |
-| [Implement bagging with decision trees](https://trueinterview.io/questions/implement-bagging-with-decision-trees) | Coding | - | Medium | New grad, Mid, Senior | Machine Learning Engineer | 2026-02 |
-| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list) | Coding | - | Easy | Intern, Senior | Software Engineer | 2025-12 |
-| [Search Engine Input Suggestions](https://trueinterview.io/questions/pinterest-search-engine-input-suggestions) | Coding | - | Easy | Senior | Software Engineer | 2025-12 |
-| [Set Equality Verification](https://trueinterview.io/questions/pinterest-set-equality-verification) | Coding | - | Easy | Senior | Software Engineer | 2025-12 |
+| [Compute Recall and FPR from Confusion Matrices to Select Classifiers](https://trueinterview.io/questions/compute-recall-and-fpr-from-confusion-matrices-to-select-classifiers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Machine Learning Engineer | 2026-10 |
+| [Ensemble Learning Trade-offs and Why Bagging Reduces Overfitting](https://trueinterview.io/questions/ensemble-learning-trade-offs-and-why-bagging-reduces-overfitting?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | New grad, Mid | Machine Learning Engineer | 2026-10 |
+| [Highly Active User Percentage by Country](https://trueinterview.io/questions/pinterest-highly-active-user-percentage-by-country?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Mid | Data Scientist | 2026-09 |
+| [Top Two Categories by Engagement Rate per Country](https://trueinterview.io/questions/pinterest-top-two-categories-by-engagement-rate-per-country?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Mid | Data Scientist | 2026-09 |
+| [MCQ + NN Forward + Coding + ML Implementations)](https://trueinterview.io/questions/mle-intern-codesignal-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | CodeSignal | - | New grad | Machine Learning Engineer | 2026-06 |
+| [Check If All Numbers in a Window Are Monotonic](https://trueinterview.io/questions/pinterest-check-if-all-numbers-in-a-window-are-monotonic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-06 |
+| [Longest Run of Identical Characters](https://trueinterview.io/questions/netflix-longest-run-of-identical-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-05 |
+| [Answer core ML fundamentals questions](https://trueinterview.io/questions/answer-core-ml-fundamentals-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior | Machine Learning Engineer | 2026-02 |
+| [Implement bagging with decision trees](https://trueinterview.io/questions/implement-bagging-with-decision-trees?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Machine Learning Engineer | 2026-02 |
+| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, Senior | Software Engineer | 2025-12 |
+| [Search Engine Input Suggestions](https://trueinterview.io/questions/pinterest-search-engine-input-suggestions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2025-12 |
+| [Set Equality Verification](https://trueinterview.io/questions/pinterest-set-equality-verification?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2025-12 |

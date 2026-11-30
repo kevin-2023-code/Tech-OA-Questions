@@ -2,9 +2,11 @@
 
 # Lead Bank OA Questions
 
+[Practice Lead Bank OA questions on TrueInterview →](https://trueinterview.io/problems/company/lead-bank?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 2 online assessment questions reported at Lead Bank, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Social Network Likes Count](https://trueinterview.io/questions/lead-bank-social-network-likes-count) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
-| [Social Network Recommendation](https://trueinterview.io/questions/lead-bank-social-network-recommendation) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
+| [Social Network Likes Count](https://trueinterview.io/questions/lead-bank-social-network-likes-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
+| [Social Network Recommendation](https://trueinterview.io/questions/lead-bank-social-network-recommendation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |

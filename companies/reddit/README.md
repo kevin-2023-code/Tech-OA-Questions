@@ -2,8 +2,10 @@
 
 # Reddit OA Questions
 
+[Practice Reddit OA questions on TrueInterview →](https://trueinterview.io/problems/company/reddit?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at Reddit, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Logger Rate Limiter](https://trueinterview.io/questions/logger-rate-limiter) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
+| [Logger Rate Limiter](https://trueinterview.io/questions/logger-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |

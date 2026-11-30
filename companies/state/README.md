@@ -2,8 +2,10 @@
 
 # State OA Questions
 
+[Practice State OA questions on TrueInterview →](https://trueinterview.io/problems/company/state?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at State, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Explain Java Automatic Memory Management: Heap, Reachability and Garbage Collectors](https://trueinterview.io/questions/explain-java-automatic-memory-management-heap-reachability-and-garbage-collectors) | Behavioral / concept | - | - | Mid, Senior | Platform Engineer | 2026-10 |
+| [Explain Java Automatic Memory Management: Heap, Reachability and Garbage Collectors](https://trueinterview.io/questions/explain-java-automatic-memory-management-heap-reachability-and-garbage-collectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior | Platform Engineer | 2026-10 |

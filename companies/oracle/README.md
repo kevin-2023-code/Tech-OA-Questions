@@ -2,17 +2,19 @@
 
 # Oracle OA Questions
 
+[Practice Oracle OA questions on TrueInterview →](https://trueinterview.io/problems/company/oracle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 10 online assessment questions reported at Oracle, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Add One to a Number Represented by Digits Without ArrayList](https://trueinterview.io/questions/oracle-add-one-to-a-number-represented-by-digits-without-arraylist) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
-| [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
-| [Remove Even-Positioned Nodes from a Singly Linked List](https://trueinterview.io/questions/oracle-remove-even-positioned-nodes-from-a-singly-linked-list) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
-| [Swap Two Variables Without Using Temporary Variable](https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
-| [Missing Number](https://trueinterview.io/questions/oracle-missing-number) | Coding | - | Easy | Senior | Software Engineer | 2026-06 |
-| [Minimum Add to Make Parentheses Valid](https://trueinterview.io/questions/meta-minimum-add-to-make-parentheses-valid) | Coding | - | Easy | Mid | Software Engineer | 2026-04 |
-| [Generate all permutations of a list](https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
-| [Eliminate Adjacent Duplicate Characters](https://trueinterview.io/questions/eliminate-adjacent-duplicate-characters) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2025-11 |
-| [Palindrome Check with Ignore Set](https://trueinterview.io/questions/palindrome-check-with-ignore-set) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-11 |
-| [Sum of Root To Leaf Binary Numbers](https://trueinterview.io/questions/oracle-sum-of-root-to-leaf-binary-numbers) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |
+| [Add One to a Number Represented by Digits Without ArrayList](https://trueinterview.io/questions/oracle-add-one-to-a-number-represented-by-digits-without-arraylist?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
+| [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Remove Even-Positioned Nodes from a Singly Linked List](https://trueinterview.io/questions/oracle-remove-even-positioned-nodes-from-a-singly-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Swap Two Variables Without Using Temporary Variable](https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Missing Number](https://trueinterview.io/questions/oracle-missing-number?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-06 |
+| [Minimum Add to Make Parentheses Valid](https://trueinterview.io/questions/meta-minimum-add-to-make-parentheses-valid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-04 |
+| [Generate all permutations of a list](https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
+| [Eliminate Adjacent Duplicate Characters](https://trueinterview.io/questions/eliminate-adjacent-duplicate-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2025-11 |
+| [Palindrome Check with Ignore Set](https://trueinterview.io/questions/palindrome-check-with-ignore-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-11 |
+| [Sum of Root To Leaf Binary Numbers](https://trueinterview.io/questions/oracle-sum-of-root-to-leaf-binary-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |

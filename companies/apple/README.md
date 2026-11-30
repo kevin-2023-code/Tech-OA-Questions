@@ -2,22 +2,24 @@
 
 # Apple OA Questions
 
+[Practice Apple OA questions on TrueInterview →](https://trueinterview.io/problems/company/apple?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 15 online assessment questions reported at Apple, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge Two Strings by Maximum Edge Overlap](https://trueinterview.io/questions/apple-merge-two-strings-by-maximum-edge-overlap) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
-| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection) | Coding | HackerRank | Easy | Mid | Quantitative Finance | 2026-09 |
-| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
-| [Trade In Payouts](https://trueinterview.io/questions/trade-in-payouts) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | 2026-08 |
-| [Swap Two Variables Without Using Temporary Variable](https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
-| [Constrain an Increasing Array With Minimum Adjacent Difference](https://trueinterview.io/questions/apple-constrain-an-increasing-array-with-minimum-adjacent-difference) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
-| [Number of 1 Bits](https://trueinterview.io/questions/number-of-1-bits) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2026-07 |
-| [Write a One-Hot SystemVerilog Constraint Without $onehot](https://trueinterview.io/questions/apple-write-a-one-hot-systemverilog-constraint-without-onehot) | Coding | - | Easy | Mid | Software | 2026-07 |
-| [Design a Concurrent Image Upload System](https://trueinterview.io/questions/design-a-concurrent-image-upload-system) | System design | - | Medium | Mid, Senior | Backend Engineer | 2026-04 |
-| [Generate all permutations of a list](https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
-| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
-| [Classify the Difference Between Two Calendar Dates](https://trueinterview.io/questions/apple-classify-the-difference-between-two-calendar-dates) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [First Unique Element IV](https://trueinterview.io/questions/apple-first-unique-element-iv) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [Python Debugging — Fix a Loop Condition Bug](https://trueinterview.io/questions/apple-python-debugging-fix-a-loop-condition-bug) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [Reverse String Using Stream](https://trueinterview.io/questions/apple-reverse-string-using-stream) | Coding | - | Easy | - | - | - |
+| [Merge Two Strings by Maximum Edge Overlap](https://trueinterview.io/questions/apple-merge-two-strings-by-maximum-edge-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
+| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid | Quantitative Finance | 2026-09 |
+| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
+| [Trade In Payouts](https://trueinterview.io/questions/trade-in-payouts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | 2026-08 |
+| [Swap Two Variables Without Using Temporary Variable](https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Constrain an Increasing Array With Minimum Adjacent Difference](https://trueinterview.io/questions/apple-constrain-an-increasing-array-with-minimum-adjacent-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
+| [Number of 1 Bits](https://trueinterview.io/questions/number-of-1-bits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2026-07 |
+| [Write a One-Hot SystemVerilog Constraint Without $onehot](https://trueinterview.io/questions/apple-write-a-one-hot-systemverilog-constraint-without-onehot?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software | 2026-07 |
+| [Design a Concurrent Image Upload System](https://trueinterview.io/questions/design-a-concurrent-image-upload-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | System design | - | Medium | Mid, Senior | Backend Engineer | 2026-04 |
+| [Generate all permutations of a list](https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
+| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
+| [Classify the Difference Between Two Calendar Dates](https://trueinterview.io/questions/apple-classify-the-difference-between-two-calendar-dates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [First Unique Element IV](https://trueinterview.io/questions/apple-first-unique-element-iv?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Python Debugging — Fix a Loop Condition Bug](https://trueinterview.io/questions/apple-python-debugging-fix-a-loop-condition-bug?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Reverse String Using Stream](https://trueinterview.io/questions/apple-reverse-string-using-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | - | - | - |

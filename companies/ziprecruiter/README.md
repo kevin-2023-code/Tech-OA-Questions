@@ -2,8 +2,10 @@
 
 # ZipRecruiter OA Questions
 
+[Practice ZipRecruiter OA questions on TrueInterview →](https://trueinterview.io/problems/company/ziprecruiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at ZipRecruiter, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [In-Memory Bank Account System: Create, Deposit, Transfer and Merge Accounts](https://trueinterview.io/questions/in-memory-bank-account-system-create-deposit-transfer-and-merge-accounts) | OOD / LLD | - | Medium | New grad, Mid | Software Engineer | 2025-10 |
+| [In-Memory Bank Account System: Create, Deposit, Transfer and Merge Accounts](https://trueinterview.io/questions/in-memory-bank-account-system-create-deposit-transfer-and-merge-accounts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad, Mid | Software Engineer | 2025-10 |

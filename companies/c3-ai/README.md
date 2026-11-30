@@ -2,10 +2,12 @@
 
 # C3 AI OA Questions
 
+[Practice C3 AI OA questions on TrueInterview →](https://trueinterview.io/problems/company/c3-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 3 online assessment questions reported at C3 AI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Star Sum: Best k-Star Sum in a Graph](https://trueinterview.io/questions/oa-star-sum-best-k-star) | Coding | HackerRank | Medium | New grad | Software Engineer | 2026-10 |
-| [Evaluate Factual Accuracy and Consistency in a Domain-Specific RAG Chatbot](https://trueinterview.io/questions/evaluate-factual-accuracy-and-consistency-in-a-domain-specific-rag-chatbot) | Behavioral / concept | - | - | Mid, Senior | AI Engineer | 2026-10 |
-| [Find Sizes of Connected Components in Undirected Graph](https://trueinterview.io/questions/c3-ai-find-sizes-of-connected-components-in-undirected-graph) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |
+| [Star Sum: Best k-Star Sum in a Graph](https://trueinterview.io/questions/oa-star-sum-best-k-star?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad | Software Engineer | 2026-10 |
+| [Evaluate Factual Accuracy and Consistency in a Domain-Specific RAG Chatbot](https://trueinterview.io/questions/evaluate-factual-accuracy-and-consistency-in-a-domain-specific-rag-chatbot?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior | AI Engineer | 2026-10 |
+| [Find Sizes of Connected Components in Undirected Graph](https://trueinterview.io/questions/c3-ai-find-sizes-of-connected-components-in-undirected-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |

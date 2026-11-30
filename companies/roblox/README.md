@@ -2,16 +2,18 @@
 
 # Roblox OA Questions
 
+[Practice Roblox OA questions on TrueInterview →](https://trueinterview.io/problems/company/roblox?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 9 online assessment questions reported at Roblox, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Laser Grid Robot Max Safe Run](https://trueinterview.io/questions/laser-grid-robot-max-safe-run) | Coding | CodeSignal | Medium | Intern, New grad, Mid | Software Engineer | 2026-10 |
-| [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-09 |
-| [File Chunk Range Tracking](https://trueinterview.io/questions/file-chunks-consecutive-byte-ranges) | Coding | CodeSignal | Medium | Mid | Software Engineer | 2026-09 |
-| [Handle Release Risks and Cross-Team Blockers](https://trueinterview.io/questions/handle-release-risks-and-cross-team-blockers) | Behavioral / concept | - | - | Mid, Senior | Software Engineer | 2026-08 |
-| [Design Real-time Like Interation System](https://trueinterview.io/questions/design-like-unlike-favorite-system) | System design | - | Medium | Senior, Staff+ | Software Engineer | 2026-07 |
-| [Customized Programming Challenge for Roblox Business](https://trueinterview.io/questions/roblox-customized-programming-challenge-for-roblox-business) | Coding | - | Easy | New grad | Software Engineer | 2025-12 |
-| [Implement four DS coding tasks](https://trueinterview.io/questions/implement-four-ds-coding-tasks) | Coding | - | Hard | Mid, Senior | Data Scientist | 2025-10 |
-| [Design leakage-free predictive maintenance pipeline](https://trueinterview.io/questions/design-leakage-free-predictive-maintenance-pipeline) | System design | - | Hard | Senior, Staff+ | Data Scientist | - |
-| [Optimize the Space of Code in Coding Screen](https://trueinterview.io/questions/roblox-optimize-the-space-of-code-in-coding-screen) | Coding | - | Easy | New grad, Mid | Software Engineer | - |
+| [Laser Grid Robot Max Safe Run](https://trueinterview.io/questions/laser-grid-robot-max-safe-run?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | Intern, New grad, Mid | Software Engineer | 2026-10 |
+| [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-09 |
+| [File Chunk Range Tracking](https://trueinterview.io/questions/file-chunks-consecutive-byte-ranges?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | Mid | Software Engineer | 2026-09 |
+| [Handle Release Risks and Cross-Team Blockers](https://trueinterview.io/questions/handle-release-risks-and-cross-team-blockers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior | Software Engineer | 2026-08 |
+| [Design Real-time Like Interation System](https://trueinterview.io/questions/design-like-unlike-favorite-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | System design | - | Medium | Senior, Staff+ | Software Engineer | 2026-07 |
+| [Customized Programming Challenge for Roblox Business](https://trueinterview.io/questions/roblox-customized-programming-challenge-for-roblox-business?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-12 |
+| [Implement four DS coding tasks](https://trueinterview.io/questions/implement-four-ds-coding-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Data Scientist | 2025-10 |
+| [Design leakage-free predictive maintenance pipeline](https://trueinterview.io/questions/design-leakage-free-predictive-maintenance-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | System design | - | Hard | Senior, Staff+ | Data Scientist | - |
+| [Optimize the Space of Code in Coding Screen](https://trueinterview.io/questions/roblox-optimize-the-space-of-code-in-coding-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | - |

@@ -2,11 +2,13 @@
 
 # Confluent OA Questions
 
+[Practice Confluent OA questions on TrueInterview →](https://trueinterview.io/problems/company/confluent?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 4 online assessment questions reported at Confluent, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Implement n-tail (return last n elements)](https://trueinterview.io/questions/confluent-implement-n-tail-return-last-n-elements) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-05 |
-| [Retrieve Token List](https://trueinterview.io/questions/confluent-retrieve-token-list) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
-| [Minimum Value to Get Positive Step by Step Sum](https://trueinterview.io/questions/confluent-minimum-value-to-get-positive-step-by-step-sum) | Coding | - | Easy | New grad | Software Engineer | 2025-11 |
-| [Rank Songs by Popularity](https://trueinterview.io/questions/expedia-rank-songs-by-popularity) | Coding | - | Medium | New grad, Mid | Software Engineer | - |
+| [Implement n-tail (return last n elements)](https://trueinterview.io/questions/confluent-implement-n-tail-return-last-n-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-05 |
+| [Retrieve Token List](https://trueinterview.io/questions/confluent-retrieve-token-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
+| [Minimum Value to Get Positive Step by Step Sum](https://trueinterview.io/questions/confluent-minimum-value-to-get-positive-step-by-step-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-11 |
+| [Rank Songs by Popularity](https://trueinterview.io/questions/expedia-rank-songs-by-popularity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | - |

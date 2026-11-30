@@ -2,24 +2,26 @@
 
 # Cisco OA Questions
 
+[Practice Cisco OA questions on TrueInterview →](https://trueinterview.io/problems/company/cisco?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 17 online assessment questions reported at Cisco, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
-| [Look-and-Say Sequence](https://trueinterview.io/questions/look-and-say-sequence) | Coding | - | Easy | Mid | Software Engineer | 2025-09 |
-| [Add Two Reversed Digit Lists](https://trueinterview.io/questions/add-two-reversed-digit-lists) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2025-09 |
-| [Linked List Binary to Decimal](https://trueinterview.io/questions/linked-list-binary-to-decimal) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-09 |
-| [Minimum Insertions / Deletions Password Update](https://trueinterview.io/questions/minimum-insertions-deletions-password-update) | Coding | - | Medium | Mid | Software Engineer | 2025-09 |
-| [Alternating String Merge](https://trueinterview.io/questions/alternating-string-merge) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2025-09 |
-| [Minimum Swaps for Even / Odd Partition](https://trueinterview.io/questions/minimum-swaps-even-odd-partition) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-09 |
-| [Row Maximum / Column Minimum](https://trueinterview.io/questions/cisco-row-maximum-column-minimum) | Coding | - | Easy | Senior | Software Engineer | 2025-09 |
-| [Compress Consecutive Ranges](https://trueinterview.io/questions/compress-consecutive-ranges) | Coding | - | Easy | Mid | Software Engineer | 2025-08 |
-| [Nested Pattern String Expansion](https://trueinterview.io/questions/nested-pattern-string-expansion) | Coding | - | Hard | New grad, Mid | Software Engineer | 2025-08 |
-| [Matrix Zig-Zag Traversal](https://trueinterview.io/questions/matrix-zig-zag-traversal) | Coding | - | Medium | New grad | Software Engineer | 2025-08 |
-| [Find Out Prime or Composite](https://trueinterview.io/questions/cisco-find-out-prime-or-composite) | Coding | - | Easy | Mid | Software Engineer | 2025-08 |
-| [Maximum Drop Points in One Line](https://trueinterview.io/questions/maximum-drop-points-in-one-line) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-07 |
-| [Maximum Non-Adjacent Chocolates](https://trueinterview.io/questions/cisco-maximum-non-adjacent-chocolates) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2025-07 |
-| [Word Search in Rows and Columns](https://trueinterview.io/questions/word-search-rows-columns) | Coding | - | Medium | New grad | Software Engineer | 2025-07 |
-| [Count Numbers with Sum of Digits](https://trueinterview.io/questions/cisco-count-numbers-with-sum-of-digits) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
-| [Identify the Non-Twin Person](https://trueinterview.io/questions/cisco-identify-the-non-twin-person) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
+| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
+| [Look-and-Say Sequence](https://trueinterview.io/questions/look-and-say-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-09 |
+| [Add Two Reversed Digit Lists](https://trueinterview.io/questions/add-two-reversed-digit-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2025-09 |
+| [Linked List Binary to Decimal](https://trueinterview.io/questions/linked-list-binary-to-decimal?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-09 |
+| [Minimum Insertions / Deletions Password Update](https://trueinterview.io/questions/minimum-insertions-deletions-password-update?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2025-09 |
+| [Alternating String Merge](https://trueinterview.io/questions/alternating-string-merge?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2025-09 |
+| [Minimum Swaps for Even / Odd Partition](https://trueinterview.io/questions/minimum-swaps-even-odd-partition?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-09 |
+| [Row Maximum / Column Minimum](https://trueinterview.io/questions/cisco-row-maximum-column-minimum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2025-09 |
+| [Compress Consecutive Ranges](https://trueinterview.io/questions/compress-consecutive-ranges?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-08 |
+| [Nested Pattern String Expansion](https://trueinterview.io/questions/nested-pattern-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | Software Engineer | 2025-08 |
+| [Matrix Zig-Zag Traversal](https://trueinterview.io/questions/matrix-zig-zag-traversal?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-08 |
+| [Find Out Prime or Composite](https://trueinterview.io/questions/cisco-find-out-prime-or-composite?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-08 |
+| [Maximum Drop Points in One Line](https://trueinterview.io/questions/maximum-drop-points-in-one-line?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-07 |
+| [Maximum Non-Adjacent Chocolates](https://trueinterview.io/questions/cisco-maximum-non-adjacent-chocolates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2025-07 |
+| [Word Search in Rows and Columns](https://trueinterview.io/questions/word-search-rows-columns?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-07 |
+| [Count Numbers with Sum of Digits](https://trueinterview.io/questions/cisco-count-numbers-with-sum-of-digits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
+| [Identify the Non-Twin Person](https://trueinterview.io/questions/cisco-identify-the-non-twin-person?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |

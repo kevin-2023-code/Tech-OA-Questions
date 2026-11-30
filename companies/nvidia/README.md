@@ -2,11 +2,13 @@
 
 # NVIDIA OA Questions
 
+[Practice NVIDIA OA questions on TrueInterview →](https://trueinterview.io/problems/company/nvidia?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 4 online assessment questions reported at NVIDIA, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-08 |
-| [Python Data Processing Task (Parse, Aggregate, and Validate)](https://trueinterview.io/questions/nvidia-python-data-processing-task-parse-aggregate-and-validate) | Coding | - | Easy | Mid | Data Scientist | 2026-02 |
-| [Log Parser for Top N Items](https://trueinterview.io/questions/nvidia-log-parser-for-top-n-items) | Coding | - | Easy | Mid | Software Engineer | - |
-| [SQL Aggregation Across Country/State/City/Zip Tables](https://trueinterview.io/questions/nvidia-sql-aggregation-across-country-state-city-zip-tables) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
+| [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-08 |
+| [Python Data Processing Task (Parse, Aggregate, and Validate)](https://trueinterview.io/questions/nvidia-python-data-processing-task-parse-aggregate-and-validate?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Data Scientist | 2026-02 |
+| [Log Parser for Top N Items](https://trueinterview.io/questions/nvidia-log-parser-for-top-n-items?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | - |
+| [SQL Aggregation Across Country/State/City/Zip Tables](https://trueinterview.io/questions/nvidia-sql-aggregation-across-country-state-city-zip-tables?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |

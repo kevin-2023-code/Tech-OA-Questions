@@ -2,8 +2,10 @@
 
 # Airwallex OA Questions
 
+[Practice Airwallex OA questions on TrueInterview →](https://trueinterview.io/problems/company/airwallex?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at Airwallex, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [AI-Assisted Build: Tic-Tac-Toe Logic Grown Into a Frontend and Backend App](https://trueinterview.io/questions/ai-assisted-build-tic-tac-toe-logic-grown-into-a-frontend-and-backend-app) | Coding | - | Easy | New grad, Mid | Backend Engineer | 2026-09 |
+| [AI-Assisted Build: Tic-Tac-Toe Logic Grown Into a Frontend and Backend App](https://trueinterview.io/questions/ai-assisted-build-tic-tac-toe-logic-grown-into-a-frontend-and-backend-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Backend Engineer | 2026-09 |

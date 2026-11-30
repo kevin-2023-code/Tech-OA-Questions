@@ -2,18 +2,20 @@
 
 # Waymo OA Questions
 
+[Practice Waymo OA questions on TrueInterview →](https://trueinterview.io/problems/company/waymo?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 11 online assessment questions reported at Waymo, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Match Dictionary Words After Collapsing Consecutive Duplicates](https://trueinterview.io/questions/waymo-match-dictionary-words-after-collapsing-consecutive-duplicates) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
-| [Random Access in Run-Length Encoded Data](https://trueinterview.io/questions/waymo-random-access-in-run-length-encoded-data) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
-| [Count Frequencies in a Bounded Integer Array](https://trueinterview.io/questions/waymo-count-frequencies-in-a-bounded-integer-array) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
-| [Format Bytes as a Hexdump with ASCII Preview](https://trueinterview.io/questions/waymo-format-bytes-as-a-hexdump-with-ascii-preview) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
-| [7-Day Inactive Users](https://trueinterview.io/questions/7-day-inactive-users) | SQL | - | Easy | New grad | Data Scientist | 2026-07 |
-| [Evaluate Smart Wait Launch Impact](https://trueinterview.io/questions/evaluate-smart-wait-launch-impact) | Behavioral / concept | - | - | New grad | Data Scientist | 2026-07 |
-| [Implement Safe Average Function](https://trueinterview.io/questions/implement-safe-average-function) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
-| [Low-Frequency Users By City](https://trueinterview.io/questions/low-frequency-users-by-city) | SQL | - | Easy | New grad | Data Scientist | 2026-07 |
-| [Monthly Ride Aggregation](https://trueinterview.io/questions/monthly-ride-aggregation) | SQL | - | Easy | New grad | Data Scientist | 2026-07 |
-| [Ratings in the First and Third Active Months](https://trueinterview.io/questions/analyze-user-ride-activity-with-sql-ratings-in-the-first-and-third-active-months) | SQL | - | Hard | Mid, Senior | Data Scientist | 2026-07 |
-| [Retention Rating By Active Month](https://trueinterview.io/questions/retention-rating-by-active-month) | SQL | - | Medium | New grad | Data Scientist | 2026-07 |
+| [Match Dictionary Words After Collapsing Consecutive Duplicates](https://trueinterview.io/questions/waymo-match-dictionary-words-after-collapsing-consecutive-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
+| [Random Access in Run-Length Encoded Data](https://trueinterview.io/questions/waymo-random-access-in-run-length-encoded-data?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
+| [Count Frequencies in a Bounded Integer Array](https://trueinterview.io/questions/waymo-count-frequencies-in-a-bounded-integer-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Format Bytes as a Hexdump with ASCII Preview](https://trueinterview.io/questions/waymo-format-bytes-as-a-hexdump-with-ascii-preview?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [7-Day Inactive Users](https://trueinterview.io/questions/7-day-inactive-users?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad | Data Scientist | 2026-07 |
+| [Evaluate Smart Wait Launch Impact](https://trueinterview.io/questions/evaluate-smart-wait-launch-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | New grad | Data Scientist | 2026-07 |
+| [Implement Safe Average Function](https://trueinterview.io/questions/implement-safe-average-function?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
+| [Low-Frequency Users By City](https://trueinterview.io/questions/low-frequency-users-by-city?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad | Data Scientist | 2026-07 |
+| [Monthly Ride Aggregation](https://trueinterview.io/questions/monthly-ride-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad | Data Scientist | 2026-07 |
+| [Ratings in the First and Third Active Months](https://trueinterview.io/questions/analyze-user-ride-activity-with-sql-ratings-in-the-first-and-third-active-months?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Hard | Mid, Senior | Data Scientist | 2026-07 |
+| [Retention Rating By Active Month](https://trueinterview.io/questions/retention-rating-by-active-month?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad | Data Scientist | 2026-07 |

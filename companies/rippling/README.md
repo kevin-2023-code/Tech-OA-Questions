@@ -2,10 +2,12 @@
 
 # Rippling OA Questions
 
+[Practice Rippling OA questions on TrueInterview →](https://trueinterview.io/problems/company/rippling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 3 online assessment questions reported at Rippling, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [DSA Multiple Choice and Costliest Chocolate](https://trueinterview.io/questions/intern-oa-fixed-set) | Behavioral / concept | - | - | Mid | Software Engineer | 2025-11 |
-| [Find Median from a Parsed List](https://trueinterview.io/questions/0db11827-9f74-4584-8f84-4719e16541a8) | Coding | - | Easy | Senior | Software Engineer | - |
-| [SQL Aggregation and Percentage Calculation](https://trueinterview.io/questions/rippling-sql-aggregation-and-percentage-calculation) | SQL | HackerRank | Easy | New grad, Mid | Data Scientist | - |
+| [DSA Multiple Choice and Costliest Chocolate](https://trueinterview.io/questions/intern-oa-fixed-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid | Software Engineer | 2025-11 |
+| [Find Median from a Parsed List](https://trueinterview.io/questions/0db11827-9f74-4584-8f84-4719e16541a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [SQL Aggregation and Percentage Calculation](https://trueinterview.io/questions/rippling-sql-aggregation-and-percentage-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | HackerRank | Easy | New grad, Mid | Data Scientist | - |

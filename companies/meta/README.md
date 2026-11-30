@@ -2,37 +2,39 @@
 
 # Meta OA Questions
 
+[Practice Meta OA questions on TrueInterview →](https://trueinterview.io/problems/company/meta?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 30 online assessment questions reported at Meta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Values Unique to the Current User](https://trueinterview.io/questions/meta-find-values-unique-to-the-current-user) | Coding | - | Easy | Staff+ | Software Engineer | 2026-09 |
-| [Check for Duplicate within Range](https://trueinterview.io/questions/meta-check-for-duplicate-within-range) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
-| [Merge Three or N Sorted Lists Efficiently and Analyze Complexity](https://trueinterview.io/questions/meta-merge-three-or-n-sorted-lists-efficiently-and-analyze-complexity) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
-| [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-08 |
-| [Sum of BST Nodes Within Given Range](https://trueinterview.io/questions/meta-sum-of-bst-nodes-within-given-range) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-08 |
-| [Page With No Likes](https://trueinterview.io/questions/page-with-no-likes) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | 2026-07 |
-| [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work) | Behavioral / concept | - | - | Mid, Senior | Software Engineer | 2026-07 |
-| [Get Minimum Round Trip Cost](https://trueinterview.io/questions/meta-get-minimum-round-trip-cost) | Coding | - | Easy | New grad, Senior | Software Engineer | 2026-07 |
-| [Making a Large Island](https://trueinterview.io/questions/making-a-large-island) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
-| [Minimum Knight Moves](https://trueinterview.io/questions/minimum-knight-moves) | Coding | - | Medium | Senior | Software Engineer | 2026-07 |
-| [Parse System Metrics and Warn on Threshold Breaches](https://trueinterview.io/questions/meta-parse-system-metrics-and-warn-on-threshold-breaches) | Coding | - | Easy | Mid | Backend Engineer | 2026-06 |
-| [Solve Subarray Sum and Local Minimum](https://trueinterview.io/questions/solve-subarray-sum-and-local-minimum) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-04 |
-| [Minimum Add to Make Parentheses Valid](https://trueinterview.io/questions/meta-minimum-add-to-make-parentheses-valid) | Coding | - | Easy | Mid | Software Engineer | 2026-04 |
-| [Arithmetic Expression Evaluator (Limited Operators)](https://trueinterview.io/questions/meta-arithmetic-expression-evaluator-limited-operators) | Coding | - | Easy | Senior | Software Engineer | 2026-03 |
-| [Unique Characters](https://trueinterview.io/questions/meta-unique-characters) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
-| [Battery Usage with Recharge Cycle](https://trueinterview.io/questions/battery-recharge-cycle) | Coding | CodeSignal | Medium | Mid | Machine Learning Engineer | 2026-02 |
-| [Design an in-memory cloud file system](https://trueinterview.io/questions/design-an-in-memory-cloud-file-system) | OOD / LLD | - | Medium | New grad, Senior | Software | 2026-02 |
-| [Extend cloud file system with copy and compression](https://trueinterview.io/questions/extend-cloud-file-system-with-copy-and-compression) | OOD / LLD | - | Hard | New grad | Software Engineer | 2026-02 |
-| [Implement a versioned in-memory DB with CAS and history](https://trueinterview.io/questions/implement-a-versioned-in-memory-db-with-cas-and-history) | OOD / LLD | - | Hard | New grad, Mid, Senior | Backend Engineer | 2026-02 |
-| [Sawtooth (Alternating Parity) Subarray Count](https://trueinterview.io/questions/sawtooth-subarray-count) | Coding | CodeSignal | Medium | New grad, Mid | Software Engineer | 2026-01 |
-| [Majority Element](https://trueinterview.io/questions/meta-majority-element) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
-| [Maze Solver: Print a Maze With Empty Cells Marked](https://trueinterview.io/questions/meta-maze-solver-print-a-maze-with-empty-cells-marked) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
-| [Ads Impression SQL Query](https://trueinterview.io/questions/meta-ads-impression-sql-query) | SQL | - | Easy | Intern, New grad | Data Scientist | - |
-| [Find Total Sales by Unique Customers](https://trueinterview.io/questions/meta-find-total-sales-by-unique-customers) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
-| [Implement Modified Intersection](https://trueinterview.io/questions/meta-implement-modified-intersection) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
-| [Minimal Board Length for Holes](https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | - |
-| [SQL Query for Connected Ad Tables](https://trueinterview.io/questions/meta-sql-query-for-connected-ad-tables) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
-| [SQL Query for Data Processing](https://trueinterview.io/questions/meta-sql-query-for-data-processing) | SQL | - | Easy | Intern, New grad | Data Scientist | - |
-| [Sum of Elements Between Two Numbers](https://trueinterview.io/questions/meta-sum-of-elements-between-two-numbers) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [Top 3 Customers by Book Purchases in Specific Categories](https://trueinterview.io/questions/meta-top-3-customers-by-book-purchases-in-specific-categories) | SQL | - | Easy | New grad, Mid, Senior | Data Scientist | - |
+| [Find Values Unique to the Current User](https://trueinterview.io/questions/meta-find-values-unique-to-the-current-user?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Staff+ | Software Engineer | 2026-09 |
+| [Check for Duplicate within Range](https://trueinterview.io/questions/meta-check-for-duplicate-within-range?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
+| [Merge Three or N Sorted Lists Efficiently and Analyze Complexity](https://trueinterview.io/questions/meta-merge-three-or-n-sorted-lists-efficiently-and-analyze-complexity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-08 |
+| [Sum of BST Nodes Within Given Range](https://trueinterview.io/questions/meta-sum-of-bst-nodes-within-given-range?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-08 |
+| [Page With No Likes](https://trueinterview.io/questions/page-with-no-likes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | 2026-07 |
+| [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior | Software Engineer | 2026-07 |
+| [Get Minimum Round Trip Cost](https://trueinterview.io/questions/meta-get-minimum-round-trip-cost?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Senior | Software Engineer | 2026-07 |
+| [Making a Large Island](https://trueinterview.io/questions/making-a-large-island?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
+| [Minimum Knight Moves](https://trueinterview.io/questions/minimum-knight-moves?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Senior | Software Engineer | 2026-07 |
+| [Parse System Metrics and Warn on Threshold Breaches](https://trueinterview.io/questions/meta-parse-system-metrics-and-warn-on-threshold-breaches?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Backend Engineer | 2026-06 |
+| [Solve Subarray Sum and Local Minimum](https://trueinterview.io/questions/solve-subarray-sum-and-local-minimum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-04 |
+| [Minimum Add to Make Parentheses Valid](https://trueinterview.io/questions/meta-minimum-add-to-make-parentheses-valid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-04 |
+| [Arithmetic Expression Evaluator (Limited Operators)](https://trueinterview.io/questions/meta-arithmetic-expression-evaluator-limited-operators?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-03 |
+| [Unique Characters](https://trueinterview.io/questions/meta-unique-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
+| [Battery Usage with Recharge Cycle](https://trueinterview.io/questions/battery-recharge-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | Mid | Machine Learning Engineer | 2026-02 |
+| [Design an in-memory cloud file system](https://trueinterview.io/questions/design-an-in-memory-cloud-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad, Senior | Software | 2026-02 |
+| [Extend cloud file system with copy and compression](https://trueinterview.io/questions/extend-cloud-file-system-with-copy-and-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | New grad | Software Engineer | 2026-02 |
+| [Implement a versioned in-memory DB with CAS and history](https://trueinterview.io/questions/implement-a-versioned-in-memory-db-with-cas-and-history?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | New grad, Mid, Senior | Backend Engineer | 2026-02 |
+| [Sawtooth (Alternating Parity) Subarray Count](https://trueinterview.io/questions/sawtooth-subarray-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | New grad, Mid | Software Engineer | 2026-01 |
+| [Majority Element](https://trueinterview.io/questions/meta-majority-element?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
+| [Maze Solver: Print a Maze With Empty Cells Marked](https://trueinterview.io/questions/meta-maze-solver-print-a-maze-with-empty-cells-marked?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-01 |
+| [Ads Impression SQL Query](https://trueinterview.io/questions/meta-ads-impression-sql-query?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad | Data Scientist | - |
+| [Find Total Sales by Unique Customers](https://trueinterview.io/questions/meta-find-total-sales-by-unique-customers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
+| [Implement Modified Intersection](https://trueinterview.io/questions/meta-implement-modified-intersection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
+| [Minimal Board Length for Holes](https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | - |
+| [SQL Query for Connected Ad Tables](https://trueinterview.io/questions/meta-sql-query-for-connected-ad-tables?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
+| [SQL Query for Data Processing](https://trueinterview.io/questions/meta-sql-query-for-data-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad | Data Scientist | - |
+| [Sum of Elements Between Two Numbers](https://trueinterview.io/questions/meta-sum-of-elements-between-two-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Top 3 Customers by Book Purchases in Specific Categories](https://trueinterview.io/questions/meta-top-3-customers-by-book-purchases-in-specific-categories?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad, Mid, Senior | Data Scientist | - |

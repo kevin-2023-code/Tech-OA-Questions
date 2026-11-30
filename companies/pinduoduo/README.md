@@ -2,8 +2,10 @@
 
 # Pinduoduo OA Questions
 
+[Practice Pinduoduo OA questions on TrueInterview →](https://trueinterview.io/problems/company/pinduoduo?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at Pinduoduo, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Sort Colors and Sizes](https://trueinterview.io/questions/pinduoduo-sort-colors-and-sizes) | Coding | - | Easy | New grad | Software Engineer | 2025-05 |
+| [Sort Colors and Sizes](https://trueinterview.io/questions/pinduoduo-sort-colors-and-sizes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-05 |

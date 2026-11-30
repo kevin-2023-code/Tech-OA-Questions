@@ -2,8 +2,10 @@
 
 # AQR OA Questions
 
+[Practice AQR OA questions on TrueInterview →](https://trueinterview.io/problems/company/aqr?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at AQR, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Autopilot for a Flappy Bird-Style Game Across Maps with Varying Pipe Gaps](https://trueinterview.io/questions/autopilot-for-a-flappy-bird-style-game-across-maps-with-varying-pipe-gaps) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-10 |
+| [Autopilot for a Flappy Bird-Style Game Across Maps with Varying Pipe Gaps](https://trueinterview.io/questions/autopilot-for-a-flappy-bird-style-game-across-maps-with-varying-pipe-gaps?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-10 |

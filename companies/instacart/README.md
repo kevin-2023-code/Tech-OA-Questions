@@ -2,14 +2,16 @@
 
 # Instacart OA Questions
 
+[Practice Instacart OA questions on TrueInterview →](https://trueinterview.io/problems/company/instacart?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 7 online assessment questions reported at Instacart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Debug Search and Stock Behavior in a Library Application](https://trueinterview.io/questions/debug-search-and-stock-behavior-in-a-library-application) | Behavioral / concept | - | - | Senior | Software Engineer | 2026-09 |
-| [Task Management System III](https://trueinterview.io/questions/task-management-system) | OOD / LLD | - | Medium | New grad, Mid | Software Engineer | 2026-09 |
-| [Full-Stack AI-Pairing Assessment](https://trueinterview.io/questions/full-stack-ai-assessment) | AI coding | CodeSignal | Hard | Mid, Senior | Software Engineer | 2026-06 |
-| [Fix Backend Filtering for Book Search Results](https://trueinterview.io/questions/instacart-fix-backend-filtering-for-book-search-results) | Coding | CodeSignal | Easy | Senior | Backend Engineer | 2026-06 |
-| [Decode Password from File](https://trueinterview.io/questions/instacart-decode-password-from-file) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
-| [In-Memory Key-Value Store](https://trueinterview.io/questions/oa-in-memory-key-value-store) | OOD / LLD | CodeSignal | Medium | Mid, Senior | Backend Engineer | 2026-04 |
-| [Worker Attendance & Payroll](https://trueinterview.io/questions/oa-worker-attendance-payroll) | OOD / LLD | CodeSignal | Medium | New grad | Backend Engineer | 2026-01 |
+| [Debug Search and Stock Behavior in a Library Application](https://trueinterview.io/questions/debug-search-and-stock-behavior-in-a-library-application?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Senior | Software Engineer | 2026-09 |
+| [Task Management System III](https://trueinterview.io/questions/task-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad, Mid | Software Engineer | 2026-09 |
+| [Full-Stack AI-Pairing Assessment](https://trueinterview.io/questions/full-stack-ai-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | CodeSignal | Hard | Mid, Senior | Software Engineer | 2026-06 |
+| [Fix Backend Filtering for Book Search Results](https://trueinterview.io/questions/instacart-fix-backend-filtering-for-book-search-results?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Easy | Senior | Backend Engineer | 2026-06 |
+| [Decode Password from File](https://trueinterview.io/questions/instacart-decode-password-from-file?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
+| [In-Memory Key-Value Store](https://trueinterview.io/questions/oa-in-memory-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | Mid, Senior | Backend Engineer | 2026-04 |
+| [Worker Attendance & Payroll](https://trueinterview.io/questions/oa-worker-attendance-payroll?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad | Backend Engineer | 2026-01 |

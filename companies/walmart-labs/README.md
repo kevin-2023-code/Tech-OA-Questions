@@ -2,13 +2,15 @@
 
 # Walmart Labs OA Questions
 
+[Practice Walmart Labs OA questions on TrueInterview →](https://trueinterview.io/problems/company/walmart-labs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 6 online assessment questions reported at Walmart Labs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [AI-Assisted Full-Stack Project Debugging](https://trueinterview.io/questions/ai-assisted-fullstack-oa) | AI coding | - | Medium | Mid, Senior | Software Engineer | 2026-07 |
-| [Minimum Talent-Complete Team from Every Start](https://trueinterview.io/questions/minimum-talent-complete-team-from-each-start) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
-| [Work Schedule](https://trueinterview.io/questions/work-schedule) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
-| [Permutation Maximizing Σ B\[i\] where B\[i\] > A\[i\]](https://trueinterview.io/questions/permutation-max-greater-sum) | Coding | - | Easy | New grad | Software Engineer | 2026-05 |
-| [Find the First Corrupted Character](https://trueinterview.io/questions/walmart-labs-find-the-first-corrupted-character) | Coding | - | Easy | Senior | Software Engineer | 2025-12 |
-| [Last-Mile Business Queries (Aggregations, Joins, Windows, Dates, Optimization)](https://trueinterview.io/questions/walmart-labs-last-mile-business-queries-aggregations-joins-windows-dates) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |
+| [AI-Assisted Full-Stack Project Debugging](https://trueinterview.io/questions/ai-assisted-fullstack-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | Mid, Senior | Software Engineer | 2026-07 |
+| [Minimum Talent-Complete Team from Every Start](https://trueinterview.io/questions/minimum-talent-complete-team-from-each-start?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
+| [Work Schedule](https://trueinterview.io/questions/work-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
+| [Permutation Maximizing Σ B\[i\] where B\[i\] > A\[i\]](https://trueinterview.io/questions/permutation-max-greater-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-05 |
+| [Find the First Corrupted Character](https://trueinterview.io/questions/walmart-labs-find-the-first-corrupted-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2025-12 |
+| [Last-Mile Business Queries (Aggregations, Joins, Windows, Dates, Optimization)](https://trueinterview.io/questions/walmart-labs-last-mile-business-queries-aggregations-joins-windows-dates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |

@@ -2,9 +2,11 @@
 
 # WEX OA Questions
 
+[Practice WEX OA questions on TrueInterview →](https://trueinterview.io/problems/company/wex?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 2 online assessment questions reported at WEX, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [List All Permutations of an Alphanumeric String in Digit, Lowercase, Uppercase Order](https://trueinterview.io/questions/list-all-permutations-of-an-alphanumeric-string-in-digit-lowercase-uppercase-order) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-09 |
-| [Simulate a Stack from Push, Pop and End-of-Input Commands](https://trueinterview.io/questions/simulate-a-stack-from-push-pop-and-end-of-input-commands) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-09 |
+| [List All Permutations of an Alphanumeric String in Digit, Lowercase, Uppercase Order](https://trueinterview.io/questions/list-all-permutations-of-an-alphanumeric-string-in-digit-lowercase-uppercase-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-09 |
+| [Simulate a Stack from Push, Pop and End-of-Input Commands](https://trueinterview.io/questions/simulate-a-stack-from-push-pop-and-end-of-input-commands?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-09 |

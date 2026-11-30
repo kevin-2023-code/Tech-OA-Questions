@@ -2,12 +2,14 @@
 
 # Shopify OA Questions
 
+[Practice Shopify OA questions on TrueInterview →](https://trueinterview.io/problems/company/shopify?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 5 online assessment questions reported at Shopify, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Dynamic programming, ~45 min, any language](https://trueinterview.io/questions/swe-intern-coding-oa-dynamic-programming-45-min-any-language) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2025-08 |
-| [Paint House](https://trueinterview.io/questions/swe-intern-coding-oa) | Coding | CoderPad | Medium | New grad, Mid, Senior | Software Engineer | 2025-08 |
-| [Ruby only, ~10 min](https://trueinterview.io/questions/swe-intern-coding-oa-ruby-only-10-min) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-08 |
-| [Valid Parentheses](https://trueinterview.io/questions/swe-intern-coding-oa-c-only-10-min) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2025-08 |
-| [Simulate a Robot Following Commands on a Grid](https://trueinterview.io/questions/shopify-simulate-a-robot-following-commands-on-a-grid) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Dynamic programming, ~45 min, any language](https://trueinterview.io/questions/swe-intern-coding-oa-dynamic-programming-45-min-any-language?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2025-08 |
+| [Paint House](https://trueinterview.io/questions/swe-intern-coding-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CoderPad | Medium | New grad, Mid, Senior | Software Engineer | 2025-08 |
+| [Ruby only, ~10 min](https://trueinterview.io/questions/swe-intern-coding-oa-ruby-only-10-min?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-08 |
+| [Valid Parentheses](https://trueinterview.io/questions/swe-intern-coding-oa-c-only-10-min?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2025-08 |
+| [Simulate a Robot Following Commands on a Grid](https://trueinterview.io/questions/shopify-simulate-a-robot-following-commands-on-a-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |

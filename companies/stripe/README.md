@@ -2,36 +2,38 @@
 
 # Stripe OA Questions
 
+[Practice Stripe OA questions on TrueInterview →](https://trueinterview.io/problems/company/stripe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 29 online assessment questions reported at Stripe, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Payment State Machine](https://trueinterview.io/questions/payment-state-machine-oa) | OOD / LLD | - | Medium | New grad | Backend Engineer | 2026-10 |
-| [Business Account Data Verification](https://trueinterview.io/questions/business-account-data-verification) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-10 |
-| [Deployment Window Scheduler II](https://trueinterview.io/questions/deployment-window-scheduler-oa) | Coding | - | Hard | New grad | Software Engineer | 2026-10 |
-| [Subtract Blocked Periods from Allowed Deployment Windows](https://trueinterview.io/questions/subtract-blocked-periods-from-allowed-deployment-windows) | Coding | - | Medium | New grad | Software Engineer | 2026-10 |
-| [Request Routing System](https://trueinterview.io/questions/request-routing-system) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-09 |
-| [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |
-| [Specify Proximity-Based Request Routing](https://trueinterview.io/questions/specify-proximity-based-request-routing) | System design | - | Medium | New grad, Mid | Backend Engineer | 2026-09 |
-| [Transaction Logs — Trigger / Resolve](https://trueinterview.io/questions/transaction-logs-trigger-resolve) | Coding | HackerRank | Medium | New grad, Mid, Senior | Software Engineer | 2026-09 |
-| [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation) | Coding | HackerRank | Medium | Mid, Senior | Backend Engineer | 2026-09 |
-| [Find Directly Linked Merchants by Shared Attributes](https://trueinterview.io/questions/stripe-find-directly-linked-merchants-by-shared-attributes) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-09 |
-| [Find the Latest Bank Account Balance](https://trueinterview.io/questions/stripe-find-the-latest-bank-account-balance) | Coding | - | Easy | New grad | Data Scientist | 2026-09 |
-| [Reconcile Monthly Balances Between Two CSV Files](https://trueinterview.io/questions/stripe-reconcile-monthly-balances-between-two-csv-files) | Coding | - | Easy | New grad, Mid | Backend Engineer | 2026-09 |
-| [Validate a Length-Limited Field and Forbidden Description Terms](https://trueinterview.io/questions/stripe-validate-a-length-limited-field-and-forbidden-description-terms) | Coding | - | Easy | Mid | Backend Engineer | 2026-09 |
-| [Verify Business Records by Required Fields](https://trueinterview.io/questions/stripe-verify-business-records-by-required-fields) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
-| [CSV Processing](https://trueinterview.io/questions/stripe-csv-processing) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
-| [Six Degrees of Collusion](https://trueinterview.io/questions/six-degrees-of-collusion) | Coding | HackerRank | Medium | New grad | Software Engineer | 2026-06 |
-| [Account Balance Processor](https://trueinterview.io/questions/account-balance-manager) | Coding | - | Medium | Mid, Senior | Backend Engineer | 2026-05 |
-| [Email Log Processing / Grouping and Sorting](https://trueinterview.io/questions/stripe-email-log-processing-grouping-and-sorting) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
-| [Implement Dataset Join Operation](https://trueinterview.io/questions/dataset-join) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-04 |
-| [Fee Calculation for Transactions](https://trueinterview.io/questions/stripe-fee-calculation-for-transactions) | Coding | - | Easy | Mid, Senior | Backend Engineer | 2026-04 |
-| [Shipping Route Cost Paths](https://trueinterview.io/questions/shipping-route-cost-paths) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-02 |
-| [Jupyter / WebSocket Load Balancer](https://trueinterview.io/questions/jupyter-load-balancer-oa) | Coding | HackerRank | Medium | Intern, New grad, Mid | Backend Engineer | 2026-02 |
-| [Merchant Fraud Score](https://trueinterview.io/questions/merchant-fraud-score-oa) | Coding | - | Medium | New grad | Backend Engineer | 2026-01 |
-| [Worker-Task Matching with Specialties](https://trueinterview.io/questions/worker-task-assignment) | Coding | - | Hard | Mid, Senior | Software Engineer | 2025-10 |
-| [Compute Total Cost from Two Tables (SQL Aggregation + Join) with Tiered Fees Follow-up](https://trueinterview.io/questions/stripe-compute-total-cost-from-two-tables-sql-aggregation-join-with-tiered-fees) | SQL | - | Medium | Mid, Senior | Data Scientist | - |
-| [Design a model for subscription adoption prediction](https://trueinterview.io/questions/design-a-model-for-subscription-adoption-prediction) | System design | - | Medium | Senior, Staff+ | Machine Learning Engineer | - |
-| [Email Time Update Problem](https://trueinterview.io/questions/stripe-email-time-update-problem) | Coding | - | Easy | Intern, New grad | Backend Engineer | - |
-| [Plan an experiment to validate targeting impact](https://trueinterview.io/questions/plan-an-experiment-to-validate-targeting-impact) | Behavioral / concept | - | - | Senior, Staff+ | Data Scientist | - |
-| [Write SQL to detect recurring non-subscription users](https://trueinterview.io/questions/write-sql-to-detect-recurring-non-subscription-users) | SQL | - | Hard | Mid, Senior | Data Scientist | - |
+| [Payment State Machine](https://trueinterview.io/questions/payment-state-machine-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad | Backend Engineer | 2026-10 |
+| [Business Account Data Verification](https://trueinterview.io/questions/business-account-data-verification?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-10 |
+| [Deployment Window Scheduler II](https://trueinterview.io/questions/deployment-window-scheduler-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | Software Engineer | 2026-10 |
+| [Subtract Blocked Periods from Allowed Deployment Windows](https://trueinterview.io/questions/subtract-blocked-periods-from-allowed-deployment-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-10 |
+| [Request Routing System](https://trueinterview.io/questions/request-routing-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-09 |
+| [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |
+| [Specify Proximity-Based Request Routing](https://trueinterview.io/questions/specify-proximity-based-request-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | System design | - | Medium | New grad, Mid | Backend Engineer | 2026-09 |
+| [Transaction Logs — Trigger / Resolve](https://trueinterview.io/questions/transaction-logs-trigger-resolve?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid, Senior | Software Engineer | 2026-09 |
+| [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | Mid, Senior | Backend Engineer | 2026-09 |
+| [Find Directly Linked Merchants by Shared Attributes](https://trueinterview.io/questions/stripe-find-directly-linked-merchants-by-shared-attributes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-09 |
+| [Find the Latest Bank Account Balance](https://trueinterview.io/questions/stripe-find-the-latest-bank-account-balance?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Data Scientist | 2026-09 |
+| [Reconcile Monthly Balances Between Two CSV Files](https://trueinterview.io/questions/stripe-reconcile-monthly-balances-between-two-csv-files?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Backend Engineer | 2026-09 |
+| [Validate a Length-Limited Field and Forbidden Description Terms](https://trueinterview.io/questions/stripe-validate-a-length-limited-field-and-forbidden-description-terms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Backend Engineer | 2026-09 |
+| [Verify Business Records by Required Fields](https://trueinterview.io/questions/stripe-verify-business-records-by-required-fields?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
+| [CSV Processing](https://trueinterview.io/questions/stripe-csv-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
+| [Six Degrees of Collusion](https://trueinterview.io/questions/six-degrees-of-collusion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad | Software Engineer | 2026-06 |
+| [Account Balance Processor](https://trueinterview.io/questions/account-balance-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | Backend Engineer | 2026-05 |
+| [Email Log Processing / Grouping and Sorting](https://trueinterview.io/questions/stripe-email-log-processing-grouping-and-sorting?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
+| [Implement Dataset Join Operation](https://trueinterview.io/questions/dataset-join?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-04 |
+| [Fee Calculation for Transactions](https://trueinterview.io/questions/stripe-fee-calculation-for-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Backend Engineer | 2026-04 |
+| [Shipping Route Cost Paths](https://trueinterview.io/questions/shipping-route-cost-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-02 |
+| [Jupyter / WebSocket Load Balancer](https://trueinterview.io/questions/jupyter-load-balancer-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | Intern, New grad, Mid | Backend Engineer | 2026-02 |
+| [Merchant Fraud Score](https://trueinterview.io/questions/merchant-fraud-score-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Backend Engineer | 2026-01 |
+| [Worker-Task Matching with Specialties](https://trueinterview.io/questions/worker-task-assignment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | 2025-10 |
+| [Compute Total Cost from Two Tables (SQL Aggregation + Join) with Tiered Fees Follow-up](https://trueinterview.io/questions/stripe-compute-total-cost-from-two-tables-sql-aggregation-join-with-tiered-fees?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Mid, Senior | Data Scientist | - |
+| [Design a model for subscription adoption prediction](https://trueinterview.io/questions/design-a-model-for-subscription-adoption-prediction?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | System design | - | Medium | Senior, Staff+ | Machine Learning Engineer | - |
+| [Email Time Update Problem](https://trueinterview.io/questions/stripe-email-time-update-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Backend Engineer | - |
+| [Plan an experiment to validate targeting impact](https://trueinterview.io/questions/plan-an-experiment-to-validate-targeting-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Senior, Staff+ | Data Scientist | - |
+| [Write SQL to detect recurring non-subscription users](https://trueinterview.io/questions/write-sql-to-detect-recurring-non-subscription-users?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Hard | Mid, Senior | Data Scientist | - |

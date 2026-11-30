@@ -2,8 +2,10 @@
 
 # Harvey OA Questions
 
+[Practice Harvey OA questions on TrueInterview →](https://trueinterview.io/problems/company/harvey?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at Harvey, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Citation Problem](https://trueinterview.io/questions/harvey-citation-problem) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-07 |
+| [Citation Problem](https://trueinterview.io/questions/harvey-citation-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-07 |

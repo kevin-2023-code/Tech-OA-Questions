@@ -2,8 +2,10 @@
 
 # Robinhood OA Questions
 
+[Practice Robinhood OA questions on TrueInterview →](https://trueinterview.io/problems/company/robinhood?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at Robinhood, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Distribute Strings into K Lines with Greedy Placement](https://trueinterview.io/questions/robinhood-distribute-strings-into-k-lines-with-greedy-placement) | Coding | - | Easy | Senior | Software Engineer | 2026-04 |
+| [Distribute Strings into K Lines with Greedy Placement](https://trueinterview.io/questions/robinhood-distribute-strings-into-k-lines-with-greedy-placement?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-04 |

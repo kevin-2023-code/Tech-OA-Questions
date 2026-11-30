@@ -2,8 +2,10 @@
 
 # FalconX OA Questions
 
+[Practice FalconX OA questions on TrueInterview →](https://trueinterview.io/problems/company/falconx?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 1 online assessment question reported at FalconX, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Longest Single-Venue Execution Window Within Price-Range and Slippage Limits](https://trueinterview.io/questions/longest-single-venue-execution-window-within-price-range-and-slippage-limits) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-09 |
+| [Longest Single-Venue Execution Window Within Price-Range and Slippage Limits](https://trueinterview.io/questions/longest-single-venue-execution-window-within-price-range-and-slippage-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-09 |

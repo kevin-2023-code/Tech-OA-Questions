@@ -2,9 +2,11 @@
 
 # Vanta OA Questions
 
+[Practice Vanta OA questions on TrueInterview →](https://trueinterview.io/problems/company/vanta?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 2 online assessment questions reported at Vanta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Implement Unix uniq](https://trueinterview.io/questions/vanta-implement-unix-uniq) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-07 |
-| [Check Whether an Employee Completed Security Training by a Given Day and Compute Overdue Days](https://trueinterview.io/questions/vanta-check-whether-an-employee-completed-security-training-by-a-given-day-and) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
+| [Implement Unix uniq](https://trueinterview.io/questions/vanta-implement-unix-uniq?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-07 |
+| [Check Whether an Employee Completed Security Training by a Given Day and Compute Overdue Days](https://trueinterview.io/questions/vanta-check-whether-an-employee-completed-security-training-by-a-given-day-and?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |

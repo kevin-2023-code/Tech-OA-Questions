@@ -2,9 +2,11 @@
 
 # IMC OA Questions
 
+[Practice IMC OA questions on TrueInterview →](https://trueinterview.io/problems/company/imc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 2 online assessment questions reported at IMC, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find k-th recipient in command propagation order](https://trueinterview.io/questions/find-k-th-recipient-in-command-propagation-order) | Coding | - | Medium | New grad, Mid, Senior | Quantitative Finance | 2025-12 |
-| [Choose container set to minimize waste](https://trueinterview.io/questions/choose-container-set-to-minimize-waste) | Coding | - | Medium | New grad, Mid, Senior | Quantitative Finance | 2025-10 |
+| [Find k-th recipient in command propagation order](https://trueinterview.io/questions/find-k-th-recipient-in-command-propagation-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Quantitative Finance | 2025-12 |
+| [Choose container set to minimize waste](https://trueinterview.io/questions/choose-container-set-to-minimize-waste?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Quantitative Finance | 2025-10 |

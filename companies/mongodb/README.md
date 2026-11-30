@@ -2,9 +2,11 @@
 
 # MongoDB OA Questions
 
+[Practice MongoDB OA questions on TrueInterview →](https://trueinterview.io/problems/company/mongodb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+
 2 online assessment questions reported at MongoDB, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find a Value by Key in Nested JSON](https://trueinterview.io/questions/mongodb-find-a-value-by-key-in-nested-json) | Coding | - | Easy | New grad | Software Engineer | 2026-08 |
-| [Suppress repeat log messages printed within 10 seconds of their last printed occurrence](https://trueinterview.io/questions/suppress-repeat-log-messages-printed-within-10-seconds-of-their-last-printed-occurrence) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-07 |
+| [Find a Value by Key in Nested JSON](https://trueinterview.io/questions/mongodb-find-a-value-by-key-in-nested-json?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-08 |
+| [Suppress repeat log messages printed within 10 seconds of their last printed occurrence](https://trueinterview.io/questions/suppress-repeat-log-messages-printed-within-10-seconds-of-their-last-printed-occurrence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-07 |
