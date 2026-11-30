@@ -7,6 +7,7 @@ import copy
 import csv
 import io
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -158,7 +159,7 @@ class CompanyFiles(unittest.TestCase):
 
     def test_table_cells_are_escaped(self):
         page = render()["companies/acme-widgets/README.md"]
-        self.assertIn("[Pipe\\|Title \\[X\\]](https://trueinterview.io/questions/pipe|title [x])", page)
+        self.assertIn("[Pipe\\|Title \\[X\\]](https://trueinterview.io/questions/pipe|title [x]?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)", page)
 
     def test_page_names_the_company_and_the_count(self):
         page = render()["companies/citadel/README.md"]
@@ -193,6 +194,31 @@ class Readme(unittest.TestCase):
         readme = render()["README.md"]
         self.assertEqual(readme.count("trueinterview.io"), 1)
         self.assertEqual(readme.count(build.SISTER), 1)
+
+
+class SiteLinks(unittest.TestCase):
+    TAG = "utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions"
+
+    def test_site_link_keeps_query_and_fragment(self):
+        self.assertEqual(build.site_link("https://trueinterview.io/a"), f"https://trueinterview.io/a?{self.TAG}")
+        self.assertEqual(build.site_link("https://x.io/a?b=1#c"), f"https://x.io/a?b=1&{self.TAG}#c")
+
+    def test_every_site_link_in_every_page_is_tagged(self):
+        for path, text in render().items():
+            if not path.endswith(".md"):
+                continue
+            for url in re.findall(r"\]\((https://trueinterview\.io[^)]*)\)", text):
+                self.assertIn(self.TAG, url, path)
+
+    def test_company_page_opens_with_one_practice_line(self):
+        lines = render()["companies/citadel/README.md"].splitlines()
+        i = lines.index("# Citadel OA Questions")
+        self.assertEqual(lines[i + 2], f"[Practice Citadel OA questions on TrueInterview →](https://trueinterview.io/problems/company/citadel?{self.TAG})")
+
+    def test_exports_keep_the_bare_url(self):
+        files = render()
+        for path in ("data/questions.csv", "data/questions.jsonl", "companies/citadel/oa.csv"):
+            self.assertNotIn("utm_", files[path], path)
 
 
 class Data(unittest.TestCase):
