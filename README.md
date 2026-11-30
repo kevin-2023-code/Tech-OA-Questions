@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions candidates reported at tech companies, one folder per company.
 
-**Snapshot as of 2026-11-29: 795 OA questions from 110 companies.**
+**Snapshot as of 2026-11-30: 795 OA questions from 110 companies.**
 
 The question pages are on [TrueInterview](https://trueinterview.io).
 
@@ -66,7 +66,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Oracle](companies/oracle/README.md) | 10 | 2026-08 |
 | [OpenAI](companies/openai/README.md) | 9 | 2026-10 |
 | [Roblox](companies/roblox/README.md) | 9 | 2026-10 |
-| [Boston Consulting Group](companies/boston-consulting-group/README.md) | 7 | 2026-03 |
+| [Boston Consulting Group](companies/boston-consulting-group/README.md) | 8 | 2026-09 |
 | [DoorDash](companies/doordash/README.md) | 7 | 2026-09 |
 | [Expedia](companies/expedia/README.md) | 7 | 2026-07 |
 | [HubSpot](companies/hubspot/README.md) | 7 | 2026-06 |
