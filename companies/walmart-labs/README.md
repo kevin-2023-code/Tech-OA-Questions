@@ -8,7 +8,7 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [AI-Assisted Full-Stack Project Debugging](https://trueinterview.io/questions/ai-assisted-fullstack-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | Mid, Senior | Software Engineer | 2026-07 |
+| [AI-Assisted Full-Stack Project Debugging](https://trueinterview.io/questions/ai-assisted-fullstack-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | Mid, Senior | Software Engineer | 2026-09 |
 | [Minimum Talent-Complete Team from Every Start](https://trueinterview.io/questions/minimum-talent-complete-team-from-each-start?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
 | [Work Schedule](https://trueinterview.io/questions/work-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
 | [Permutation Maximizing Σ B\[i\] where B\[i\] > A\[i\]](https://trueinterview.io/questions/permutation-max-greater-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-05 |

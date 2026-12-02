@@ -1,16 +1,19 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes,Coding,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes
+Best Average Grade,Coding,,Easy,Senior,Software Engineer,2026-10,https://trueinterview.io/questions/1a27865a-dbbc-56f8-a30d-0816237c91f4
+Check Whether an Integer Is a Power of Ten,Coding,,Easy,Senior,Software Engineer,2026-10,https://trueinterview.io/questions/55e71d4f-8215-5b88-a8bd-42d6443e7c4d
+Efficient Tasks / Three-Server Difficulty Split,Coding,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty
+Highest Average Score Per Person,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/max-average-score-per-person
+Meeting Rooms,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c
 Bound the Rank of BA Given Rank of AB,Behavioral / concept,,,Mid,Data Scientist,2026-09,https://trueinterview.io/questions/bound-the-rank-of-ba-given-rank-of-ab
 Compute the Arc Length of a Curve,Behavioral / concept,,,Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/compute-the-arc-length-of-a-curve
 Expected Number of Runs in Coin Tosses,Behavioral / concept,,,New grad; Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/expected-number-of-runs-in-coin-tosses
 Infer BA When AB Is the Identity,Behavioral / concept,,,New grad; Mid; Senior,Data Scientist,2026-09,https://trueinterview.io/questions/infer-ba-when-ab-is-the-identity
 Integrate a Two-Sided Exponential Density,Behavioral / concept,,,Mid,Data Scientist,2026-09,https://trueinterview.io/questions/integrate-a-two-sided-exponential-density
 Count Palindromic Substrings,Coding,,Medium,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/palindromic-substrings
-Highest Average Score Per Person,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/max-average-score-per-person
 Math and Probability Multiple Choice Bank,Behavioral / concept,,,Intern; New grad,Quantitative Finance,2026-05,https://trueinterview.io/questions/quant-oa-math-probability-bank
 String Compression,Coding,HackerRank,Medium,Mid,Software Engineer,2026-04,https://trueinterview.io/questions/string-compression-oa
 Decode Ways / Alphanumeric Combination,Coding,,Medium,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/decode-ways
-Efficient Tasks / Three-Server Difficulty Split,Coding,,Medium,New grad; Mid,Software Engineer,2025-11,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty
 Transaction Segments / Increasing Subarrays of Length K,Coding,,Easy,Mid,Software Engineer,2025-11,https://trueinterview.io/questions/transaction-segments-increasing-subarrays
 Preprocess Dates,Coding,,Easy,Intern,Software Engineer,2025-11,https://trueinterview.io/questions/goldman-sachs-preprocess-dates
 Complete decision tree and gradient descent functions,Coding,,Medium,New grad; Mid; Senior,Machine Learning Engineer,2025-10,https://trueinterview.io/questions/complete-decision-tree-and-gradient-descent-functions
@@ -26,6 +29,3 @@ Longest Subarray With Sum ≤ K,Coding,,Medium,New grad; Mid,Software Engineer,2
 Min × Max Product After Push / Pop,Coding,,Hard,New grad,Software Engineer,2024-10,https://trueinterview.io/questions/min-max-product-stream
 Plus-Multiply Even / Odd Parity,Coding,,Medium,New grad,Software Engineer,2024-10,https://trueinterview.io/questions/plus-multiply-even-odd-parity
 Valid Triangle + Point Inclusion,Coding,,Medium,New grad; Mid,Quantitative Finance,2024-10,https://trueinterview.io/questions/valid-triangle-point-inclusion
-Best Average Grade,Coding,,Easy,Senior,Software Engineer,,https://trueinterview.io/questions/1a27865a-dbbc-56f8-a30d-0816237c91f4
-Check Whether an Integer Is a Power of Ten,Coding,,Easy,Senior,Software Engineer,,https://trueinterview.io/questions/55e71d4f-8215-5b88-a8bd-42d6443e7c4d
-Meeting Rooms,Coding,,Easy,Mid; Senior,Software Engineer,,https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c

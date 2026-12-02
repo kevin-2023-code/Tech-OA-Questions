@@ -8,9 +8,12 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Find All Lonely Numbers in an Integer Array](https://trueinterview.io/questions/2a5fa9ef-3b66-5cc6-a2b1-b096c70f6ae1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2026-10 |
+| [All Index Pairs Whose Values Sum to K](https://trueinterview.io/questions/c61afd64-eb57-5427-8f3a-0389c9a31fd1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
+| [K Largest Integers](https://trueinterview.io/questions/433f4374-2ae0-5e88-8c64-38d82c9ba7fe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
 | [Interval Consolidation](https://trueinterview.io/questions/interval-consolidation-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Senior | Software Engineer | 2026-06 |
+| [Minimize Operations to Balance Shipments](https://trueinterview.io/questions/minimize-operations-to-balance-shipments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
 | [Process Scheduler II](https://trueinterview.io/questions/minimum-cpu-cores?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-03 |
-| [Minimize Operations to Balance Shipments](https://trueinterview.io/questions/minimize-operations-to-balance-shipments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-03 |
 | [Minimum Anagram Edits](https://trueinterview.io/questions/minimum-anagram-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid | Software Engineer | 2026-03 |
 | [Table of Contents from Markdown Headings II](https://trueinterview.io/questions/markdown-table-of-contents?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-03 |
 | [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid | Quantitative Finance | 2025-12 |
@@ -19,9 +22,6 @@
 | [Split Array: Left Sum Greater](https://trueinterview.io/questions/split-array-left-sum-greater?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-09 |
 | [Delete-One-Character Positions](https://trueinterview.io/questions/delete-one-character-positions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-07 |
 | [Alphanumeric Vowel / Consonant Count](https://trueinterview.io/questions/alphanumeric-vowel-consonant-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | New grad | Software Engineer | 2025-06 |
-| [All Index Pairs Whose Values Sum to K](https://trueinterview.io/questions/c61afd64-eb57-5427-8f3a-0389c9a31fd1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | - |
 | [Fill 2xN rectangle with 1x2 and 2x1 modules](https://trueinterview.io/questions/352a8326-f357-4a62-bfa0-95cfa970a4de?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
-| [Find All Lonely Numbers in an Integer Array](https://trueinterview.io/questions/2a5fa9ef-3b66-5cc6-a2b1-b096c70f6ae1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | - |
 | [HashMap Application (Leetcode Easy)](https://trueinterview.io/questions/6d8662fb-2e26-4813-bc5f-9ff7731d4150?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Quantitative Finance | - |
-| [K Largest Integers](https://trueinterview.io/questions/433f4374-2ae0-5e88-8c64-38d82c9ba7fe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
 | [Minimum Steps to Make Two Halves Anagram (Numeric String)](https://trueinterview.io/questions/8384d5f5-4ebd-4960-bb6f-54c3a0fc8d41?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |

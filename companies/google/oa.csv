@@ -1,4 +1,5 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Squares of a Sorted Array,Coding,,Easy,Mid; Senior,Software Engineer,2026-11,https://trueinterview.io/questions/7ca39d8c-1080-54fb-a161-316bf15cedd0
 "Work-style and ethics judgment: customer gifts, harassment, coworker growth",Behavioral / concept,,,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/work-style-and-ethics-judgment-customer-gifts-harassment-coworker-growth
 Count Evenings Needed to Finish Whole Chapters in Order,Coding,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order
 "Count Failing, Passing, and Honor-Roll Scores",Coding,,Easy,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores
@@ -11,6 +12,7 @@ Shortest Hexadecimal Color Shorthand,Coding,,Easy,Mid,Software Engineer,2026-09,
 Top K Most Active Users,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/google-top-k-most-active-users
 Count Paths That Can Form a Palindrome in a Tree,Coding,HackerRank,Hard,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree
 Find Common Free Days,Coding,,Medium,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/find-common-free-days-2
+Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
 Partition Numbers by Distinct Frequencies,Coding,,Easy,Senior,Software Engineer,2026-08,https://trueinterview.io/questions/google-partition-numbers-by-distinct-frequencies
 Array Frequency Sort,Coding,,Easy,Mid,Quantitative Finance,2026-07,https://trueinterview.io/questions/array-frequency-sort
 Determine Whether an Integer Is a Palindrome,Coding,,Easy,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/bytedance-determine-whether-an-integer-is-a-palindrome
@@ -23,7 +25,6 @@ Choose Your Workplace Style,Behavioral / concept,,,Intern; New grad; Mid,Softwar
 Minimum Distance Between People and Cakes,Coding,,Easy,Mid,Software Engineer,2026-05,https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes
 Range Updates Using Difference Array (Template Problem),Coding,,Easy,New grad,Software Engineer,2026-04,https://trueinterview.io/questions/google-range-updates-using-difference-array-template-problem
 Chunking with an Unsplittable Header,Coding,,Easy,New grad,Software Engineer,2026-03,https://trueinterview.io/questions/google-chunking-with-an-unsplittable-header
-Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-02,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
 Find largest group of two-digit numbers sharing digits,Coding,,Medium,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/find-largest-group-of-two-digit-numbers-sharing-digits
 Group Array,Coding,,Easy,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/google-group-array
 Maximum Coins Eaten,Coding,,Easy,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/google-maximum-coins-eaten
@@ -32,4 +33,3 @@ Segregate Binary String (Move Ones to End),Coding,,Easy,Mid,Quantitative Finance
 Analyze video flags and reviews with SQL,SQL,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/analyze-video-flags-and-reviews-with-sql
 Find First Greater or Equal Element,Coding,,Easy,Mid,Software Engineer,,https://trueinterview.io/questions/google-find-first-greater-or-equal-element
 Refactoring Exercise,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/google-refactoring-exercise
-Squares of a Sorted Array,Coding,,Easy,Mid; Senior,Software Engineer,,https://trueinterview.io/questions/7ca39d8c-1080-54fb-a161-316bf15cedd0

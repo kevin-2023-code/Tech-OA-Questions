@@ -8,7 +8,7 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-05 |
+| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-10 |
 | [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, Senior | Software Engineer | 2025-12 |
 | [Preprocess Dates](https://trueinterview.io/questions/goldman-sachs-preprocess-dates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | Software Engineer | 2025-11 |
 | [Graph Traversal Problem](https://trueinterview.io/questions/weride-graph-traversal-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-03 |

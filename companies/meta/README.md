@@ -8,13 +8,14 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Meeting Rooms](https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-10 |
+| [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior | Software Engineer | 2026-09 |
 | [Find Values Unique to the Current User](https://trueinterview.io/questions/meta-find-values-unique-to-the-current-user?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Staff+ | Software Engineer | 2026-09 |
 | [Check for Duplicate within Range](https://trueinterview.io/questions/meta-check-for-duplicate-within-range?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
 | [Merge Three or N Sorted Lists Efficiently and Analyze Complexity](https://trueinterview.io/questions/meta-merge-three-or-n-sorted-lists-efficiently-and-analyze-complexity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
 | [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-08 |
 | [Sum of BST Nodes Within Given Range](https://trueinterview.io/questions/meta-sum-of-bst-nodes-within-given-range?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-08 |
 | [Page With No Likes](https://trueinterview.io/questions/page-with-no-likes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | 2026-07 |
-| [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior | Software Engineer | 2026-07 |
 | [Get Minimum Round Trip Cost](https://trueinterview.io/questions/meta-get-minimum-round-trip-cost?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Senior | Software Engineer | 2026-07 |
 | [Making a Large Island](https://trueinterview.io/questions/making-a-large-island?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-07 |
 | [Minimum Knight Moves](https://trueinterview.io/questions/minimum-knight-moves?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Senior | Software Engineer | 2026-07 |
@@ -33,7 +34,6 @@
 | [Ads Impression SQL Query](https://trueinterview.io/questions/meta-ads-impression-sql-query?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad | Data Scientist | - |
 | [Find Total Sales by Unique Customers](https://trueinterview.io/questions/meta-find-total-sales-by-unique-customers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
 | [Implement Modified Intersection](https://trueinterview.io/questions/meta-implement-modified-intersection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
-| [Meeting Rooms](https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | - |
 | [Minimal Board Length for Holes](https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | - |
 | [SQL Query for Connected Ad Tables](https://trueinterview.io/questions/meta-sql-query-for-connected-ad-tables?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
 | [SQL Query for Data Processing](https://trueinterview.io/questions/meta-sql-query-for-data-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad | Data Scientist | - |

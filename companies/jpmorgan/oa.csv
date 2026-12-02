@@ -1,7 +1,10 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Find All Lonely Numbers in an Integer Array,Coding,,Easy,Mid,Quantitative Finance,2026-10,https://trueinterview.io/questions/2a5fa9ef-3b66-5cc6-a2b1-b096c70f6ae1
+All Index Pairs Whose Values Sum to K,Coding,,Easy,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/c61afd64-eb57-5427-8f3a-0389c9a31fd1
+K Largest Integers,Coding,,Easy,Senior,Software Engineer,2026-08,https://trueinterview.io/questions/433f4374-2ae0-5e88-8c64-38d82c9ba7fe
 Interval Consolidation,Coding,,Medium,Senior,Software Engineer,2026-06,https://trueinterview.io/questions/interval-consolidation-oa
+Minimize Operations to Balance Shipments,Coding,,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/minimize-operations-to-balance-shipments
 Process Scheduler II,Coding,,Medium,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/minimum-cpu-cores
-Minimize Operations to Balance Shipments,Coding,,Medium,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/minimize-operations-to-balance-shipments
 Minimum Anagram Edits,Coding,,Hard,Mid,Software Engineer,2026-03,https://trueinterview.io/questions/minimum-anagram-edits
 Table of Contents from Markdown Headings II,Coding,,Easy,New grad,Software Engineer,2026-03,https://trueinterview.io/questions/markdown-table-of-contents
 Minimum Swaps to Sort (Cycle Decomposition),Coding,HackerRank,Medium,New grad; Mid,Quantitative Finance,2025-12,https://trueinterview.io/questions/minimum-swaps-to-sort-cycle
@@ -10,9 +13,6 @@ Interval Sign Flips,Coding,,Medium,Mid,Software Engineer,2025-11,https://trueint
 Split Array: Left Sum Greater,Coding,,Easy,New grad,Software Engineer,2025-09,https://trueinterview.io/questions/split-array-left-sum-greater
 Delete-One-Character Positions,Coding,,Easy,Mid,Software Engineer,2025-07,https://trueinterview.io/questions/delete-one-character-positions
 Alphanumeric Vowel / Consonant Count,Coding,HackerRank,Easy,New grad,Software Engineer,2025-06,https://trueinterview.io/questions/alphanumeric-vowel-consonant-count
-All Index Pairs Whose Values Sum to K,Coding,,Easy,Mid,Software Engineer,,https://trueinterview.io/questions/c61afd64-eb57-5427-8f3a-0389c9a31fd1
 Fill 2xN rectangle with 1x2 and 2x1 modules,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/352a8326-f357-4a62-bfa0-95cfa970a4de
-Find All Lonely Numbers in an Integer Array,Coding,,Easy,Mid,Quantitative Finance,,https://trueinterview.io/questions/2a5fa9ef-3b66-5cc6-a2b1-b096c70f6ae1
 HashMap Application (Leetcode Easy),Coding,,Easy,New grad; Mid; Senior,Quantitative Finance,,https://trueinterview.io/questions/6d8662fb-2e26-4813-bc5f-9ff7731d4150
-K Largest Integers,Coding,,Easy,Senior,Software Engineer,,https://trueinterview.io/questions/433f4374-2ae0-5e88-8c64-38d82c9ba7fe
 Minimum Steps to Make Two Halves Anagram (Numeric String),Coding,,Easy,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/8384d5f5-4ebd-4960-bb6f-54c3a0fc8d41

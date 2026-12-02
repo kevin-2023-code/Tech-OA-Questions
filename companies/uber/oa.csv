@@ -1,8 +1,11 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Squares of a Sorted Array,Coding,,Easy,Mid; Senior,Software Engineer,2026-11,https://trueinterview.io/questions/7ca39d8c-1080-54fb-a161-316bf15cedd0
+Meeting Rooms,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c
 Purchase Optimization,Coding,,Easy,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/purchase-optimization
 Time-Based Key-Value Store with Production Testing,AI coding,,Hard,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/time-based-kv-store
 Count Paths That Can Form a Palindrome in a Tree,Coding,HackerRank,Hard,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree
 Jump Game Prime,Coding,,Medium,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/jump-game-prime
+Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
 Making a Large Island,Coding,,Medium,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/making-a-large-island
 Minimum Knight Moves,Coding,,Medium,Senior,Software Engineer,2026-07,https://trueinterview.io/questions/minimum-knight-moves
 Sort Clothing Sizes,Coding,,Easy,New grad,Software Engineer,2026-07,https://trueinterview.io/questions/uber-sort-clothing-sizes
@@ -15,7 +18,6 @@ Maximize Portfolio Floor Value,Coding,,Medium,New grad; Mid; Senior,Software Eng
 Final Prices With a Special Discount in a Shop,Coding,,Easy,New grad,Software Engineer,2026-04,https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop
 Zero Array Transformation,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-03,https://trueinterview.io/questions/zero-array-transformation
 Check Prefix Permutation,Coding,,Easy,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/oa-permutation-prefix-balanced
-Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-02,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
 Check if each prefix forms 1..k permutation,Coding,,Medium,New grad,Software Engineer,2026-02,https://trueinterview.io/questions/check-if-each-prefix-forms-1-k-permutation
 Optimize Transition from Elevator to Stairs,Coding,,Medium,New grad,Software Engineer,2026-02,https://trueinterview.io/questions/oa-stairs-elevator-energy-tradeoff
 Majority Element,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/meta-majority-element
@@ -26,5 +28,3 @@ Meeting Rooms Allocation with Delay,Coding,,Easy,Senior,Software Engineer,2025-0
 Find Combinations After Flip,Coding,,Easy,New grad,Software Engineer,2025-02,https://trueinterview.io/questions/uber-find-combinations-after-flip
 Find Target with Rotation,Coding,,Easy,New grad,Software Engineer,2025-02,https://trueinterview.io/questions/uber-find-target-with-rotation
 Paint Line and Count Adjacent Same Colors,Coding,,Easy,New grad,Software Engineer,2025-02,https://trueinterview.io/questions/uber-paint-line-and-count-adjacent-same-colors
-Meeting Rooms,Coding,,Easy,Mid; Senior,Software Engineer,,https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c
-Squares of a Sorted Array,Coding,,Easy,Mid; Senior,Software Engineer,,https://trueinterview.io/questions/7ca39d8c-1080-54fb-a161-316bf15cedd0

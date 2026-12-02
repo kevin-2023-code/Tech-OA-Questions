@@ -8,6 +8,7 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Fast Transaction Selection for a Capacity-Limited Block](https://trueinterview.io/questions/14a9e4b4-45c2-58d3-9e9f-807b92bdca54?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
 | [Bank System](https://trueinterview.io/questions/bank-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | Mid | Backend Engineer | 2026-09 |
 | [Build Task Management Through Records, Search, Assignment, and Completion](https://trueinterview.io/questions/build-task-management-through-records-search-assignment-and-completion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid | Software Engineer | 2026-09 |
 | [Task Management System III](https://trueinterview.io/questions/task-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad, Mid | Software Engineer | 2026-09 |
@@ -26,4 +27,3 @@
 | [Execution Task with Promise Chains](https://trueinterview.io/questions/coinbase-execution-task-with-promise-chains?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Frontend Engineer | 2025-12 |
 | [Snippet Vault](https://trueinterview.io/questions/snippet-vault?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad | Backend Engineer | 2025-12 |
 | [Longest Consecutive Character in String](https://trueinterview.io/questions/coinbase-longest-consecutive-character-in-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-11 |
-| [Fast Transaction Selection for a Capacity-Limited Block](https://trueinterview.io/questions/14a9e4b4-45c2-58d3-9e9f-807b92bdca54?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | - |

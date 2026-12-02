@@ -1,18 +1,18 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Linear Interpolation,Coding,HackerRank,Medium,New grad; Mid; Senior,Data Scientist,2026-10,https://trueinterview.io/questions/qr-oa-linear-interpolator
+Linear Interpolator,Coding,,Easy,New grad,Quantitative Finance,2026-09,https://trueinterview.io/questions/c9fdcde0-0d0f-5db6-b5fa-6846fd13efab
+Univariate OLS Regression Through Origin,Coding,,Medium,New grad; Mid; Senior,Data Scientist,2026-09,https://trueinterview.io/questions/qr-oa-efficient-univariate-ols
 No-intercept linear regression,Coding,,Medium,New grad; Mid; Senior,Data & AI,2026-08,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-no-intercept-linear-regression
 NYC Temperature Regression Analysis,Coding,HackerRank,Medium,New grad; Mid; Senior,Data Scientist,2026-08,https://trueinterview.io/questions/qr-oa-nyc-temperature-regression
 Prediction task,Coding,,Medium,New grad; Mid; Senior,Data & AI,2026-08,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task
-Univariate OLS Regression Through Origin,Coding,,Medium,New grad; Mid; Senior,Data Scientist,2026-08,https://trueinterview.io/questions/qr-oa-efficient-univariate-ols
+IPO Share Allocation,Coding,,Hard,New grad; Mid,Quantitative Finance,2026-07,https://trueinterview.io/questions/swe-oa-ipo-share-allocation
+Split Drainage Tree,Coding,,Medium,New grad; Mid,Quantitative Finance,2026-07,https://trueinterview.io/questions/swe-oa-sewer-tree-partition
 Exchange Order Matching Engine,OOD / LLD,HackerRank,Medium,New grad; Mid; Senior,Quantitative Finance,2026-06,https://trueinterview.io/questions/exchange-order-matching-engine
 Maximum Throughput,Coding,,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/maximum-throughput
 Evaluate piecewise linear function at x,Coding,,Medium,New grad,Quantitative Finance,2026-05,https://trueinterview.io/questions/evaluate-piecewise-linear-function-at-x
 Greedy feature selection,Coding,,Medium,New grad,Data & AI,2026-05,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-greedy-feature-selection
 Similarity analysis,Coding,,Medium,New grad,Data & AI,2026-05,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-similarity-analysis
 Volatility analysis,Coding,,Medium,New grad,Data & AI,2026-05,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-volatility-analysis
-IPO Share Allocation,Coding,,Hard,New grad; Mid,Quantitative Finance,2026-04,https://trueinterview.io/questions/swe-oa-ipo-share-allocation
-Split Drainage Tree,Coding,,Medium,New grad; Mid,Quantitative Finance,2026-03,https://trueinterview.io/questions/swe-oa-sewer-tree-partition
 Minimum Operations to Reduce to Zero,Coding,,Hard,New grad; Mid; Senior,Quantitative Finance,2026-03,https://trueinterview.io/questions/minimum-operations-to-reduce-to-zero
 Calculate y/x using Patch,Coding,,Easy,Senior,Quantitative Finance,2025-11,https://trueinterview.io/questions/two-sigma-calculate-y-x-using-patch
 Analyze NYC taxi trips efficiently over last 7 days,SQL,,Medium,Mid; Senior,Quantitative Finance,,https://trueinterview.io/questions/analyze-nyc-taxi-trips-efficiently-over-last-7-days
-Linear Interpolator,Coding,,Easy,New grad,Quantitative Finance,,https://trueinterview.io/questions/c9fdcde0-0d0f-5db6-b5fa-6846fd13efab
