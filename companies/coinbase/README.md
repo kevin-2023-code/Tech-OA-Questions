@@ -4,7 +4,7 @@
 
 [Practice Coinbase OA questions on TrueInterview →](https://trueinterview.io/problems/company/coinbase?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-18 online assessment questions reported at Coinbase, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+19 online assessment questions reported at Coinbase, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -26,3 +26,4 @@
 | [Execution Task with Promise Chains](https://trueinterview.io/questions/coinbase-execution-task-with-promise-chains?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Frontend Engineer | 2025-12 |
 | [Snippet Vault](https://trueinterview.io/questions/snippet-vault?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad | Backend Engineer | 2025-12 |
 | [Longest Consecutive Character in String](https://trueinterview.io/questions/coinbase-longest-consecutive-character-in-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-11 |
+| [Fast Transaction Selection for a Capacity-Limited Block](https://trueinterview.io/questions/14a9e4b4-45c2-58d3-9e9f-807b92bdca54?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | - |

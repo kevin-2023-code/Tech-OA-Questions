@@ -1,2 +1,7 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Map Letters to Distinct Values to Minimize XOR,Coding,HackerRank,Hard,Senior,Software Engineer,2026-09,https://trueinterview.io/questions/oa-letter-mapping-min-xor
 Solve SQL and Python Tasks,SQL,,Medium,New grad; Mid; Senior,Data Scientist,2026-02,https://trueinterview.io/questions/solve-sql-and-python-oa-tasks
+Fewest Shipping Boxes for Item Weights + Warehouse Grid Reachability,Coding,,Medium,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/oa-min-boxes-and-grid-path
+Parse Free-Text Supplier Lead Times into Calendar Days,Coding,,Medium,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/oa-supplier-lead-time-parser
+Priority-Based Warehouse Shelf Loading + Counting Open Grid Regions,Coding,,Hard,Mid; Senior,Software Engineer,,https://trueinterview.io/questions/oa-shelf-allocator-empty-rectangles
+Reformat Ordinal Dates to ISO and Order Roman Numerals,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/oa-date-format-roman-numeral-sort

@@ -4,7 +4,7 @@
 
 [Practice Google OA questions on TrueInterview →](https://trueinterview.io/problems/company/google?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-33 online assessment questions reported at Google, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+34 online assessment questions reported at Google, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -41,3 +41,4 @@
 | [Analyze video flags and reviews with SQL](https://trueinterview.io/questions/analyze-video-flags-and-reviews-with-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |
 | [Find First Greater or Equal Element](https://trueinterview.io/questions/google-find-first-greater-or-equal-element?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | - |
 | [Refactoring Exercise](https://trueinterview.io/questions/google-refactoring-exercise?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Squares of a Sorted Array](https://trueinterview.io/questions/7ca39d8c-1080-54fb-a161-316bf15cedd0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | - |

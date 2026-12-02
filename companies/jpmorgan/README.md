@@ -4,7 +4,7 @@
 
 [Practice JPMorgan OA questions on TrueInterview →](https://trueinterview.io/problems/company/jpmorgan?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-11 online assessment questions reported at JPMorgan, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+17 online assessment questions reported at JPMorgan, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -19,3 +19,9 @@
 | [Split Array: Left Sum Greater](https://trueinterview.io/questions/split-array-left-sum-greater?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-09 |
 | [Delete-One-Character Positions](https://trueinterview.io/questions/delete-one-character-positions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-07 |
 | [Alphanumeric Vowel / Consonant Count](https://trueinterview.io/questions/alphanumeric-vowel-consonant-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | New grad | Software Engineer | 2025-06 |
+| [All Index Pairs Whose Values Sum to K](https://trueinterview.io/questions/c61afd64-eb57-5427-8f3a-0389c9a31fd1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | - |
+| [Fill 2xN rectangle with 1x2 and 2x1 modules](https://trueinterview.io/questions/352a8326-f357-4a62-bfa0-95cfa970a4de?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
+| [Find All Lonely Numbers in an Integer Array](https://trueinterview.io/questions/2a5fa9ef-3b66-5cc6-a2b1-b096c70f6ae1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | - |
+| [HashMap Application (Leetcode Easy)](https://trueinterview.io/questions/6d8662fb-2e26-4813-bc5f-9ff7731d4150?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Quantitative Finance | - |
+| [K Largest Integers](https://trueinterview.io/questions/433f4374-2ae0-5e88-8c64-38d82c9ba7fe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [Minimum Steps to Make Two Halves Anagram (Numeric String)](https://trueinterview.io/questions/8384d5f5-4ebd-4960-bb6f-54c3a0fc8d41?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |

@@ -4,10 +4,17 @@
 
 [Practice Visa OA questions on TrueInterview →](https://trueinterview.io/problems/company/visa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 online assessment questions reported at Visa, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+10 online assessment questions reported at Visa, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Path Score Between Two Cities (Graph Variant)](https://trueinterview.io/questions/oa-min-score-path?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-07 |
 | [Connected Groups](https://trueinterview.io/questions/visa-connected-groups?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Staff+ | Software Engineer | 2026-07 |
 | [Hash Map Counting / Lookup Problem](https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-06 |
+| [Three Non-Overlapping Subarrays (Variant)](https://trueinterview.io/questions/oa-three-nonoverlapping-subarrays-distinct-k?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-05 |
+| [Minimum-Cost Team Selection Covering Two Skills](https://trueinterview.io/questions/oa-smallest-sufficient-team-two-skills?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Hard | Mid | Software Engineer | 2026-05 |
+| [Longest Non-Decreasing Subarray from Two Arrays](https://trueinterview.io/questions/oa-longest-nondecreasing-from-two-arrays?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-04 |
+| [Maximize Sum of min(a, b) with k Doublings](https://trueinterview.io/questions/oa-min-a-double-b-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-04 |
+| [Digit-Sum Grouping over a Number Range](https://trueinterview.io/questions/oa-digit-sum-groups-large-range?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-03 |
+| [Digit-Wise Concatenated Sum of Two Number Strings](https://trueinterview.io/questions/oa-digit-wise-string-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-10 |

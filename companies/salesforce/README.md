@@ -4,7 +4,7 @@
 
 [Practice Salesforce OA questions on TrueInterview →](https://trueinterview.io/problems/company/salesforce?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-25 online assessment questions reported at Salesforce, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+26 online assessment questions reported at Salesforce, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -28,6 +28,7 @@
 | [Bit Pattern (MTS)](https://trueinterview.io/questions/salesforce-bit-pattern-mts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
 | [Count Numbers with Unique Digits](https://trueinterview.io/questions/salesforce-count-numbers-with-unique-digits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
 | [Find Words in String Not in Subsequence](https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
+| [Linked List Cycle](https://trueinterview.io/questions/7e275fe6-70a8-55b8-97e9-9dad4737a077?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | - |
 | [Min Cost to Complete All Projects](https://trueinterview.io/questions/salesforce-min-cost-to-complete-all-projects?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
 | [Most Visited Marker in Sprint Training](https://trueinterview.io/questions/salesforce-most-visited-marker-in-sprint-training?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
 | [Schedule Batch Difference](https://trueinterview.io/questions/salesforce-schedule-batch-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |

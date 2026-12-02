@@ -4,8 +4,13 @@
 
 [Practice Wayfair OA questions on TrueInterview →](https://trueinterview.io/problems/company/wayfair?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Wayfair, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at Wayfair, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Map Letters to Distinct Values to Minimize XOR](https://trueinterview.io/questions/oa-letter-mapping-min-xor?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Hard | Senior | Software Engineer | 2026-09 |
 | [Solve SQL and Python Tasks](https://trueinterview.io/questions/solve-sql-and-python-oa-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | 2026-02 |
+| [Fewest Shipping Boxes for Item Weights + Warehouse Grid Reachability](https://trueinterview.io/questions/oa-min-boxes-and-grid-path?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | - |
+| [Parse Free-Text Supplier Lead Times into Calendar Days](https://trueinterview.io/questions/oa-supplier-lead-time-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | - |
+| [Priority-Based Warehouse Shelf Loading + Counting Open Grid Regions](https://trueinterview.io/questions/oa-shelf-allocator-empty-rectangles?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | - |
+| [Reformat Ordinal Dates to ISO and Order Roman Numerals](https://trueinterview.io/questions/oa-date-format-roman-numeral-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |

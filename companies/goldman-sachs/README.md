@@ -4,7 +4,7 @@
 
 [Practice Goldman Sachs OA questions on TrueInterview →](https://trueinterview.io/problems/company/goldman-sachs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-27 online assessment questions reported at Goldman Sachs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+30 online assessment questions reported at Goldman Sachs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -35,3 +35,6 @@
 | [Min × Max Product After Push / Pop](https://trueinterview.io/questions/min-max-product-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | Software Engineer | 2024-10 |
 | [Plus-Multiply Even / Odd Parity](https://trueinterview.io/questions/plus-multiply-even-odd-parity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2024-10 |
 | [Valid Triangle + Point Inclusion](https://trueinterview.io/questions/valid-triangle-point-inclusion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Quantitative Finance | 2024-10 |
+| [Best Average Grade](https://trueinterview.io/questions/1a27865a-dbbc-56f8-a30d-0816237c91f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [Check Whether an Integer Is a Power of Ten](https://trueinterview.io/questions/55e71d4f-8215-5b88-a8bd-42d6443e7c4d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [Meeting Rooms](https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | - |

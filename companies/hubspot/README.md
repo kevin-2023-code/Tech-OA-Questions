@@ -4,7 +4,7 @@
 
 [Practice HubSpot OA questions on TrueInterview →](https://trueinterview.io/problems/company/hubspot?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-7 online assessment questions reported at HubSpot, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+9 online assessment questions reported at HubSpot, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -15,3 +15,5 @@
 | [Company Role Assignment](https://trueinterview.io/questions/company-role-assignment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-01 |
 | [Maximum Concurrent Calls](https://trueinterview.io/questions/maximum-concurrent-calls?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Data Scientist | 2026-01 |
 | [Snippet Vault](https://trueinterview.io/questions/snippet-vault?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad | Backend Engineer | 2025-12 |
+| [In-Memory Database with TTL and Versioning](https://trueinterview.io/questions/oa-in-memory-database-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | HackerRank | Hard | Intern, New grad | Backend Engineer | 2025-11 |
+| [Concurrent Calls](https://trueinterview.io/questions/concurrent-calls?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | - |

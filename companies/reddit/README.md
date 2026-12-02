@@ -4,8 +4,10 @@
 
 [Practice Reddit OA questions on TrueInterview →](https://trueinterview.io/problems/company/reddit?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Reddit, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at Reddit, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Logger Rate Limiter](https://trueinterview.io/questions/logger-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
+| [Baseball Game Scoring System](https://trueinterview.io/questions/d165bb51-d0c3-5c1d-ba91-008282dd80fe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [Validate a Word Transformation Sequence](https://trueinterview.io/questions/56e2e6fb-532f-5bb2-8472-25967a9fd3a5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | - |

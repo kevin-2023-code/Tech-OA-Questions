@@ -4,7 +4,7 @@
 
 [Practice Two Sigma OA questions on TrueInterview →](https://trueinterview.io/problems/company/two-sigma?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-16 online assessment questions reported at Two Sigma, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+17 online assessment questions reported at Two Sigma, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -24,3 +24,4 @@
 | [Minimum Operations to Reduce to Zero](https://trueinterview.io/questions/minimum-operations-to-reduce-to-zero?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | Quantitative Finance | 2026-03 |
 | [Calculate y/x using Patch](https://trueinterview.io/questions/two-sigma-calculate-y-x-using-patch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Quantitative Finance | 2025-11 |
 | [Analyze NYC taxi trips efficiently over last 7 days](https://trueinterview.io/questions/analyze-nyc-taxi-trips-efficiently-over-last-7-days?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Mid, Senior | Quantitative Finance | - |
+| [Linear Interpolator](https://trueinterview.io/questions/c9fdcde0-0d0f-5db6-b5fa-6846fd13efab?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Quantitative Finance | - |

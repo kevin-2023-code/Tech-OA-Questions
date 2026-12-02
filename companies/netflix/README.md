@@ -4,7 +4,7 @@
 
 [Practice Netflix OA questions on TrueInterview →](https://trueinterview.io/problems/company/netflix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-13 online assessment questions reported at Netflix, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+14 online assessment questions reported at Netflix, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -19,5 +19,6 @@
 | [One-Hot Encoding of An Array](https://trueinterview.io/questions/one-hot-encoding-of-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-12 |
 | [Sort Dictionary Keys](https://trueinterview.io/questions/netflix-sort-dictionary-keys?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2025-05 |
 | [Calculate Kullback-Leibler Divergence Between Two Distributions](https://trueinterview.io/questions/netflix-calculate-kullback-leibler-divergence-between-two-distributions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Easy | - | - | - |
+| [Meeting Rooms](https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | - |
 | [SQL Query to Retrieve User IDs and Names from Users Table](https://trueinterview.io/questions/netflix-sql-query-to-retrieve-user-ids-and-names-from-users-table?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad | Data Scientist | - |
 | [User Last Order Date and Order Count SQL Query](https://trueinterview.io/questions/netflix-user-last-order-date-and-order-count-sql-query?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad, Mid, Senior | Data Scientist | - |

@@ -4,11 +4,12 @@
 
 [Practice Bloomberg OA questions on TrueInterview →](https://trueinterview.io/problems/company/bloomberg?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 online assessment questions reported at Bloomberg, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at Bloomberg, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Bucket Values Into Boundary Ranges](https://trueinterview.io/questions/bloomberg-bucket-values-into-boundary-ranges?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
 | [String to Integer (atoi) (Digits Only)](https://trueinterview.io/questions/bloomberg-string-to-integer-atoi-digits-only?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
 | [Anagram Question](https://trueinterview.io/questions/bloomberg-anagram-question?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
+| [Meeting Rooms](https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | - |
 | [Nested Parentheses](https://trueinterview.io/questions/bloomberg-nested-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |

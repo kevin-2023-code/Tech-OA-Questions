@@ -4,10 +4,11 @@
 
 [Practice Point72 OA questions on TrueInterview →](https://trueinterview.io/problems/company/point72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-12 online assessment questions reported at Point72, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+16 online assessment questions reported at Point72, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Overlapping Regressions, Missing Data, Encoding and L1 to LP](https://trueinterview.io/questions/qr-oa-quant-modeling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | New grad | Quantitative Finance | 2026-08 |
 | [Simulate a Deterministic Finite Automaton](https://trueinterview.io/questions/point72-simulate-a-deterministic-finite-automaton?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2026-08 |
 | [Array Frequency Sort](https://trueinterview.io/questions/array-frequency-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2026-07 |
 | [Bank Transaction Mining](https://trueinterview.io/questions/bank-transaction-mining?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | New grad, Mid | Software Engineer | 2026-07 |
@@ -19,4 +20,7 @@
 | [Election Exit Poll by State Report (Top-3 states per candidate with ties)](https://trueinterview.io/questions/point72-election-exit-poll-by-state-report-top-3-states-per-candidate-with-ties?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | HackerRank | Medium | Mid | Data Scientist | 2026-04 |
 | [Implement DictMixin and JSONMixin for object serialization](https://trueinterview.io/questions/point72-implement-dictmixin-and-jsonmixin-for-object-serialization?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-04 |
 | [IPO Share Allocation](https://trueinterview.io/questions/swe-oa-ipo-share-allocation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | Quantitative Finance | 2026-04 |
+| [Array Beauty: Maximize a\[i\] = i After Deletions](https://trueinterview.io/questions/array-beauty-after-deletions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | - |
+| [Max Subarray Sum Under a Pairwise Index Constraint](https://trueinterview.io/questions/max-subarray-equal-index-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | - |
 | [Price a coin-doubling game rationally](https://trueinterview.io/questions/price-a-coin-doubling-game-rationally?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior | Quantitative Finance | - |
+| [Top-K PnL Contributors by Strategy Leg](https://trueinterview.io/questions/top-k-pnl-contributors-by-strategy-leg?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Quantitative Finance | - |

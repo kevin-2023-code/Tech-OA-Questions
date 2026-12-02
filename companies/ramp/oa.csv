@@ -1,6 +1,7 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Purchase Optimization,Coding,,Easy,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/purchase-optimization
 "Build a Wordle Guess Checker with Green, Yellow and Red Letter Feedback",Coding,,Medium,New grad; Mid,Frontend Engineer,2026-09,https://trueinterview.io/questions/build-a-wordle-guess-checker-with-green-yellow-and-red-letter-feedback
+Design Wordle from Scratch,Coding,,Medium,New grad; Mid,Frontend Engineer,2026-09,https://trueinterview.io/questions/design-wordle-from-scratch
 Minimum Character Changes to Make Every k-Length Block a Palindrome,Coding,,Medium,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome
 Task Management System II,OOD / LLD,CodeSignal,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/oa-task-management-system-2
 Design In-memory Database with Backup,OOD / LLD,,Easy,Intern; New grad; Mid,Backend Engineer,2026-06,https://trueinterview.io/questions/design-in-memory-database-with-backup-2
@@ -13,3 +14,4 @@ Multi-Level Warehouse Storage with Weighted Retrieval,OOD / LLD,,Hard,New grad; 
 Convert Snake Case to Camel Case,Coding,,Easy,New grad; Mid,Software Engineer,2025-12,https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase
 Rate Limiter by IP Address,Coding,CodeSignal,Medium,New grad; Mid,Backend Engineer,2025-09,https://trueinterview.io/questions/rate-limiter-by-ip-address
 Cloud Storage System,Coding,CodeSignal,Medium,New grad,Backend Engineer,2025-08,https://trueinterview.io/questions/cloud-storage-system
+Count Mentions in Chat Messages,Coding,CodeSignal,Easy,New grad,Software Engineer,,https://trueinterview.io/questions/2bd5ee6f-1fdf-593d-8dae-f1606382c001

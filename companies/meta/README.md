@@ -4,7 +4,7 @@
 
 [Practice Meta OA questions on TrueInterview →](https://trueinterview.io/problems/company/meta?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-30 online assessment questions reported at Meta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+31 online assessment questions reported at Meta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -33,6 +33,7 @@
 | [Ads Impression SQL Query](https://trueinterview.io/questions/meta-ads-impression-sql-query?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad | Data Scientist | - |
 | [Find Total Sales by Unique Customers](https://trueinterview.io/questions/meta-find-total-sales-by-unique-customers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
 | [Implement Modified Intersection](https://trueinterview.io/questions/meta-implement-modified-intersection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
+| [Meeting Rooms](https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | - |
 | [Minimal Board Length for Holes](https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | - |
 | [SQL Query for Connected Ad Tables](https://trueinterview.io/questions/meta-sql-query-for-connected-ad-tables?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
 | [SQL Query for Data Processing](https://trueinterview.io/questions/meta-sql-query-for-data-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad | Data Scientist | - |

@@ -4,14 +4,23 @@
 
 [Practice Instacart OA questions on TrueInterview →](https://trueinterview.io/problems/company/instacart?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-7 online assessment questions reported at Instacart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+16 online assessment questions reported at Instacart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Debug Search and Stock Behavior in a Library Application](https://trueinterview.io/questions/debug-search-and-stock-behavior-in-a-library-application?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Senior | Software Engineer | 2026-09 |
 | [Task Management System III](https://trueinterview.io/questions/task-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad, Mid | Software Engineer | 2026-09 |
+| [Banking Account System](https://trueinterview.io/questions/oa-banking-account-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad | Software Engineer | 2026-07 |
 | [Full-Stack AI-Pairing Assessment](https://trueinterview.io/questions/full-stack-ai-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | CodeSignal | Hard | Mid, Senior | Software Engineer | 2026-06 |
 | [Fix Backend Filtering for Book Search Results](https://trueinterview.io/questions/instacart-fix-backend-filtering-for-book-search-results?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Easy | Senior | Backend Engineer | 2026-06 |
 | [Decode Password from File](https://trueinterview.io/questions/instacart-decode-password-from-file?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
 | [In-Memory Key-Value Store](https://trueinterview.io/questions/oa-in-memory-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | Mid, Senior | Backend Engineer | 2026-04 |
 | [Worker Attendance & Payroll](https://trueinterview.io/questions/oa-worker-attendance-payroll?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad | Backend Engineer | 2026-01 |
+| [Calculate Inventory Total Cost](https://trueinterview.io/questions/449aafc6-5275-573d-b70e-3c8737234771?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [Calculate the Lowest Price with Discounts](https://trueinterview.io/questions/79795b93-38e9-5375-8ab7-553ae19b0538?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [Choose the Cheapest SKU Promotion](https://trueinterview.io/questions/76f5c647-c96f-5d7a-aaff-d796b5f96eea?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [Evaluate Variable Assignments](https://trueinterview.io/questions/bf6874b2-a385-5163-a445-7940e79ff286?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [Shopping Cart Total with Invalid Item Filtering](https://trueinterview.io/questions/fcc45aec-6615-5f98-b865-e008b3a3c081?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [Sort Products by Aisle and Frozen Status](https://trueinterview.io/questions/6ad1eecc-9875-5e71-bea3-09ed5f900cb8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [Sort Shopping Items by Aisle with Frozen Items Last](https://trueinterview.io/questions/1c83fd16-498c-5e0f-b40d-50c8b86e8ad6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [Squares of a Sorted Array](https://trueinterview.io/questions/7ca39d8c-1080-54fb-a161-316bf15cedd0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | - |

@@ -4,13 +4,17 @@
 
 [Practice The Trade Desk OA questions on TrueInterview →](https://trueinterview.io/problems/company/the-trade-desk?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 online assessment questions reported at The Trade Desk, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+10 online assessment questions reported at The Trade Desk, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Fetch and Cache Daily Stock Prices Across a Date Range](https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Hard | Mid, Senior | Software Engineer | 2026-08 |
 | [Process Operations in a Timestamped In-Memory Database](https://trueinterview.io/questions/process-operations-in-a-timestamped-in-memory-database?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | Mid | Software Engineer | 2026-08 |
 | [Interpolate Y-Value for Given X-Value](https://trueinterview.io/questions/tradedesk-interpolate-y-value-for-given-x-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | Software Engineer | 2025-12 |
+| [Best Square Window by Border Sum and Distinct Border Values](https://trueinterview.io/questions/matrix-frame-max-border-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | - |
 | [Buddies Greater than Target](https://trueinterview.io/questions/tradedesk-buddies-greater-than-target?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
+| [Employee Office Hours Tracker with Promotions and Grant Bonuses](https://trueinterview.io/questions/oa-working-hours-register-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad, Mid, Senior | Software Engineer | - |
 | [Last to Be Checked](https://trueinterview.io/questions/tradedesk-last-to-be-checked?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
+| [Longest Window Where No Value Repeats Too Often](https://trueinterview.io/questions/longest-subarray-frequency-cap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | - |
 | [Narrative Words](https://trueinterview.io/questions/tradedesk-narrative-words?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | Software Engineer | - |
+| [Smallest String After One Prefix or Suffix Reversal](https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | - |

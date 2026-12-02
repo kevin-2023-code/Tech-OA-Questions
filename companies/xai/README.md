@@ -4,9 +4,10 @@
 
 [Practice xAI OA questions on TrueInterview →](https://trueinterview.io/problems/company/xai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at xAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at xAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [In-Memory Database — Levels 1–4 (TTL + Backup/Restore)](https://trueinterview.io/questions/in-memory-database-ttl-backup?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Hard | New grad, Mid, Senior | Backend Engineer | 2026-04 |
 | [Twitter Insight Platform](https://trueinterview.io/questions/twitter-insight-platform-take-home?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | CodeSignal | Hard | Mid, Senior | Backend Engineer | 2026-01 |
+| [Fixed-Window Token Limiter](https://trueinterview.io/questions/b6025b30-5ff6-5b70-8a92-fa46a1ebc43c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Backend Engineer | - |

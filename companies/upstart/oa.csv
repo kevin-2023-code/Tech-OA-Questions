@@ -1,12 +1,15 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Ordered Deduplication,Coding,,Easy,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/ordered-deduplication
 Check Whether Two Words Are Case-Insensitive Anagrams,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/check-whether-two-words-are-case-insensitive-anagrams
 Compute File Size on Disk,Coding,,Easy,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/upstart-compute-file-size-on-disk
 Remove Duplicates from Sorted Array,Coding,,Easy,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
+Three-String Interleaving,Coding,,Easy,New grad; Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/three-string-interleave
 Bounding Rectangle of Points,Coding,,Easy,New grad,Software Engineer,2026-07,https://trueinterview.io/questions/upstart-bounding-rectangle-of-points
 Check Value Occurrence by Position and Half,Coding,,Easy,New grad,Software Engineer,2026-07,https://trueinterview.io/questions/upstart-check-value-occurrence-by-position-and-half
 Increase Exclamation Marks and Replace Periods,Coding,,Easy,New grad; Mid,Software Engineer,2026-07,https://trueinterview.io/questions/upstart-increase-exclamation-marks-and-replace-periods
 Interleave Three Equal-Length Strings,Coding,,Easy,New grad,Software Engineer,2026-07,https://trueinterview.io/questions/upstart-interleave-three-equal-length-strings
 Scale Ingredient Quantities,Coding,,Easy,New grad,Software Engineer,2026-07,https://trueinterview.io/questions/upstart-scale-ingredient-quantities
+Quoted Comma Parser,Coding,,Medium,Mid,Software Engineer,2026-06,https://trueinterview.io/questions/quoted-comma-parser
 Buffet Restaurant Entry/Exit Billing with Capacity Constraints,Coding,,Easy,Mid,Software Engineer,2026-05,https://trueinterview.io/questions/upstart-buffet-restaurant-entry-exit-billing-with-capacity-constraints
 Format Bytes into Human-Readable String (B/KB/MB),Coding,,Easy,Mid,Software Engineer,2026-05,https://trueinterview.io/questions/upstart-format-bytes-into-human-readable-string-b-kb-mb
 Extract disallowed URLs for bot user agents,Coding,,Medium,Intern; New grad; Mid,Software,2026-04,https://trueinterview.io/questions/solve-five-oa-coding-tasks-extract-disallowed-urls-for-bot-user-agents
@@ -16,3 +19,5 @@ Maximum Subarray,Coding,,Easy,New grad; Mid,Software Engineer,2026-02,https://tr
 Solve Remembered Coding Tasks,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-01,https://trueinterview.io/questions/solve-remembered-oa-coding-tasks
 addDrama,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/upstart-adddrama
 Decipher using two hashmaps,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/upstart-decipher-using-two-hashmaps
+Maximum Subarray,Coding,,Easy,New grad; Mid; Senior,Software Engineer,2025-07,https://trueinterview.io/questions/maximum-subarray-3
+Filter Duplicates While Preserving Order,Coding,,Easy,New grad,Software Engineer,,https://trueinterview.io/questions/4a974370-f041-5564-9a46-2498d50a44cc
