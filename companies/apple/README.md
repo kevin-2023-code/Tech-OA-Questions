@@ -4,10 +4,11 @@
 
 [Practice Apple OA questions on TrueInterview →](https://trueinterview.io/problems/company/apple?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-15 online assessment questions reported at Apple, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+16 online assessment questions reported at Apple, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-10 |
 | [Merge Two Strings by Maximum Edge Overlap](https://trueinterview.io/questions/apple-merge-two-strings-by-maximum-edge-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
 | [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid | Quantitative Finance | 2026-09 |
 | [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |

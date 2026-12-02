@@ -4,10 +4,11 @@
 
 [Practice LinkedIn OA questions on TrueInterview →](https://trueinterview.io/problems/company/linkedin?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 online assessment questions reported at LinkedIn, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+7 online assessment questions reported at LinkedIn, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-10 |
 | [Move the Nth Node of a Linked List to the Front](https://trueinterview.io/questions/linkedin-move-the-nth-node-of-a-linked-list-to-the-front?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
 | [Sum of a Multidimensional Array](https://trueinterview.io/questions/linkedin-sum-of-a-multidimensional-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-10 |
 | [Validate a Decimal Number String](https://trueinterview.io/questions/linkedin-validate-a-decimal-number-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |

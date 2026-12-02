@@ -4,7 +4,7 @@
 
 [Practice Perplexity OA questions on TrueInterview →](https://trueinterview.io/problems/company/perplexity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-5 online assessment questions reported at Perplexity, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+4 online assessment questions reported at Perplexity, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -12,4 +12,3 @@
 | [Incremental Per-Context Entry Numbering and Late-Data Backfill](https://trueinterview.io/questions/d13298d1-a7d6-57bf-b487-0d94b97d45c1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Senior | Data Scientist | 2026-09 |
 | [Frontend Discover Infinite Scroll](https://trueinterview.io/questions/perplexity-frontend-discover-infinite-scroll?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | New grad, Mid, Senior | Frontend Engineer | 2026-04 |
 | [Byte Tokenizer](https://trueinterview.io/questions/perplexity-byte-tokenizer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | AI Engineer | 2026-01 |
-| [Time-based Key-Value Store](https://trueinterview.io/questions/9048d960-11d2-5394-92d6-0065499013f2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | - |
