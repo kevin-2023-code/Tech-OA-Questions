@@ -308,6 +308,7 @@ DoorDash,Design a multi-channel notification system,System design,,Medium,Senior
 DoorDash,Design an API for pay computation with retries,System design,,Medium,Senior,Backend Engineer,2026-03,https://trueinterview.io/questions/design-an-api-for-pay-computation-with-retries
 DoorDash,Max Sum Sliding Window and Return Start Days (1-based),Coding,,Easy,New grad; Mid; Senior,Software Engineer,2026-03,https://trueinterview.io/questions/doordash-max-sum-sliding-window-and-return-start-days-1-based
 DoorDash,Restaurant query (classic),SQL,,Easy,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/doordash-restaurant-query-classic
+Dropbox,Bank System with Delayed Cashback,OOD / LLD,,Medium,New grad,Software Engineer,2026-03,https://trueinterview.io/questions/oa-bank-system-cashback
 Dropbox,Word Guessing Feedback,Coding,,Easy,Senior,Software Engineer,2025-11,https://trueinterview.io/questions/dropbox-word-guessing-feedback
 DRW,Compute expected arc length on a circle,Behavioral / concept,,,New grad; Mid; Senior,Quantitative Finance,2025-11,https://trueinterview.io/questions/compute-expected-arc-length-on-a-circle
 DRW,Knockout Tournament Match Counts,Coding,,Medium,New grad; Mid; Senior,Software,2025-10,https://trueinterview.io/questions/solve-three-algorithmic-oa-problems-knockout-tournament-match-counts
@@ -466,6 +467,7 @@ JPMorgan,Process Scheduler II,Coding,,Medium,New grad; Mid,Software Engineer,202
 JPMorgan,Split Array: Left Sum Greater,Coding,,Easy,New grad,Software Engineer,2025-09,https://trueinterview.io/questions/split-array-left-sum-greater
 JPMorgan,Table of Contents from Markdown Headings II,Coding,,Easy,New grad,Software Engineer,2026-03,https://trueinterview.io/questions/markdown-table-of-contents
 Jumptrading,Executable File Query Analyzer,Coding,,Easy,New grad; Mid; Senior,Quantitative Finance,,https://trueinterview.io/questions/executable-file-query-analyzer
+Jumptrading,File Sync Comparison (Source vs. Destination Listings),Coding,,Easy,New grad,Quantitative Finance,2026-08,https://trueinterview.io/questions/oa-file-sync
 Jumptrading,Largest Subset with Positive Bitwise AND,Coding,Codility,Medium,New grad; Mid; Senior,Quantitative Finance,2026-07,https://trueinterview.io/questions/oa-largest-positive-and-subset
 Jumptrading,Most Frequent Equal Fraction,Coding,Codility,Easy,Intern; New grad,Quantitative Finance,2026-07,https://trueinterview.io/questions/oa-most-frequent-equal-fraction
 Jumptrading,Stack Machine Emulator,Coding,,Easy,Intern; New grad,Quantitative Finance,2026-07,https://trueinterview.io/questions/oa-stack-machine-emulator
@@ -574,6 +576,7 @@ Optiver,Minimum Expected Asset Cost,Coding,,Hard,New grad; Mid,Quantitative Fina
 Optiver,News Aggregation / Subscription System,OOD / LLD,,Medium,New grad,Quantitative Finance,2026-07,https://trueinterview.io/questions/news-subscription-system
 Optiver,Number Logic — Sequence / Find the Pattern,Behavioral / concept,,,Intern; New grad; Mid,Quantitative Finance,2026-03,https://trueinterview.io/questions/number-logic-sequence
 Optiver,Order Book Matching Simulation,Coding,HackerRank,Medium,New grad; Mid,Quantitative Finance,2025-11,https://trueinterview.io/questions/order-book-matching
+Optiver,PowerBank Rack & Cell Management,OOD / LLD,,Medium,Mid,Quantitative Finance,2026-08,https://trueinterview.io/questions/powerbank-rack-cell-management
 Optiver,Programming & Computer-System Knowledge Quiz,Behavioral / concept,,,New grad; Mid,Software Engineer,2025-11,https://trueinterview.io/questions/coding-knowledge-test
 Optiver,Satellite Message Propagation,OOD / LLD,,Medium,Intern; New grad,Quantitative Finance,2025-08,https://trueinterview.io/questions/satellite-message-propagation
 Optiver,Stock Transaction Sequence Counting (Catalan / DP),Coding,HackerRank,Medium,New grad; Mid,Quantitative Finance,2026-08,https://trueinterview.io/questions/stock-transaction-counting
@@ -589,6 +592,7 @@ Oracle; Apple,Generate all permutations of a list,Coding,,Easy,Mid,Software Engi
 Palantir,Apply Item Coupons with Exact Per-Item Cent Rounding,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/apply-item-coupons-with-exact-per-item-cent-rounding
 Palantir,Optimize Coupon Selection Under a Twenty-Point Budget,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/optimize-coupon-selection-under-a-twenty-point-budget
 Palantir,Stack Item and Category Coupons with an Eighty-Percent Cap,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap
+PayPal,Floor Progress Tracking with School and Hospital Classes,OOD / LLD,,Medium,New grad; Mid,Software Engineer,,https://trueinterview.io/questions/building-interface-school-hospital
 PayPal,Graph Traversal using BFS/DFS,Coding,,Easy,Mid,Software Engineer,2025-03,https://trueinterview.io/questions/paypal-graph-traversal-using-bfs-dfs
 PayPal,Interactive Shopping Cart Component with Totals,Coding,HackerRank,Easy,Intern; New grad,Frontend Engineer,,https://trueinterview.io/questions/react-shopping-cart
 Perplexity,Byte Tokenizer,Coding,,Medium,New grad,AI Engineer,2026-01,https://trueinterview.io/questions/perplexity-byte-tokenizer
@@ -632,6 +636,7 @@ Ramp,Correct Bedroom Counts from Descriptions,Coding,,Easy,Intern; New grad,Soft
 Ramp,Count Mentions in Chat Messages,Coding,CodeSignal,Easy,New grad,Software Engineer,2026-11,https://trueinterview.io/questions/2bd5ee6f-1fdf-593d-8dae-f1606382c001
 Ramp,Design Wordle from Scratch,Coding,,Medium,New grad; Mid,Frontend Engineer,2026-09,https://trueinterview.io/questions/design-wordle-from-scratch
 Ramp,Frontend Hidden URL and React Wordle,OOD / LLD,CodeSignal,Medium,New grad; Mid,Frontend Engineer,2026-09,https://trueinterview.io/questions/frontend-challenge-dom-wordle
+Ramp,Implement Wordle Letter Feedback,Coding,CodeSignal,Easy,New grad; Mid,Frontend Engineer,,https://trueinterview.io/questions/7bdf8bf1-6c44-528a-9eb5-7f1eb228add0
 Ramp,In-Memory Banking System (4 Levels),OOD / LLD,CodeSignal,Medium,New grad; Mid; Senior,Backend Engineer,2026-03,https://trueinterview.io/questions/oa-banking-system
 Ramp,Multi-Level Warehouse Storage with Weighted Retrieval,OOD / LLD,,Hard,New grad; Mid; Senior,Software Engineer,2026-02,https://trueinterview.io/questions/multi-level-warehouse-storage-with-weighted-retrieval
 Ramp,Task Management System II,OOD / LLD,CodeSignal,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/oa-task-management-system-2

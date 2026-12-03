@@ -4,10 +4,11 @@
 
 [Practice Optiver OA questions on TrueInterview →](https://trueinterview.io/problems/company/optiver?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-19 online assessment questions reported at Optiver, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+20 online assessment questions reported at Optiver, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [PowerBank Rack & Cell Management](https://trueinterview.io/questions/powerbank-rack-cell-management?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid | Quantitative Finance | 2026-08 |
 | [Currency Arbitrage Detection](https://trueinterview.io/questions/currency-arbitrage-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Hard | New grad | Quantitative Finance | 2026-08 |
 | [Design Squirrel Nut Tracker](https://trueinterview.io/questions/squirrel-nut-storage?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Intern, New grad | Quantitative Finance | 2026-08 |
 | [Implement a Level-Aware Expiring Inventory Store](https://trueinterview.io/questions/implement-a-level-aware-expiring-inventory-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad, Mid, Senior | Software | 2026-08 |

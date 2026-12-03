@@ -4,8 +4,9 @@
 
 [Practice Dropbox OA questions on TrueInterview →](https://trueinterview.io/problems/company/dropbox?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Dropbox, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Dropbox, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Bank System with Delayed Cashback](https://trueinterview.io/questions/oa-bank-system-cashback?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad | Software Engineer | 2026-03 |
 | [Word Guessing Feedback](https://trueinterview.io/questions/dropbox-word-guessing-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2025-11 |

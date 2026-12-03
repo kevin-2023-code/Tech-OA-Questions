@@ -4,10 +4,11 @@
 
 [Practice Jumptrading OA questions on TrueInterview →](https://trueinterview.io/problems/company/jumptrading?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 online assessment questions reported at Jumptrading, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+7 online assessment questions reported at Jumptrading, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [File Sync Comparison (Source vs. Destination Listings)](https://trueinterview.io/questions/oa-file-sync?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Quantitative Finance | 2026-08 |
 | [Workflow Task Composition Parser](https://trueinterview.io/questions/oa-workflow-task-composition?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | Quantitative Finance | 2026-08 |
 | [Largest Subset with Positive Bitwise AND](https://trueinterview.io/questions/oa-largest-positive-and-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | Codility | Medium | New grad, Mid, Senior | Quantitative Finance | 2026-07 |
 | [Most Frequent Equal Fraction](https://trueinterview.io/questions/oa-most-frequent-equal-fraction?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | Codility | Easy | Intern, New grad | Quantitative Finance | 2026-07 |

@@ -4,7 +4,7 @@
 
 [Practice PayPal OA questions on TrueInterview →](https://trueinterview.io/problems/company/paypal?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-5 online assessment questions reported at PayPal, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at PayPal, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -12,4 +12,5 @@
 | [Bank System](https://trueinterview.io/questions/bank-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | Mid | Backend Engineer | 2026-09 |
 | [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
 | [Graph Traversal using BFS/DFS](https://trueinterview.io/questions/paypal-graph-traversal-using-bfs-dfs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-03 |
+| [Floor Progress Tracking with School and Hospital Classes](https://trueinterview.io/questions/building-interface-school-hospital?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad, Mid | Software Engineer | - |
 | [Interactive Shopping Cart Component with Totals](https://trueinterview.io/questions/react-shopping-cart?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Intern, New grad | Frontend Engineer | - |
