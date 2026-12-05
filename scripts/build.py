@@ -34,6 +34,12 @@ SUBMIT = f"https://github.com/{REPO}/issues/new?template=oa-report.yml"
 #: CSV and JSONL exports keep the bare canonical URL: they are data.
 SITE_LINK_QUERY = "utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions"
 
+#: The site opens a company page (/problems/company/<slug>) only for a company
+#: with at least this many questions in the catalog (its hub gate; a company the
+#: interview board covers well can pass it with fewer). Below it the page is a
+#: 404, so a company folder links the catalog instead.
+HUB_MIN_QUESTIONS = 5
+
 
 def site_link(url: str) -> str:
     """A page on the site, tagged as a visit from this repository. Existing
@@ -135,13 +141,29 @@ def company_order(groups: dict[str, tuple[str, list[Question]]]) -> list[str]:
 # ── Pages ────────────────────────────────────────────────────────────────────
 
 
-def build_company(key: str, name: str, rows: list[Question], today: date) -> dict[str, str]:
+def hub_keys(catalog: Catalog) -> set[str]:
+    """Company keys whose page exists on the site: every question in the catalog
+    counts (any round, any format), as the site's own gate does."""
+    counts: dict[str, int] = {}
+    for q in catalog.questions:
+        for key in q.company_keys:
+            counts[key] = counts.get(key, 0) + 1
+    return {key for key, n in counts.items() if n >= HUB_MIN_QUESTIONS}
+
+
+def practice_line(key: str, name: str, has_hub: bool) -> str:
+    if has_hub:
+        return f"[Practice {esc(name)} OA questions on TrueInterview →]({site_link(f'{SITE}/problems/company/{key}')})"
+    return f"[Practice OA questions on TrueInterview →]({site_link(f'{SITE}/problems')})"
+
+
+def build_company(key: str, name: str, rows: list[Question], today: date, has_hub: bool = True) -> dict[str, str]:
     lines = [
         GENERATED,
         "",
         f"# {esc(name)} OA Questions",
         "",
-        f"[Practice {esc(name)} OA questions on TrueInterview →]({site_link(f'{SITE}/problems/company/{key}')})",
+        practice_line(key, name, has_hub),
         "",
         f"{num(len(rows))} online assessment question{'' if len(rows) == 1 else 's'} reported at {esc(name)}, newest first. "
         "The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).",
@@ -242,8 +264,9 @@ def build(catalog: Catalog, today: date) -> dict[str, str]:
     questions = oa_questions(catalog, today)
     groups = by_company(questions)
     files: dict[str, str] = {"README.md": build_readme(questions, groups, today)}
+    hubs = hub_keys(catalog)
     for key, (name, rows) in groups.items():
-        for filename, text in build_company(key, name, rows, today).items():
+        for filename, text in build_company(key, name, rows, today, key in hubs).items():
             files[f"companies/{key}/{filename}"] = text
     files.update(build_data(questions, today))
     return files
