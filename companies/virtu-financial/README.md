@@ -2,7 +2,7 @@
 
 # Virtu Financial OA Questions
 
-[Practice Virtu Financial OA questions on TrueInterview →](https://trueinterview.io/problems/company/virtu-financial?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+[Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
 3 online assessment questions reported at Virtu Financial, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 

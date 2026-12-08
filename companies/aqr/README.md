@@ -2,7 +2,7 @@
 
 # AQR OA Questions
 
-[Practice AQR OA questions on TrueInterview →](https://trueinterview.io/problems/company/aqr?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+[Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
 1 online assessment question reported at AQR, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
