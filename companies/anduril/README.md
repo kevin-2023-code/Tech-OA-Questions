@@ -8,4 +8,4 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Unreachable Heap Objects from Stack Addresses](https://trueinterview.io/questions/de2532f4-133e-527d-888e-20ebbb0cf406?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
+| [Find Unreachable Heap Objects from Stack Addresses](https://trueinterview.io/questions/anduril-find-unreachable-heap-objects-from-stack-addresses?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |

@@ -9,5 +9,5 @@
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Photo Feed Grouping](https://trueinterview.io/questions/photo-feed-grouping?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Senior | Machine Learning Engineer | 2026-09 |
-| [Sort Photos by Score While Preserving Other Items](https://trueinterview.io/questions/da132284-e813-523c-b83a-91109115d9dc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
+| [Sort Photos by Score While Preserving Other Items](https://trueinterview.io/questions/nextdoor-sort-photos-by-score-while-preserving-other-items?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
 | [Notification Deduplication](https://trueinterview.io/questions/notification-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |

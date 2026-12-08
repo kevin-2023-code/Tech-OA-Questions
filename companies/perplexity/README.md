@@ -9,6 +9,6 @@
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Temporal Key-Value Store](https://trueinterview.io/questions/temporal-key-value-store-online-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CoderPad | Hard | Mid | Software Engineer | 2026-11 |
-| [Incremental Per-Context Entry Numbering and Late-Data Backfill](https://trueinterview.io/questions/d13298d1-a7d6-57bf-b487-0d94b97d45c1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Senior | Data Scientist | 2026-09 |
+| [Incremental Per-Context Entry Numbering and Late-Data Backfill](https://trueinterview.io/questions/perplexity-incremental-per-context-entry-numbering-and-late-data-backfill?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Senior | Data Scientist | 2026-09 |
 | [Frontend Discover Infinite Scroll](https://trueinterview.io/questions/perplexity-frontend-discover-infinite-scroll?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | New grad, Mid, Senior | Frontend Engineer | 2026-04 |
 | [Byte Tokenizer](https://trueinterview.io/questions/perplexity-byte-tokenizer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | AI Engineer | 2026-01 |

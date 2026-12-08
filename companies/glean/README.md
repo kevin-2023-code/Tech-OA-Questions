@@ -8,4 +8,4 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Validate Bishop Move in Chess](https://trueinterview.io/questions/ea2d82bf-80f2-564c-97d6-23d32125e346?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-11 |
+| [Validate Bishop Move in Chess](https://trueinterview.io/questions/glean-validate-bishop-move-in-chess?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-11 |

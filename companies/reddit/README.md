@@ -8,6 +8,6 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Baseball Game Scoring System](https://trueinterview.io/questions/d165bb51-d0c3-5c1d-ba91-008282dd80fe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
-| [Validate a Word Transformation Sequence](https://trueinterview.io/questions/56e2e6fb-532f-5bb2-8472-25967a9fd3a5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-09 |
+| [Baseball Game Scoring System](https://trueinterview.io/questions/reddit-baseball-game-scoring-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
+| [Validate a Word Transformation Sequence](https://trueinterview.io/questions/reddit-validate-a-word-transformation-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-09 |
 | [Logger Rate Limiter](https://trueinterview.io/questions/logger-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |

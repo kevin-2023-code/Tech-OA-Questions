@@ -8,9 +8,9 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Delivery Billing with Exact Integer Arithmetic](https://trueinterview.io/questions/33f18ff0-f9ec-541c-abda-43f9233a053e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
-| [Filter and Sort Task Scheduler](https://trueinterview.io/questions/4664ecb3-64d6-5502-8a91-fcd372c89379?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
+| [Delivery Billing with Exact Integer Arithmetic](https://trueinterview.io/questions/rippling-delivery-billing-with-exact-integer-arithmetic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
+| [Filter and Sort Task Scheduler](https://trueinterview.io/questions/rippling-filter-and-sort-task-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
 | [DSA Multiple Choice and Costliest Chocolate](https://trueinterview.io/questions/intern-oa-fixed-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid | Software Engineer | 2025-11 |
-| [Find Median from a Parsed List](https://trueinterview.io/questions/0db11827-9f74-4584-8f84-4719e16541a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2025-11 |
-| [Calculate Driver Costs](https://trueinterview.io/questions/498c4453-8503-470b-8552-2b870a80b092?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-04 |
+| [Find Median from a Parsed List](https://trueinterview.io/questions/rippling-find-median-from-a-parsed-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2025-11 |
+| [Calculate Driver Costs](https://trueinterview.io/questions/rippling-calculate-driver-costs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-04 |
 | [SQL Aggregation and Percentage Calculation](https://trueinterview.io/questions/rippling-sql-aggregation-and-percentage-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | HackerRank | Easy | New grad, Mid | Data Scientist | - |

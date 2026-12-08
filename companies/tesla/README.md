@@ -8,8 +8,8 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Rearrange an Array by Alternating Signs](https://trueinterview.io/questions/f6522678-8256-56a1-8a84-ee2e8bd287b9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
-| [Distance from 3D Points to a Plane](https://trueinterview.io/questions/620c1fa8-d382-516a-b061-a8312acd11ec?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-07 |
+| [Rearrange an Array by Alternating Signs](https://trueinterview.io/questions/tesla-rearrange-an-array-by-alternating-signs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Distance from 3D Points to a Plane](https://trueinterview.io/questions/tesla-distance-from-3d-points-to-a-plane?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-07 |
 | [Find Size of Largest Subset](https://trueinterview.io/questions/find-size-of-largest-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-06 |
 | [Fuel Station Queue Simulation](https://trueinterview.io/questions/fuel-station-queue-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-04 |
 | [Cumulative Monthly Sales by Store with Month Reset](https://trueinterview.io/questions/tesla-cumulative-monthly-sales-by-store-with-month-reset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Mid | Data Scientist | 2026-04 |
