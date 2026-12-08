@@ -213,7 +213,20 @@ class SiteLinks(unittest.TestCase):
     def test_company_page_opens_with_one_practice_line(self):
         lines = render()["companies/citadel/README.md"].splitlines()
         i = lines.index("# Citadel OA Questions")
+        # Two Citadel questions in the fixture: below the site's hub gate, whose
+        # company page is a 404, so the line links the catalog instead.
+        self.assertEqual(lines[i + 2], f"[Practice OA questions on TrueInterview →](https://trueinterview.io/problems?{self.TAG})")
+
+    def test_practice_line_links_the_company_page_only_when_it_exists(self):
+        snap = snapshot()
+        snap["questions"] += [q(f"citadel-extra-{n}", ["citadel"], rounds=["onsite"]) for n in range(3)]
+        files = build.build(model.load(snap), TODAY)
+        lines = files["companies/citadel/README.md"].splitlines()
+        i = lines.index("# Citadel OA Questions")
         self.assertEqual(lines[i + 2], f"[Practice Citadel OA questions on TrueInterview →](https://trueinterview.io/problems/company/citadel?{self.TAG})")
+        for path, text in files.items():
+            if path.endswith(".md") and path != "companies/citadel/README.md":
+                self.assertNotIn("/problems/company/", text, path)
 
     def test_exports_keep_the_bare_url(self):
         files = render()
