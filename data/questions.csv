@@ -49,7 +49,7 @@ Amazon,Array Generation Service,Coding,,Medium,Mid,Software Engineer,2026-04,htt
 Amazon,Binary Array Rearrangement,Coding,,Medium,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/binary-array-minimum-adjacent-swaps
 Amazon,Circular Array — Multi-Query Distance Accumulation,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/circular-array-prefix-sum-multi-query
 Amazon,Count Unique Morse Translations,Coding,,Easy,Intern,Software Engineer,2026-02,https://trueinterview.io/questions/amazon-count-unique-morse-translations
-Amazon,"Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits",Coding,,Medium,New grad,Backend Engineer,2026-10,https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits
+Amazon,"Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits",Coding,,Medium,Intern; New grad,Backend Engineer,2026-10,https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits
 Amazon,Debug Failing Tests in a Django Movie Search and Filter API,AI coding,,Medium,Mid,Backend Engineer,2026-09,https://trueinterview.io/questions/debug-failing-tests-in-a-django-movie-search-and-filter-api
 Amazon,Deduplicate Events List (with Sorting + Map/Stack),Coding,,Easy,Senior,Software Engineer,2026-03,https://trueinterview.io/questions/amazon-deduplicate-events-list-with-sorting-map-stack
 Amazon,Delivery-Center Grid — Minimum Inconvenience,Coding,,Hard,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience
@@ -190,7 +190,6 @@ Capital One,Choose and compute correct t-test,Behavioral / concept,,,Mid; Senior
 Capital One,Color Match-Three Grid,Coding,CodeSignal,Medium,New grad,Software Engineer,2026-01,https://trueinterview.io/questions/color-match-three-grid
 Capital One,Compute and interpret 95% confidence intervals,Behavioral / concept,,,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/compute-and-interpret-95percent-confidence-intervals
 Capital One,Count Pairs of Points Within 2 Units on Both Axes,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/count-pairs-of-points-within-2-units-on-both-axes
-Capital One,Count Three-Digit Numbers With All-Distinct Digits in a Range,Coding,,Easy,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range
 Capital One,Cumulative Views Reach Target Day,Coding,CodeSignal,Easy,New grad,Software Engineer,2026-04,https://trueinterview.io/questions/cumulative-views-target-day
 Capital One,"Describe projects, conflicts, and tough stakeholders",Behavioral / concept,,,Mid; Senior,Machine Learning Engineer,2026-02,https://trueinterview.io/questions/describe-projects-conflicts-and-tough-stakeholders
 Capital One,Design and analyze ad A/B test,Behavioral / concept,,,Senior; Staff+,Data Scientist,,https://trueinterview.io/questions/design-and-analyze-ad-a-b-test
@@ -232,6 +231,7 @@ Capital One; ByteDance,Matrix Border Sort & Clockwise Fill,Coding,CodeSignal,Med
 Capital One; Databricks; Roblox,Laser Grid Robot Max Safe Run,Coding,CodeSignal,Medium,Intern; New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/laser-grid-robot-max-safe-run
 Capital One; Meta,Battery Usage with Recharge Cycle,Coding,CodeSignal,Medium,Mid,Machine Learning Engineer,2026-02,https://trueinterview.io/questions/battery-recharge-cycle
 Capital One; Meta,Sawtooth (Alternating Parity) Subarray Count,Coding,CodeSignal,Medium,New grad; Mid,Software Engineer,2026-01,https://trueinterview.io/questions/sawtooth-subarray-count
+Capital One; ZipRecruiter,Count Three-Digit Numbers With All-Distinct Digits in a Range,Coding,,Easy,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range
 Cisco,Add Two Reversed Digit Lists,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2025-09,https://trueinterview.io/questions/add-two-reversed-digit-lists
 Cisco,Alternating String Merge,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2025-09,https://trueinterview.io/questions/alternating-string-merge
 Cisco,Compress Consecutive Ranges,Coding,,Easy,Mid,Software Engineer,2025-08,https://trueinterview.io/questions/compress-consecutive-ranges
@@ -286,7 +286,7 @@ Confluent,Pod Load Events with Global Increment,Coding,HackerRank,Medium,Mid,Sof
 Confluent,Retrieve Token List,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/confluent-retrieve-token-list
 Confluent,Starting Health to Survive a Rank-Based Gauntlet,Coding,,Medium,New grad; Mid,Software Engineer,,https://trueinterview.io/questions/min-health-kth-strongest-opponent
 Confluent,Sum of i mod j + j mod i over All Pairs,Coding,,Hard,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/oa-sum-of-mutual-mods
-Cresta,Decode a Message of Letter-Scrambled Words Against a Known Word List,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/decode-a-message-of-letter-scrambled-words-against-a-known-word-list
+Cresta,Decode a Message of Letter-Scrambled Words Against a Known Word List,Coding,,Medium,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/decode-a-message-of-letter-scrambled-words-against-a-known-word-list
 Cresta,Longest Overlap Between the End of One String and the Start of Another,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/longest-overlap-between-the-end-of-one-string-and-the-start-of-another
 Cresta,Recorded Walkthrough of a Past AI Project and Your Own Role in It,Behavioral / concept,,,Mid; Senior,AI Engineer,2026-10,https://trueinterview.io/questions/recorded-walkthrough-of-a-past-ai-project-and-your-own-role-in-it
 Cresta; Abridge,Count the Leaves Left on a Grid After a Sequence of Wind Gusts,Coding,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/count-the-leaves-left-on-a-grid-after-a-sequence-of-wind-gusts

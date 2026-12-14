@@ -123,6 +123,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Voleon](companies/voleon/README.md) | 2 | 2026-08 |
 | [WEX](companies/wex/README.md) | 2 | 2026-09 |
 | [Whatnot](companies/whatnot/README.md) | 2 | 2026-11 |
+| [ZipRecruiter](companies/ziprecruiter/README.md) | 2 | 2026-10 |
 | [Abnormal Security](companies/abnormal-security/README.md) | 1 | - |
 | [Airwallex](companies/airwallex/README.md) | 1 | 2026-09 |
 | [Anduril](companies/anduril/README.md) | 1 | 2026-07 |
@@ -147,7 +148,6 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Rokt](companies/rokt/README.md) | 1 | 2026-10 |
 | [State](companies/state/README.md) | 1 | 2026-10 |
 | [Verkada](companies/verkada/README.md) | 1 | 2026-08 |
-| [ZipRecruiter](companies/ziprecruiter/README.md) | 1 | 2025-10 |
 
 ## Contributing
 
