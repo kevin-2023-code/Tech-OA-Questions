@@ -4,11 +4,12 @@
 
 [Practice Bloomberg OA questions on TrueInterview →](https://trueinterview.io/problems/company/bloomberg?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-5 online assessment questions reported at Bloomberg, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at Bloomberg, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Meeting Rooms](https://trueinterview.io/questions/goldman-sachs-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-10 |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
 | [Bucket Values Into Boundary Ranges](https://trueinterview.io/questions/bloomberg-bucket-values-into-boundary-ranges?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
 | [String to Integer (atoi) (Digits Only)](https://trueinterview.io/questions/bloomberg-string-to-integer-atoi-digits-only?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
 | [Anagram Question](https://trueinterview.io/questions/bloomberg-anagram-question?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |

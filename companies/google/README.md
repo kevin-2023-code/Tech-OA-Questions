@@ -4,7 +4,7 @@
 
 [Practice Google OA questions on TrueInterview →](https://trueinterview.io/problems/company/google?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-34 online assessment questions reported at Google, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+32 online assessment questions reported at Google, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -35,9 +35,7 @@
 | [Range Updates Using Difference Array (Template Problem)](https://trueinterview.io/questions/google-range-updates-using-difference-array-template-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-04 |
 | [Chunking with an Unsplittable Header](https://trueinterview.io/questions/google-chunking-with-an-unsplittable-header?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-03 |
 | [Find largest group of two-digit numbers sharing digits](https://trueinterview.io/questions/find-largest-group-of-two-digit-numbers-sharing-digits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-12 |
-| [Group Array](https://trueinterview.io/questions/google-group-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-12 |
 | [Maximum Coins Eaten](https://trueinterview.io/questions/google-maximum-coins-eaten?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-12 |
-| [Maximum Related Numbers](https://trueinterview.io/questions/google-maximum-related-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-12 |
 | [Segregate Binary String (Move Ones to End)](https://trueinterview.io/questions/segregate-binary-string-move-ones?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2025-08 |
 | [Analyze video flags and reviews with SQL](https://trueinterview.io/questions/analyze-video-flags-and-reviews-with-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | - |
 | [Find First Greater or Equal Element](https://trueinterview.io/questions/google-find-first-greater-or-equal-element?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | - |

@@ -4,11 +4,10 @@
 
 [Practice Capital One OA questions on TrueInterview →](https://trueinterview.io/problems/company/capital-one?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-55 online assessment questions reported at Capital One, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+54 online assessment questions reported at Capital One, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Pairs of Points Within 2 Units on Both Axes](https://trueinterview.io/questions/count-pairs-of-points-within-2-units-on-both-axes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-10 |
 | [Count Three-Digit Numbers With All-Distinct Digits in a Range](https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | 2026-10 |
 | [Matrix Pattern Matching](https://trueinterview.io/questions/matrix-pattern-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-10 |
 | [Number-Line Block Placement](https://trueinterview.io/questions/number-line-block-placement?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | Software Engineer | 2026-10 |

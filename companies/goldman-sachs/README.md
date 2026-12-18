@@ -4,12 +4,11 @@
 
 [Practice Goldman Sachs OA questions on TrueInterview →](https://trueinterview.io/problems/company/goldman-sachs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-30 online assessment questions reported at Goldman Sachs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+29 online assessment questions reported at Goldman Sachs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes](https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-10 |
-| [Best Average Grade](https://trueinterview.io/questions/goldman-sachs-best-average-grade?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-10 |
 | [Check Whether an Integer Is a Power of Ten](https://trueinterview.io/questions/goldman-sachs-check-whether-an-integer-is-a-power-of-ten?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-10 |
 | [Efficient Tasks / Three-Server Difficulty Split](https://trueinterview.io/questions/efficient-tasks-three-server-difficulty?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-10 |
 | [Highest Average Score Per Person](https://trueinterview.io/questions/max-average-score-per-person?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-10 |

@@ -4,11 +4,12 @@
 
 [Practice Rippling OA questions on TrueInterview →](https://trueinterview.io/problems/company/rippling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 online assessment questions reported at Rippling, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+7 online assessment questions reported at Rippling, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Delivery Billing with Exact Integer Arithmetic](https://trueinterview.io/questions/rippling-delivery-billing-with-exact-integer-arithmetic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
 | [Filter and Sort Task Scheduler](https://trueinterview.io/questions/rippling-filter-and-sort-task-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
 | [DSA Multiple Choice and Costliest Chocolate](https://trueinterview.io/questions/intern-oa-fixed-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid | Software Engineer | 2025-11 |
 | [Find Median from a Parsed List](https://trueinterview.io/questions/rippling-find-median-from-a-parsed-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2025-11 |

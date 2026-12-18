@@ -4,11 +4,12 @@
 
 [Practice Snapchat OA questions on TrueInterview →](https://trueinterview.io/problems/company/snapchat?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 online assessment questions reported at Snapchat, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at Snapchat, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Find Overlapping Radars](https://trueinterview.io/questions/snapchat-find-overlapping-radars?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-10 |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
 | [Decode Ways / Alphanumeric Combination](https://trueinterview.io/questions/decode-ways?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-12 |
 | [Count Events Before Timestamp](https://trueinterview.io/questions/snapchat-count-events-before-timestamp?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
 | [LeetCode 626](https://trueinterview.io/questions/snapchat-leetcode-626?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad, Mid, Senior | Data Scientist | - |

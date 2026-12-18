@@ -4,7 +4,7 @@
 
 [Practice Visa OA questions on TrueInterview →](https://trueinterview.io/problems/company/visa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-10 online assessment questions reported at Visa, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+11 online assessment questions reported at Visa, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -17,4 +17,5 @@
 | [Longest Non-Decreasing Subarray from Two Arrays](https://trueinterview.io/questions/oa-longest-nondecreasing-from-two-arrays?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-04 |
 | [Maximize Sum of min(a, b) with k Doublings](https://trueinterview.io/questions/oa-min-a-double-b-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-04 |
 | [Digit-Sum Grouping over a Number Range](https://trueinterview.io/questions/oa-digit-sum-groups-large-range?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-03 |
+| [Sawtooth (Alternating Parity) Subarray Count](https://trueinterview.io/questions/sawtooth-subarray-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | New grad, Mid | Software Engineer | 2026-01 |
 | [Digit-Wise Concatenated Sum of Two Number Strings](https://trueinterview.io/questions/oa-digit-wise-string-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-10 |

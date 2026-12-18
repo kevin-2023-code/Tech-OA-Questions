@@ -4,7 +4,7 @@
 
 [Practice Microsoft OA questions on TrueInterview →](https://trueinterview.io/problems/company/microsoft?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-26 online assessment questions reported at Microsoft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+27 online assessment questions reported at Microsoft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -20,6 +20,7 @@
 | [Minimum Fuel Cost Across a Road Network](https://trueinterview.io/questions/minimum-fuel-cost-road-network?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | Software Engineer | 2026-08 |
 | [Find Common Free Days](https://trueinterview.io/questions/find-common-free-days-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-08 |
 | [Generate Lexicographically Sorted String Subsets](https://trueinterview.io/questions/microsoft-generate-lexicographically-sorted-string-subsets?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
 | [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-08 |
 | [Valid Time Combinations](https://trueinterview.io/questions/valid-time-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-07 |
 | [Design a replicated key-value store with quorums](https://trueinterview.io/questions/design-a-replicated-key-value-store-with-quorums?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | System design | - | Medium | Senior, Staff+ | Backend Engineer | 2026-06 |

@@ -4,7 +4,7 @@
 
 [Practice Amazon OA questions on TrueInterview →](https://trueinterview.io/problems/company/amazon?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-61 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+62 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -42,6 +42,7 @@
 | [Find Duplicates in Integer List](https://trueinterview.io/questions/amazon-find-duplicates-in-integer-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-08 |
 | [K Highest Probability Winners in Lottery System](https://trueinterview.io/questions/amazon-k-highest-probability-winners-in-lottery-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
 | [Make Array Bitonic](https://trueinterview.io/questions/make-array-bitonic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad, Mid | Software Engineer | 2026-08 |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
 | [Detect Overlapping Time Intervals](https://trueinterview.io/questions/amazon-detect-overlapping-time-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
 | [Keyword List Membership Check](https://trueinterview.io/questions/amazon-keyword-list-membership-check?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
 | [Merge Values into Blocks](https://trueinterview.io/questions/min-ops-to-make-array-contiguous?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | - | Software | 2026-07 |

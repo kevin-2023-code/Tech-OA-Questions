@@ -21,7 +21,6 @@ Airbnb,Parcel Tracking System,OOD / LLD,CodeSignal,Medium,Mid; Senior,Software E
 Airbnb,Progressive Banking System,OOD / LLD,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/oa-banking-system-2
 Airbnb,Recipe Management System,OOD / LLD,,Medium,New grad,Software Engineer,2026-07,https://trueinterview.io/questions/oa-recipe-management-system
 Airbnb,Replace Text for Review,Coding,,Easy,Intern; New grad,Software Engineer,2026-02,https://trueinterview.io/questions/airbnb-replace-text-for-review
-Airbnb,Working Hours Register,OOD / LLD,CodeSignal,Hard,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/oa-working-hours-register
 Airwallex,AI-Assisted Build: Tic-Tac-Toe Logic Grown Into a Frontend and Backend App,Coding,,Easy,New grad; Mid,Backend Engineer,2026-09,https://trueinterview.io/questions/ai-assisted-build-tic-tac-toe-logic-grown-into-a-frontend-and-backend-app
 Akuna Capital,Advanced Math and Reasoning Brain Teasers,Behavioral / concept,,,Intern; New grad,Quantitative Finance,2025-10,https://trueinterview.io/questions/qr-video-oa-advanced-math-and-reasoning
 Akuna Capital,Array Challenge: Left-Comparison Running Counter,Coding,HackerRank,Medium,Intern; New grad; Mid,Quantitative Finance,2025-09,https://trueinterview.io/questions/left-comparison-running-counter
@@ -119,7 +118,7 @@ Apple,Reverse String Using Stream,Coding,,Easy,,,,https://trueinterview.io/quest
 Apple,Trade In Payouts,SQL,,Easy,Intern; New grad; Mid,Data Scientist,2026-08,https://trueinterview.io/questions/trade-in-payouts
 Apple,Write a One-Hot SystemVerilog Constraint Without $onehot,Coding,,Easy,Mid,Software,2026-07,https://trueinterview.io/questions/apple-write-a-one-hot-systemverilog-constraint-without-onehot
 Apple; Amazon; Atlassian; ByteDance; Cisco; LinkedIn; PayPal; Squarepoint; Upstart,Maximum Subarray,Coding,,Easy,New grad; Mid,Software Engineer,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
-Apple; Oracle,Swap Two Variables Without Using Temporary Variable,Coding,,Easy,Senior,Software Engineer,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable
+Apple; Oracle; Bank Of America; Infosys,Swap Two Variables Without Using Temporary Variable,Coding,,Easy,Senior,Software Engineer,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable
 Applied Intuition,Analyze Vehicle JSON Log,Coding,,Easy,Mid,Software Engineer,2025-03,https://trueinterview.io/questions/applied-intuition-analyze-vehicle-json-log
 Applied Intuition,Parse String,Coding,,Easy,Mid,Software Engineer,2025-03,https://trueinterview.io/questions/applied-intuition-parse-string
 AQR,Autopilot for a Flappy Bird-Style Game Across Maps with Varying Pipe Gaps,Coding,,Hard,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/autopilot-for-a-flappy-bird-style-game-across-maps-with-varying-pipe-gaps
@@ -191,7 +190,6 @@ Capital One,Check Alternating Peaks and Valleys in a Circular Array,Coding,CodeS
 Capital One,Choose and compute correct t-test,Behavioral / concept,,,Mid; Senior,Data Scientist,,https://trueinterview.io/questions/choose-and-compute-correct-t-test
 Capital One,Color Match-Three Grid,Coding,CodeSignal,Medium,New grad,Software Engineer,2026-01,https://trueinterview.io/questions/color-match-three-grid
 Capital One,Compute and interpret 95% confidence intervals,Behavioral / concept,,,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/compute-and-interpret-95percent-confidence-intervals
-Capital One,Count Pairs of Points Within 2 Units on Both Axes,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/count-pairs-of-points-within-2-units-on-both-axes
 Capital One,Cumulative Views Reach Target Day,Coding,CodeSignal,Easy,New grad,Software Engineer,2026-04,https://trueinterview.io/questions/cumulative-views-target-day
 Capital One,"Describe projects, conflicts, and tough stakeholders",Behavioral / concept,,,Mid; Senior,Machine Learning Engineer,2026-02,https://trueinterview.io/questions/describe-projects-conflicts-and-tough-stakeholders
 Capital One,Design and analyze ad A/B test,Behavioral / concept,,,Senior; Staff+,Data Scientist,,https://trueinterview.io/questions/design-and-analyze-ad-a-b-test
@@ -205,7 +203,6 @@ Capital One,Find top category per region in Aug 2025,SQL,,Medium,New grad; Mid; 
 Capital One,First Element With Two Strictly Larger Neighbors,Coding,,Easy,Mid,Software Engineer,2026-10,https://trueinterview.io/questions/capital-one-first-element-with-two-strictly-larger-neighbors
 Capital One,Fix dash dates and aggregate watch time,SQL,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/fix-dash-dates-and-aggregate-watch-time
 Capital One,Implement Test Harness,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/capital-one-implement-test-harness
-Capital One,Longest Same-Character Run,Coding,CodeSignal,Easy,New grad,Software Engineer,2026-05,https://trueinterview.io/questions/longest-same-character-run
 Capital One,Lunar Phase State Lookup,Coding,CodeSignal,Medium,Intern; New grad,Software Engineer,2026-01,https://trueinterview.io/questions/lunar-phase-state
 Capital One,Matrix Commands: Reverse / Swap / Rotate,Coding,CodeSignal,Medium,Intern; New grad,Software Engineer,2026-01,https://trueinterview.io/questions/matrix-commands-reverse-swap-rotate
 Capital One,Matrix Expression Max Value,Coding,CodeSignal,Medium,New grad; Mid,Software Engineer,2026-01,https://trueinterview.io/questions/matrix-expression-max-value
@@ -232,8 +229,9 @@ Capital One; ByteDance,House Segments After Deletions,Coding,CodeSignal,Medium,N
 Capital One; ByteDance,Matrix Border Sort & Clockwise Fill,Coding,CodeSignal,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/matrix-border-sort-clockwise-fill
 Capital One; Databricks; Roblox,Laser Grid Robot Max Safe Run,Coding,CodeSignal,Medium,Intern; New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/laser-grid-robot-max-safe-run
 Capital One; Meta,Battery Usage with Recharge Cycle,Coding,CodeSignal,Medium,Mid,Machine Learning Engineer,2026-02,https://trueinterview.io/questions/battery-recharge-cycle
-Capital One; Meta,Sawtooth (Alternating Parity) Subarray Count,Coding,CodeSignal,Medium,New grad; Mid,Software Engineer,2026-01,https://trueinterview.io/questions/sawtooth-subarray-count
+Capital One; Meta; ByteDance; Hudson River Trading; Visa,Sawtooth (Alternating Parity) Subarray Count,Coding,CodeSignal,Medium,New grad; Mid,Software Engineer,2026-01,https://trueinterview.io/questions/sawtooth-subarray-count
 Capital One; ZipRecruiter,Count Three-Digit Numbers With All-Distinct Digits in a Range,Coding,,Easy,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range
+Capital One; ZipRecruiter,Longest Same-Character Run,Coding,CodeSignal,Easy,New grad,Software Engineer,2026-05,https://trueinterview.io/questions/longest-same-character-run
 Cisco,Add Two Reversed Digit Lists,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2025-09,https://trueinterview.io/questions/add-two-reversed-digit-lists
 Cisco,Alternating String Merge,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2025-09,https://trueinterview.io/questions/alternating-string-merge
 Cisco,Compress Consecutive Ranges,Coding,,Easy,Mid,Software Engineer,2025-08,https://trueinterview.io/questions/compress-consecutive-ranges
@@ -344,7 +342,6 @@ GEICO,Airplane Seat Parsing and Availability Computation,Coding,,Easy,Senior,Sof
 GEICO,"Text Editor String Operations: Insert, Delete, Get Character",Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/geico-text-editor-string-operations-insert-delete-get-character
 Glean,Validate Bishop Move in Chess,Coding,,Easy,Mid,Software Engineer,2026-11,https://trueinterview.io/questions/glean-validate-bishop-move-in-chess
 Goldman Sachs,Anagram Queries on Word List,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2024-10,https://trueinterview.io/questions/anagram-queries
-Goldman Sachs,Best Average Grade,Coding,,Easy,Senior,Software Engineer,2026-10,https://trueinterview.io/questions/goldman-sachs-best-average-grade
 Goldman Sachs,Bound the Rank of BA Given Rank of AB,Behavioral / concept,,,Mid,Data Scientist,2026-09,https://trueinterview.io/questions/bound-the-rank-of-ba-given-rank-of-ab
 Goldman Sachs,Chairs / Restaurant Order Simulation,Coding,,Easy,Intern; New grad,Software Engineer,2024-10,https://trueinterview.io/questions/chairs-restaurant-simulation
 Goldman Sachs,Check Whether an Integer Is a Power of Ten,Coding,,Easy,Senior,Software Engineer,2026-10,https://trueinterview.io/questions/goldman-sachs-check-whether-an-integer-is-a-power-of-ten
@@ -385,10 +382,8 @@ Google,Feature Rollout with Dependency Cycle Detection,Coding,HackerRank,Medium,
 Google,Find First Greater or Equal Element,Coding,,Easy,Mid,Software Engineer,,https://trueinterview.io/questions/google-find-first-greater-or-equal-element
 Google,Find largest group of two-digit numbers sharing digits,Coding,,Medium,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/find-largest-group-of-two-digit-numbers-sharing-digits
 Google,Google Hiring Assessment (GHA / Work Styles),Behavioral / concept,,,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/google-hiring-assessment-gha
-Google,Group Array,Coding,,Easy,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/google-group-array
 Google,Largest Group Sharing a Digit,Coding,,Medium,New grad,Software Engineer,2026-05,https://trueinterview.io/questions/oa-group-two-digit-numbers-shared-digit
 Google,Maximum Coins Eaten,Coding,,Easy,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/google-maximum-coins-eaten
-Google,Maximum Related Numbers,Coding,,Easy,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/google-maximum-related-numbers
 Google,Partition Numbers by Distinct Frequencies,Coding,,Easy,Senior,Software Engineer,2026-08,https://trueinterview.io/questions/google-partition-numbers-by-distinct-frequencies
 Google,Range Updates Using Difference Array (Template Problem),Coding,,Easy,New grad,Software Engineer,2026-04,https://trueinterview.io/questions/google-range-updates-using-difference-array-template-problem
 Google,Refactoring Exercise,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/google-refactoring-exercise
@@ -431,7 +426,6 @@ IMC,Choose container set to minimize waste,Coding,,Medium,New grad; Mid; Senior,
 IMC,Find k-th recipient in command propagation order,Coding,,Medium,New grad; Mid; Senior,Quantitative Finance,2025-12,https://trueinterview.io/questions/find-k-th-recipient-in-command-propagation-order
 Instacart,Banking Account System,OOD / LLD,CodeSignal,Medium,New grad,Software Engineer,2026-07,https://trueinterview.io/questions/oa-banking-account-system
 Instacart,Calculate Inventory Total Cost,Coding,,Easy,Senior,Software Engineer,2026-07,https://trueinterview.io/questions/instacart-calculate-inventory-total-cost
-Instacart,Calculate the Lowest Price with Discounts,Coding,,Easy,Senior,Software Engineer,2026-09,https://trueinterview.io/questions/instacart-calculate-the-lowest-price-with-discounts
 Instacart,Choose the Cheapest SKU Promotion,Coding,,Easy,Senior,Software Engineer,2026-09,https://trueinterview.io/questions/instacart-choose-the-cheapest-sku-promotion
 Instacart,Debug Search and Stock Behavior in a Library Application,Behavioral / concept,,,Senior,Software Engineer,2026-09,https://trueinterview.io/questions/debug-search-and-stock-behavior-in-a-library-application
 Instacart,Debug the Library Dashboard Metrics (FastAPI),AI coding,,Medium,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/instacart-debug-the-library-dashboard-metrics-fastapi
@@ -645,7 +639,6 @@ Ramp,Multi-Level Warehouse Storage with Weighted Retrieval,OOD / LLD,,Hard,New g
 Ramp,Task Management System II,OOD / LLD,CodeSignal,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/oa-task-management-system-2
 Ramp; Citadel,Minimum Character Changes to Make Every k-Length Block a Palindrome,Coding,,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome
 Ramp; eBay,Convert Snake Case to Camel Case,Coding,,Easy,New grad; Mid,Software Engineer,2025-12,https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase
-Ramp; IBM,Rate Limiter by IP Address,Coding,CodeSignal,Medium,New grad; Mid,Backend Engineer,2025-09,https://trueinterview.io/questions/rate-limiter-by-ip-address
 Reddit,Baseball Game Scoring System,Coding,,Easy,Senior,Software Engineer,2026-09,https://trueinterview.io/questions/reddit-baseball-game-scoring-system
 Reddit,Logger Rate Limiter,Coding,,Easy,Mid,Software Engineer,2026-03,https://trueinterview.io/questions/logger-rate-limiter
 Reddit,Validate a Word Transformation Sequence,Coding,,Easy,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/reddit-validate-a-word-transformation-sequence
@@ -707,7 +700,6 @@ SIG,Probability Limited Stock Covers Every Customer in a Queue,Behavioral / conc
 SIG,Probability of Reaching a Chip Target Under Bold Betting,Behavioral / concept,,,New grad; Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting
 SIG,Probability Two Randomly Started Flower Bloom Periods Overlap,Behavioral / concept,,,Intern; New grad,Quantitative Finance,2026-09,https://trueinterview.io/questions/probability-two-randomly-started-flower-bloom-periods-overlap
 SIG,Probability You Picked the Strongest Cat Given Your Cat Lost the Race,Behavioral / concept,,,New grad; Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/probability-you-picked-the-strongest-cat-given-your-cat-lost-the-race
-SIG,Rotate a Square Matrix Clockwise While Both Diagonals Stay Fixed,Coding,,Hard,Mid; Senior,Quantitative Finance,2026-09,https://trueinterview.io/questions/rotate-a-square-matrix-clockwise-while-both-diagonals-stay-fixed
 SIG; Capital One,Count Equal-Difference Triples After Each Add or Remove-All Operation,Coding,,Hard,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/count-equal-difference-triples-after-each-add-or-remove-all-operation
 Snapchat,Count Events Before Timestamp,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/snapchat-count-events-before-timestamp
 Snapchat,Find Overlapping Radars,Coding,,Easy,Senior,Software Engineer,2026-10,https://trueinterview.io/questions/snapchat-find-overlapping-radars
@@ -715,13 +707,13 @@ Snapchat,LeetCode 626,SQL,,Easy,New grad; Mid; Senior,Data Scientist,,https://tr
 Snowflake,Calculate Fibonacci Number,Coding,,Easy,Mid,Software Engineer,2025-04,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number
 Snowflake,Check Validity of Input String,Coding,,Easy,Mid,Software Engineer,2025-03,https://trueinterview.io/questions/snowflake-check-validity-of-input-string
 Snowflake,Determine Employees to Promote,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/snowflake-determine-employees-to-promote
-Snowflake,Per-Client Sliding-Window Rate Limiter Verdicts,Coding,,Easy,Senior,Backend Engineer,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
 Snowflake,Root Equals Average of All Subtrees,Coding,,Easy,Senior,Software Engineer,2026-05,https://trueinterview.io/questions/snowflake-root-equals-average-of-all-subtrees
 Snowflake,Simple TypeScript Program,Coding,,Easy,Mid,Software Engineer,2025-04,https://trueinterview.io/questions/snowflake-simple-typescript-program
 Snowflake,Unequal Elements,Coding,,Medium,New grad,Software Engineer,2025-07,https://trueinterview.io/questions/unequal-elements
 Snowflake,Vowel Substring,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/snowflake-vowel-substring
 Snowflake,Vowels Substring,Coding,,Medium,New grad,Software Engineer,2025-07,https://trueinterview.io/questions/vowels-substring
 Snowflake,Wiki Hopper: Crawl All Reachable Pages,Coding,,Easy,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/snowflake-wiki-hopper-crawl-all-reachable-pages
+Snowflake; Amazon; Atlassian; Bloomberg; CVS Health; Docker; General Motors; IBM; LinkedIn; Lotusflare; Microsoft; Nike Inc; NVIDIA; Okta; Oracle; Patreon; Ramp; Reddit; Rippling; Roblox; Skydio; Snapchat; StackAdapt; Waymo; xAI,Per-Client Sliding-Window Rate Limiter Verdicts,Coding,,Easy,Senior,Backend Engineer,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
 Snowflake; Citadel; Two Sigma; Uber,Maximum Throughput,Coding,,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/maximum-throughput
 Snowflake; Walmart Labs,Work Schedule,Coding,,Medium,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/work-schedule
 SoFi,Count Same-Bit Numbers,Coding,,Medium,New grad,Software Engineer,2026-01,https://trueinterview.io/questions/count-same-bit-numbers
@@ -776,7 +768,6 @@ Tesla,Fuel Station Queue Simulation,Coding,,Medium,New grad; Mid; Senior,Softwar
 Tesla,Rearrange an Array by Alternating Signs,Coding,,Easy,Senior,Software Engineer,2026-08,https://trueinterview.io/questions/tesla-rearrange-an-array-by-alternating-signs
 The Trade Desk,Best Square Window by Border Sum and Distinct Border Values,Coding,,Medium,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/matrix-frame-max-border-sum
 The Trade Desk,Buddies Greater than Target,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/tradedesk-buddies-greater-than-target
-The Trade Desk,Employee Office Hours Tracker with Promotions and Grant Bonuses,OOD / LLD,,Medium,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/oa-working-hours-register-2
 The Trade Desk,Fetch and Cache Daily Stock Prices Across a Date Range,AI coding,,Hard,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range
 The Trade Desk,Interpolate Y-Value for Given X-Value,Coding,,Easy,Intern,Software Engineer,2025-12,https://trueinterview.io/questions/tradedesk-interpolate-y-value-for-given-x-value
 The Trade Desk,Last to Be Checked,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/tradedesk-last-to-be-checked
@@ -876,7 +867,6 @@ Waymo,Low-Frequency Users By City,SQL,,Easy,New grad,Data Scientist,2026-07,http
 Waymo,Match Dictionary Words After Collapsing Consecutive Duplicates,Coding,,Easy,Senior,Software Engineer,2026-09,https://trueinterview.io/questions/waymo-match-dictionary-words-after-collapsing-consecutive-duplicates
 Waymo,Monthly Ride Aggregation,SQL,,Easy,New grad,Data Scientist,2026-07,https://trueinterview.io/questions/monthly-ride-aggregation
 Waymo,Random Access in Run-Length Encoded Data,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/waymo-random-access-in-run-length-encoded-data
-Waymo,Ratings in the First and Third Active Months,SQL,,Hard,Mid; Senior,Data Scientist,2026-07,https://trueinterview.io/questions/analyze-user-ride-activity-with-sql-ratings-in-the-first-and-third-active-months
 Waymo,Retention Rating By Active Month,SQL,,Medium,New grad,Data Scientist,2026-07,https://trueinterview.io/questions/retention-rating-by-active-month
 WeRide,Graph Traversal Problem,Coding,,Easy,New grad,Software Engineer,2025-03,https://trueinterview.io/questions/weride-graph-traversal-problem
 WEX,"List All Permutations of an Alphanumeric String in Digit, Lowercase, Uppercase Order",Coding,,Medium,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/list-all-permutations-of-an-alphanumeric-string-in-digit-lowercase-uppercase-order

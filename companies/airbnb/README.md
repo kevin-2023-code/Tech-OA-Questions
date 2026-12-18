@@ -4,7 +4,7 @@
 
 [Practice Airbnb OA questions on TrueInterview →](https://trueinterview.io/problems/company/airbnb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-13 online assessment questions reported at Airbnb, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+12 online assessment questions reported at Airbnb, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -16,7 +16,6 @@
 | [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior | Software Engineer | 2026-09 |
 | [Median Home Price by City](https://trueinterview.io/questions/airbnb-median-home-price-by-city?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Data Scientist | 2026-09 |
 | [In-Memory Object Manager](https://trueinterview.io/questions/oa-object-manager-prefix-ttl?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | Mid | Software Engineer | 2026-08 |
-| [Working Hours Register](https://trueinterview.io/questions/oa-working-hours-register?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Hard | New grad | Software Engineer | 2026-08 |
 | [FIFO Order Allocator](https://trueinterview.io/questions/airbnb-fifo-order-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
 | [Recipe Management System](https://trueinterview.io/questions/oa-recipe-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad | Software Engineer | 2026-07 |
 | [Parcel Tracking System](https://trueinterview.io/questions/oa-parcel-tracking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | Mid, Senior | Software Engineer | 2026-07 |

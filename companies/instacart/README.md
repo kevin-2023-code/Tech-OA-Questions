@@ -4,7 +4,7 @@
 
 [Practice Instacart OA questions on TrueInterview →](https://trueinterview.io/problems/company/instacart?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-17 online assessment questions reported at Instacart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+16 online assessment questions reported at Instacart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -12,7 +12,6 @@
 | [Full-Stack AI-Pairing Assessment](https://trueinterview.io/questions/full-stack-ai-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | CodeSignal | Hard | New grad, Mid, Senior | Software Engineer | 2026-10 |
 | [Fix Backend Filtering for Book Search Results](https://trueinterview.io/questions/instacart-fix-backend-filtering-for-book-search-results?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Easy | Senior | Backend Engineer | 2026-10 |
 | [Debug Search and Stock Behavior in a Library Application](https://trueinterview.io/questions/debug-search-and-stock-behavior-in-a-library-application?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Senior | Software Engineer | 2026-09 |
-| [Calculate the Lowest Price with Discounts](https://trueinterview.io/questions/instacart-calculate-the-lowest-price-with-discounts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
 | [Choose the Cheapest SKU Promotion](https://trueinterview.io/questions/instacart-choose-the-cheapest-sku-promotion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
 | [Evaluate Variable Assignments](https://trueinterview.io/questions/instacart-evaluate-variable-assignments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
 | [Shopping Cart Total with Invalid Item Filtering](https://trueinterview.io/questions/instacart-shopping-cart-total-with-invalid-item-filtering?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |

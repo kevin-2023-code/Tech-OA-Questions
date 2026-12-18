@@ -4,12 +4,13 @@
 
 [Practice Hudson River Trading OA questions on TrueInterview →](https://trueinterview.io/problems/company/hudson-river-trading?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-5 online assessment questions reported at Hudson River Trading, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at Hudson River Trading, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Reversi Move Simulation](https://trueinterview.io/questions/reversi-move-simulation-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Quantitative Finance | 2026-09 |
 | [Two Sum Existence](https://trueinterview.io/questions/hudson-river-trading-two-sum-existence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2026-07 |
+| [Sawtooth (Alternating Parity) Subarray Count](https://trueinterview.io/questions/sawtooth-subarray-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | New grad, Mid | Software Engineer | 2026-01 |
 | [Implement a Coroutine Step by Step](https://trueinterview.io/questions/hudson-river-trading-implement-a-coroutine-step-by-step?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2025-03 |
 | [Fancy Number](https://trueinterview.io/questions/hudson-river-trading-fancy-number?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Quantitative Finance | - |
 | [Travese and Merge Two N-ary Trees](https://trueinterview.io/questions/hudson-river-trading-travese-and-merge-two-n-ary-trees?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Quantitative Finance | - |
