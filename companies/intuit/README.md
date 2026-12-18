@@ -9,7 +9,7 @@
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Bash Largest File from Listing Output](https://trueinterview.io/questions/bash-largest-file-from-ls-output?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-01 |
-| [DNA Substring Palindrome Cost Sum](https://trueinterview.io/questions/dna-substring-palindrome-cost-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-12 |
+| [Total Cost to Convert All Substrings into Palindromes](https://trueinterview.io/questions/dna-substring-palindrome-cost-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-12 |
 | [Transactions Status Report SQL](https://trueinterview.io/questions/transactions-status-report-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad | Data Scientist | 2025-12 |
 | [Clean String: Remove Punctuation and Stop Words](https://trueinterview.io/questions/clean-string-remove-punctuation-stop-words?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-11 |
 | [Three-Column Grid Coloring Count](https://trueinterview.io/questions/three-column-grid-coloring-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2025-11 |

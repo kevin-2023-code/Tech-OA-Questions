@@ -4,7 +4,7 @@
 
 [Practice Pinterest OA questions on TrueInterview →](https://trueinterview.io/problems/company/pinterest?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-12 online assessment questions reported at Pinterest, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+13 online assessment questions reported at Pinterest, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -14,6 +14,7 @@
 | [Top Two Categories by Engagement Rate per Country](https://trueinterview.io/questions/pinterest-top-two-categories-by-engagement-rate-per-country?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Mid | Data Scientist | 2026-09 |
 | [MCQ + NN Forward + Coding + ML Implementations)](https://trueinterview.io/questions/mle-intern-codesignal-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | CodeSignal | - | New grad | Machine Learning Engineer | 2026-06 |
 | [Check If All Numbers in a Window Are Monotonic](https://trueinterview.io/questions/pinterest-check-if-all-numbers-in-a-window-are-monotonic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-06 |
+| [Naive Bayes Implementation](https://trueinterview.io/questions/pinterest-naive-bayes-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | New grad | Machine Learning Engineer | 2026-06 |
 | [Longest Run of Identical Characters](https://trueinterview.io/questions/netflix-longest-run-of-identical-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-05 |
 | [Answer core ML fundamentals questions](https://trueinterview.io/questions/answer-core-ml-fundamentals-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior | Machine Learning Engineer | 2026-02 |
 | [Implement bagging with decision trees](https://trueinterview.io/questions/implement-bagging-with-decision-trees?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Machine Learning Engineer | 2026-02 |

@@ -4,7 +4,7 @@
 
 [Practice Amazon OA questions on TrueInterview →](https://trueinterview.io/problems/company/amazon?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-59 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+61 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -12,6 +12,7 @@
 | [Design a Food Order and Delivery Tracking System](https://trueinterview.io/questions/design-a-food-order-and-delivery-tracking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | System design | - | Medium | Mid, Senior | Backend Engineer | 2026-10 |
 | [Service Instance Rating Threshold](https://trueinterview.io/questions/max-k-instances-rated-at-least-k?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
 | [AI Assistant Repo Bug-Fix](https://trueinterview.io/questions/ai-assistant-repo-bug-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-10 |
+| [Debug a Movie DB Watchlist Full-Stack Project](https://trueinterview.io/questions/amazon-debug-a-movie-db-watchlist-full-stack-project?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | Intern, New grad, Mid, Senior | Frontend Engineer | 2026-10 |
 | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Backend Engineer | 2026-10 |
 | [Delivery-Center Grid — Minimum Inconvenience](https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | Software Engineer | 2026-10 |
 | [Design a TTL-Aware LRU Cache Without Full Expiration Scans](https://trueinterview.io/questions/design-a-ttl-aware-lru-cache-without-full-expiration-scans?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid, Senior | Software Engineer | 2026-10 |
@@ -28,6 +29,7 @@
 | [Debug Failing Tests in a Django Movie Search and Filter API](https://trueinterview.io/questions/debug-failing-tests-in-a-django-movie-search-and-filter-api?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | Mid | Backend Engineer | 2026-09 |
 | [Binary Array Rearrangement](https://trueinterview.io/questions/binary-array-minimum-adjacent-swaps?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |
 | [Drone Delivery on a Hub Ring — Minimum Travel](https://trueinterview.io/questions/drone-hub-ring-min-travel?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-09 |
+| [Fix Django Post Creation API](https://trueinterview.io/questions/amazon-fix-django-post-creation-api?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | New grad, Mid | Backend Engineer | 2026-09 |
 | [Frequent Page Visit Pattern](https://trueinterview.io/questions/amazon-frequent-page-visit-pattern?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
 | [Inventory Allocation by Bid Priority](https://trueinterview.io/questions/inventory-allocation-bid-priority?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-09 |
 | [Make Power Non-decreasing](https://trueinterview.io/questions/make-power-non-decreasing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-09 |

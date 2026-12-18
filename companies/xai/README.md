@@ -10,4 +10,4 @@
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Fixed-Window Token Limiter](https://trueinterview.io/questions/xai-fixed-window-token-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Backend Engineer | 2026-09 |
 | [In-Memory Database — Levels 1–4 (TTL + Backup/Restore)](https://trueinterview.io/questions/in-memory-database-ttl-backup?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Hard | New grad, Mid, Senior | Backend Engineer | 2026-04 |
-| [Twitter Insight Platform](https://trueinterview.io/questions/twitter-insight-platform-take-home?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | CodeSignal | Hard | Mid, Senior | Backend Engineer | 2026-01 |
+| [Twitter Insight Platform](https://trueinterview.io/questions/twitter-insight-platform-take-home?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Hard | Mid, Senior | Backend Engineer | 2026-01 |

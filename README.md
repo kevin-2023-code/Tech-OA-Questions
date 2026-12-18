@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions candidates reported at tech companies, one folder per company.
 
-**Snapshot as of 2026-12-18: 886 OA questions from 117 companies.**
+**Snapshot as of 2026-12-18: 888 OA questions from 115 companies.**
 
 The question pages are on [TrueInterview](https://trueinterview.io?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions).
 
@@ -31,14 +31,14 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 
 | Company | OA questions | Newest OA |
 | :-- | --: | :-- |
-| [Amazon](companies/amazon/README.md) | 59 | 2026-11 |
+| [Amazon](companies/amazon/README.md) | 61 | 2026-11 |
 | [Capital One](companies/capital-one/README.md) | 55 | 2026-10 |
 | [Google](companies/google/README.md) | 34 | 2026-11 |
 | [ByteDance](companies/bytedance/README.md) | 32 | 2026-10 |
-| [Meta](companies/meta/README.md) | 31 | 2026-10 |
 | [Goldman Sachs](companies/goldman-sachs/README.md) | 30 | 2026-10 |
+| [Meta](companies/meta/README.md) | 30 | 2026-10 |
+| [Uber](companies/uber/README.md) | 30 | 2026-11 |
 | [Stripe](companies/stripe/README.md) | 29 | 2026-10 |
-| [Uber](companies/uber/README.md) | 29 | 2026-11 |
 | [Microsoft](companies/microsoft/README.md) | 26 | 2026-11 |
 | [Salesforce](companies/salesforce/README.md) | 26 | 2026-10 |
 | [Akuna Capital](companies/akuna-capital/README.md) | 23 | 2026-08 |
@@ -48,10 +48,10 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Coinbase](companies/coinbase/README.md) | 19 | 2026-10 |
 | [Cisco](companies/cisco/README.md) | 18 | 2026-10 |
 | [JPMorgan](companies/jpmorgan/README.md) | 18 | 2026-10 |
-| [Ramp](companies/ramp/README.md) | 17 | 2026-11 |
+| [Ramp](companies/ramp/README.md) | 18 | 2026-11 |
+| [Instacart](companies/instacart/README.md) | 17 | 2026-11 |
 | [Two Sigma](companies/two-sigma/README.md) | 17 | 2026-10 |
 | [Apple](companies/apple/README.md) | 16 | 2026-10 |
-| [Instacart](companies/instacart/README.md) | 16 | 2026-11 |
 | [Point72](companies/point72/README.md) | 16 | 2026-08 |
 | [Anthropic](companies/anthropic/README.md) | 15 | 2026-09 |
 | [Bitkernel](companies/bitkernel/README.md) | 15 | 2025-10 |
@@ -61,8 +61,8 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Snowflake](companies/snowflake/README.md) | 14 | 2026-08 |
 | [Squarepoint](companies/squarepoint/README.md) | 14 | 2026-10 |
 | [Airbnb](companies/airbnb/README.md) | 13 | 2026-10 |
+| [Pinterest](companies/pinterest/README.md) | 13 | 2026-10 |
 | [SIG](companies/sig/README.md) | 13 | 2026-10 |
-| [Pinterest](companies/pinterest/README.md) | 12 | 2026-10 |
 | [Confluent](companies/confluent/README.md) | 11 | 2026-10 |
 | [Waymo](companies/waymo/README.md) | 11 | 2026-09 |
 | [Oracle](companies/oracle/README.md) | 10 | 2026-08 |
@@ -117,7 +117,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [IMC](companies/imc/README.md) | 2 | 2025-12 |
 | [Lead Bank](companies/lead-bank/README.md) | 2 | 2026-05 |
 | [MongoDB](companies/mongodb/README.md) | 2 | 2026-08 |
-| [Okta](companies/okta/README.md) | 2 | 2025-11 |
+| [Okta](companies/okta/README.md) | 2 | 2025-12 |
 | [Rubrik](companies/rubrik/README.md) | 2 | 2025-02 |
 | [Vanta](companies/vanta/README.md) | 2 | 2026-07 |
 | [Voleon](companies/voleon/README.md) | 2 | 2026-08 |
@@ -136,7 +136,6 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [FalconX](companies/falconx/README.md) | 1 | 2026-09 |
 | [Figma](companies/figma/README.md) | 1 | 2026-08 |
 | [Glean](companies/glean/README.md) | 1 | 2026-11 |
-| [Harvey](companies/harvey/README.md) | 1 | 2026-07 |
 | [Houzz](companies/houzz/README.md) | 1 | 2026-09 |
 | [Jane Street](companies/jane-street/README.md) | 1 | 2026-08 |
 | [Lyft](companies/lyft/README.md) | 1 | 2026-09 |
@@ -146,7 +145,6 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Ro Co](companies/ro-co/README.md) | 1 | 2026-09 |
 | [Robinhood](companies/robinhood/README.md) | 1 | 2026-04 |
 | [Rokt](companies/rokt/README.md) | 1 | 2026-10 |
-| [State](companies/state/README.md) | 1 | 2026-10 |
 | [Verkada](companies/verkada/README.md) | 1 | 2026-08 |
 
 ## Contributing

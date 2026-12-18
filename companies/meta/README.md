@@ -4,7 +4,7 @@
 
 [Practice Meta OA questions on TrueInterview →](https://trueinterview.io/problems/company/meta?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-31 online assessment questions reported at Meta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+30 online assessment questions reported at Meta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -37,5 +37,4 @@
 | [Minimal Board Length for Holes](https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | - |
 | [SQL Query for Connected Ad Tables](https://trueinterview.io/questions/meta-sql-query-for-connected-ad-tables?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad, Mid | Data Scientist | - |
 | [SQL Query for Data Processing](https://trueinterview.io/questions/meta-sql-query-for-data-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern, New grad | Data Scientist | - |
-| [Sum of Elements Between Two Numbers](https://trueinterview.io/questions/meta-sum-of-elements-between-two-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | - |
 | [Top 3 Customers by Book Purchases in Specific Categories](https://trueinterview.io/questions/meta-top-3-customers-by-book-purchases-in-specific-categories?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad, Mid, Senior | Data Scientist | - |
