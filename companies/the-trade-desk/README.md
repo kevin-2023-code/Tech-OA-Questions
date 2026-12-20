@@ -4,11 +4,13 @@
 
 [Practice The Trade Desk OA questions on TrueInterview →](https://trueinterview.io/problems/company/the-trade-desk?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-9 online assessment questions reported at The Trade Desk, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+11 online assessment questions reported at The Trade Desk, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Temporal Key-Field Database with Prefix Scans](https://trueinterview.io/questions/trade-desk-temporal-key-field-database--95cb99a3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid, Senior | - | 2026-11 |
 | [Fetch and Cache Daily Stock Prices Across a Date Range](https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Hard | Mid | Software Engineer | 2026-09 |
+| [Cloud Storage System (4 Levels)](https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-09 |
 | [Process Operations in a Timestamped In-Memory Database](https://trueinterview.io/questions/process-operations-in-a-timestamped-in-memory-database?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | Mid | Software Engineer | 2026-08 |
 | [Interpolate Y-Value for Given X-Value](https://trueinterview.io/questions/tradedesk-interpolate-y-value-for-given-x-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | Software Engineer | 2025-12 |
 | [Best Square Window by Border Sum and Distinct Border Values](https://trueinterview.io/questions/matrix-frame-max-border-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | - |

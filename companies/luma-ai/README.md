@@ -4,10 +4,14 @@
 
 [Practice Luma AI OA questions on TrueInterview →](https://trueinterview.io/problems/company/luma-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 online assessment questions reported at Luma AI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+7 online assessment questions reported at Luma AI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Center Crop a Grayscale Image](https://trueinterview.io/questions/luma-ai-center-crop--89c2dd61?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | - | 2026-11 |
+| [Build a Gaussian Blur Kernel](https://trueinterview.io/questions/luma-ai-gaussian-blur-kernel--f92d7255?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | - | 2026-09 |
+| [Impute Missing Values and Normalize Columns](https://trueinterview.io/questions/luma-ai-impute-and-normalize-columns--dc85e2b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | - | 2026-09 |
+| [Triangle Flags from Adjacent Elements](https://trueinterview.io/questions/luma-ai-adjacent-triangle-flags--731aeb44?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | - | 2026-09 |
 | [Copy an Image Matrix](https://trueinterview.io/questions/luma-ai-copy-an-image-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-06 |
 | [Implement Softmax](https://trueinterview.io/questions/luma-ai-implement-softmax?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Machine Learning Engineer | 2026-06 |
 | [Transpose an Image Matrix](https://trueinterview.io/questions/luma-ai-transpose-an-image-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-06 |

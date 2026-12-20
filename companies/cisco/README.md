@@ -4,11 +4,15 @@
 
 [Practice Cisco OA questions on TrueInterview →](https://trueinterview.io/problems/company/cisco?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-18 online assessment questions reported at Cisco, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+22 online assessment questions reported at Cisco, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-10 |
+| [Auction Sniping Window Minimum](https://trueinterview.io/questions/cisco-auction-sniping-window-minimum--31c17e95?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | - | 2026-11 |
+| [Drone Delivery with Battery Swap Stations](https://trueinterview.io/questions/cisco-drone-delivery-battery-swaps--e9fa5b65?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | - | 2026-11 |
+| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid, Senior | Software Engineer | 2026-11 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | 2026-10 |
+| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid, Senior | Quantitative Finance | 2026-09 |
 | [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
 | [Look-and-Say Sequence](https://trueinterview.io/questions/look-and-say-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-09 |
 | [Add Two Reversed Digit Lists](https://trueinterview.io/questions/add-two-reversed-digit-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2025-09 |

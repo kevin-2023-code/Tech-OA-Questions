@@ -4,11 +4,19 @@
 
 [Practice Palantir OA questions on TrueInterview →](https://trueinterview.io/problems/company/palantir?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 online assessment questions reported at Palantir, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+12 online assessment questions reported at Palantir, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Apply Item Coupons with Exact Per-Item Cent Rounding](https://trueinterview.io/questions/apply-item-coupons-with-exact-per-item-cent-rounding?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-08 |
-| [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-08 |
+| [Apply Item Coupons with Exact Per-Item Cent Rounding](https://trueinterview.io/questions/apply-item-coupons-with-exact-per-item-cent-rounding?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-11 |
+| [Benchmarking Tool Report](https://trueinterview.io/questions/palantir-benchmarking-tool-report--c01683db?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad | - | 2026-11 |
+| [Count Fit Records Across Pages](https://trueinterview.io/questions/palantir-paginated-fit-count--3710dd6e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| [Country Population Density](https://trueinterview.io/questions/palantir-country-population-density--c5ea2da4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| [Cumulative Typosquatting Detection](https://trueinterview.io/questions/palantir-cumulative-typosquatting-detector--715f7fdb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Employee Names With Access Records](https://trueinterview.io/questions/palantir-employees-with-access-logs--0851e3cb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad | - | 2026-11 |
+| [Extraordinary Substrings](https://trueinterview.io/questions/palantir-extraordinary-substrings--acb3a9a4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Freelance Candidate Review](https://trueinterview.io/questions/palantir-freelance-candidate-review--a437261a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Intern | - | 2026-11 |
+| [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-11 |
+| [Network Formation](https://trueinterview.io/questions/palantir-network-formation--3fc56b14?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Stack Item and Category Coupons with an Eighty-Percent Cap](https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | Software Engineer | 2026-11 |
 | [Optimize Coupon Selection Under a Twenty-Point Budget](https://trueinterview.io/questions/optimize-coupon-selection-under-a-twenty-point-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-08 |
-| [Stack Item and Category Coupons with an Eighty-Percent Cap](https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-08 |

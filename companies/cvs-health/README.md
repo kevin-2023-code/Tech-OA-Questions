@@ -4,10 +4,9 @@
 
 [Practice CVS Health OA questions on TrueInterview →](https://trueinterview.io/problems/company/cvs-health?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 online assessment questions reported at CVS Health, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at CVS Health, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Create and query an e-commerce schema](https://trueinterview.io/questions/create-and-query-an-e-commerce-schema?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | 2026-08 |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
 | [Create Views, Insert, and Update Correctly](https://trueinterview.io/questions/create-views-insert-and-update-correctly?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Mid, Senior | Data Scientist | - |

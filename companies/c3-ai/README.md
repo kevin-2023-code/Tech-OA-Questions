@@ -4,10 +4,17 @@
 
 [Practice C3 AI OA questions on TrueInterview →](https://trueinterview.io/problems/company/c3-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 online assessment questions reported at C3 AI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+10 online assessment questions reported at C3 AI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Palindromic Subsequences of Length K](https://trueinterview.io/questions/c3-ai-count-palindromic-subsequences-of-length-k--b0360c52?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad, Mid | - | 2026-11 |
+| [Drop Recent Duplicate Messages](https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Photo Album Insert Order](https://trueinterview.io/questions/c3-ai-photo-album-insert-order--d4dbcb31?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Prefix Scores With the Running Maximum](https://trueinterview.io/questions/c3-ai-prefix-scores-with-running-max--0901d256?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Tree Node With Maximum Beauty](https://trueinterview.io/questions/c3-ai-tree-node-maximum-beauty--71f8f79a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
 | [Star Sum: Best k-Star Sum in a Graph](https://trueinterview.io/questions/oa-star-sum-best-k-star?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad | Software Engineer | 2026-10 |
 | [Evaluate Factual Accuracy and Consistency in a Domain-Specific RAG Chatbot](https://trueinterview.io/questions/evaluate-factual-accuracy-and-consistency-in-a-domain-specific-rag-chatbot?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior | AI Engineer | 2026-10 |
+| [Largest Sub-Grid](https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HireVue | Medium | Mid, Senior | Software Engineer | 2026-09 |
+| [Array Frequency Sort](https://trueinterview.io/questions/array-frequency-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Quantitative Finance | 2026-07 |
 | [Find Sizes of Connected Components in Undirected Graph](https://trueinterview.io/questions/c3-ai-find-sizes-of-connected-components-in-undirected-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |

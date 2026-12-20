@@ -4,10 +4,12 @@
 
 [Practice Wayfair OA questions on TrueInterview →](https://trueinterview.io/problems/company/wayfair?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 online assessment questions reported at Wayfair, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+8 online assessment questions reported at Wayfair, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Smash The Bricks(NG)](https://trueinterview.io/questions/wayfair-smash-the-bricks--825d099c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | - | 2026-09 |
+| [Validating Magical Binary Strings with RegEx (NG)](https://trueinterview.io/questions/wayfair-validating-magical-binary-strings-with-regex--6fcffd3f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | - | 2026-09 |
 | [Map Letters to Distinct Values to Minimize XOR](https://trueinterview.io/questions/oa-letter-mapping-min-xor?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Hard | Senior | Software Engineer | 2026-09 |
 | [Solve SQL and Python Tasks](https://trueinterview.io/questions/solve-sql-and-python-oa-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | 2026-02 |
 | [Fewest Shipping Boxes for Item Weights + Warehouse Grid Reachability](https://trueinterview.io/questions/oa-min-boxes-and-grid-path?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | - |

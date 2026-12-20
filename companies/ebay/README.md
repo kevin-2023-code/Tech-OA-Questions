@@ -4,15 +4,17 @@
 
 [Practice eBay OA questions on TrueInterview →](https://trueinterview.io/problems/company/ebay?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-14 online assessment questions reported at eBay, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+16 online assessment questions reported at eBay, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-10 |
+| [Cloud Storage System (4 Levels)](https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-09 |
 | [Max Matrix Border Distinct Sum](https://trueinterview.io/questions/max-matrix-border-distinct-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-09 |
+| [Fit Saved Rectangles in a Box](https://trueinterview.io/questions/fit-saved-rectangles-in-a-box?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-08 |
+| [Find Matching Skeletons](https://trueinterview.io/questions/find-matching-skeletons?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-07 |
 | [Circular Storage Allocator](https://trueinterview.io/questions/circular-storage-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid | Software Engineer | 2026-06 |
 | [Count and Flip Binary Operations](https://trueinterview.io/questions/count-and-flip-binary-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |
-| [Find Matching Skeletons](https://trueinterview.io/questions/find-matching-skeletons?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-06 |
-| [Fit Saved Rectangles in a Box](https://trueinterview.io/questions/fit-saved-rectangles-in-a-box?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | Software Engineer | 2026-06 |
 | [Match Cyclic Shift to Descending Sequence](https://trueinterview.io/questions/match-cyclic-shift-to-descending-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | 2026-06 |
 | [Obstacle Placement and Block Check](https://trueinterview.io/questions/obstacle-placement-and-block-check?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-06 |
 | [Hash Map Counting / Lookup Problem](https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-06 |

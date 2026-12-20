@@ -8,7 +8,7 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
+| [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-07 |
 | [Second Most Frequent Tag from Flattened Triples](https://trueinterview.io/questions/sofi-second-most-frequent-tag-from-flattened-triples?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-03 |
 | [Count Same-Bit Numbers](https://trueinterview.io/questions/count-same-bit-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-01 |
 | [Maximum Positive Prefixes](https://trueinterview.io/questions/maximum-positive-prefixes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-01 |

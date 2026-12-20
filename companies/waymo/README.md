@@ -4,15 +4,13 @@
 
 [Practice Waymo OA questions on TrueInterview →](https://trueinterview.io/problems/company/waymo?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-11 online assessment questions reported at Waymo, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+9 online assessment questions reported at Waymo, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Match Dictionary Words After Collapsing Consecutive Duplicates](https://trueinterview.io/questions/waymo-match-dictionary-words-after-collapsing-consecutive-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
-| [Random Access in Run-Length Encoded Data](https://trueinterview.io/questions/waymo-random-access-in-run-length-encoded-data?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
 | [Count Frequencies in a Bounded Integer Array](https://trueinterview.io/questions/waymo-count-frequencies-in-a-bounded-integer-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
 | [Format Bytes as a Hexdump with ASCII Preview](https://trueinterview.io/questions/waymo-format-bytes-as-a-hexdump-with-ascii-preview?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
 | [7-Day Inactive Users](https://trueinterview.io/questions/7-day-inactive-users?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad | Data Scientist | 2026-07 |
 | [Evaluate Smart Wait Launch Impact](https://trueinterview.io/questions/evaluate-smart-wait-launch-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | New grad | Data Scientist | 2026-07 |
 | [Implement Safe Average Function](https://trueinterview.io/questions/implement-safe-average-function?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |

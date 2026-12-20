@@ -4,14 +4,28 @@
 
 [Practice OpenAI OA questions on TrueInterview →](https://trueinterview.io/problems/company/openai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-9 online assessment questions reported at OpenAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+23 online assessment questions reported at OpenAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Cogwheel Rotation Directions](https://trueinterview.io/questions/openai-cogwheel-rotation-directions--cd0f5cac?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Digit-Sum Sequence Join Point](https://trueinterview.io/questions/openai-digit-sum-sequence-join--7a2b3190?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Invert or Blur an Image](https://trueinterview.io/questions/openai-invert-or-blur-image--e10fb6b1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
+| [Macaron Order Price](https://trueinterview.io/questions/openai-macaron-order-price--6b1e7ffb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Minimum Dining Table Rotations](https://trueinterview.io/questions/openai-minimum-dining-table-rotations--cf155d92?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Optimal First-Player Card Score](https://trueinterview.io/questions/openai-optimal-first-player-card-score--882257bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | - | 2026-11 |
+| [Repair One Movement Instruction](https://trueinterview.io/questions/openai-repair-one-movement-instruction--8c6292ea?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
+| [Shortest Atom Action Path](https://trueinterview.io/questions/openai-shortest-atom-action-path--404b5c5a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | - | 2026-11 |
+| [Simplify a Quadratic Expression](https://trueinterview.io/questions/openai-simplify-quadratic-expression--b06aa112?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | - | 2026-11 |
+| [Count Matching Regions in Two Binary Grids](https://trueinterview.io/questions/openai-count-matching-grid-regions--fd71be38?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Password Clues and the Next Command](https://trueinterview.io/questions/openai-password-clues-next-command--848b8494?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-10 |
 | [Simple Network: Endpoint or Cycle-Closing Node](https://trueinterview.io/questions/openai-simple-network-endpoint-or-cycle-closing-node?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
+| [Largest Sub-Grid](https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HireVue | Medium | Mid, Senior | Software Engineer | 2026-09 |
 | [1-Nearest Neighbor Classification with Manhattan Distance](https://trueinterview.io/questions/openai-1-nearest-neighbor-classification-with-manhattan-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
 | [Event Counting in a 15-Minute Sliding Window](https://trueinterview.io/questions/openai-event-counting-in-a-15-minute-sliding-window?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
 | [Time-Based Key-Value Store with Production Testing](https://trueinterview.io/questions/time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Hard | Mid | Software Engineer | 2026-09 |
+| [Backpropagation Through Sort and Median](https://trueinterview.io/questions/openai-backpropagation-through-sort-and-median--e55d5726?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | - | 2026-07 |
 | [GPU Credit Calculator](https://trueinterview.io/questions/openai-gpu-credit-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-06 |
 | [Toy Language Interpreter](https://trueinterview.io/questions/openai-toy-language-interpreter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-05 |
 | [Basic SQL Querying (Filtering, Aggregation, Join, Window Functions)](https://trueinterview.io/questions/openai-basic-sql-querying-filtering-aggregation-join-window-functions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Senior | Data Scientist | 2026-02 |

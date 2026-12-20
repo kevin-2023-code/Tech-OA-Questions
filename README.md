@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions candidates reported at tech companies, one folder per company.
 
-**Snapshot as of 2026-12-20: 878 OA questions from 124 companies.**
+**Snapshot as of 2026-12-20: 2,064 OA questions from 288 companies.**
 
 The question pages are on [TrueInterview](https://trueinterview.io?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions).
 
@@ -31,130 +31,294 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 
 | Company | OA questions | Newest OA |
 | :-- | --: | :-- |
-| [Amazon](companies/amazon/README.md) | 62 | 2026-11 |
-| [Capital One](companies/capital-one/README.md) | 54 | 2026-10 |
-| [ByteDance](companies/bytedance/README.md) | 33 | 2026-10 |
-| [Google](companies/google/README.md) | 32 | 2026-11 |
-| [Meta](companies/meta/README.md) | 30 | 2026-10 |
-| [Uber](companies/uber/README.md) | 30 | 2026-11 |
-| [Goldman Sachs](companies/goldman-sachs/README.md) | 29 | 2026-10 |
-| [Stripe](companies/stripe/README.md) | 29 | 2026-10 |
-| [Microsoft](companies/microsoft/README.md) | 27 | 2026-11 |
-| [Salesforce](companies/salesforce/README.md) | 26 | 2026-10 |
-| [Akuna Capital](companies/akuna-capital/README.md) | 23 | 2026-08 |
-| [IBM](companies/ibm/README.md) | 23 | 2026-10 |
-| [Upstart](companies/upstart/README.md) | 22 | 2026-10 |
-| [Optiver](companies/optiver/README.md) | 20 | 2026-08 |
-| [Coinbase](companies/coinbase/README.md) | 19 | 2026-10 |
-| [Cisco](companies/cisco/README.md) | 18 | 2026-10 |
-| [JPMorgan](companies/jpmorgan/README.md) | 18 | 2026-10 |
-| [Ramp](companies/ramp/README.md) | 18 | 2026-11 |
-| [Two Sigma](companies/two-sigma/README.md) | 17 | 2026-10 |
-| [Apple](companies/apple/README.md) | 16 | 2026-10 |
+| [Amazon](companies/amazon/README.md) | 111 | 2026-11 |
+| [ZipRecruiter](companies/ziprecruiter/README.md) | 89 | 2026-11 |
+| [Capital One](companies/capital-one/README.md) | 71 | 2026-11 |
+| [Intuit](companies/intuit/README.md) | 71 | 2026-11 |
+| [Microsoft](companies/microsoft/README.md) | 61 | 2026-11 |
+| [Adobe](companies/adobe/README.md) | 52 | 2026-11 |
+| [Visa](companies/visa/README.md) | 52 | 2026-11 |
+| [Google](companies/google/README.md) | 50 | 2026-11 |
+| [IBM](companies/ibm/README.md) | 50 | 2026-11 |
+| [JPMorgan](companies/jpmorgan/README.md) | 49 | 2026-11 |
+| [Stripe](companies/stripe/README.md) | 47 | 2026-11 |
+| [Expedia](companies/expedia/README.md) | 46 | 2026-11 |
+| [ByteDance](companies/bytedance/README.md) | 42 | 2026-11 |
+| [Goldman Sachs](companies/goldman-sachs/README.md) | 42 | 2026-11 |
+| [Salesforce](companies/salesforce/README.md) | 41 | 2026-11 |
+| [Uber](companies/uber/README.md) | 40 | 2026-11 |
+| [Meta](companies/meta/README.md) | 37 | 2026-11 |
+| [Atlassian](companies/atlassian/README.md) | 35 | 2026-11 |
+| [IMC](companies/imc/README.md) | 35 | 2026-11 |
+| [Akuna Capital](companies/akuna-capital/README.md) | 34 | 2026-11 |
+| [Airbnb](companies/airbnb/README.md) | 32 | 2026-11 |
+| [Nutanix](companies/nutanix/README.md) | 31 | 2026-11 |
+| [Wells Fargo](companies/wells-fargo/README.md) | 31 | 2026-11 |
+| [Roblox](companies/roblox/README.md) | 30 | 2026-11 |
+| [Optiver](companies/optiver/README.md) | 28 | 2026-11 |
+| [Rippling](companies/rippling/README.md) | 27 | 2026-11 |
+| [SIG](companies/sig/README.md) | 27 | 2026-11 |
+| [Upstart](companies/upstart/README.md) | 26 | 2026-11 |
+| [OpenAI](companies/openai/README.md) | 23 | 2026-11 |
+| [Bloomberg](companies/bloomberg/README.md) | 22 | 2026-11 |
+| [Cisco](companies/cisco/README.md) | 22 | 2026-11 |
+| [Hudson River Trading](companies/hudson-river-trading/README.md) | 22 | 2026-11 |
+| [Infosys](companies/infosys/README.md) | 22 | 2026-11 |
+| [Citadel](companies/citadel/README.md) | 21 | 2026-11 |
+| [Coinbase](companies/coinbase/README.md) | 21 | 2026-11 |
+| [Apple](companies/apple/README.md) | 20 | 2026-11 |
+| [Marshall Wace](companies/marshall-wace/README.md) | 20 | 2026-11 |
+| [Morgan Stanley](companies/morgan-stanley/README.md) | 20 | 2026-11 |
+| [Two Sigma](companies/two-sigma/README.md) | 20 | 2026-11 |
+| [NVIDIA](companies/nvidia/README.md) | 19 | 2026-11 |
+| [Point72](companies/point72/README.md) | 19 | 2026-11 |
+| [Ramp](companies/ramp/README.md) | 19 | 2026-11 |
+| [Snowflake](companies/snowflake/README.md) | 19 | 2026-11 |
+| [Squarepoint](companies/squarepoint/README.md) | 19 | 2026-11 |
+| [Anthropic](companies/anthropic/README.md) | 17 | 2026-11 |
+| [Inmobi](companies/inmobi/README.md) | 17 | 2026-11 |
+| [eBay](companies/ebay/README.md) | 16 | 2026-10 |
 | [Instacart](companies/instacart/README.md) | 16 | 2026-11 |
-| [Point72](companies/point72/README.md) | 16 | 2026-08 |
-| [Anthropic](companies/anthropic/README.md) | 15 | 2026-09 |
 | [Bitkernel](companies/bitkernel/README.md) | 15 | 2025-10 |
-| [Citadel](companies/citadel/README.md) | 15 | 2026-10 |
-| [eBay](companies/ebay/README.md) | 14 | 2026-09 |
-| [Netflix](companies/netflix/README.md) | 14 | 2026-10 |
-| [Snowflake](companies/snowflake/README.md) | 14 | 2026-08 |
-| [Squarepoint](companies/squarepoint/README.md) | 14 | 2026-10 |
-| [Pinterest](companies/pinterest/README.md) | 13 | 2026-10 |
-| [Airbnb](companies/airbnb/README.md) | 12 | 2026-10 |
-| [SIG](companies/sig/README.md) | 12 | 2026-10 |
-| [Confluent](companies/confluent/README.md) | 11 | 2026-10 |
-| [Oracle](companies/oracle/README.md) | 11 | 2026-08 |
-| [Visa](companies/visa/README.md) | 11 | 2026-08 |
-| [Waymo](companies/waymo/README.md) | 11 | 2026-09 |
-| [Roblox](companies/roblox/README.md) | 10 | 2026-10 |
-| [HubSpot](companies/hubspot/README.md) | 9 | 2026-06 |
-| [OpenAI](companies/openai/README.md) | 9 | 2026-10 |
-| [The Trade Desk](companies/the-trade-desk/README.md) | 9 | 2026-09 |
-| [Boston Consulting Group](companies/boston-consulting-group/README.md) | 8 | 2026-09 |
+| [Boston Consulting Group](companies/boston-consulting-group/README.md) | 15 | 2026-11 |
+| [Bank Of America](companies/bank-of-america/README.md) | 14 | 2026-11 |
+| [DocuSign](companies/docusign/README.md) | 14 | 2026-11 |
+| [DRW](companies/drw/README.md) | 14 | 2026-11 |
+| [Agoda](companies/agoda/README.md) | 13 | 2026-11 |
+| [Confluent](companies/confluent/README.md) | 13 | 2026-11 |
+| [D. E. Shaw](companies/d-e-shaw/README.md) | 13 | 2026-11 |
+| [Deloitte](companies/deloitte/README.md) | 13 | 2026-11 |
+| [Millennium](companies/millennium/README.md) | 13 | 2026-11 |
+| [Scale AI](companies/scale-ai/README.md) | 13 | 2026-11 |
+| [Indeed](companies/indeed/README.md) | 12 | 2026-11 |
+| [Netflix](companies/netflix/README.md) | 12 | 2026-11 |
+| [Palantir](companies/palantir/README.md) | 12 | 2026-11 |
+| [Tesla](companies/tesla/README.md) | 12 | 2026-11 |
+| [Hsbc](companies/hsbc/README.md) | 11 | 2026-11 |
+| [Pinterest](companies/pinterest/README.md) | 11 | 2026-10 |
+| [The Trade Desk](companies/the-trade-desk/README.md) | 11 | 2026-11 |
+| [Walmart Labs](companies/walmart-labs/README.md) | 11 | 2026-11 |
+| [Arcesium](companies/arcesium/README.md) | 10 | 2026-11 |
+| [C3 AI](companies/c3-ai/README.md) | 10 | 2026-11 |
+| [HubSpot](companies/hubspot/README.md) | 10 | 2026-09 |
+| [Jane Street](companies/jane-street/README.md) | 10 | 2026-11 |
+| [Oracle](companies/oracle/README.md) | 10 | 2026-08 |
+| [Virtu Financial](companies/virtu-financial/README.md) | 10 | 2026-11 |
+| [Abridge](companies/abridge/README.md) | 9 | 2026-11 |
+| [Lseg](companies/lseg/README.md) | 9 | 2026-11 |
+| [PayPal](companies/paypal/README.md) | 9 | 2026-11 |
+| [Shopify](companies/shopify/README.md) | 9 | 2026-11 |
+| [Vanguard](companies/vanguard/README.md) | 9 | 2026-11 |
+| [Waymo](companies/waymo/README.md) | 9 | 2026-09 |
+| [Chubb](companies/chubb/README.md) | 8 | 2026-11 |
+| [Cresta](companies/cresta/README.md) | 8 | 2026-11 |
+| [Flexport](companies/flexport/README.md) | 8 | 2026-11 |
 | [LinkedIn](companies/linkedin/README.md) | 8 | 2026-10 |
-| [Tesla](companies/tesla/README.md) | 8 | 2026-08 |
+| [Peoplestrong](companies/peoplestrong/README.md) | 8 | 2026-11 |
+| [Wayfair](companies/wayfair/README.md) | 8 | 2026-09 |
+| [Accenture](companies/accenture/README.md) | 7 | 2026-11 |
 | [DoorDash](companies/doordash/README.md) | 7 | 2026-09 |
-| [Expedia](companies/expedia/README.md) | 7 | 2026-07 |
-| [Intuit](companies/intuit/README.md) | 7 | 2026-01 |
 | [Jumptrading](companies/jumptrading/README.md) | 7 | 2026-08 |
-| [Rippling](companies/rippling/README.md) | 7 | 2026-10 |
-| [Atlassian](companies/atlassian/README.md) | 6 | 2026-10 |
-| [Bloomberg](companies/bloomberg/README.md) | 6 | 2026-10 |
-| [Hudson River Trading](companies/hudson-river-trading/README.md) | 6 | 2026-09 |
-| [PayPal](companies/paypal/README.md) | 6 | 2026-10 |
-| [Walmart Labs](companies/walmart-labs/README.md) | 6 | 2026-09 |
-| [Wayfair](companies/wayfair/README.md) | 6 | 2026-09 |
-| [Databricks](companies/databricks/README.md) | 5 | 2026-10 |
-| [NVIDIA](companies/nvidia/README.md) | 5 | 2026-08 |
-| [Shopify](companies/shopify/README.md) | 5 | 2026-06 |
-| [Snapchat](companies/snapchat/README.md) | 5 | 2026-10 |
-| [Abridge](companies/abridge/README.md) | 4 | 2026-10 |
-| [Applied Intuition](companies/applied-intuition/README.md) | 4 | 2026-09 |
-| [Cresta](companies/cresta/README.md) | 4 | 2026-10 |
+| [Luma AI](companies/luma-ai/README.md) | 7 | 2026-11 |
+| [MathWorks](companies/mathworks/README.md) | 7 | 2026-11 |
+| [Wolverine Trading](companies/wolverine-trading/README.md) | 7 | 2026-11 |
+| [American Express](companies/american-express/README.md) | 6 | 2026-11 |
+| [Databricks](companies/databricks/README.md) | 6 | 2026-11 |
+| [Duolingo](companies/duolingo/README.md) | 6 | 2026-11 |
+| [Headlands](companies/headlands/README.md) | 6 | 2026-11 |
+| [AMD](companies/amd/README.md) | 5 | 2026-11 |
+| [Applied Intuition](companies/applied-intuition/README.md) | 5 | 2026-11 |
+| [Disney](companies/disney/README.md) | 5 | 2026-11 |
+| [Idfc First Bank](companies/idfc-first-bank/README.md) | 5 | 2026-11 |
+| [Perplexity](companies/perplexity/README.md) | 5 | 2026-11 |
+| [Persona](companies/persona/README.md) | 5 | 2026-11 |
+| [Purestorage](companies/purestorage/README.md) | 5 | 2026-10 |
+| [Rubrik](companies/rubrik/README.md) | 5 | 2026-11 |
+| [WeRide](companies/weride/README.md) | 5 | 2026-11 |
+| [xAI](companies/xai/README.md) | 5 | 2026-11 |
+| [Barclays](companies/barclays/README.md) | 4 | 2026-11 |
+| [Blackrock](companies/blackrock/README.md) | 4 | 2026-11 |
 | [Datadog](companies/datadog/README.md) | 4 | 2026-06 |
-| [DRW](companies/drw/README.md) | 4 | 2025-11 |
-| [Palantir](companies/palantir/README.md) | 4 | 2026-08 |
-| [Perplexity](companies/perplexity/README.md) | 4 | 2026-11 |
-| [Purestorage](companies/purestorage/README.md) | 4 | 2026-10 |
-| [Reddit](companies/reddit/README.md) | 4 | 2026-09 |
+| [EPAM](companies/epam/README.md) | 4 | 2026-11 |
+| [Figma](companies/figma/README.md) | 4 | 2026-11 |
+| [Juspay](companies/juspay/README.md) | 4 | 2026-11 |
+| [Klaviyo](companies/klaviyo/README.md) | 4 | 2026-11 |
+| [Mckinsey Company](companies/mckinsey-company/README.md) | 4 | 2026-11 |
+| [Nextdoor](companies/nextdoor/README.md) | 4 | 2026-11 |
+| [Odoo](companies/odoo/README.md) | 4 | 2026-11 |
+| [PhonePe](companies/phonepe/README.md) | 4 | 2026-11 |
+| [Postman](companies/postman/README.md) | 4 | 2026-11 |
+| [Pure Storage](companies/pure-storage/README.md) | 4 | 2026-10 |
+| [Snapchat](companies/snapchat/README.md) | 4 | 2026-10 |
 | [SoFi](companies/sofi/README.md) | 4 | 2026-07 |
-| [WeRide](companies/weride/README.md) | 4 | 2026-10 |
-| [xAI](companies/xai/README.md) | 4 | 2026-09 |
-| [C3 AI](companies/c3-ai/README.md) | 3 | 2026-10 |
-| [CVS Health](companies/cvs-health/README.md) | 3 | 2026-08 |
+| [Superhuman](companies/superhuman/README.md) | 4 | 2026-11 |
+| [Alarm Com](companies/alarm-com/README.md) | 3 | 2026-11 |
+| [At T](companies/at-t/README.md) | 3 | 2026-11 |
+| [Autodesk](companies/autodesk/README.md) | 3 | 2026-11 |
+| [Auxoai](companies/auxoai/README.md) | 3 | 2026-11 |
+| [Belvedere Trading](companies/belvedere-trading/README.md) | 3 | 2026-11 |
+| [Birla Pivot](companies/birla-pivot/README.md) | 3 | 2026-11 |
+| [Bny Mellon](companies/bny-mellon/README.md) | 3 | 2026-11 |
+| [Box](companies/box/README.md) | 3 | 2026-09 |
+| [Commvault](companies/commvault/README.md) | 3 | 2026-09 |
 | [ElevenLabs](companies/elevenlabs/README.md) | 3 | 2026-10 |
 | [GEICO](companies/geico/README.md) | 3 | 2026-10 |
-| [Luma AI](companies/luma-ai/README.md) | 3 | 2026-06 |
-| [MathWorks](companies/mathworks/README.md) | 3 | 2026-10 |
-| [Nextdoor](companies/nextdoor/README.md) | 3 | 2026-09 |
-| [Okta](companies/okta/README.md) | 3 | 2026-08 |
-| [Scale AI](companies/scale-ai/README.md) | 3 | 2026-10 |
-| [Virtu Financial](companies/virtu-financial/README.md) | 3 | 2026-09 |
-| [ZipRecruiter](companies/ziprecruiter/README.md) | 3 | 2026-10 |
+| [Kickdrum](companies/kickdrum/README.md) | 3 | 2026-11 |
+| [Lenskart](companies/lenskart/README.md) | 3 | 2026-11 |
+| [Paypay](companies/paypay/README.md) | 3 | 2026-09 |
+| [Reddit](companies/reddit/README.md) | 3 | 2026-09 |
+| [Squadstack AI](companies/squadstack-ai/README.md) | 3 | 2026-11 |
+| [Target](companies/target/README.md) | 3 | 2026-11 |
+| [Tcs](companies/tcs/README.md) | 3 | 2026-11 |
+| [Trend Micro](companies/trend-micro/README.md) | 3 | 2026-09 |
+| [Walleye Capital](companies/walleye-capital/README.md) | 3 | 2026-11 |
+| [Zomato Eternal](companies/zomato-eternal/README.md) | 3 | 2026-11 |
+| [Zopsmart](companies/zopsmart/README.md) | 3 | 2026-11 |
+| [Zscaler](companies/zscaler/README.md) | 3 | 2026-11 |
+| [Adyen](companies/adyen/README.md) | 2 | 2026-11 |
 | [Affirm](companies/affirm/README.md) | 2 | - |
 | [Arista](companies/arista/README.md) | 2 | 2026-03 |
-| [Disney](companies/disney/README.md) | 2 | 2025-12 |
-| [Dropbox](companies/dropbox/README.md) | 2 | 2026-03 |
-| [IMC](companies/imc/README.md) | 2 | 2025-12 |
+| [Arm](companies/arm/README.md) | 2 | 2026-11 |
+| [Benchling](companies/benchling/README.md) | 2 | 2026-11 |
+| [Capstone Investment Advisors](companies/capstone-investment-advisors/README.md) | 2 | 2026-11 |
+| [Codeium](companies/codeium/README.md) | 2 | 2026-09 |
+| [Concentric AI](companies/concentric-ai/README.md) | 2 | 2026-08 |
+| [CVS Health](companies/cvs-health/README.md) | 2 | 2026-08 |
+| [Deutsche Bank](companies/deutsche-bank/README.md) | 2 | 2026-11 |
+| [Ec Eat Club](companies/ec-eat-club/README.md) | 2 | 2026-09 |
+| [Factset](companies/factset/README.md) | 2 | 2026-09 |
+| [Fortinet](companies/fortinet/README.md) | 2 | 2026-07 |
+| [Greyorange](companies/greyorange/README.md) | 2 | 2026-09 |
 | [Lead Bank](companies/lead-bank/README.md) | 2 | 2026-05 |
+| [Money Forward](companies/money-forward/README.md) | 2 | 2026-11 |
 | [MongoDB](companies/mongodb/README.md) | 2 | 2026-08 |
-| [Rubrik](companies/rubrik/README.md) | 2 | 2025-02 |
+| [Motive](companies/motive/README.md) | 2 | 2026-11 |
+| [Moveworks](companies/moveworks/README.md) | 2 | 2026-09 |
+| [Mygate](companies/mygate/README.md) | 2 | 2026-10 |
+| [Nielsen](companies/nielsen/README.md) | 2 | 2026-11 |
+| [Okta](companies/okta/README.md) | 2 | 2025-12 |
+| [Pinecone](companies/pinecone/README.md) | 2 | 2026-11 |
+| [Quince](companies/quince/README.md) | 2 | 2026-11 |
+| [Quora](companies/quora/README.md) | 2 | 2026-11 |
+| [Replit](companies/replit/README.md) | 2 | 2026-11 |
+| [Samsung](companies/samsung/README.md) | 2 | 2026-11 |
+| [Sedemac](companies/sedemac/README.md) | 2 | 2026-11 |
+| [Sentry](companies/sentry/README.md) | 2 | 2026-11 |
+| [ServiceNow](companies/servicenow/README.md) | 2 | 2026-11 |
+| [SpaceX](companies/spacex/README.md) | 2 | 2026-11 |
+| [Straive](companies/straive/README.md) | 2 | 2026-11 |
+| [Tower Research](companies/tower-research/README.md) | 2 | 2026-11 |
+| [Ukg](companies/ukg/README.md) | 2 | 2026-11 |
 | [Vanta](companies/vanta/README.md) | 2 | 2026-07 |
-| [Voleon](companies/voleon/README.md) | 2 | 2026-08 |
+| [Voleon](companies/voleon/README.md) | 2 | 2026-10 |
+| [Wework](companies/wework/README.md) | 2 | 2026-11 |
 | [WEX](companies/wex/README.md) | 2 | 2026-09 |
 | [Whatnot](companies/whatnot/README.md) | 2 | 2026-11 |
+| [Xperi](companies/xperi/README.md) | 2 | 2026-11 |
+| [Zalando](companies/zalando/README.md) | 2 | 2026-11 |
 | [Abnormal Security](companies/abnormal-security/README.md) | 1 | - |
 | [Airwallex](companies/airwallex/README.md) | 1 | 2026-09 |
+| [Alchemy](companies/alchemy/README.md) | 1 | 2026-11 |
+| [Alpaca](companies/alpaca/README.md) | 1 | 2026-11 |
 | [Anduril](companies/anduril/README.md) | 1 | 2026-07 |
+| [Angel One](companies/angel-one/README.md) | 1 | 2026-11 |
 | [AQR](companies/aqr/README.md) | 1 | 2026-10 |
-| [Bank Of America](companies/bank-of-america/README.md) | 1 | 2026-08 |
+| [Bamtech Media](companies/bamtech-media/README.md) | 1 | 2026-10 |
+| [Bitgo](companies/bitgo/README.md) | 1 | 2026-11 |
 | [Block](companies/block/README.md) | 1 | - |
+| [Bnp Paribas](companies/bnp-paribas/README.md) | 1 | 2026-09 |
 | [Bobyard](companies/bobyard/README.md) | 1 | 2026-04 |
+| [Braze](companies/braze/README.md) | 1 | 2026-11 |
 | [Brex](companies/brex/README.md) | 1 | 2026-09 |
-| [Docker](companies/docker/README.md) | 1 | 2026-08 |
+| [Canva](companies/canva/README.md) | 1 | 2026-09 |
+| [Capgemini](companies/capgemini/README.md) | 1 | 2025-05 |
+| [Capillary Technologies](companies/capillary-technologies/README.md) | 1 | 2025-12 |
+| [Carta](companies/carta/README.md) | 1 | 2026-11 |
+| [Cashfree](companies/cashfree/README.md) | 1 | 2026-11 |
+| [Celebal Technologies](companies/celebal-technologies/README.md) | 1 | 2026-08 |
+| [Checkr](companies/checkr/README.md) | 1 | 2026-11 |
+| [Clipboard Health](companies/clipboard-health/README.md) | 1 | 2026-11 |
+| [Cohere](companies/cohere/README.md) | 1 | 2026-11 |
+| [Cvent](companies/cvent/README.md) | 1 | 2026-11 |
+| [Dream11](companies/dream11/README.md) | 1 | 2026-09 |
+| [Dropbox](companies/dropbox/README.md) | 1 | 2026-03 |
+| [Dtcc](companies/dtcc/README.md) | 1 | 2026-11 |
+| [Epifi](companies/epifi/README.md) | 1 | 2026-11 |
 | [Ethos](companies/ethos/README.md) | 1 | 2026-08 |
+| [Evenup](companies/evenup/README.md) | 1 | 2026-09 |
+| [F5](companies/f5/README.md) | 1 | 2026-11 |
 | [Faire](companies/faire/README.md) | 1 | 2022-04 |
 | [FalconX](companies/falconx/README.md) | 1 | 2026-09 |
-| [Figma](companies/figma/README.md) | 1 | 2026-08 |
-| [General Motors](companies/general-motors/README.md) | 1 | 2026-08 |
+| [Fivetran](companies/fivetran/README.md) | 1 | 2026-11 |
+| [Fleetworks](companies/fleetworks/README.md) | 1 | 2026-11 |
+| [Flextrade](companies/flextrade/README.md) | 1 | 2025-05 |
+| [Flipkart](companies/flipkart/README.md) | 1 | 2026-07 |
+| [GE Vernova](companies/ge-vernova/README.md) | 1 | 2026-11 |
+| [Gecko Robotics](companies/gecko-robotics/README.md) | 1 | 2026-11 |
+| [General Motors](companies/general-motors/README.md) | 1 | 2026-11 |
+| [Geneva Trading](companies/geneva-trading/README.md) | 1 | 2026-09 |
 | [Glean](companies/glean/README.md) | 1 | 2026-11 |
+| [Godaddy](companies/godaddy/README.md) | 1 | 2026-11 |
+| [Goto](companies/goto/README.md) | 1 | 2026-09 |
+| [Guidewire](companies/guidewire/README.md) | 1 | 2026-09 |
+| [Hackerearth](companies/hackerearth/README.md) | 1 | 2026-11 |
+| [Hackerrank](companies/hackerrank/README.md) | 1 | 2026-09 |
+| [HashiCorp](companies/hashicorp/README.md) | 1 | 2026-11 |
+| [Honda R D](companies/honda-r-d/README.md) | 1 | 2026-11 |
 | [Houzz](companies/houzz/README.md) | 1 | 2026-09 |
-| [Infosys](companies/infosys/README.md) | 1 | 2026-08 |
-| [Jane Street](companies/jane-street/README.md) | 1 | 2026-08 |
-| [Lotusflare](companies/lotusflare/README.md) | 1 | 2026-08 |
+| [Hyperverge](companies/hyperverge/README.md) | 1 | 2026-11 |
+| [Intel](companies/intel/README.md) | 1 | 2026-11 |
+| [Ixl Learning](companies/ixl-learning/README.md) | 1 | 2026-09 |
+| [Jefferies](companies/jefferies/README.md) | 1 | 2026-10 |
+| [Kotak Mahindra Bank](companies/kotak-mahindra-bank/README.md) | 1 | 2026-11 |
 | [Lyft](companies/lyft/README.md) | 1 | 2026-09 |
+| [Mastercard](companies/mastercard/README.md) | 1 | 2026-11 |
+| [Matroid](companies/matroid/README.md) | 1 | 2026-11 |
+| [Maven Securities](companies/maven-securities/README.md) | 1 | 2026-11 |
+| [Meesho](companies/meesho/README.md) | 1 | 2026-11 |
 | [Microsoft AI](companies/microsoft-ai/README.md) | 1 | 2026-06 |
-| [Nike Inc](companies/nike-inc/README.md) | 1 | 2026-08 |
+| [Mistral AI](companies/mistral-ai/README.md) | 1 | 2026-11 |
+| [Modular](companies/modular/README.md) | 1 | 2026-10 |
+| [Molocoads](companies/molocoads/README.md) | 1 | - |
+| [Multicoreware](companies/multicoreware/README.md) | 1 | 2026-08 |
+| [Myntra](companies/myntra/README.md) | 1 | 2026-11 |
+| [Natwest](companies/natwest/README.md) | 1 | 2026-11 |
+| [Observe AI](companies/observe-ai/README.md) | 1 | 2026-11 |
 | [OKX](companies/okx/README.md) | 1 | 2026-01 |
-| [Patreon](companies/patreon/README.md) | 1 | 2026-08 |
+| [Old Mission](companies/old-mission/README.md) | 1 | 2026-11 |
+| [Omnissa](companies/omnissa/README.md) | 1 | 2026-10 |
+| [Onix](companies/onix/README.md) | 1 | 2026-11 |
+| [Oura](companies/oura/README.md) | 1 | 2026-11 |
+| [Patreon](companies/patreon/README.md) | 1 | 2026-11 |
+| [Pendo](companies/pendo/README.md) | 1 | 2026-11 |
 | [Pinduoduo](companies/pinduoduo/README.md) | 1 | 2025-05 |
+| [Publicis Sapient](companies/publicis-sapient/README.md) | 1 | 2026-11 |
+| [Qrt](companies/qrt/README.md) | 1 | 2026-09 |
+| [Retool](companies/retool/README.md) | 1 | 2026-09 |
+| [Riot Games](companies/riot-games/README.md) | 1 | 2026-11 |
 | [Ro Co](companies/ro-co/README.md) | 1 | 2026-09 |
 | [Robinhood](companies/robinhood/README.md) | 1 | 2026-04 |
 | [Rokt](companies/rokt/README.md) | 1 | 2026-10 |
-| [Skydio](companies/skydio/README.md) | 1 | 2026-08 |
-| [StackAdapt](companies/stackadapt/README.md) | 1 | 2026-08 |
+| [Safe Security](companies/safe-security/README.md) | 1 | 2026-10 |
+| [Siemens](companies/siemens/README.md) | 1 | 2026-10 |
+| [Spotify](companies/spotify/README.md) | 1 | 2025-04 |
+| [Spotnana](companies/spotnana/README.md) | 1 | 2026-11 |
+| [State Farm](companies/state-farm/README.md) | 1 | 2026-11 |
+| [Stryker](companies/stryker/README.md) | 1 | 2026-11 |
+| [Tabapay](companies/tabapay/README.md) | 1 | 2026-11 |
+| [Tekion](companies/tekion/README.md) | 1 | 2026-11 |
+| [Texas Instruments](companies/texas-instruments/README.md) | 1 | 2026-11 |
+| [Toptal](companies/toptal/README.md) | 1 | 2026-11 |
+| [Toshiba](companies/toshiba/README.md) | 1 | 2026-11 |
+| [Twilio](companies/twilio/README.md) | 1 | 2026-11 |
+| [Unity](companies/unity/README.md) | 1 | 2026-11 |
+| [Vercel](companies/vercel/README.md) | 1 | 2026-11 |
+| [Verisk](companies/verisk/README.md) | 1 | 2026-11 |
 | [Verkada](companies/verkada/README.md) | 1 | 2026-08 |
+| [Xilinx](companies/xilinx/README.md) | 1 | 2025-12 |
+| [Zolo](companies/zolo/README.md) | 1 | 2026-11 |
+| [Zoom](companies/zoom/README.md) | 1 | 2026-11 |
+| [Zorvyn](companies/zorvyn/README.md) | 1 | 2026-09 |
 
 ## Contributing
 

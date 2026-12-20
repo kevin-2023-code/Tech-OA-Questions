@@ -4,9 +4,12 @@
 
 [Practice Rubrik OA questions on TrueInterview →](https://trueinterview.io/problems/company/rubrik?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at Rubrik, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at Rubrik, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Delete and Freeze Game](https://trueinterview.io/questions/rubrik-delete-and-freeze-game--d75ccd7a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-11 |
+| [Delete K Subsets for Maximum Score](https://trueinterview.io/questions/rubrik-delete-k-subsets-maximum-score--6a73ab42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-11 |
+| [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | Software Engineer | 2026-09 |
 | [Remove Duplicates from Sorted Linked List](https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-02 |
 | [String Shift](https://trueinterview.io/questions/rubrik-string-shift?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-02 |

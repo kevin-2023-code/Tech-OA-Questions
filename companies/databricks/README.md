@@ -4,10 +4,11 @@
 
 [Practice Databricks OA questions on TrueInterview →](https://trueinterview.io/problems/company/databricks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-5 online assessment questions reported at Databricks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at Databricks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid, Senior | Software Engineer | 2026-11 |
 | [Laser Grid Robot Max Safe Run](https://trueinterview.io/questions/laser-grid-robot-max-safe-run?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | Intern, New grad, Mid | Software Engineer | 2026-10 |
 | [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-09 |
 | [IP CIDR Range Query](https://trueinterview.io/questions/databricks-ip-cidr-range-query?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | - | Software | 2026-06 |

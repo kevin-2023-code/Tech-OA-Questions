@@ -4,11 +4,15 @@
 
 [Practice Tesla OA questions on TrueInterview →](https://trueinterview.io/problems/company/tesla?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-8 online assessment questions reported at Tesla, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+12 online assessment questions reported at Tesla, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Zero-Sum Fragments](https://trueinterview.io/questions/tesla-count-zero-sum-fragments--0f6be6c9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Maximum Insertions Without Three Consecutive A](https://trueinterview.io/questions/tesla-maximum-insertions-without-three-consecutive-a--00c7e5d7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | - | 2026-09 |
 | [Rearrange an Array by Alternating Signs](https://trueinterview.io/questions/tesla-rearrange-an-array-by-alternating-signs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Largest Subset with Positive Bitwise AND](https://trueinterview.io/questions/oa-largest-positive-and-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Quantitative Finance | 2026-07 |
+| [Maximum Even-Sum Neighboring Pairs](https://trueinterview.io/questions/drw-maximum-even-sum-neighboring-pairs--b8f82319?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-07 |
 | [Distance from 3D Points to a Plane](https://trueinterview.io/questions/tesla-distance-from-3d-points-to-a-plane?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-07 |
 | [Find Size of Largest Subset](https://trueinterview.io/questions/find-size-of-largest-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-06 |
 | [Fuel Station Queue Simulation](https://trueinterview.io/questions/fuel-station-queue-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-04 |

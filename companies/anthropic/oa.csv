@@ -1,7 +1,9 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Bank System,OOD / LLD,,Hard,Mid,Backend Engineer,2026-09,https://trueinterview.io/questions/bank-system
+In-Memory Database with Historical Field Lookup,OOD / LLD,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/meta-in-memory-database-historical-fields--3cbc698b
+Bank System,OOD / LLD,,Hard,New grad; Mid; Senior,Backend Engineer,2026-10,https://trueinterview.io/questions/bank-system
 File Deduplication,Coding,,Easy,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/anthropic-file-deduplication
 Task Manager (TTL + Snapshot),OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-08,https://trueinterview.io/questions/oa-task-management
+Normalize a DNS Domain Name,Coding,,Easy,Intern,,2026-07,https://trueinterview.io/questions/anthropic-normalize-dns-name--94fa0796
 File Systems,OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-07,https://trueinterview.io/questions/oa-file-systems
 In-Memory Database,OOD / LLD,CodeSignal,Medium,New grad; Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/in-memory-database
 Token Usage Calculation,Coding,,Easy,Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/anthropic-token-usage-calculation

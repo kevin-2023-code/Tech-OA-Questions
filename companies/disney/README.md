@@ -4,9 +4,12 @@
 
 [Practice Disney OA questions on TrueInterview →](https://trueinterview.io/problems/company/disney?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at Disney, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at Disney, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Next Greater Element III](https://trueinterview.io/questions/the-walt-disney-company-next-greater-element-iii--e52f6fea?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Senior | - | 2026-11 |
+| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid, Senior | Quantitative Finance | 2026-09 |
+| [Two Sum Existence](https://trueinterview.io/questions/hudson-river-trading-two-sum-existence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2026-07 |
 | [Python Basics, Moving Points, Naive Bayes Spam Classifier](https://trueinterview.io/questions/mle-oa-python-moving-points-naive-bayes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | Machine Learning Engineer | 2025-12 |
 | [Convert an Integer to Binary](https://trueinterview.io/questions/integer-to-binary-hackerrank?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid | Software Engineer | 2025-10 |

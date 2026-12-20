@@ -4,9 +4,42 @@
 
 [Practice IMC OA questions on TrueInterview →](https://trueinterview.io/problems/company/imc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at IMC, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+35 online assessment questions reported at IMC, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find k-th recipient in command propagation order](https://trueinterview.io/questions/find-k-th-recipient-in-command-propagation-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Quantitative Finance | 2025-12 |
+| [Hidden Artifacts](https://trueinterview.io/questions/imc-hidden-artifacts--4b42437e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Knight Minimum Moves with a Capturable Bishop](https://trueinterview.io/questions/imc-knight-minimum-moves-fixed-bishop--822ac060?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad | - | 2026-11 |
+| [Reaching Points with Perfect-Square Obstacles](https://trueinterview.io/questions/imc-perfect-square-forbidden-reaching-points--1bc37e7c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad | - | 2026-11 |
+| [Adding Stack 2.0](https://trueinterview.io/questions/imc-adding-stack-2-0--be30cf52?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Busy Intersection](https://trueinterview.io/questions/citadel-busy-intersection--77322857?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | - | 2026-11 |
+| [Continue a Geometric Sequence](https://trueinterview.io/questions/imc-geometric-sequence-continuation--d1195b0f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| [Earliest Meeting Start on a 24-Hour Clock](https://trueinterview.io/questions/imc-earliest-meeting-start-24-hour-clock--a4385eba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Exactly K Preferred Role Assignments](https://trueinterview.io/questions/imc-exact-preferred-role-assignments--d92abc44?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Grid Exploration](https://trueinterview.io/questions/imc-grid-exploration--16d2ffc5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [House Valuation](https://trueinterview.io/questions/imc-house-valuation--46340d3c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Maximum MEX by Decreasing Values](https://trueinterview.io/questions/imc-maximum-mex-by-decreasing-values--43b64f84?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Minimum Nonreciprocal Bandits](https://trueinterview.io/questions/imc-minimum-nonreciprocal-bandits--52258ac6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Minimum Space Wasted From Packaging](https://trueinterview.io/questions/imc-minimum-space-wasted-from-packaging--6c2db6d6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-11 |
+| [Minimum Vector Read and Rotate Uses](https://trueinterview.io/questions/imc-minimum-vector-read-rotate-uses--4531765f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [One-Mismatch Consensus String](https://trueinterview.io/questions/imc-one-mismatch-consensus-string--b0c5c07a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | - | 2026-11 |
+| [Ordered Book Displays with a Featured Book](https://trueinterview.io/questions/imc-ordered-featured-book-displays--61092efd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Orthogonal Neighbor Grid Total](https://trueinterview.io/questions/imc-orthogonal-neighbor-grid-total--a3d77aec?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| [Train Rotation Reachability Probability](https://trueinterview.io/questions/imc-train-rotation-reachability-probability--7fbfef74?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Transaction Balance Over Threshold](https://trueinterview.io/questions/imc-transaction-balance-over-threshold--05cf2611?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | New grad, Mid, Senior | - | 2026-11 |
+| [Tree Toggles with Periodic Permanent Locks](https://trueinterview.io/questions/imc-periodically-locked-tree-toggle--1d1c492a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Triangular Range Increments](https://trueinterview.io/questions/imc-triangular-range-increments--8b940f28?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Two Colors in Replacement Draws](https://trueinterview.io/questions/imc-two-colors-in-replacement-draws--c880a0bc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Two-Type Ring Buffer](https://trueinterview.io/questions/imc-two-type-ring-buffer--d05704ee?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad | - | 2026-11 |
+| [Grid Paths with Override Passes](https://trueinterview.io/questions/imc-grid-paths-with-override-passes--18468c35?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-10 |
+| [Minimum Knight Moves](https://trueinterview.io/questions/mckinsey-minimum-knight-moves--58439f94?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-10 |
+| [Minimum Universal Derivative Order](https://trueinterview.io/questions/imc-minimum-universal-derivative-order--36c3df48?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-10 |
+| [Find k-th recipient in command propagation order](https://trueinterview.io/questions/find-k-th-recipient-in-command-propagation-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Quantitative Finance | 2026-10 |
+| [Sum the Next Two Prime-Product Terms](https://trueinterview.io/questions/imc-sum-next-primorial-pair--a61ee03d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-10 |
+| [Avoiding the Obstacles (IMC Sydney 🦪)](https://trueinterview.io/questions/imc-find-best-path--42fd80a3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad | - | 2026-10 |
+| [Asteroid Collision (IMC Sydney 🐚)](https://trueinterview.io/questions/imc-asteroid-game--81c68d71?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, Mid, Senior | - | 2026-10 |
+| [Rock Jumping](https://trueinterview.io/questions/imc-rock-jumping--c2067b0b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-10 |
+| [Stack Batch Removal](https://trueinterview.io/questions/imc-stack-batch-removal--f5b01d45?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-10 |
+| [Largest Sub-Grid](https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HireVue | Medium | Mid, Senior | Software Engineer | 2026-09 |
 | [Choose container set to minimize waste](https://trueinterview.io/questions/choose-container-set-to-minimize-waste?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Quantitative Finance | 2025-10 |
+| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |

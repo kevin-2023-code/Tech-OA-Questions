@@ -1,19 +1,38 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Subscription and Usage-Based Billing Calculator,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1
+Asynchronous Event Processing,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/stripe-asynchronous-payment-event-processing--889702f4
+Maximum Game Score with Fixed Forward Jumps,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/stripe-maximum-game-score-fixed-jumps--a9d6cccc
+Assign Server Numbers by Type,Coding,,Medium,New grad; Mid,,2026-11,https://trueinterview.io/questions/oura-assign-server-numbers-by-type--859a1813
+Build and Render an Organization Role Tree,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/stripe-organization-role-tree-renderer--ded646ff
+Capital Loans — Withholding and Direct Repayment,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/stripe-capital-loan-repayment--19fde5ba
+Compute Platform Balance with Optional Destinations,Coding,,Easy,Intern,,2026-11,https://trueinterview.io/questions/stripe-platform-balance-destinations--0bf3db32
+Conditional Group Aggregation,SQL,,Medium,New grad,,2026-11,https://trueinterview.io/questions/stripe-conditional-group-aggregation--eb1cf935
+Evolving Merchant Clusters and Persistent Pins,Coding,,Hard,Intern; New grad,,2026-11,https://trueinterview.io/questions/stripe-evolving-merchant-clusters--221cb82e
+Filter Strings and Extract Payment Details,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/stripe-payment-detail-string-extraction--4b88728f
+Filter Transaction Logs and Calculate Reliability Metrics,Coding,,Easy,Intern,,2026-11,https://trueinterview.io/questions/stripe-transaction-log-metrics--7f0531b7
+Merchant Fraud Risk Scoring,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/stripe-merchant-fraud-risk-scoring--913eb5c2
+Merchant Fraud Thresholds and Disputes,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/stripe-mcc-fraud-thresholds-and-disputes--27686d54
+Parse and Filter Chargeback Disputes,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/stripe-chargeback-dispute-parser--a9615531
+Payment Approval and Partial Capture,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/stripe-payment-approval-and-partial-capture--a2546f9f
+Process Card Transaction Records,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/stripe-card-transaction-record-processor--ead202f0
+Process List of Commands,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/stripe-process-list-of-commands--79c5a1d1
+Track Invoice Lifecycle and Outstanding USD Balance,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/stripe-tracking-invoices--fcc68f74
+Transaction Logs — Trigger / Resolve,Coding,HackerRank,Medium,New grad; Mid; Senior,Software Engineer,2026-11,https://trueinterview.io/questions/transaction-logs-trigger-resolve
+Count Valid Bitwise Pairs,Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/stripe-count-valid-bitwise-pairs--2ea92255
+Deployment Window Scheduler II,Coding,,Hard,Intern; New grad,Software Engineer,2026-11,https://trueinterview.io/questions/deployment-window-scheduler-oa
 Payment State Machine,OOD / LLD,,Medium,New grad,Backend Engineer,2026-10,https://trueinterview.io/questions/payment-state-machine-oa
 Business Account Data Verification,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/business-account-data-verification
-Deployment Window Scheduler II,Coding,,Hard,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/deployment-window-scheduler-oa
 Subtract Blocked Periods from Allowed Deployment Windows,Coding,,Medium,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/subtract-blocked-periods-from-allowed-deployment-windows
 Request Routing System,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/request-routing-system
 Financial Account Ledger,Coding,,Medium,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/financial-account-ledger-oa
 Specify Proximity-Based Request Routing,System design,,Medium,New grad; Mid,Backend Engineer,2026-09,https://trueinterview.io/questions/specify-proximity-based-request-routing
-Transaction Logs — Trigger / Resolve,Coding,HackerRank,Medium,New grad; Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/transaction-logs-trigger-resolve
 AI Token Billing Calculation,Coding,HackerRank,Medium,Mid; Senior,Backend Engineer,2026-09,https://trueinterview.io/questions/chat-billing-calculation
 Find Directly Linked Merchants by Shared Attributes,Coding,,Easy,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/stripe-find-directly-linked-merchants-by-shared-attributes
-Find the Latest Bank Account Balance,Coding,,Easy,New grad,Data Scientist,2026-09,https://trueinterview.io/questions/stripe-find-the-latest-bank-account-balance
-Reconcile Monthly Balances Between Two CSV Files,Coding,,Easy,New grad; Mid,Backend Engineer,2026-09,https://trueinterview.io/questions/stripe-reconcile-monthly-balances-between-two-csv-files
+Reconcile Monthly Balances Between Two CSV Files,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/stripe-reconcile-monthly-balances-between-two-csv-files
 Validate a Length-Limited Field and Forbidden Description Terms,Coding,,Easy,Mid,Backend Engineer,2026-09,https://trueinterview.io/questions/stripe-validate-a-length-limited-field-and-forbidden-description-terms
 Verify Business Records by Required Fields,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/stripe-verify-business-records-by-required-fields
 CSV Processing,Coding,,Easy,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/stripe-csv-processing
+Merchant Fraud Score,Coding,,Medium,Intern; New grad,Backend Engineer,2026-07,https://trueinterview.io/questions/merchant-fraud-score-oa
 Six Degrees of Collusion,Coding,HackerRank,Medium,New grad,Software Engineer,2026-06,https://trueinterview.io/questions/six-degrees-of-collusion
 Account Balance Processor,Coding,,Medium,Mid; Senior,Backend Engineer,2026-05,https://trueinterview.io/questions/account-balance-manager
 Email Log Processing / Grouping and Sorting,Coding,,Easy,Mid,Software Engineer,2026-05,https://trueinterview.io/questions/stripe-email-log-processing-grouping-and-sorting
@@ -21,7 +40,6 @@ Implement Dataset Join Operation,Coding,,Medium,New grad; Mid,Software Engineer,
 Fee Calculation for Transactions,Coding,,Easy,Mid; Senior,Backend Engineer,2026-04,https://trueinterview.io/questions/stripe-fee-calculation-for-transactions
 Shipping Route Cost Paths,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-02,https://trueinterview.io/questions/shipping-route-cost-paths
 Jupyter / WebSocket Load Balancer,Coding,HackerRank,Medium,Intern; New grad; Mid,Backend Engineer,2026-02,https://trueinterview.io/questions/jupyter-load-balancer-oa
-Merchant Fraud Score,Coding,,Medium,New grad,Backend Engineer,2026-01,https://trueinterview.io/questions/merchant-fraud-score-oa
 Worker-Task Matching with Specialties,Coding,,Hard,Mid; Senior,Software Engineer,2025-10,https://trueinterview.io/questions/worker-task-assignment
 Compute Total Cost from Two Tables (SQL Aggregation + Join) with Tiered Fees Follow-up,SQL,,Medium,Mid; Senior,Data Scientist,,https://trueinterview.io/questions/stripe-compute-total-cost-from-two-tables-sql-aggregation-join-with-tiered-fees
 Design a model for subscription adoption prediction,System design,,Medium,Senior; Staff+,Machine Learning Engineer,,https://trueinterview.io/questions/design-a-model-for-subscription-adoption-prediction

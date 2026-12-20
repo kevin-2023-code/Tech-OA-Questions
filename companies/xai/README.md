@@ -4,11 +4,12 @@
 
 [Practice xAI OA questions on TrueInterview →](https://trueinterview.io/problems/company/xai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 online assessment questions reported at xAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at xAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Largest Plus Sign](https://trueinterview.io/questions/xai-largest-plus-sign--2918e5b7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad | - | 2026-11 |
+| [Longest Common Substring](https://trueinterview.io/questions/xai-longest-common-substring--e44610e0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
 | [Fixed-Window Token Limiter](https://trueinterview.io/questions/xai-fixed-window-token-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Backend Engineer | 2026-09 |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
 | [In-Memory Database — Levels 1–4 (TTL + Backup/Restore)](https://trueinterview.io/questions/in-memory-database-ttl-backup?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Hard | New grad, Mid, Senior | Backend Engineer | 2026-04 |
 | [Twitter Insight Platform](https://trueinterview.io/questions/twitter-insight-platform-take-home?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Hard | Mid, Senior | Backend Engineer | 2026-01 |

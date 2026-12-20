@@ -4,10 +4,11 @@
 
 [Practice HubSpot OA questions on TrueInterview →](https://trueinterview.io/problems/company/hubspot?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-9 online assessment questions reported at HubSpot, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+10 online assessment questions reported at HubSpot, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Cloud Storage System (4 Levels)](https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-09 |
 | [Design In-memory Database with Backup](https://trueinterview.io/questions/design-in-memory-database-with-backup-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Easy | Intern, New grad, Mid | Backend Engineer | 2026-06 |
 | [Recipe Manager](https://trueinterview.io/questions/recipe-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Mid, Senior | Software Engineer | 2026-06 |
 | [Design a Task Assignment System](https://trueinterview.io/questions/design-a-task-assignment-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid, Senior | - | 2026-05 |

@@ -4,18 +4,24 @@
 
 [Practice Citadel OA questions on TrueInterview →](https://trueinterview.io/problems/company/citadel?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-15 online assessment questions reported at Citadel, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+21 online assessment questions reported at Citadel, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Employee With the Most Overlaps](https://trueinterview.io/questions/citadel-employee-with-most-overlaps--845af2b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Most Employees Working at Once](https://trueinterview.io/questions/citadel-max-employees-working-at-once--e7ec93bd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Sliding Window Maximum in a Matrix](https://trueinterview.io/questions/citadel-matrix-sliding-window-maximum--884534ad?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Binary Palindromic Subsequences of Length 5](https://trueinterview.io/questions/citadel-binary-palindromic-subsequences-of-length-5--898f5744?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-11 |
+| [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | - | 2026-11 |
+| [Busy Intersection](https://trueinterview.io/questions/citadel-busy-intersection--77322857?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | - | 2026-11 |
+| [Count Palindromic Substrings](https://trueinterview.io/questions/palindromic-substrings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-10 |
 | [Memory Blocks — Reachable MEX After One Increment](https://trueinterview.io/questions/oa-memory-block-mex-one-increment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Quantitative Finance | 2026-10 |
 | [SDE OA Fundamentals Quiz](https://trueinterview.io/questions/sde-oa-fundamentals-quiz?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | New grad | Quantitative Finance | 2026-09 |
-| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid | Quantitative Finance | 2026-09 |
-| [Count Palindromic Substrings](https://trueinterview.io/questions/palindromic-substrings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-08 |
+| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid, Senior | Quantitative Finance | 2026-09 |
 | [Minimum Character Changes to Make Every k-Length Block a Palindrome](https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-08 |
 | [Print a Message Repeatedly with Blank Lines](https://trueinterview.io/questions/citadel-print-a-message-repeatedly-with-blank-lines?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Quantitative Finance | 2026-08 |
 | [Probability and Combinatorics Quickfire Quiz](https://trueinterview.io/questions/trading-probability-quickfire?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Intern, New grad | Quantitative Finance | 2026-08 |
-| [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Quantitative Finance | 2026-08 |
+| [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Quantitative Finance | 2026-08 |
 | [Square and Reverse a List](https://trueinterview.io/questions/citadel-square-and-reverse-a-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Quantitative Finance | 2026-08 |
 | [Word Frequency Counter](https://trueinterview.io/questions/citadel-word-frequency-counter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Quantitative Finance | 2026-08 |
 | [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-06 |

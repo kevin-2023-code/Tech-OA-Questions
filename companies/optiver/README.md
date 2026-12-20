@@ -4,15 +4,23 @@
 
 [Practice Optiver OA questions on TrueInterview →](https://trueinterview.io/problems/company/optiver?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-20 online assessment questions reported at Optiver, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+28 online assessment questions reported at Optiver, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Straight-Line Occurrences of a Word in a Letter Grid, Rows and Columns Only](https://trueinterview.io/questions/count-straight-line-occurrences-of-a-word-in-a-letter-grid-rows-and-columns-only?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Quantitative Finance | 2026-11 |
+| [Dynamic Future Pricing](https://trueinterview.io/questions/optiver-future-pricing--bc4ce013?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Numbers Station Message Decoder](https://trueinterview.io/questions/optiver-numbers-station--52328c92?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Traveling the Graphs](https://trueinterview.io/questions/optiver-traveling-the-graphs--20627ed2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | - | 2026-11 |
+| [Truck Position Subscriber](https://trueinterview.io/questions/optiver-truck-positions--b939fb92?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid, Senior | - | 2026-11 |
+| [Worst Trade Reporter](https://trueinterview.io/questions/optiver-worst-trade-reporter--cd9310e4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | - | 2026-11 |
+| [Print Schedule](https://trueinterview.io/questions/akuna-print-schedule--bd64c9ae?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-11 |
+| [Get Biggest Lions](https://trueinterview.io/questions/get-biggest-lions--a6005157?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Intern | - | 2026-10 |
 | [PowerBank Rack & Cell Management](https://trueinterview.io/questions/powerbank-rack-cell-management?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid | Quantitative Finance | 2026-08 |
+| [Stock Transaction Sequence Counting (Catalan / DP)](https://trueinterview.io/questions/stock-transaction-counting?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Quantitative Finance | 2026-08 |
 | [Currency Arbitrage Detection](https://trueinterview.io/questions/currency-arbitrage-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Hard | New grad | Quantitative Finance | 2026-08 |
 | [Design Squirrel Nut Tracker](https://trueinterview.io/questions/squirrel-nut-storage?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Intern, New grad | Quantitative Finance | 2026-08 |
 | [Implement a Level-Aware Expiring Inventory Store](https://trueinterview.io/questions/implement-a-level-aware-expiring-inventory-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad, Mid, Senior | Software | 2026-08 |
-| [Stock Transaction Sequence Counting (Catalan / DP)](https://trueinterview.io/questions/stock-transaction-counting?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid | Quantitative Finance | 2026-08 |
 | [Target Stock Portfolio Operations](https://trueinterview.io/questions/target-stock-portfolio-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Quantitative Finance | 2026-08 |
 | [Zap-N Reaction & Memory Mini-Games](https://trueinterview.io/questions/zap-n-reaction-games?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | HackerRank | - | Intern, New grad, Mid | Quantitative Finance | 2026-08 |
 | [Days Between Dates (Days Between 3.0 V2)](https://trueinterview.io/questions/optiver-days-between-dates-days-between-3-0-v2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Quantitative Finance | 2026-07 |
@@ -24,7 +32,7 @@
 | [Minimum Expected Asset Cost](https://trueinterview.io/questions/minimum-expected-asset-cost?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | Quantitative Finance | 2026-02 |
 | [Compute probabilities and expectations in random processes](https://trueinterview.io/questions/compute-probabilities-and-expectations-in-random-processes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Intern, New grad | Quantitative Finance | 2026-02 |
 | [Implement a News Publishing System with Topic Subscriptions and Delivery Limits](https://trueinterview.io/questions/implement-a-news-publishing-system-with-topic-subscriptions-and-delivery-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad | Software | 2025-11 |
-| [Order Book Matching Simulation](https://trueinterview.io/questions/order-book-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid | Quantitative Finance | 2025-11 |
+| [Order Book Matching Simulation](https://trueinterview.io/questions/order-book-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Quantitative Finance | 2025-11 |
 | [Programming & Computer-System Knowledge Quiz](https://trueinterview.io/questions/coding-knowledge-test?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | New grad, Mid | Software Engineer | 2025-11 |
 | [Hot Air Balloon Festival Simulation](https://trueinterview.io/questions/balloon-festival-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Intern, New grad, Mid | Quantitative Finance | 2025-09 |
 | [Satellite Message Propagation](https://trueinterview.io/questions/satellite-message-propagation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Intern, New grad | Quantitative Finance | 2025-08 |

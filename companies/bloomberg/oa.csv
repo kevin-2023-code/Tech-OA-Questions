@@ -1,7 +1,23 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Count Pairs with Sum K,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee
+Count Teams Outscoring a Target Team,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/bloomberg-count-teams-outscoring-target--270cb07a
+Lexicographic Word Frequencies,Coding,,Easy,Intern; New grad; Mid,,2026-11,https://trueinterview.io/questions/upstart-lexicographic-word-frequencies--f10edc0a
+Longest Distance in a Frequency-Limited Network,Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/bloomberg-frequency-network-max-distance--3a43ac3f
+Maximum Redundancy After One Segment Flip,Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/bloomberg-max-redundancy-after-segment-flip--8dc3ef3f
+Stable Parity Partition,Coding,,Easy,New grad; Mid,,2026-11,https://trueinterview.io/questions/zoom-stable-parity-partition--3bca2a41
+Sum of Pipeline Response Times,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/bloomberg-pipeline-response-time-sum--93a9837d
+Squares of a Sorted Array,Coding,,Easy,Mid; Senior,Software Engineer,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
+Asteroid Collision (IMC Sydney 🐚),Coding,,Medium,Intern; Mid; Senior,,2026-10,https://trueinterview.io/questions/imc-asteroid-game--81c68d71
+Climbing Stairs,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/climbing-stairs
+Maximum Subarray,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 Meeting Rooms,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
-Per-Client Sliding-Window Rate Limiter Verdicts,Coding,,Easy,Senior,Backend Engineer,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
+Implement Wordle Letter Feedback,Coding,CodeSignal,Easy,New grad; Mid,Frontend Engineer,2026-09,https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback
+Palindrome Detection,Coding,HackerRank,Easy,Mid; Senior,Quantitative Finance,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
+Making a Large Island,Coding,,Medium,Intern; Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/making-a-large-island
 Bucket Values Into Boundary Ranges,Coding,,Easy,Mid,Software Engineer,2026-02,https://trueinterview.io/questions/bloomberg-bucket-values-into-boundary-ranges
+Generate all permutations of a list,Coding,,Easy,Senior,Software Engineer,2026-02,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list
 String to Integer (atoi) (Digits Only),Coding,,Easy,Mid,Software Engineer,2026-02,https://trueinterview.io/questions/bloomberg-string-to-integer-atoi-digits-only
-Anagram Question,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/bloomberg-anagram-question
+Invert Binary Tree,Coding,,Easy,Mid,Software Engineer,2025-12,https://trueinterview.io/questions/microsoft-invert-binary-tree
+Calculate Fibonacci Number,Coding,,Easy,Mid,Software Engineer,2025-04,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number
 Nested Parentheses,Coding,,Easy,Senior,Software Engineer,,https://trueinterview.io/questions/bloomberg-nested-parentheses
+Unique Paths,Coding,,Easy,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/okta-unique-paths

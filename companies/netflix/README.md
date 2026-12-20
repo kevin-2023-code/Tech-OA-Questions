@@ -4,17 +4,15 @@
 
 [Practice Netflix OA questions on TrueInterview →](https://trueinterview.io/problems/company/netflix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-14 online assessment questions reported at Netflix, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+12 online assessment questions reported at Netflix, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Convert Sparse Records to a Filled Table](https://trueinterview.io/questions/netflix-records-to-filled-table--f71cf168?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
 | [Meeting Rooms](https://trueinterview.io/questions/goldman-sachs-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-10 |
 | [MLE Intern OA: ML Fundamentals](https://trueinterview.io/questions/mle-intern-oa-ml-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Intern | Machine Learning Engineer | 2026-09 |
-| [Contains Duplicate II](https://trueinterview.io/questions/contains-duplicate-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-09 |
 | [Versioned File System](https://trueinterview.io/questions/versioned-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid, Senior | Software Engineer | 2026-05 |
 | [Homepage Title Deduplication](https://trueinterview.io/questions/homepage-title-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
-| [Longest Run of Identical Characters](https://trueinterview.io/questions/netflix-longest-run-of-identical-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-05 |
-| [Contains Duplicate](https://trueinterview.io/questions/netflix-contains-duplicate?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-03 |
 | [Highest Scoring Movie Group](https://trueinterview.io/questions/highest-scoring-movie-group?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Software Engineer | 2025-12 |
 | [One-Hot Encoding of An Array](https://trueinterview.io/questions/one-hot-encoding-of-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | 2025-12 |
 | [Tree Depth Calculation](https://trueinterview.io/questions/netflix-tree-depth-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2025-12 |

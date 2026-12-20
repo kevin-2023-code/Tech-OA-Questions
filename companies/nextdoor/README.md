@@ -4,10 +4,11 @@
 
 [Practice Nextdoor OA questions on TrueInterview →](https://trueinterview.io/problems/company/nextdoor?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 online assessment questions reported at Nextdoor, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+4 online assessment questions reported at Nextdoor, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Nested In-Memory Database Transactions](https://trueinterview.io/questions/drw-nested-database-transactions--dbb8e347?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
 | [Photo Feed Grouping](https://trueinterview.io/questions/photo-feed-grouping?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Senior | Machine Learning Engineer | 2026-09 |
 | [Sort Photos by Score While Preserving Other Items](https://trueinterview.io/questions/nextdoor-sort-photos-by-score-while-preserving-other-items?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-09 |
 | [Notification Deduplication](https://trueinterview.io/questions/notification-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |

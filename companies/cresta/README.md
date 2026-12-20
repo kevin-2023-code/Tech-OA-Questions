@@ -4,10 +4,14 @@
 
 [Practice Cresta OA questions on TrueInterview →](https://trueinterview.io/problems/company/cresta?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 online assessment questions reported at Cresta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+8 online assessment questions reported at Cresta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Decode Words with Anagram Keys](https://trueinterview.io/questions/cresta-anagram-message-decoding--4952e36c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Find a File in a Directory Snapshot](https://trueinterview.io/questions/cresta-filesystem-absolute-path-search--6f4cf7d8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | - | 2026-11 |
+| [Particle Moves to Target](https://trueinterview.io/questions/cresta-particle-moves-to-target--28c54916?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | - | 2026-11 |
+| [Rightward Bacteria Consumption](https://trueinterview.io/questions/cresta-rightward-bacteria-consumption--dd0372f5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
 | [Count the Leaves Left on a Grid After a Sequence of Wind Gusts](https://trueinterview.io/questions/count-the-leaves-left-on-a-grid-after-a-sequence-of-wind-gusts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-10 |
 | [Decode a Message of Letter-Scrambled Words Against a Known Word List](https://trueinterview.io/questions/decode-a-message-of-letter-scrambled-words-against-a-known-word-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-10 |
 | [Longest Overlap Between the End of One String and the Start of Another](https://trueinterview.io/questions/longest-overlap-between-the-end-of-one-string-and-the-start-of-another?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-10 |

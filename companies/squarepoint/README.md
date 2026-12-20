@@ -4,18 +4,23 @@
 
 [Practice Squarepoint OA questions on TrueInterview →](https://trueinterview.io/problems/company/squarepoint?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-14 online assessment questions reported at Squarepoint, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+19 online assessment questions reported at Squarepoint, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-10 |
+| [Evaluating Circuit Expressions](https://trueinterview.io/questions/squarepoint-evaluating-circuit-expressions--72c69d7e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
+| [Match an XOR-Adjusted Sum](https://trueinterview.io/questions/squarepoint-match-xor-adjusted-sum--f595c2f2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Longest Increasing Subsequence from Two Arrays](https://trueinterview.io/questions/squarepoint-longest-subsequence-from-two-arrays--48e914a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-10 |
+| [Resolve Overlapping Price Ranges](https://trueinterview.io/questions/squarepoint-resolve-overlapping-price-ranges--a64031f2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-10 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | 2026-10 |
+| [Minimum Idleness After K Flips](https://trueinterview.io/questions/minimum-idleness-after-k-flips?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-08 |
 | [Minimum Length Subarray with K Distinct Numbers](https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | Software Engineer | 2026-08 |
 | [Filter Numbers Greater Than the Average](https://trueinterview.io/questions/squarepoint-filter-numbers-greater-than-the-average?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2026-07 |
-| [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-07 |
+| [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-07 |
 | [Auction Lots with Highest Bids](https://trueinterview.io/questions/auction-lots-with-highest-bids?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad, Mid, Senior | Data Scientist | 2026-05 |
 | [Compute EMA Indicators and Detect Crossovers in Pandas](https://trueinterview.io/questions/squarepoint-compute-ema-indicators-and-detect-crossovers-in-pandas?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2026-05 |
-| [Minimum Idleness After K Flips](https://trueinterview.io/questions/minimum-idleness-after-k-flips?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-04 |
 | [Counting Words in a Text](https://trueinterview.io/questions/squarepoint-counting-words-in-a-text?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-04 |
+| [Maximum Number of Palindromic Strings](https://trueinterview.io/questions/maximum-palindromic-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-03 |
 | [Solve two coding assessment tasks](https://trueinterview.io/questions/solve-two-coding-assessment-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Quantitative Finance | 2026-02 |
 | [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
 | [Parse payroll file and answer queries](https://trueinterview.io/questions/parse-payroll-file-and-answer-queries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | Quantitative Finance | 2025-12 |

@@ -4,13 +4,29 @@
 
 [Practice Bloomberg OA questions on TrueInterview →](https://trueinterview.io/problems/company/bloomberg?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 online assessment questions reported at Bloomberg, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+22 online assessment questions reported at Bloomberg, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Pairs with Sum K](https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| [Count Teams Outscoring a Target Team](https://trueinterview.io/questions/bloomberg-count-teams-outscoring-target--270cb07a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| [Lexicographic Word Frequencies](https://trueinterview.io/questions/upstart-lexicographic-word-frequencies--f10edc0a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | - | 2026-11 |
+| [Longest Distance in a Frequency-Limited Network](https://trueinterview.io/questions/bloomberg-frequency-network-max-distance--3a43ac3f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Maximum Redundancy After One Segment Flip](https://trueinterview.io/questions/bloomberg-max-redundancy-after-segment-flip--8dc3ef3f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Stable Parity Partition](https://trueinterview.io/questions/zoom-stable-parity-partition--3bca2a41?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | - | 2026-11 |
+| [Sum of Pipeline Response Times](https://trueinterview.io/questions/bloomberg-pipeline-response-time-sum--93a9837d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Squares of a Sorted Array](https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-11 |
+| [Asteroid Collision (IMC Sydney 🐚)](https://trueinterview.io/questions/imc-asteroid-game--81c68d71?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, Mid, Senior | - | 2026-10 |
+| [Climbing Stairs](https://trueinterview.io/questions/climbing-stairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-10 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | 2026-10 |
 | [Meeting Rooms](https://trueinterview.io/questions/goldman-sachs-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-10 |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
+| [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Easy | New grad, Mid | Frontend Engineer | 2026-09 |
+| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid, Senior | Quantitative Finance | 2026-09 |
+| [Making a Large Island](https://trueinterview.io/questions/making-a-large-island?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, Mid, Senior | Software Engineer | 2026-07 |
 | [Bucket Values Into Boundary Ranges](https://trueinterview.io/questions/bloomberg-bucket-values-into-boundary-ranges?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
+| [Generate all permutations of a list](https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-02 |
 | [String to Integer (atoi) (Digits Only)](https://trueinterview.io/questions/bloomberg-string-to-integer-atoi-digits-only?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
-| [Anagram Question](https://trueinterview.io/questions/bloomberg-anagram-question?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Software Engineer | - |
+| [Invert Binary Tree](https://trueinterview.io/questions/microsoft-invert-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-12 |
+| [Calculate Fibonacci Number](https://trueinterview.io/questions/snowflake-calculate-fibonacci-number?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-04 |
 | [Nested Parentheses](https://trueinterview.io/questions/bloomberg-nested-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | - |
+| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |

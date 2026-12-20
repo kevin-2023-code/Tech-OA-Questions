@@ -1,24 +1,30 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Bank Accounts with Balance History,OOD / LLD,,Medium,Mid; Senior,,2026-11,https://trueinterview.io/questions/meta-bank-accounts-with-balance-history--4420a445
+In-Memory Database with Historical Field Lookup,OOD / LLD,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/meta-in-memory-database-historical-fields--3cbc698b
+Maximum Sum of Non-Adjacent Values in a Row,Coding,,Easy,Intern; New grad; Mid; Senior,Software Engineer,2026-11,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row
+Count Palindromic Substrings,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/palindromic-substrings
+Bank System,OOD / LLD,,Hard,New grad; Mid; Senior,Backend Engineer,2026-10,https://trueinterview.io/questions/bank-system
 Meeting Rooms,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
 Describe proudest project and cross-team work,Behavioral / concept,,,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work
-Find Values Unique to the Current User,Coding,,Easy,Staff+,Software Engineer,2026-09,https://trueinterview.io/questions/meta-find-values-unique-to-the-current-user
+Palindrome Detection,Coding,HackerRank,Easy,Mid; Senior,Quantitative Finance,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
 Check for Duplicate within Range,Coding,,Easy,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/meta-check-for-duplicate-within-range
 Merge Three or N Sorted Lists Efficiently and Analyze Complexity,Coding,,Easy,Senior,Software Engineer,2026-08,https://trueinterview.io/questions/meta-merge-three-or-n-sorted-lists-efficiently-and-analyze-complexity
 Remove Duplicates from Sorted Array,Coding,,Easy,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
 Sum of BST Nodes Within Given Range,Coding,,Easy,New grad; Mid; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/meta-sum-of-bst-nodes-within-given-range
 Page With No Likes,SQL,,Easy,Intern; New grad; Mid,Data Scientist,2026-07,https://trueinterview.io/questions/page-with-no-likes
 Get Minimum Round Trip Cost,Coding,,Easy,New grad; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/meta-get-minimum-round-trip-cost
-Making a Large Island,Coding,,Medium,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/making-a-large-island
-Minimum Knight Moves,Coding,,Medium,Senior,Software Engineer,2026-07,https://trueinterview.io/questions/minimum-knight-moves
+Making a Large Island,Coding,,Medium,Intern; Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/making-a-large-island
+Minimum Knight Moves,Coding,,Medium,Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/minimum-knight-moves
 Parse System Metrics and Warn on Threshold Breaches,Coding,,Easy,Mid,Backend Engineer,2026-06,https://trueinterview.io/questions/meta-parse-system-metrics-and-warn-on-threshold-breaches
+Repeated Leading-Nonzero Subtraction,Coding,CodeSignal,Medium,New grad,Software Engineer,2026-04,https://trueinterview.io/questions/repeated-subtraction-zeroing
 Solve Subarray Sum and Local Minimum,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-04,https://trueinterview.io/questions/solve-subarray-sum-and-local-minimum
-Minimum Add to Make Parentheses Valid,Coding,,Easy,Mid,Software Engineer,2026-04,https://trueinterview.io/questions/meta-minimum-add-to-make-parentheses-valid
 Arithmetic Expression Evaluator (Limited Operators),Coding,,Easy,Senior,Software Engineer,2026-03,https://trueinterview.io/questions/meta-arithmetic-expression-evaluator-limited-operators
-Unique Characters,Coding,,Easy,Mid,Software Engineer,2026-03,https://trueinterview.io/questions/meta-unique-characters
+Unique Characters,Coding,,Easy,Mid; Senior,Software Engineer,2026-03,https://trueinterview.io/questions/meta-unique-characters
 Battery Usage with Recharge Cycle,Coding,CodeSignal,Medium,Mid,Machine Learning Engineer,2026-02,https://trueinterview.io/questions/battery-recharge-cycle
 Design an in-memory cloud file system,OOD / LLD,,Medium,New grad; Senior,Software,2026-02,https://trueinterview.io/questions/design-an-in-memory-cloud-file-system
 Extend cloud file system with copy and compression,OOD / LLD,,Hard,New grad,Software Engineer,2026-02,https://trueinterview.io/questions/extend-cloud-file-system-with-copy-and-compression
 Implement a versioned in-memory DB with CAS and history,OOD / LLD,,Hard,New grad; Mid; Senior,Backend Engineer,2026-02,https://trueinterview.io/questions/implement-a-versioned-in-memory-db-with-cas-and-history
+Matrix Commands: Reverse / Swap / Rotate,Coding,,Medium,Intern,Software Engineer,2026-01,https://trueinterview.io/questions/matrix-commands-reverse-swap-rotate
 Sawtooth (Alternating Parity) Subarray Count,Coding,CodeSignal,Medium,New grad; Mid,Software Engineer,2026-01,https://trueinterview.io/questions/sawtooth-subarray-count
 Majority Element,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/meta-majority-element
 Maze Solver: Print a Maze With Empty Cells Marked,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/meta-maze-solver-print-a-maze-with-empty-cells-marked
@@ -26,6 +32,7 @@ Ads Impression SQL Query,SQL,,Easy,Intern; New grad,Data Scientist,,https://true
 Find Total Sales by Unique Customers,SQL,,Easy,Intern; New grad; Mid,Data Scientist,,https://trueinterview.io/questions/meta-find-total-sales-by-unique-customers
 Implement Modified Intersection,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/meta-implement-modified-intersection
 Minimal Board Length for Holes,Coding,,Medium,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes
+Smallest String After One Prefix or Suffix Reversal,Coding,,Medium,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string
 SQL Query for Connected Ad Tables,SQL,,Easy,Intern; New grad; Mid,Data Scientist,,https://trueinterview.io/questions/meta-sql-query-for-connected-ad-tables
 SQL Query for Data Processing,SQL,,Easy,Intern; New grad,Data Scientist,,https://trueinterview.io/questions/meta-sql-query-for-data-processing
 Top 3 Customers by Book Purchases in Specific Categories,SQL,,Easy,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/meta-top-3-customers-by-book-purchases-in-specific-categories

@@ -4,13 +4,29 @@
 
 [Practice Hudson River Trading OA questions on TrueInterview →](https://trueinterview.io/problems/company/hudson-river-trading?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 online assessment questions reported at Hudson River Trading, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+22 online assessment questions reported at Hudson River Trading, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Intervals After Each Added Number](https://trueinterview.io/questions/hrt-count-intervals-after-each-add--0d0305f9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Count Pieces After Othello Moves](https://trueinterview.io/questions/hrt-othello-flip-piece-counts--e46bb131?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Sub-Matrix Sum Queries](https://trueinterview.io/questions/hrt-sub-matrix-sum-queries--03b9b70f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Count Palindrome Addition Choices](https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
+| [Fewest Flips to Split a Binary String into Blocks](https://trueinterview.io/questions/hrt-fewest-flips-binary-string-blocks--d31167c5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Fewest Increments to Make Every Value Unique](https://trueinterview.io/questions/hrt-fewest-increments-to-unique-values--c6342bfb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Longest Alternating a/b Path in a Tree](https://trueinterview.io/questions/hrt-longest-alternating-ab-tree-path--0601dac5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Max Minus Min Weight in Every Subtree](https://trueinterview.io/questions/hrt-subtree-max-minus-min-weight--3c735257?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Maximum Sum of a k-Node Downward Path](https://trueinterview.io/questions/hrt-max-sum-k-node-downward-path--1ffd1147?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | - | 2026-11 |
+| [Most Items Within Budget from a Start Index](https://trueinterview.io/questions/hrt-max-items-from-start-within-budget--3e6a9561?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-11 |
+| [Most Value from At Most Two Projects](https://trueinterview.io/questions/hrt-most-value-from-two-projects--20bfed84?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-11 |
+| [Outside-In String Reordering](https://trueinterview.io/questions/outside-in-string-reordering?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2026-11 |
+| [Recursively Expanded Shell Command Counts](https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Remove AB and CD Pairs](https://trueinterview.io/questions/hrt-remove-ab-and-cd-pairs--9f921ddf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Backtick Identifier Converter](https://trueinterview.io/questions/hrt-backtick-identifier-converter--d39f4422?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-09 |
 | [Reversi Move Simulation](https://trueinterview.io/questions/reversi-move-simulation-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Quantitative Finance | 2026-09 |
 | [Two Sum Existence](https://trueinterview.io/questions/hudson-river-trading-two-sum-existence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2026-07 |
 | [Sawtooth (Alternating Parity) Subarray Count](https://trueinterview.io/questions/sawtooth-subarray-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | New grad, Mid | Software Engineer | 2026-01 |
 | [Implement a Coroutine Step by Step](https://trueinterview.io/questions/hudson-river-trading-implement-a-coroutine-step-by-step?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2025-03 |
+| [Order Latency Summary Statistics](https://trueinterview.io/questions/hrt-order-latency-summary-statistics--a29a625f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Intern | - | 2022-11 |
 | [Fancy Number](https://trueinterview.io/questions/hudson-river-trading-fancy-number?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Quantitative Finance | - |
 | [Travese and Merge Two N-ary Trees](https://trueinterview.io/questions/hudson-river-trading-travese-and-merge-two-n-ary-trees?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | Quantitative Finance | - |

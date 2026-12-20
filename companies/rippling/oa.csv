@@ -1,8 +1,28 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Cyber Beacon Detection,Coding,,Medium,Mid; Senior,,2026-11,https://trueinterview.io/questions/rippling-cyber-beacon-detection--4578be8f
+Costliest Chocolate,Coding,,Medium,Intern; New grad; Mid,,2026-11,https://trueinterview.io/questions/rippling-costliest-chocolate--d3e057b1
+Hash-Based Network Load,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/rippling-hash-based-network-load--43d5f97f
+IPv4 Address Classification,Coding,,Easy,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/rippling-ipv4-address-classification--ad16a034
+Painting Boards with a Limit per Painter,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/rippling-paint-boards-with-a-per-painter-limit--b0bfbd02
+Palindrome Permutation,Coding,,Easy,New grad; Mid,,2026-11,https://trueinterview.io/questions/rippling-palindrome-permutation--b63c969d
+Palindromic Paths to the Root,Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/rippling-palindromic-paths-to-the-root--dbd43a24
+Server Management,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/rippling-server-management--18b4a949
+Steps to the Next Higher Value in a Circle,Coding,,Medium,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/rippling-circular-steps-to-next-higher--a2185518
+Token Validation,Coding,,Easy,New grad; Mid,,2026-11,https://trueinterview.io/questions/rippling-token-validation--7c908da7
+TV Shows Produced During a Period,Coding,,Medium,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/rippling-tv-shows-produced-during-period--26a7957a
+Lexicographically Minimum Stack Encryption,Coding,,Hard,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/rippling-lexicographically-minimum-encryption--ed32a8f1
+Count Numbers with a Prime Digit Sum,Coding,,Hard,Intern,,2026-10,https://trueinterview.io/questions/rippling-prime-digit-sum-range--3c5e0be0
+Validate a Max Heap,Coding,,Medium,New grad,,2026-10,https://trueinterview.io/questions/rippling-validate-max-heap--947654ff
+Distributed System Recovery,Coding,,Medium,Intern; New grad,,2026-10,https://trueinterview.io/questions/rippling-distributed-system-recovery--3308c0c4
+Server Upgrade Planning,Coding,,Medium,Intern; New grad,,2026-10,https://trueinterview.io/questions/rippling-server-upgrade-planning--76f7bce8
+Validate a DFS Traversal Order,Coding,,Medium,New grad,,2026-10,https://trueinterview.io/questions/rippling-valid-dfs-order--d90fd99c
+Optimal Score Difference in an Endpoint Game,Coding,,Medium,Intern,,2026-10,https://trueinterview.io/questions/rippling-optimal-endpoint-score-difference--18ebc23c
 Delivery Billing with Exact Integer Arithmetic,Coding,,Easy,Mid,Software Engineer,2026-10,https://trueinterview.io/questions/rippling-delivery-billing-with-exact-integer-arithmetic
-Per-Client Sliding-Window Rate Limiter Verdicts,Coding,,Easy,Senior,Backend Engineer,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
+Maximum XOR Elimination Score,Coding,,Hard,New grad; Mid,,2026-09,https://trueinterview.io/questions/rippling-maximum-xor-elimination-score--3e6dc0a0
+Prime Tree City Labelings,Coding,,Hard,New grad; Mid,,2026-09,https://trueinterview.io/questions/rippling-prime-tree-labelings--0c6a1808
 Filter and Sort Task Scheduler,Coding,,Easy,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/rippling-filter-and-sort-task-scheduler
 DSA Multiple Choice and Costliest Chocolate,Behavioral / concept,,,Mid,Software Engineer,2025-11,https://trueinterview.io/questions/intern-oa-fixed-set
 Find Median from a Parsed List,Coding,,Easy,Senior,Software Engineer,2025-11,https://trueinterview.io/questions/rippling-find-median-from-a-parsed-list
+Merge Two Sorted Vectors,Coding,,Easy,Mid,Quantitative Finance,2025-05,https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors
 Calculate Driver Costs,Coding,,Easy,Mid,Software Engineer,2025-04,https://trueinterview.io/questions/rippling-calculate-driver-costs
 SQL Aggregation and Percentage Calculation,SQL,HackerRank,Easy,New grad; Mid,Data Scientist,,https://trueinterview.io/questions/rippling-sql-aggregation-and-percentage-calculation

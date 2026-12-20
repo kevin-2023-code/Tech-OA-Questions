@@ -1,3 +1,36 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Find k-th recipient in command propagation order,Coding,,Medium,New grad; Mid; Senior,Quantitative Finance,2025-12,https://trueinterview.io/questions/find-k-th-recipient-in-command-propagation-order
+Hidden Artifacts,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/imc-hidden-artifacts--4b42437e
+Knight Minimum Moves with a Capturable Bishop,Coding,,Hard,Intern; New grad,,2026-11,https://trueinterview.io/questions/imc-knight-minimum-moves-fixed-bishop--822ac060
+Reaching Points with Perfect-Square Obstacles,Coding,,Hard,Intern; New grad,,2026-11,https://trueinterview.io/questions/imc-perfect-square-forbidden-reaching-points--1bc37e7c
+Adding Stack 2.0,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/imc-adding-stack-2-0--be30cf52
+Busy Intersection,Coding,,Medium,Mid,,2026-11,https://trueinterview.io/questions/citadel-busy-intersection--77322857
+Continue a Geometric Sequence,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/imc-geometric-sequence-continuation--d1195b0f
+Earliest Meeting Start on a 24-Hour Clock,Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/imc-earliest-meeting-start-24-hour-clock--a4385eba
+Exactly K Preferred Role Assignments,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/imc-exact-preferred-role-assignments--d92abc44
+Grid Exploration,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/imc-grid-exploration--16d2ffc5
+House Valuation,Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/imc-house-valuation--46340d3c
+Maximum MEX by Decreasing Values,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/imc-maximum-mex-by-decreasing-values--43b64f84
+Minimum Nonreciprocal Bandits,Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/imc-minimum-nonreciprocal-bandits--52258ac6
+Minimum Space Wasted From Packaging,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/imc-minimum-space-wasted-from-packaging--6c2db6d6
+Minimum Vector Read and Rotate Uses,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/imc-minimum-vector-read-rotate-uses--4531765f
+One-Mismatch Consensus String,Coding,,Hard,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/imc-one-mismatch-consensus-string--b0c5c07a
+Ordered Book Displays with a Featured Book,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/imc-ordered-featured-book-displays--61092efd
+Orthogonal Neighbor Grid Total,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/imc-orthogonal-neighbor-grid-total--a3d77aec
+Train Rotation Reachability Probability,Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/imc-train-rotation-reachability-probability--7fbfef74
+Transaction Balance Over Threshold,SQL,,Easy,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/imc-transaction-balance-over-threshold--05cf2611
+Tree Toggles with Periodic Permanent Locks,Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/imc-periodically-locked-tree-toggle--1d1c492a
+Triangular Range Increments,Coding,,Medium,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/imc-triangular-range-increments--8b940f28
+Two Colors in Replacement Draws,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/imc-two-colors-in-replacement-draws--c880a0bc
+Two-Type Ring Buffer,OOD / LLD,,Medium,New grad,,2026-11,https://trueinterview.io/questions/imc-two-type-ring-buffer--d05704ee
+Grid Paths with Override Passes,Coding,,Medium,Intern; New grad,,2026-10,https://trueinterview.io/questions/imc-grid-paths-with-override-passes--18468c35
+Minimum Knight Moves,Coding,,Medium,Intern; New grad,,2026-10,https://trueinterview.io/questions/mckinsey-minimum-knight-moves--58439f94
+Minimum Universal Derivative Order,Coding,,Medium,New grad,,2026-10,https://trueinterview.io/questions/imc-minimum-universal-derivative-order--36c3df48
+Find k-th recipient in command propagation order,Coding,,Medium,Intern; New grad,Quantitative Finance,2026-10,https://trueinterview.io/questions/find-k-th-recipient-in-command-propagation-order
+Sum the Next Two Prime-Product Terms,Coding,,Medium,New grad,,2026-10,https://trueinterview.io/questions/imc-sum-next-primorial-pair--a61ee03d
+Avoiding the Obstacles (IMC Sydney 🦪),Coding,,Hard,Intern; New grad,,2026-10,https://trueinterview.io/questions/imc-find-best-path--42fd80a3
+Asteroid Collision (IMC Sydney 🐚),Coding,,Medium,Intern; Mid; Senior,,2026-10,https://trueinterview.io/questions/imc-asteroid-game--81c68d71
+Rock Jumping,Coding,,Hard,New grad,,2026-10,https://trueinterview.io/questions/imc-rock-jumping--c2067b0b
+Stack Batch Removal,Coding,,Medium,New grad,,2026-10,https://trueinterview.io/questions/imc-stack-batch-removal--f5b01d45
+Largest Sub-Grid,Coding,HireVue,Medium,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646
 Choose container set to minimize waste,Coding,,Medium,New grad; Mid; Senior,Quantitative Finance,2025-10,https://trueinterview.io/questions/choose-container-set-to-minimize-waste
+Unique Paths,Coding,,Easy,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/okta-unique-paths

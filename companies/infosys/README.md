@@ -2,10 +2,31 @@
 
 # Infosys OA Questions
 
-[Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+[Practice Infosys OA questions on TrueInterview →](https://trueinterview.io/problems/company/infosys?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Infosys, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+22 online assessment questions reported at Infosys, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Swap Two Variables Without Using Temporary Variable](https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Hiking Club Fastest Pace](https://trueinterview.io/questions/infosys-hiking-club-fastest-pace--83c0aa4f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
+| [Lift Total Travel](https://trueinterview.io/questions/infosys-lift-total-travel--02b0afb6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | - | 2026-11 |
+| [Cherry Pickup](https://trueinterview.io/questions/infosys-cherry-pickup--dd35dd01?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-11 |
+| [Count Equal-Distinct Character Partitions](https://trueinterview.io/questions/infosys-count-equal-distinct-character-partitions--4f5552eb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Count Reachable Values by Halving and Decrementing](https://trueinterview.io/questions/infosys-count-reachable-halving-decrement-states--c30af8a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Count Valid A-B-C Sequences Under a Modulo-Four Rule](https://trueinterview.io/questions/infosys-count-valid-abc-sequences-mod-four--3e92f2dd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Lexicographically Smallest Grid Path with One Letter Change](https://trueinterview.io/questions/infosys-lexicographically-smallest-grid-path-one-change--8a0cf76a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
+| [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | - | 2026-11 |
+| [Maximum Alternating-Index Packet Value](https://trueinterview.io/questions/infosys-maximum-alternating-index-packet-value--e1a3a65f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Maximum Product of a Strictly Increasing Contiguous Subarray](https://trueinterview.io/questions/infosys-maximum-product-increasing-subarray--6284c96e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Maximum Purchases with a Cooler-Bag Fee](https://trueinterview.io/questions/infosys-maximize-purchases-cooler-bag--d6eefe91?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Minimum Cost to Tile a Strip with Widths 1, 2, and 3](https://trueinterview.io/questions/infosys-minimum-cost-tiling-widths-one-two-three--43944f5c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | - | 2026-11 |
+| [Minimum Paid Swaps to Group Ones and Twos](https://trueinterview.io/questions/infosys-minimum-cost-group-ones-and-twos--a63932d0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Minimum Rounds to Complete All Tasks](https://trueinterview.io/questions/infosys-minimum-rounds-to-complete-all-tasks--1d25f58a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | - | 2026-11 |
+| [Usable Water with Contaminated Pillars](https://trueinterview.io/questions/infosys-usable-water-with-contaminated-pillars--0775de5e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Extract Cards](https://trueinterview.io/questions/infosys-extract-cards--a7adcd48?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-09 |
+| [Maximum Subarray Sum After Swaps](https://trueinterview.io/questions/infosys-maximum-subarray-sum-after-swaps--a24d6d68?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-09 |
+| [Find Number of Good Subsequences 🍅](https://trueinterview.io/questions/infosys-find-number-of-good-subsequences--02bcb1a1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-09 |
+| [Number of Unique Elements After Modifications 🍁](https://trueinterview.io/questions/infosys-number-of-unique-elements-after-modifications--a22b3241?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-09 |
+| [Obtain Maximum Score Using Minimum Swaps](https://trueinterview.io/questions/infosys-obtain-maximum-score-using-minimum-swaps--12bfeea0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | - | 2026-09 |
+| [Swap Two Variables Without Using Temporary Variable](https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Senior | Software Engineer | 2026-08 |

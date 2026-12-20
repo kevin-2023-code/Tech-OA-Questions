@@ -4,17 +4,28 @@
 
 [Practice Akuna Capital OA questions on TrueInterview →](https://trueinterview.io/problems/company/akuna-capital?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-23 online assessment questions reported at Akuna Capital, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+34 online assessment questions reported at Akuna Capital, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid | Software Engineer | 2026-08 |
-| [Array Frequency Sort](https://trueinterview.io/questions/array-frequency-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2026-07 |
+| [Stock Marking Position Monitor](https://trueinterview.io/questions/akuna-stock-marking-position-monitor--b9a192ae?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | - | 2026-11 |
+| [Competitive Foraging](https://trueinterview.io/questions/akuna-competitive-foraging--3762f516?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad | - | 2026-11 |
+| [Match Orders by Price and Arrival Time](https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Maximum Remaining Drone Power](https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Minimum Absolute Difference Pairs](https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, Staff+ | - | 2026-11 |
+| [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-11 |
+| [Profitable Project Pairs](https://trueinterview.io/questions/akuna-profitable-project-pairs--6be25a10?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Rolling Metrics](https://trueinterview.io/questions/akuna-rolling-metrics--0cae505f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-11 |
+| [Vowel Substring Game](https://trueinterview.io/questions/akuna-vowel-substring-game--7d5e2c79?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad | - | 2026-11 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | 2026-10 |
+| [Get Node To Remove](https://trueinterview.io/questions/salesforce-get-node-to-remove?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-09 |
+| [K Smallest Substring](https://trueinterview.io/questions/akuna-capital-k-smallest-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | Quantitative Finance | 2026-09 |
+| [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Quantitative Finance | 2026-09 |
+| [Array Frequency Sort](https://trueinterview.io/questions/array-frequency-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad, Mid | Quantitative Finance | 2026-07 |
 | [Exchange Order Matching Engine](https://trueinterview.io/questions/exchange-order-matching-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | HackerRank | Medium | New grad, Mid, Senior | Quantitative Finance | 2026-06 |
 | [Cloud Resource Utilization Dashboard](https://trueinterview.io/questions/sql-cloud-resource-utilization-dashboard?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Mid | Data Scientist | 2026-05 |
 | [Maximum Difference Across Connected Components](https://trueinterview.io/questions/maximum-difference-connected-components?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Quantitative Finance | 2026-05 |
 | [Portfolio Rebalancer](https://trueinterview.io/questions/portfolio-rebalancer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid | Quantitative Finance | 2026-05 |
-| [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | New grad, Mid | Quantitative Finance | 2025-12 |
 | [QR HackerRank: Profitable Pairs and Delivery Order](https://trueinterview.io/questions/qr-hackerrank-profitable-pairs-and-delivery-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Medium | Mid | Quantitative Finance | 2025-12 |
 | [Trader Fair-Bet Probability and Number Sequences](https://trueinterview.io/questions/trader-fair-bet-probability-and-number-sequences?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Intern, Mid | Quantitative Finance | 2025-11 |
 | [Communications Handler (CommsHandler)](https://trueinterview.io/questions/communications-handler?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad | Quantitative Finance | 2025-11 |

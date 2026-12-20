@@ -1,6 +1,9 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Maximum Subarray,Coding,,Easy,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-subarray-3
-Bank System,OOD / LLD,,Hard,Mid,Backend Engineer,2026-09,https://trueinterview.io/questions/bank-system
+Total Cost Against the Lowest Earlier Price,Coding,,Easy,Intern,,2026-11,https://trueinterview.io/questions/paypal-prefix-minimum-cost-sum--b94e1c15
+Per-Domain Request Limiter,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/expedia-domain-request-limiter--07ab1281
+Bank System,OOD / LLD,,Hard,New grad; Mid; Senior,Backend Engineer,2026-10,https://trueinterview.io/questions/bank-system
+Maximum Subarray,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-subarray-3
+Modify Array,Coding,,Hard,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/paypal-modify-array
 Maximum Subarray,Coding,,Easy,New grad; Mid,Software Engineer,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
 Graph Traversal using BFS/DFS,Coding,,Easy,Mid,Software Engineer,2025-03,https://trueinterview.io/questions/paypal-graph-traversal-using-bfs-dfs
 Floor Progress Tracking with School and Hospital Classes,OOD / LLD,,Medium,New grad; Mid,Software Engineer,,https://trueinterview.io/questions/building-interface-school-hospital

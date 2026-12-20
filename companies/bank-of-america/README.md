@@ -2,10 +2,23 @@
 
 # Bank Of America OA Questions
 
-[Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+[Practice Bank Of America OA questions on TrueInterview →](https://trueinterview.io/problems/company/bank-of-america?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Bank Of America, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+14 online assessment questions reported at Bank Of America, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Swap Two Variables Without Using Temporary Variable](https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
+| [Alternating Letter Case](https://trueinterview.io/questions/bank-of-america-alternating-letter-case--5a642be8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| [Count Level-Order Traversals of a Tree](https://trueinterview.io/questions/bank-of-america-count-level-order-traversals--166ba094?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Count Pairs with Sum K](https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| [Count Set Bits](https://trueinterview.io/questions/bank-of-america-count-set-bits--b6417a2a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| [Letter Pattern Sum](https://trueinterview.io/questions/bank-of-america-letter-pattern-sum--156bf31a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Maximum String Beauty](https://trueinterview.io/questions/bank-of-america-maximum-string-beauty--1fbc869b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Pairs with Target Sum in a Sorted Array](https://trueinterview.io/questions/bank-of-america-pairs-with-target-sum-in-sorted-array--51a855be?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Wildcard Substring Match](https://trueinterview.io/questions/bank-of-america-wildcard-substring-match--f21a6922?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Sum Skipping Multiples of 7](https://trueinterview.io/questions/bank-of-america-sum-skipping-multiples-of-seven--b54aaabf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| [Return Exact Cash Register Change](https://trueinterview.io/questions/bank-of-america-cash-register--f9f5d8b5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid, Senior | Quantitative Finance | 2026-09 |
+| [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Quantitative Finance | 2026-08 |
+| [Swap Two Variables Without Using Temporary Variable](https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Senior | Software Engineer | 2026-08 |
+| [Calculate Fibonacci Number](https://trueinterview.io/questions/snowflake-calculate-fibonacci-number?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-04 |

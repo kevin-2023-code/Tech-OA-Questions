@@ -1,9 +1,29 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Build a Profile Sentence from CSV,Coding,,Medium,New grad; Mid,,2026-11,https://trueinterview.io/questions/airbnb-csv-profile-sentence--5fce2ed0
+Cheapest Flight with Its Path,Coding,,Hard,Intern,,2026-11,https://trueinterview.io/questions/airbnb-cheapest-flight-with-path--6be83aca
+Common Prefix Length,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/airbnb-common-prefix-length--c8070b27
+Configurable Retry Strategies,Coding,,Medium,New grad; Mid,,2026-11,https://trueinterview.io/questions/airbnb-configurable-retry-strategies--c52f2dd5
+Disk Clustering,Coding,,Hard,Intern,,2026-11,https://trueinterview.io/questions/airbnb-disk-clustering--54326bd9
+Fraction to Recurring Decimal,Coding,,Medium,Intern; Mid; Senior,,2026-11,https://trueinterview.io/questions/airbnb-fraction-to-recurring-decimal--5484e922
+Minimum Wizard Referral Cost,Coding,,Medium,Mid; Senior,,2026-11,https://trueinterview.io/questions/airbnb-minimum-wizard-referral-cost--9c2f4eba
+Module Rebuild Costs,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/airbnb-module-rebuild-costs--45688767
+Paginate Search Results by Unique Host,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/airbnb-paginate-search-results--8b861d8e
+Server Selection,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/airbnb-server-selection--0da16a96
+Simplified XML Validator,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/airbnb-simplified-xml-validator--9ab6ff94
+"Worker Management (Promotion Track), Part 4: Full-Shift Double Pay",OOD / LLD,,Hard,New grad,,2026-11,https://trueinterview.io/questions/airbnb-worker-management-full-shift-grants--22e8ba7b
+Minimum Cost to Remove Stones,Coding,,Hard,New grad; Mid,,2026-11,https://trueinterview.io/questions/airbnb-minimum-cost-to-remove-stones--c6b8d2c1
+Most Booked Origin-Destination Route,SQL,,Medium,New grad; Mid,,2026-11,https://trueinterview.io/questions/airbnb-most-booked-origin-destination--cd7d6bb4
+Validate BST Node Descriptions,Coding,,Medium,Mid; Senior,,2026-11,https://trueinterview.io/questions/airbnb-validate-bst-node-descriptions--c8a085f3
+"Worker Management (Promotion Track), Part 3: Promotions and Salary",Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/airbnb-worker-management-level-3--581284a9
+"Banking System with Scheduled Transfers, Account Merging, and Historical Balances",OOD / LLD,,Hard,New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/airbnb-banking-system-with-scheduled-transfers-account-merging-and-historical
+Count Palindromic Substrings,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/palindromic-substrings
 Progressive Banking System,OOD / LLD,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/oa-banking-system-2
 Parcel Attribute Store,OOD / LLD,,Medium,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/oa-parcel-attribute-store
 "In-Memory Banking System with Immediate, Offline and Deletable Transfers",OOD / LLD,,Medium,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/in-memory-banking-system-with-immediate-offline-and-deletable-transfers
+Find Words in String Not in Subsequence,Coding,,Easy,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence
 In-Memory File System,OOD / LLD,CodeSignal,Medium,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/oa-in-memory-file-system
 Calculate Page Dwell Time from Event Logs,SQL,,Easy,Mid,Data Scientist,2026-09,https://trueinterview.io/questions/airbnb-calculate-page-dwell-time-from-event-logs
+Cloud Storage System (4 Levels),OOD / LLD,,Hard,New grad; Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels
 Describe proudest project and cross-team work,Behavioral / concept,,,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work
 Median Home Price by City,Coding,,Easy,Mid,Data Scientist,2026-09,https://trueinterview.io/questions/airbnb-median-home-price-by-city
 In-Memory Object Manager,OOD / LLD,CodeSignal,Medium,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/oa-object-manager-prefix-ttl

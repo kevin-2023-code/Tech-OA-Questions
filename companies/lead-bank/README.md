@@ -9,4 +9,4 @@
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Social Network Likes Count](https://trueinterview.io/questions/lead-bank-social-network-likes-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
-| [Social Network Recommendation](https://trueinterview.io/questions/lead-bank-social-network-recommendation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-05 |
+| [Social Network Recommendation](https://trueinterview.io/questions/lead-bank-social-network-recommendation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-05 |

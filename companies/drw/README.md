@@ -4,10 +4,20 @@
 
 [Practice DRW OA questions on TrueInterview →](https://trueinterview.io/problems/company/drw?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 online assessment questions reported at DRW, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+14 online assessment questions reported at DRW, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Shortest Path Around Rectangular Obstacles](https://trueinterview.io/questions/drw-shortest-path-rectangular-obstacles--305547c3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| [Simplified Tetris Engine](https://trueinterview.io/questions/drw-simplified-tetris-engine--64427b69?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-11 |
+| [Annual Bank Balance with Monthly Card Fees](https://trueinterview.io/questions/deloitte-annual-bank-balance--55e2e54e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | - | 2026-11 |
+| [Count Balanced Nodes in a Rooted Tree](https://trueinterview.io/questions/drw-count-balanced-tree-nodes--483c4831?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Nested In-Memory Database Transactions](https://trueinterview.io/questions/drw-nested-database-transactions--dbb8e347?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Password Requirement Check](https://trueinterview.io/questions/drw-password-requirement-check--4679d4ed?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | - | 2026-11 |
+| [Remove Excess Consecutive Characters](https://trueinterview.io/questions/drw-remove-excess-consecutive-characters--62709ae5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | - | 2026-11 |
+| [Doctor Appointment Slot Assignment](https://trueinterview.io/questions/drw-doctor-appointment-slot-assignment--ab2b6d8f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-07 |
+| [Maximum Even-Sum Neighboring Pairs](https://trueinterview.io/questions/drw-maximum-even-sum-neighboring-pairs--b8f82319?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-07 |
+| [Minimize Maximum Group Difference](https://trueinterview.io/questions/drw-minimize-maximum-group-difference--b14ab78c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-07 |
 | [Compute expected arc length on a circle](https://trueinterview.io/questions/compute-expected-arc-length-on-a-circle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | New grad, Mid, Senior | Quantitative Finance | 2025-11 |
 | [Knockout Tournament Match Counts](https://trueinterview.io/questions/solve-three-algorithmic-oa-problems-knockout-tournament-match-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | Software | 2025-10 |
 | [Robot Path Planning](https://trueinterview.io/questions/solve-three-algorithmic-oa-problems-robot-path-planning?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad, Mid | Software | 2025-10 |

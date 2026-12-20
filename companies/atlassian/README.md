@@ -4,13 +4,42 @@
 
 [Practice Atlassian OA questions on TrueInterview →](https://trueinterview.io/problems/company/atlassian?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 online assessment questions reported at Atlassian, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+35 online assessment questions reported at Atlassian, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-10 |
+| [How Many Sentences? 🌿](https://trueinterview.io/questions/zscaler-count-sentences--9e699f86?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, Mid | - | 2026-11 |
+| [Alternating Parity Permutations](https://trueinterview.io/questions/atlassian-alternating-parity-permutations--3928f6a5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Best Telescope Site](https://trueinterview.io/questions/atlassian-best-telescope-site--bf4a3749?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
+| [Colorful Increasing Subsequences](https://trueinterview.io/questions/atlassian-colorful-increasing-subsequences--ae553d3e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-11 |
+| [Count Analogous Arrays](https://trueinterview.io/questions/atlassian-count-analogous-arrays--7a6251a1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Count Balanced Bracket Insertions](https://trueinterview.io/questions/atlassian-count-balanced-insertions--5840f4c0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Count Bitonic Subsequences](https://trueinterview.io/questions/atlassian-count-bitonic-subsequences--0a513d1b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-11 |
+| [Dice Roll Simulation](https://trueinterview.io/questions/atlassian-dice-roll-simulation--1d8fcdf6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | - | 2026-11 |
+| [Drop-Off Centers](https://trueinterview.io/questions/atlassian-drop-off-centers--0d3c6ece?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-11 |
+| [Error Digit Range](https://trueinterview.io/questions/atlassian-error-digit-range--c376996c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Get Maximum Score](https://trueinterview.io/questions/atlassian-get-maximum-score--204a7198?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | - | 2026-11 |
+| [Greatest Common Divisor of Strings](https://trueinterview.io/questions/atlassian-greatest-common-divisor-of-strings--d6e33ff0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
+| [Keys and Rooms](https://trueinterview.io/questions/atlassian-keys-and-rooms--c73344dd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Leaf-Similar Trees](https://trueinterview.io/questions/atlassian-leaf-similar-trees--59d06b57?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
+| [Longest Sorted Adjacent-Difference Subsequence](https://trueinterview.io/questions/atlassian-longest-sorted-adjacent-subsequence--92372002?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Make the Array Positive](https://trueinterview.io/questions/atlassian-make-array-positive--85864e51?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | - | 2026-11 |
+| [Maximum MEX](https://trueinterview.io/questions/atlassian-maximum-mex--35de0a9d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Maximum Satisfied Customers](https://trueinterview.io/questions/atlassian-maximum-satisfied-customers--7534c4bc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad | - | 2026-11 |
+| [Merging Palindromes](https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| [Minimum Sorted Erasure Operations](https://trueinterview.io/questions/atlassian-minimum-sorted-erasure-operations--253d9d5c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-11 |
+| [Neighboring House Groups](https://trueinterview.io/questions/atlassian-neighboring-house-groups--0e990ecf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-11 |
+| [Peeking Iterator](https://trueinterview.io/questions/atlassian-peeking-iterator--390bcb30?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | - | 2026-11 |
+| [Rank Teams by Votes](https://trueinterview.io/questions/atlassian-rank-teams-by-votes--9524fced?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior, Staff+ | - | 2026-11 |
+| [Timed Coin Collection in a 2×N Grid](https://trueinterview.io/questions/atlassian-timed-coin-collection--ee5fd4d8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | - | 2026-11 |
+| [Minimum Total Cost](https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, Senior | - | 2026-10 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | 2026-10 |
+| [Array Break](https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-09 |
+| [Modify Array](https://trueinterview.io/questions/paypal-modify-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-09 |
+| [Connected Sum](https://trueinterview.io/questions/atlassian-connected-sum--f559ee7a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-09 |
 | [Build a Twitter-Style Feed Layout with HTML and CSS](https://trueinterview.io/questions/atlassian-build-a-twitter-style-feed-layout-with-html-and-css?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Frontend Engineer | 2026-09 |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
 | [Calculate and Sort Customer Ratings](https://trueinterview.io/questions/atlassian-calculate-and-sort-customer-ratings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-02 |
+| [Generate all permutations of a list](https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-02 |
 | [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-02 |
 | [Is one string a subsequence of another?](https://trueinterview.io/questions/atlassian-is-one-string-a-subsequence-of-another?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-01 |

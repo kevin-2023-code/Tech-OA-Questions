@@ -4,14 +4,34 @@
 
 [Practice Rippling OA questions on TrueInterview →](https://trueinterview.io/problems/company/rippling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-7 online assessment questions reported at Rippling, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+27 online assessment questions reported at Rippling, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Cyber Beacon Detection](https://trueinterview.io/questions/rippling-cyber-beacon-detection--4578be8f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | - | 2026-11 |
+| [Costliest Chocolate](https://trueinterview.io/questions/rippling-costliest-chocolate--d3e057b1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | - | 2026-11 |
+| [Hash-Based Network Load](https://trueinterview.io/questions/rippling-hash-based-network-load--43d5f97f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| [IPv4 Address Classification](https://trueinterview.io/questions/rippling-ipv4-address-classification--ad16a034?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | - | 2026-11 |
+| [Painting Boards with a Limit per Painter](https://trueinterview.io/questions/rippling-paint-boards-with-a-per-painter-limit--b0bfbd02?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-11 |
+| [Palindrome Permutation](https://trueinterview.io/questions/rippling-palindrome-permutation--b63c969d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | - | 2026-11 |
+| [Palindromic Paths to the Root](https://trueinterview.io/questions/rippling-palindromic-paths-to-the-root--dbd43a24?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| [Server Management](https://trueinterview.io/questions/rippling-server-management--18b4a949?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Steps to the Next Higher Value in a Circle](https://trueinterview.io/questions/rippling-circular-steps-to-next-higher--a2185518?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Token Validation](https://trueinterview.io/questions/rippling-token-validation--7c908da7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | - | 2026-11 |
+| [TV Shows Produced During a Period](https://trueinterview.io/questions/rippling-tv-shows-produced-during-period--26a7957a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Lexicographically Minimum Stack Encryption](https://trueinterview.io/questions/rippling-lexicographically-minimum-encryption--ed32a8f1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | - | 2026-11 |
+| [Count Numbers with a Prime Digit Sum](https://trueinterview.io/questions/rippling-prime-digit-sum-range--3c5e0be0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-10 |
+| [Validate a Max Heap](https://trueinterview.io/questions/rippling-validate-max-heap--947654ff?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-10 |
+| [Distributed System Recovery](https://trueinterview.io/questions/rippling-distributed-system-recovery--3308c0c4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-10 |
+| [Server Upgrade Planning](https://trueinterview.io/questions/rippling-server-upgrade-planning--76f7bce8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-10 |
+| [Validate a DFS Traversal Order](https://trueinterview.io/questions/rippling-valid-dfs-order--d90fd99c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-10 |
+| [Optimal Score Difference in an Endpoint Game](https://trueinterview.io/questions/rippling-optimal-endpoint-score-difference--18ebc23c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-10 |
 | [Delivery Billing with Exact Integer Arithmetic](https://trueinterview.io/questions/rippling-delivery-billing-with-exact-integer-arithmetic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Backend Engineer | 2026-08 |
+| [Maximum XOR Elimination Score](https://trueinterview.io/questions/rippling-maximum-xor-elimination-score--3e6dc0a0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | - | 2026-09 |
+| [Prime Tree City Labelings](https://trueinterview.io/questions/rippling-prime-tree-labelings--0c6a1808?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | - | 2026-09 |
 | [Filter and Sort Task Scheduler](https://trueinterview.io/questions/rippling-filter-and-sort-task-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
 | [DSA Multiple Choice and Costliest Chocolate](https://trueinterview.io/questions/intern-oa-fixed-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid | Software Engineer | 2025-11 |
 | [Find Median from a Parsed List](https://trueinterview.io/questions/rippling-find-median-from-a-parsed-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2025-11 |
+| [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2025-05 |
 | [Calculate Driver Costs](https://trueinterview.io/questions/rippling-calculate-driver-costs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-04 |
 | [SQL Aggregation and Percentage Calculation](https://trueinterview.io/questions/rippling-sql-aggregation-and-percentage-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | HackerRank | Easy | New grad, Mid | Data Scientist | - |

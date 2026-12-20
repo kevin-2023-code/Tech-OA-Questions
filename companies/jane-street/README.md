@@ -4,8 +4,17 @@
 
 [Practice Jane Street OA questions on TrueInterview →](https://trueinterview.io/problems/company/jane-street?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Jane Street, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+10 online assessment questions reported at Jane Street, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Biggest Daily Move and Longest Rising Streak](https://trueinterview.io/questions/jane-street-price-mover-and-rising-streak--3c19e5fb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| [Price Deviation Alerts](https://trueinterview.io/questions/jane-street-price-deviation-alerts--39754db4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Zolando Manipulation](https://trueinterview.io/questions/zolando-string-manipulation--bdea371a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Product Profit Summary](https://trueinterview.io/questions/jane-street-product-profit-summary--d4222c67?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad, Mid | - | 2026-09 |
 | [Solve queue switch and coin change puzzles](https://trueinterview.io/questions/solve-queue-switch-and-coin-change-puzzles?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | Quantitative Finance | 2026-08 |
+| [Cheating Codemaker](https://trueinterview.io/questions/jane-street-cheating-codemaker--23045101?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-03 |
+| [Bond Haircut by Ratings and Maturity](https://trueinterview.io/questions/jane-street-bond-haircut--6490f02b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad | - | 2024-08 |
+| [Currency Haircut with FX Forwards](https://trueinterview.io/questions/jane-street-currency-haircut--e3759823?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad | - | 2024-08 |
+| [Trade Blotter Summary by Ticker](https://trueinterview.io/questions/jane-street-trade-blotter-ticker-summary--19c59b2a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad | - | 2021-06 |
+| [Transaction Fees by Instrument](https://trueinterview.io/questions/jane-street-instrument-transaction-fees--1c469934?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | New grad, Mid, Senior | - | 2018-03 |

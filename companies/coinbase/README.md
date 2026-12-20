@@ -4,14 +4,17 @@
 
 [Practice Coinbase OA questions on TrueInterview →](https://trueinterview.io/problems/company/coinbase?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-19 online assessment questions reported at Coinbase, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+21 online assessment questions reported at Coinbase, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Banking System with Historical Snapshots](https://trueinterview.io/questions/coinbase-banking-system-snapshots--536e194a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| [Longest Common Contiguous String Sequence](https://trueinterview.io/questions/intuit-longest-common-string-sequence--5883c260?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
+| [Bank System](https://trueinterview.io/questions/bank-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | New grad, Mid, Senior | Backend Engineer | 2026-10 |
 | [Fast Transaction Selection for a Capacity-Limited Block](https://trueinterview.io/questions/coinbase-fast-transaction-selection-for-a-capacity-limited-block?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
-| [Bank System](https://trueinterview.io/questions/bank-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | Mid | Backend Engineer | 2026-09 |
+| [Task Management System III](https://trueinterview.io/questions/task-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad, Mid, Senior | Software Engineer | 2026-09 |
 | [Build Task Management Through Records, Search, Assignment, and Completion](https://trueinterview.io/questions/build-task-management-through-records-search-assignment-and-completion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Mid | Software Engineer | 2026-09 |
-| [Task Management System III](https://trueinterview.io/questions/task-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | New grad, Mid | Software Engineer | 2026-09 |
+| [Cloud Storage System (4 Levels)](https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-09 |
 | [In-Memory Database](https://trueinterview.io/questions/in-memory-database?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Mid, Senior | Software Engineer | 2026-07 |
 | [Design In-memory Database with Backup](https://trueinterview.io/questions/design-in-memory-database-with-backup-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Easy | Intern, New grad, Mid | Backend Engineer | 2026-06 |
 | [Recipe Manager](https://trueinterview.io/questions/recipe-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Mid, Senior | Software Engineer | 2026-06 |
@@ -19,7 +22,6 @@
 | [Flappy Bird Jump Strategy](https://trueinterview.io/questions/flappy-bird-jump-strategy?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Easy | New grad, Mid | Software Engineer | 2026-05 |
 | [Worker Salary](https://trueinterview.io/questions/worker-salary-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | Senior | Software Engineer | 2026-05 |
 | [Flappy-Bird-like Autopilot With Coins as Jump Budget](https://trueinterview.io/questions/coinbase-flappy-bird-like-autopilot-with-coins-as-jump-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | New grad | Software Engineer | 2026-05 |
-| [Longest Run of Identical Characters](https://trueinterview.io/questions/netflix-longest-run-of-identical-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-05 |
 | [Implement an In-Memory Database](https://trueinterview.io/questions/implement-an-in-memory-database-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | Backend Engineer | 2026-04 |
 | [Render Blog Posts (Multi-Stage CodeSignal)](https://trueinterview.io/questions/fe-render-blog-posts-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | CodeSignal | Medium | New grad | Frontend Engineer | 2026-03 |
 | [70-Minute ML Concepts, Neural-Net Arithmetic and Coding OA](https://trueinterview.io/questions/mle-codesignal-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | New grad, Mid, Senior | Machine Learning Engineer | 2026-02 |

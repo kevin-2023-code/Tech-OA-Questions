@@ -1,8 +1,11 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Banking System with Historical Snapshots,OOD / LLD,,Medium,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/coinbase-banking-system-snapshots--536e194a
+Longest Common Contiguous String Sequence,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/intuit-longest-common-string-sequence--5883c260
+Bank System,OOD / LLD,,Hard,New grad; Mid; Senior,Backend Engineer,2026-10,https://trueinterview.io/questions/bank-system
 Fast Transaction Selection for a Capacity-Limited Block,Coding,,Easy,Mid,Software Engineer,2026-10,https://trueinterview.io/questions/coinbase-fast-transaction-selection-for-a-capacity-limited-block
-Bank System,OOD / LLD,,Hard,Mid,Backend Engineer,2026-09,https://trueinterview.io/questions/bank-system
+Task Management System III,OOD / LLD,,Medium,New grad; Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/task-management-system
 "Build Task Management Through Records, Search, Assignment, and Completion",OOD / LLD,,Medium,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/build-task-management-through-records-search-assignment-and-completion
-Task Management System III,OOD / LLD,,Medium,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/task-management-system
+Cloud Storage System (4 Levels),OOD / LLD,,Hard,New grad; Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels
 In-Memory Database,OOD / LLD,CodeSignal,Medium,New grad; Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/in-memory-database
 Design In-memory Database with Backup,OOD / LLD,,Easy,Intern; New grad; Mid,Backend Engineer,2026-06,https://trueinterview.io/questions/design-in-memory-database-with-backup-2
 Recipe Manager,OOD / LLD,CodeSignal,Medium,New grad; Mid; Senior,Software Engineer,2026-06,https://trueinterview.io/questions/recipe-manager
@@ -10,7 +13,6 @@ Design a Task Assignment System,OOD / LLD,,Medium,Mid; Senior,,2026-05,https://t
 Flappy Bird Jump Strategy,Coding,CodeSignal,Easy,New grad; Mid,Software Engineer,2026-05,https://trueinterview.io/questions/flappy-bird-jump-strategy
 Worker Salary,OOD / LLD,CodeSignal,Medium,Senior,Software Engineer,2026-05,https://trueinterview.io/questions/worker-salary-oa
 Flappy-Bird-like Autopilot With Coins as Jump Budget,AI coding,,Medium,New grad,Software Engineer,2026-05,https://trueinterview.io/questions/coinbase-flappy-bird-like-autopilot-with-coins-as-jump-budget
-Longest Run of Identical Characters,Coding,,Easy,New grad; Mid,Software Engineer,2026-05,https://trueinterview.io/questions/netflix-longest-run-of-identical-characters
 Implement an In-Memory Database,Coding,,Hard,New grad; Mid; Senior,Backend Engineer,2026-04,https://trueinterview.io/questions/implement-an-in-memory-database-2
 Render Blog Posts (Multi-Stage CodeSignal),AI coding,CodeSignal,Medium,New grad,Frontend Engineer,2026-03,https://trueinterview.io/questions/fe-render-blog-posts-oa
 "70-Minute ML Concepts, Neural-Net Arithmetic and Coding OA",Coding,CodeSignal,Medium,New grad; Mid; Senior,Machine Learning Engineer,2026-02,https://trueinterview.io/questions/mle-codesignal-oa
