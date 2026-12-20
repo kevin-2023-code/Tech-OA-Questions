@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions candidates reported at tech companies, one folder per company.
 
-**Snapshot as of 2026-12-19: 878 OA questions from 124 companies.**
+**Snapshot as of 2026-12-20: 878 OA questions from 124 companies.**
 
 The question pages are on [TrueInterview](https://trueinterview.io?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions).
 
