@@ -20,5 +20,5 @@
 | [Number Digits Backward](https://trueinterview.io/questions/docusign-number-digits-backward--0223b6e5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | - | 2026-11 |
 | [Size-Weighted Random Server Picks](https://trueinterview.io/questions/docusign-weighted-random-server-picks--d2a13e22?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | - | 2026-11 |
 | [Vehicle Mixes for a Wheel Total](https://trueinterview.io/questions/docusign-vehicle-mixes-for-wheel-total--fbb1a8c0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | - | 2026-11 |
+| [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2026-09 |
 | [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HackerRank | Easy | Mid, Senior | Quantitative Finance | 2026-09 |
-| [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2025-05 |

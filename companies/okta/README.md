@@ -9,4 +9,4 @@
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Build an Auth0-based MCP Server (Hands-on)](https://trueinterview.io/questions/oa-mcp-auth0-server?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | CodeSignal | Hard | New grad | Backend Engineer | 2025-12 |
-| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |
+| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2025-08 |

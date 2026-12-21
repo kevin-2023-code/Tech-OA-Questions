@@ -15,4 +15,4 @@
 | [Swap Two Array Elements](https://trueinterview.io/questions/peoplestrong-swap-array-elements--fc67f818?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | - | 2026-11 |
 | [Total Set Bits from 1 to N](https://trueinterview.io/questions/peoplestrong-count-total-set-bits--6a52cac5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
 | [Delete and Earn (LC 740)](https://trueinterview.io/questions/delete-and-earn?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | Software Engineer | 2026-11 |
-| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |
+| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2025-08 |

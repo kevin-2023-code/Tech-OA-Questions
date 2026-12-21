@@ -8,4 +8,4 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2025-05 |
+| [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2026-09 |

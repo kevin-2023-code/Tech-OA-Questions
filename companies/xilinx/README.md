@@ -8,4 +8,4 @@
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-12 |
+| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |

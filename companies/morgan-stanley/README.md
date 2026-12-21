@@ -26,5 +26,5 @@
 | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | 2026-10 |
 | [Get Patch Sequence](https://trueinterview.io/questions/stanley-get-sequence--9eae9150?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad | - | 2026-09 |
 | [String Subsequences 🐳](https://trueinterview.io/questions/stanley-get-subsequence-count--0f87dd12?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-09 |
-| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2025-12 |
-| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | - |
+| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
+| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2025-08 |

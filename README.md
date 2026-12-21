@@ -182,7 +182,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Benchling](companies/benchling/README.md) | 2 | 2026-11 |
 | [Capstone Investment Advisors](companies/capstone-investment-advisors/README.md) | 2 | 2026-11 |
 | [Codeium](companies/codeium/README.md) | 2 | 2026-09 |
-| [Concentric AI](companies/concentric-ai/README.md) | 2 | 2026-08 |
+| [Concentric AI](companies/concentric-ai/README.md) | 2 | 2026-09 |
 | [CVS Health](companies/cvs-health/README.md) | 2 | 2026-08 |
 | [Deutsche Bank](companies/deutsche-bank/README.md) | 2 | 2026-11 |
 | [Ec Eat Club](companies/ec-eat-club/README.md) | 2 | 2026-09 |
@@ -231,11 +231,11 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Braze](companies/braze/README.md) | 1 | 2026-11 |
 | [Brex](companies/brex/README.md) | 1 | 2026-09 |
 | [Canva](companies/canva/README.md) | 1 | 2026-09 |
-| [Capgemini](companies/capgemini/README.md) | 1 | 2025-05 |
-| [Capillary Technologies](companies/capillary-technologies/README.md) | 1 | 2025-12 |
+| [Capgemini](companies/capgemini/README.md) | 1 | 2026-09 |
+| [Capillary Technologies](companies/capillary-technologies/README.md) | 1 | 2026-07 |
 | [Carta](companies/carta/README.md) | 1 | 2026-11 |
 | [Cashfree](companies/cashfree/README.md) | 1 | 2026-11 |
-| [Celebal Technologies](companies/celebal-technologies/README.md) | 1 | 2026-08 |
+| [Celebal Technologies](companies/celebal-technologies/README.md) | 1 | 2026-10 |
 | [Checkr](companies/checkr/README.md) | 1 | 2026-11 |
 | [Clipboard Health](companies/clipboard-health/README.md) | 1 | 2026-11 |
 | [Cohere](companies/cohere/README.md) | 1 | 2026-11 |
@@ -251,7 +251,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [FalconX](companies/falconx/README.md) | 1 | 2026-09 |
 | [Fivetran](companies/fivetran/README.md) | 1 | 2026-11 |
 | [Fleetworks](companies/fleetworks/README.md) | 1 | 2026-11 |
-| [Flextrade](companies/flextrade/README.md) | 1 | 2025-05 |
+| [Flextrade](companies/flextrade/README.md) | 1 | 2026-09 |
 | [Flipkart](companies/flipkart/README.md) | 1 | 2026-07 |
 | [GE Vernova](companies/ge-vernova/README.md) | 1 | 2026-11 |
 | [Gecko Robotics](companies/gecko-robotics/README.md) | 1 | 2026-11 |
@@ -280,7 +280,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Mistral AI](companies/mistral-ai/README.md) | 1 | 2026-11 |
 | [Modular](companies/modular/README.md) | 1 | 2026-10 |
 | [Molocoads](companies/molocoads/README.md) | 1 | - |
-| [Multicoreware](companies/multicoreware/README.md) | 1 | 2026-08 |
+| [Multicoreware](companies/multicoreware/README.md) | 1 | 2026-10 |
 | [Myntra](companies/myntra/README.md) | 1 | 2026-11 |
 | [Natwest](companies/natwest/README.md) | 1 | 2026-11 |
 | [Observe AI](companies/observe-ai/README.md) | 1 | 2026-11 |
@@ -315,7 +315,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Vercel](companies/vercel/README.md) | 1 | 2026-11 |
 | [Verisk](companies/verisk/README.md) | 1 | 2026-11 |
 | [Verkada](companies/verkada/README.md) | 1 | 2026-08 |
-| [Xilinx](companies/xilinx/README.md) | 1 | 2025-12 |
+| [Xilinx](companies/xilinx/README.md) | 1 | 2026-07 |
 | [Zolo](companies/zolo/README.md) | 1 | 2026-11 |
 | [Zoom](companies/zoom/README.md) | 1 | 2026-11 |
 | [Zorvyn](companies/zorvyn/README.md) | 1 | 2026-09 |
