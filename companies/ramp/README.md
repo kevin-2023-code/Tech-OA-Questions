@@ -4,7 +4,7 @@
 
 [Practice Ramp OA questions on TrueInterview →](https://trueinterview.io/problems/company/ramp?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-19 online assessment questions reported at Ramp, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+18 online assessment questions reported at Ramp, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -26,4 +26,3 @@
 | [Multi-Level Warehouse Storage with Weighted Retrieval](https://trueinterview.io/questions/multi-level-warehouse-storage-with-weighted-retrieval?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | New grad, Mid, Senior | Software Engineer | 2026-02 |
 | [Convert Snake Case to Camel Case](https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2025-12 |
 | [Fetch and Display Hidden Flag with React](https://trueinterview.io/questions/ramp-fetch-and-display-hidden-flag-with-react?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | AI coding | - | Medium | Mid, Senior | Frontend Engineer | 2025-12 |
-| [Cloud Storage System](https://trueinterview.io/questions/cloud-storage-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | New grad | Backend Engineer | 2025-08 |

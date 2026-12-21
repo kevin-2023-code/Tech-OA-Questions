@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions candidates reported at tech companies, one folder per company.
 
-**Snapshot as of 2026-12-21: 2,046 OA questions from 288 companies.**
+**Snapshot as of 2026-12-21: 2,045 OA questions from 288 companies.**
 
 The question pages are on [TrueInterview](https://trueinterview.io?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions).
 
@@ -72,9 +72,9 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Two Sigma](companies/two-sigma/README.md) | 20 | 2026-11 |
 | [NVIDIA](companies/nvidia/README.md) | 19 | 2026-11 |
 | [Point72](companies/point72/README.md) | 19 | 2026-11 |
-| [Ramp](companies/ramp/README.md) | 19 | 2026-11 |
 | [Snowflake](companies/snowflake/README.md) | 19 | 2026-11 |
 | [Squarepoint](companies/squarepoint/README.md) | 19 | 2026-11 |
+| [Ramp](companies/ramp/README.md) | 18 | 2026-11 |
 | [Anthropic](companies/anthropic/README.md) | 17 | 2026-11 |
 | [Inmobi](companies/inmobi/README.md) | 17 | 2026-11 |
 | [eBay](companies/ebay/README.md) | 16 | 2026-10 |
