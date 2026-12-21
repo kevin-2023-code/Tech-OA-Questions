@@ -4,13 +4,12 @@
 
 [Practice Headlands OA questions on TrueInterview →](https://trueinterview.io/problems/company/headlands?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 online assessment questions reported at Headlands, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at Headlands, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Disaster Recovery](https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-11 |
 | [As-Of Join](https://trueinterview.io/questions/headlands-asof-join--0c77253d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | - | 2026-11 |
 | [Sliding-Window Means with IEEE Special Values](https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | - | 2026-11 |
-| [Earliest Dependency Schedule](https://trueinterview.io/questions/headlands-dependency-job-schedule--e76899c2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
 | [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-11 |
 | [Job Runner Chain Reports](https://trueinterview.io/questions/headlands-job-runner--c7cf40ff?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |

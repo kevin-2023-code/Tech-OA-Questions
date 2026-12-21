@@ -4,29 +4,24 @@
 
 [Practice Roblox OA questions on TrueInterview →](https://trueinterview.io/problems/company/roblox?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-30 online assessment questions reported at Roblox, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+24 online assessment questions reported at Roblox, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Common Prefix Length](https://trueinterview.io/questions/airbnb-common-prefix-length--c8070b27?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
-| [Nested Recipe Blocks (Game Adaptation)](https://trueinterview.io/questions/roblox-nested-recipe-blocks-game-adaptation--f125a81a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
-| [Cat Route Budget Planning (Game Adaptation)](https://trueinterview.io/questions/roblox-cat-route-budget-game-adaptation--a9db95f7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
 | [Consecutive Positive Integer Sums](https://trueinterview.io/questions/roblox-consecutive-positive-integer-sums--1d5059da?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
 | [Count Distinct Palindromic Substrings](https://trueinterview.io/questions/roblox-count-distinct-palindromic-substrings--c62115ab?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
 | [Efficient Janitor Trips](https://trueinterview.io/questions/roblox-efficient-janitor-trips--3aa9219c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
-| [Factory Batch Profit (Game Adaptation)](https://trueinterview.io/questions/roblox-factory-batch-profit-game-adaptation--1b6d24af?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
 | [Find Zero Cells in a 2×2 Grid](https://trueinterview.io/questions/roblox-find-zero-cells--1d031950?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | - | 2026-11 |
 | [Maximum Units on a Truck](https://trueinterview.io/questions/roblox-maximum-units-on-truck--fe641b09?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
 | [Minimum Cost with Adjacent Choices Different](https://trueinterview.io/questions/roblox-minimum-cost-adjacent-choices--c3a5320d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
 | [Most Frequent Letter with First-Appearance Ties](https://trueinterview.io/questions/roblox-most-frequent-letter-first-appearance--cbfedbc6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | - | 2026-11 |
 | [Optimal Office Placement](https://trueinterview.io/questions/roblox-optimal-office-placement--143aa6fc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
-| [Plague Survivor Prediction (Game Adaptation)](https://trueinterview.io/questions/roblox-plague-survivors-game-adaptation--cdee4fbe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
 | [Slowest Key Press](https://trueinterview.io/questions/roblox-slowest-key-press--0d1570c0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
 | [Sort Ancestral Names](https://trueinterview.io/questions/roblox-sort-ancestral-names--46eab135?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
 | [Unexpected Demand](https://trueinterview.io/questions/roblox-unexpected-demand--c5b65bf1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
 | [University Career Fair](https://trueinterview.io/questions/roblox-university-career-fair--c7d618bd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
 | [Username Change](https://trueinterview.io/questions/roblox-username-change--0968bd2b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
-| [Vehicle Builds for Required Terrain (Game Adaptation)](https://trueinterview.io/questions/roblox-terrain-vehicle-builds-game-adaptation--2806f2c7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
 | [Laser Grid Robot Max Safe Run](https://trueinterview.io/questions/laser-grid-robot-max-safe-run?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | CodeSignal | Medium | Intern, New grad, Mid | Software Engineer | 2026-10 |
 | [Largest Sub-Grid](https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HireVue | Medium | Mid, Senior | Software Engineer | 2026-09 |
 | [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | Software Engineer | 2026-09 |
@@ -37,4 +32,3 @@
 | [Customized Programming Challenge for Roblox Business](https://trueinterview.io/questions/roblox-customized-programming-challenge-for-roblox-business?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | Software Engineer | 2025-12 |
 | [Implement four DS coding tasks](https://trueinterview.io/questions/implement-four-ds-coding-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Data Scientist | 2025-10 |
 | [Design leakage-free predictive maintenance pipeline](https://trueinterview.io/questions/design-leakage-free-predictive-maintenance-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | System design | - | Hard | Senior, Staff+ | Data Scientist | - |
-| [Optimize the Space of Code in Coding Screen](https://trueinterview.io/questions/roblox-optimize-the-space-of-code-in-coding-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | - |

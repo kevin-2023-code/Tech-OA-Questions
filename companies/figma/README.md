@@ -4,11 +4,10 @@
 
 [Practice Figma OA questions on TrueInterview →](https://trueinterview.io/problems/company/figma?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 online assessment questions reported at Figma, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at Figma, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Layer History with Batch Undo and Redo](https://trueinterview.io/questions/figma-layer-history--a8070ff4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-11 |
-| [Document and Layer Operations](https://trueinterview.io/questions/figma-document-layer-operations--50d6054c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
 | [Find the First Matching Ordered Entry](https://trueinterview.io/questions/figma-ordered-entry-search--c5fb8237?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | - | 2026-11 |
 | [Validate INDENT/DEDENT Token Sequence](https://trueinterview.io/questions/figma-validate-indent-dedent-token-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |

@@ -4,7 +4,7 @@
 
 [Practice SIG OA questions on TrueInterview →](https://trueinterview.io/problems/company/sig?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-27 online assessment questions reported at SIG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+26 online assessment questions reported at SIG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -22,7 +22,6 @@
 | [Picked Player Who Lost](https://trueinterview.io/questions/susquehanna-picked-player-lost-probability--34a1a116?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
 | [Spins Until Two Different Regions](https://trueinterview.io/questions/susquehanna-spinner-two-distinct-regions--50b35702?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
 | [Survey Table: Group Given an Answer](https://trueinterview.io/questions/susquehanna-survey-group-given-answer--0f022fea?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | - | 2026-11 |
-| [Three-Speaker Truth Consistency](https://trueinterview.io/questions/susquehanna-three-speaker-truth-consistency--00740279?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | - | 2026-11 |
 | [Count Equal-Difference Triples After Each Add or Remove-All Operation](https://trueinterview.io/questions/count-equal-difference-triples-after-each-add-or-remove-all-operation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-10 |
 | [Expected Spins of an Unequal Spinner to Land in K Distinct Regions](https://trueinterview.io/questions/expected-spins-of-an-unequal-spinner-to-land-in-k-distinct-regions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | Mid, Senior | Quantitative Finance | 2026-09 |
 | [Probability Limited Stock Covers Every Customer in a Queue](https://trueinterview.io/questions/probability-limited-stock-covers-every-customer-in-a-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Behavioral / concept | - | - | New grad, Mid | Quantitative Finance | 2026-09 |

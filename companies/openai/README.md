@@ -4,7 +4,7 @@
 
 [Practice OpenAI OA questions on TrueInterview →](https://trueinterview.io/problems/company/openai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-23 online assessment questions reported at OpenAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+22 online assessment questions reported at OpenAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -30,4 +30,3 @@
 | [Toy Language Interpreter](https://trueinterview.io/questions/openai-toy-language-interpreter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-05 |
 | [Basic SQL Querying (Filtering, Aggregation, Join, Window Functions)](https://trueinterview.io/questions/openai-basic-sql-querying-filtering-aggregation-join-window-functions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Medium | Senior | Data Scientist | 2026-02 |
 | [General Coding Interview](https://trueinterview.io/questions/openai-general-coding-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |
-| [ML Coding with NP and NN Layers](https://trueinterview.io/questions/openai-ml-coding-with-np-and-nn-layers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-02 |

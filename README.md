@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions candidates reported at tech companies, one folder per company.
 
-**Snapshot as of 2026-12-21: 2,064 OA questions from 288 companies.**
+**Snapshot as of 2026-12-21: 2,047 OA questions from 288 companies.**
 
 The question pages are on [TrueInterview](https://trueinterview.io?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions).
 
@@ -31,7 +31,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 
 | Company | OA questions | Newest OA |
 | :-- | --: | :-- |
-| [Amazon](companies/amazon/README.md) | 111 | 2026-11 |
+| [Amazon](companies/amazon/README.md) | 110 | 2026-11 |
 | [ZipRecruiter](companies/ziprecruiter/README.md) | 89 | 2026-11 |
 | [Capital One](companies/capital-one/README.md) | 71 | 2026-11 |
 | [Intuit](companies/intuit/README.md) | 71 | 2026-11 |
@@ -54,16 +54,16 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Airbnb](companies/airbnb/README.md) | 32 | 2026-11 |
 | [Nutanix](companies/nutanix/README.md) | 31 | 2026-11 |
 | [Wells Fargo](companies/wells-fargo/README.md) | 31 | 2026-11 |
-| [Roblox](companies/roblox/README.md) | 30 | 2026-11 |
 | [Optiver](companies/optiver/README.md) | 28 | 2026-11 |
-| [Rippling](companies/rippling/README.md) | 27 | 2026-11 |
-| [SIG](companies/sig/README.md) | 27 | 2026-11 |
+| [Rippling](companies/rippling/README.md) | 26 | 2026-11 |
+| [SIG](companies/sig/README.md) | 26 | 2026-11 |
 | [Upstart](companies/upstart/README.md) | 26 | 2026-11 |
-| [OpenAI](companies/openai/README.md) | 23 | 2026-11 |
+| [Roblox](companies/roblox/README.md) | 24 | 2026-11 |
 | [Bloomberg](companies/bloomberg/README.md) | 22 | 2026-11 |
 | [Cisco](companies/cisco/README.md) | 22 | 2026-11 |
 | [Hudson River Trading](companies/hudson-river-trading/README.md) | 22 | 2026-11 |
 | [Infosys](companies/infosys/README.md) | 22 | 2026-11 |
+| [OpenAI](companies/openai/README.md) | 22 | 2026-11 |
 | [Citadel](companies/citadel/README.md) | 21 | 2026-11 |
 | [Coinbase](companies/coinbase/README.md) | 21 | 2026-11 |
 | [Apple](companies/apple/README.md) | 20 | 2026-11 |
@@ -85,16 +85,16 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [DocuSign](companies/docusign/README.md) | 14 | 2026-11 |
 | [DRW](companies/drw/README.md) | 14 | 2026-11 |
 | [Agoda](companies/agoda/README.md) | 13 | 2026-11 |
-| [Confluent](companies/confluent/README.md) | 13 | 2026-11 |
 | [D. E. Shaw](companies/d-e-shaw/README.md) | 13 | 2026-11 |
 | [Deloitte](companies/deloitte/README.md) | 13 | 2026-11 |
 | [Millennium](companies/millennium/README.md) | 13 | 2026-11 |
 | [Scale AI](companies/scale-ai/README.md) | 13 | 2026-11 |
+| [Confluent](companies/confluent/README.md) | 12 | 2026-11 |
 | [Indeed](companies/indeed/README.md) | 12 | 2026-11 |
-| [Netflix](companies/netflix/README.md) | 12 | 2026-11 |
 | [Palantir](companies/palantir/README.md) | 12 | 2026-11 |
 | [Tesla](companies/tesla/README.md) | 12 | 2026-11 |
 | [Hsbc](companies/hsbc/README.md) | 11 | 2026-11 |
+| [Netflix](companies/netflix/README.md) | 11 | 2026-11 |
 | [Pinterest](companies/pinterest/README.md) | 11 | 2026-10 |
 | [The Trade Desk](companies/the-trade-desk/README.md) | 11 | 2026-11 |
 | [Walmart Labs](companies/walmart-labs/README.md) | 11 | 2026-11 |
@@ -108,7 +108,6 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Lseg](companies/lseg/README.md) | 9 | 2026-11 |
 | [PayPal](companies/paypal/README.md) | 9 | 2026-11 |
 | [Shopify](companies/shopify/README.md) | 9 | 2026-11 |
-| [Vanguard](companies/vanguard/README.md) | 9 | 2026-11 |
 | [Waymo](companies/waymo/README.md) | 9 | 2026-09 |
 | [Chubb](companies/chubb/README.md) | 8 | 2026-11 |
 | [Cresta](companies/cresta/README.md) | 8 | 2026-11 |
@@ -121,14 +120,15 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Jumptrading](companies/jumptrading/README.md) | 7 | 2026-08 |
 | [Luma AI](companies/luma-ai/README.md) | 7 | 2026-11 |
 | [MathWorks](companies/mathworks/README.md) | 7 | 2026-11 |
+| [Vanguard](companies/vanguard/README.md) | 7 | 2026-11 |
 | [Wolverine Trading](companies/wolverine-trading/README.md) | 7 | 2026-11 |
 | [American Express](companies/american-express/README.md) | 6 | 2026-11 |
 | [Databricks](companies/databricks/README.md) | 6 | 2026-11 |
 | [Duolingo](companies/duolingo/README.md) | 6 | 2026-11 |
-| [Headlands](companies/headlands/README.md) | 6 | 2026-11 |
 | [AMD](companies/amd/README.md) | 5 | 2026-11 |
 | [Applied Intuition](companies/applied-intuition/README.md) | 5 | 2026-11 |
 | [Disney](companies/disney/README.md) | 5 | 2026-11 |
+| [Headlands](companies/headlands/README.md) | 5 | 2026-11 |
 | [Idfc First Bank](companies/idfc-first-bank/README.md) | 5 | 2026-11 |
 | [Perplexity](companies/perplexity/README.md) | 5 | 2026-11 |
 | [Persona](companies/persona/README.md) | 5 | 2026-11 |
@@ -140,7 +140,6 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Blackrock](companies/blackrock/README.md) | 4 | 2026-11 |
 | [Datadog](companies/datadog/README.md) | 4 | 2026-06 |
 | [EPAM](companies/epam/README.md) | 4 | 2026-11 |
-| [Figma](companies/figma/README.md) | 4 | 2026-11 |
 | [Juspay](companies/juspay/README.md) | 4 | 2026-11 |
 | [Klaviyo](companies/klaviyo/README.md) | 4 | 2026-11 |
 | [Mckinsey Company](companies/mckinsey-company/README.md) | 4 | 2026-11 |
@@ -162,6 +161,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Box](companies/box/README.md) | 3 | 2026-09 |
 | [Commvault](companies/commvault/README.md) | 3 | 2026-09 |
 | [ElevenLabs](companies/elevenlabs/README.md) | 3 | 2026-10 |
+| [Figma](companies/figma/README.md) | 3 | 2026-11 |
 | [GEICO](companies/geico/README.md) | 3 | 2026-10 |
 | [Kickdrum](companies/kickdrum/README.md) | 3 | 2026-11 |
 | [Lenskart](companies/lenskart/README.md) | 3 | 2026-11 |
@@ -200,7 +200,6 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Pinecone](companies/pinecone/README.md) | 2 | 2026-11 |
 | [Quince](companies/quince/README.md) | 2 | 2026-11 |
 | [Quora](companies/quora/README.md) | 2 | 2026-11 |
-| [Replit](companies/replit/README.md) | 2 | 2026-11 |
 | [Samsung](companies/samsung/README.md) | 2 | 2026-11 |
 | [Sedemac](companies/sedemac/README.md) | 2 | 2026-11 |
 | [Sentry](companies/sentry/README.md) | 2 | 2026-11 |
@@ -294,6 +293,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Pinduoduo](companies/pinduoduo/README.md) | 1 | 2025-05 |
 | [Publicis Sapient](companies/publicis-sapient/README.md) | 1 | 2026-11 |
 | [Qrt](companies/qrt/README.md) | 1 | 2026-09 |
+| [Replit](companies/replit/README.md) | 1 | 2026-11 |
 | [Retool](companies/retool/README.md) | 1 | 2026-09 |
 | [Riot Games](companies/riot-games/README.md) | 1 | 2026-11 |
 | [Ro Co](companies/ro-co/README.md) | 1 | 2026-09 |

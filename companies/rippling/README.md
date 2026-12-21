@@ -4,7 +4,7 @@
 
 [Practice Rippling OA questions on TrueInterview →](https://trueinterview.io/problems/company/rippling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-27 online assessment questions reported at Rippling, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+26 online assessment questions reported at Rippling, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -26,7 +26,6 @@
 | [Server Upgrade Planning](https://trueinterview.io/questions/rippling-server-upgrade-planning--76f7bce8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-10 |
 | [Validate a DFS Traversal Order](https://trueinterview.io/questions/rippling-valid-dfs-order--d90fd99c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-10 |
 | [Optimal Score Difference in an Endpoint Game](https://trueinterview.io/questions/rippling-optimal-endpoint-score-difference--18ebc23c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-10 |
-| [Delivery Billing with Exact Integer Arithmetic](https://trueinterview.io/questions/rippling-delivery-billing-with-exact-integer-arithmetic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
 | [Maximum XOR Elimination Score](https://trueinterview.io/questions/rippling-maximum-xor-elimination-score--3e6dc0a0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | - | 2026-09 |
 | [Prime Tree City Labelings](https://trueinterview.io/questions/rippling-prime-tree-labelings--0c6a1808?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | - | 2026-09 |
 | [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Quantitative Finance | 2026-09 |
