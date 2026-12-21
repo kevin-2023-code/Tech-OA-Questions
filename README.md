@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions candidates reported at tech companies, one folder per company.
 
-**Snapshot as of 2026-12-21: 2,047 OA questions from 288 companies.**
+**Snapshot as of 2026-12-21: 2,046 OA questions from 288 companies.**
 
 The question pages are on [TrueInterview](https://trueinterview.io?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions).
 
@@ -132,7 +132,6 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Idfc First Bank](companies/idfc-first-bank/README.md) | 5 | 2026-11 |
 | [Perplexity](companies/perplexity/README.md) | 5 | 2026-11 |
 | [Persona](companies/persona/README.md) | 5 | 2026-11 |
-| [Purestorage](companies/purestorage/README.md) | 5 | 2026-10 |
 | [Rubrik](companies/rubrik/README.md) | 5 | 2026-11 |
 | [WeRide](companies/weride/README.md) | 5 | 2026-11 |
 | [xAI](companies/xai/README.md) | 5 | 2026-11 |
@@ -148,6 +147,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [PhonePe](companies/phonepe/README.md) | 4 | 2026-11 |
 | [Postman](companies/postman/README.md) | 4 | 2026-11 |
 | [Pure Storage](companies/pure-storage/README.md) | 4 | 2026-10 |
+| [Purestorage](companies/purestorage/README.md) | 4 | 2026-10 |
 | [Snapchat](companies/snapchat/README.md) | 4 | 2026-10 |
 | [SoFi](companies/sofi/README.md) | 4 | 2026-07 |
 | [Superhuman](companies/superhuman/README.md) | 4 | 2026-11 |
