@@ -174,6 +174,7 @@ COMPANY_LABELS: dict[str, str] = {
     "janestreet": "Jane Street",
     "jumptrading": "Jump Trading",
     "purestorage": "Pure Storage",
+    "xiaohongshu": "RedNote",
 }
 
 #: Folders that were published under another spelling of their company. The old
