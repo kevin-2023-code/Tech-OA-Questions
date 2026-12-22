@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """The catalog as records.
 
-This repository carries one cut of the catalog: questions tagged with the online
-assessment (``oa``) round, filed by company. Everything here is a pure function
+This repository carries one cut of the catalog: questions reported in an online
+assessment (``oa``), filed by company. Everything here is a pure function
 of the snapshot and of ``today``, so a test can render the whole repository from
 a fixture and compare bytes.
 """
@@ -57,13 +57,12 @@ def batch_days(rows: list[dict[str, Any]]) -> frozenset[date]:
     return frozenset(day for day, n in counts.items() if n >= BATCH_DAY_MIN)
 
 
-def sighting(row: dict[str, Any], batch: frozenset[date]) -> tuple[date | None, bool]:
-    """``(date, month_only)`` of the most recent report this row supports.
+def last_month(row: dict[str, Any], batch: frozenset[date]) -> date | None:
+    """The month of the most recent report, from the question's own two fields.
 
-    ``reported`` may name a day; ``lastReported`` is a month and is never behind
-    it. The day wins while both name the same month; a later month wins without
-    a day, because nobody told us the day. A batch day is dropped together with
-    the month it put into ``lastReported``.
+    ``reported`` can name a day, but it may be the day a record was edited and
+    nothing in the row tells the two apart, so no day is ever taken from it. A
+    batch day is dropped together with the month it put into ``lastReported``.
     """
     day, month_only = parse_sighting(row.get("reported"))
     last, _ = parse_sighting(row.get("lastReported"))
@@ -71,9 +70,7 @@ def sighting(row: dict[str, Any], batch: frozenset[date]) -> tuple[date | None, 
         if last and last <= day.replace(day=1):
             last = None
         day = None
-    if last and (day is None or last > day.replace(day=1)):
-        return last, True
-    return day, bool(day) and month_only
+    return max((d.replace(day=1) for d in (day, last) if d), default=None)
 
 
 #: The site's seniority ladder, lowest first.
@@ -89,6 +86,7 @@ LEVEL_SHORT = {
 }
 
 ROUNDS = ("oa", "phone-screen", "onsite", "take-home")
+ROUND_SHORT = {"oa": "OA", "phone-screen": "Phone screen", "onsite": "Onsite", "take-home": "Take-home"}
 
 #: Every kind of item an assessment can hold, in the order the pages list them:
 #: ``key -> name``. The key is the address of the format's page.
@@ -156,35 +154,75 @@ def parse_platform(value: Any) -> str | None:
 
 
 @dataclass(frozen=True)
+class Report:
+    """The most recent report that one company asked a question in one round."""
+
+    key: str                          # folder name
+    name: str                         # display name
+    round: str | None                 # one of ROUNDS; None: the report names none
+    seen: date | None
+    month_only: bool
+
+
+@dataclass(frozen=True)
 class Question:
     slug: str
     title: str
     url: str
     format: str                       # a key of FORMATS
     difficulty: str | None
-    companies: tuple[str, ...]        # display names, primary first
+    companies: tuple[str, ...]        # display names of every company that asked it, in any round
     company_keys: tuple[str, ...]     # folder names, same order
-    rounds: tuple[str, ...]
+    reports: tuple[Report, ...]       # who asked it in which round, newest first
+    is_oa: bool
     levels: tuple[str, ...]
     roles: tuple[str, ...]
     role_titles: tuple[str, ...]
     platform: str | None              # the OA platform a report names, or None
-    seen: date | None                 # the most recent report we know of
+    seen: date | None                 # the most recent OA report we know of
     seen_month_only: bool
 
     @property
-    def is_oa(self) -> bool:
-        return OA_ROUND in self.rounds
+    def oa(self) -> tuple[Report, ...]:
+        """One report per company that asked it in an online assessment."""
+        return tuple(r for r in self.reports if r.round == OA_ROUND)
 
 
 @dataclass(frozen=True)
 class Catalog:
     questions: tuple[Question, ...]
     labels: dict[str, str]            # company slug -> display name, from the API
+    attributed: bool                  # the catalog says which company asked in which round
+
+
+def recency(seen: date | None, month_only: bool) -> tuple:
+    """Sorts later months higher and, within a month, a known day above none."""
+    return () if seen is None else (seen.year, seen.month, not month_only, seen.day)
+
+
+def parse_reports(row: dict[str, Any], labels: dict[str, str]) -> tuple[Report, ...]:
+    """The API's ``companyReports``: one entry per company and round. Two
+    spellings of one employer share a folder and keep the newer date."""
+    found: dict[tuple[str, str | None], Report] = {}
+    for entry in row.get("companyReports") or []:
+        raw = entry.get("company")
+        key = company_key(raw, labels) if raw else ""
+        if not key:
+            continue
+        round_ = entry.get("round") if entry.get("round") in ROUNDS else None
+        report = Report(key, display_name(key, company_label(raw, labels)), round_, *parse_sighting(entry.get("lastReported")))
+        known = found.get((key, round_))
+        if known is None or recency(report.seen, report.month_only) > recency(known.seen, known.month_only):
+            found[key, round_] = report
+    return tuple(sorted(found.values(), key=lambda r: recency(r.seen, r.month_only), reverse=True))
 
 
 def load(snapshot: dict[str, Any]) -> Catalog:
-    batch = batch_days(snapshot["questions"])
+    rows = snapshot["questions"]
+    batch = batch_days(rows)
+    # Newer than this repository: a catalog without the field still renders, from
+    # the rounds, companies and month of the question as a whole.
+    attributed = any(row.get("companyReports") for row in rows)
     labels: dict[str, str] = {}
     for row in snapshot.get("companies", []):
         slug, name = row.get("slug"), row.get("name")
@@ -194,7 +232,7 @@ def load(snapshot: dict[str, Any]) -> Catalog:
             labels[slug] = name
 
     questions = []
-    for row in snapshot["questions"]:
+    for row in rows:
         # Two spellings of one employer share a folder; keep the first.
         companies: list[tuple[str, str]] = []
         for raw in row.get("companies") or []:
@@ -203,7 +241,17 @@ def load(snapshot: dict[str, Any]) -> Catalog:
             key = company_key(raw, labels)
             if key and key not in {k for k, _ in companies}:
                 companies.append((key, display_name(key, company_label(raw, labels))))
-        seen, month_only = sighting(row, batch)
+        reports = parse_reports(row, labels)
+        if reports or (attributed and row.get("roundsSource") == "derived"):
+            # A round the catalog inferred is not a report of an assessment.
+            newest = next((r for r in reports if r.round == OA_ROUND), None)
+            is_oa = newest is not None
+            seen, month_only = (newest.seen, newest.month_only) if newest else (None, False)
+        else:
+            is_oa = OA_ROUND in (row.get("rounds") or [])
+            seen = last_month(row, batch)
+            month_only = seen is not None
+            reports = tuple(Report(key, name, OA_ROUND, seen, month_only) for key, name in companies) if is_oa else ()
         questions.append(
             Question(
                 slug=row["slug"],
@@ -213,7 +261,8 @@ def load(snapshot: dict[str, Any]) -> Catalog:
                 difficulty=row.get("difficulty"),
                 companies=tuple(name for _, name in companies),
                 company_keys=tuple(key for key, _ in companies),
-                rounds=tuple(r for r in ROUNDS if r in (row.get("rounds") or [])),
+                reports=reports,
+                is_oa=is_oa,
                 levels=tuple(level for level in LEVELS if level in (row.get("seniority") or [])),
                 roles=tuple(row.get("roles") or []),
                 role_titles=tuple(row.get("roleTitles") or []),
@@ -223,7 +272,7 @@ def load(snapshot: dict[str, Any]) -> Catalog:
             )
         )
 
-    return Catalog(questions=tuple(sorted(questions, key=lambda q: q.slug)), labels=labels)
+    return Catalog(questions=tuple(sorted(questions, key=lambda q: q.slug)), labels=labels, attributed=attributed)
 
 
 def is_future(q: Question, today: date) -> bool:

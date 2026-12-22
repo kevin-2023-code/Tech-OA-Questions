@@ -11,13 +11,14 @@ One row is one question, with every company that asked it:
     formats/<format>.md            the same rows, one kind of item per page
     levels/<level>.md              ... one level per page
     platforms/<platform>.md        ... one assessment platform per page
-    companies/<key>/README.md      ... one company per folder
+    companies/<key>/README.md      ... one company per folder, with its own dates
     companies/<key>/oa.csv         that company's rows as data
     data/questions.csv|jsonl       every row as data
 
-A list longer than one page continues on ``<name>-2.md``. Only questions the
-catalog tags with the ``oa`` round are listed. A company, format, level or
-platform with no such question gets no page.
+A list longer than one page continues on ``<name>-2.md``. Only questions
+reported in an online assessment are listed, and a company counts for one only
+when the report came from that company's assessment. A company that asked a
+listed question in another round keeps a page that says so.
 """
 
 from __future__ import annotations
@@ -27,6 +28,7 @@ import io
 import json
 import posixpath
 from collections.abc import Callable
+from dataclasses import replace
 from datetime import date
 
 from labels import slugify
@@ -35,6 +37,8 @@ from model import (
     FORMATS,
     LEVEL_SHORT,
     LEVELS,
+    ROUND_SHORT,
+    ROUNDS,
     Catalog,
     Question,
     last_reported,
@@ -147,22 +151,27 @@ COMPANIES_SHOWN = 5
 
 
 def company_links(q: Question, path: str, but: str | None = None) -> str:
-    """Every company that asked ``q``, each linked to its folder from ``path``."""
-    links = [
-        f"[{esc(name)}]({relative(f'companies/{key}/README.md', path)})"
-        for key, name in zip(q.company_keys, q.companies)
-        if key != but
-    ]
+    """Every company that asked ``q`` in an online assessment, most recent first,
+    each linked to its folder from ``path``."""
+    links = [f"[{esc(r.name)}]({relative(f'companies/{r.key}/README.md', path)})" for r in q.oa if r.key != but]
     if len(links) <= COMPANIES_SHOWN + 1:
         return ", ".join(links)
     shown, folded = links[:COMPANIES_SHOWN], links[COMPANIES_SHOWN:]
     return f"{', '.join(shown)}<details><summary>+{len(folded)} more</summary>{', '.join(folded)}</details>"
 
 
+def rounds_at(q: Question, key: str) -> str:
+    """The rounds one company is reported to ask ``q`` in, in interview order."""
+    named = {r.round for r in q.reports if r.key == key}
+    return ", ".join(ROUND_SHORT[round_] for round_ in ROUNDS if round_ in named)
+
+
 #: The columns a table can have: ``heading -> cell(question, page path, today)``.
+#: The last three are for a company's own page and read its key from the path.
 CELLS: dict[str, Callable[[Question, str, date], str]] = {
     "Company": lambda q, path, today: company_links(q, path),
     "OA question": lambda q, path, today: f"[{esc(q.title)}]({site_link(q.url)})",
+    "Question": lambda q, path, today: f"[{esc(q.title)}]({site_link(q.url)})",
     "Last reported": lambda q, path, today: readable_date(last_reported(q, today)),
     "Format": lambda q, path, today: FORMATS[q.format],
     "Difficulty": lambda q, path, today: DIFFICULTY_SHORT.get(q.difficulty or "", q.difficulty or ""),
@@ -170,7 +179,18 @@ CELLS: dict[str, Callable[[Question, str, date], str]] = {
     "Role": lambda q, path, today: esc(", ".join(role_values(q))),
     "Platform": lambda q, path, today: esc(q.platform or ""),
     "Also reported at": lambda q, path, today: company_links(q, path, but=path.split("/")[1]),
+    "Round": lambda q, path, today: rounds_at(q, path.split("/")[1]),
+    "OA reported at": lambda q, path, today: company_links(q, path),
 }
+
+
+def table(questions: list[Question], columns: tuple[str, ...], path: str, today: date) -> list[str]:
+    """The lines of one table: header, rule, a line per question."""
+    return [
+        "| " + " | ".join(columns) + " |",
+        "| " + " | ".join(":--" for _ in columns) + " |",
+        *("| " + " | ".join(CELLS[column](q, path, today) or "-" for column in columns) + " |" for q in questions),
+    ]
 
 
 # ── Selection ────────────────────────────────────────────────────────────────
@@ -180,16 +200,40 @@ def oa_questions(catalog: Catalog, today: date) -> list[Question]:
     return newest_first([q for q in catalog.questions if q.is_oa], today)
 
 
-def by_company(questions: list[Question]) -> dict[str, tuple[str, list[Question]]]:
-    """``{key: (display name, rows)}``, rows in the order given."""
-    out: dict[str, tuple[str, list[Question]]] = {}
+Groups = dict[str, tuple[str, list[Question]]]
+
+
+def dated(groups: Groups, today: date) -> Groups:
+    return {key: (name, newest_first(rows, today)) for key, (name, rows) in groups.items()}
+
+
+def by_company(questions: list[Question], today: date) -> Groups:
+    """``{key: (display name, rows)}``: what each company asked in an online
+    assessment, dated by that company's own latest report and newest first."""
+    out: Groups = {}
     for q in questions:
-        for key, name in zip(q.company_keys, q.companies):
-            out.setdefault(key, (name, []))[1].append(q)
-    return out
+        for r in q.oa:
+            out.setdefault(r.key, (r.name, []))[1].append(replace(q, seen=r.seen, seen_month_only=r.month_only))
+    return dated(out, today)
 
 
-def company_order(groups: dict[str, tuple[str, list[Question]]]) -> list[str]:
+def also_asked(questions: list[Question], today: date) -> Groups:
+    """The listed questions a company is known to ask, but not from a report of
+    its online assessment: another round, or a round nobody named."""
+    out: Groups = {}
+    for q in questions:
+        in_oa = {r.key for r in q.oa}
+        names = {**dict(zip(q.company_keys, q.companies)), **{r.key: r.name for r in q.reports}}
+        for key, name in names.items():
+            if key in in_oa:
+                continue
+            latest = next((r for r in q.reports if r.key == key), None)   # reports are newest first
+            seen, month_only = (latest.seen, latest.month_only) if latest else (None, False)
+            out.setdefault(key, (name, []))[1].append(replace(q, seen=seen, seen_month_only=month_only))
+    return dated(out, today)
+
+
+def company_order(groups: Groups) -> list[str]:
     """Most OA questions first, then by name, then by key so ties never move."""
     return sorted(groups, key=lambda key: (-len(groups[key][1]), groups[key][0].lower(), key))
 
@@ -241,14 +285,10 @@ def list_pages(
 ) -> dict[str, str]:
     """A table of ``questions`` over as many pages as it needs. ``paths(n)`` is
     page ``n``'s file, ``head`` and ``foot`` the lines around its table."""
-
-    def line(q: Question, path: str) -> str:
-        return "| " + " | ".join(CELLS[column](q, path, today) or "-" for column in columns) + " |"
-
     # A page past the first may sit in another directory, where its links are
     # longer, so the split is made on the longer of the two.
     probe = max((paths(1), paths(2)), key=lambda path: path.count("/"))
-    groups = split_rows([line(q, probe) for q in questions])
+    groups = split_rows(table(questions, columns, probe, today)[2:])
     files: dict[str, str] = {}
     start = 0
     for n, group in enumerate(groups, 1):
@@ -261,16 +301,14 @@ def list_pages(
             if n < len(groups):
                 parts.append(f"[Older →]({relative(paths(n + 1), path)})")
             nav = [" · ".join(parts), ""]
-        rows = [line(q, path) for q in questions[start : start + len(group)]]
+        rows = questions[start : start + len(group)]
         start += len(group)
         lines = [
             GENERATED,
             "",
             *head(n, path),
             *nav,
-            "| " + " | ".join(columns) + " |",
-            "| " + " | ".join(":--" for _ in columns) + " |",
-            *rows,
+            *(table(rows, columns, path, today) if rows else []),
             *(["", *nav[:1]] if nav else []),
             *foot(n, path),
         ]
@@ -300,35 +338,55 @@ def year_tag(questions: list[Question], today: date) -> str:
     return f" ({newest[:4]})" if newest and int(newest[:4]) >= today.year - 1 else ""
 
 
-def questions_phrase(n: int) -> str:
-    return f"{num(n)} online assessment question{'' if n == 1 else 's'}"
+def questions_phrase(n: int, kind: str = "online assessment question") -> str:
+    return f"{num(n)} {kind}{'' if n == 1 else 's'}"
 
 
-def build_company(key: str, name: str, questions: list[Question], today: date, has_hub: bool = True) -> dict[str, str]:
+def build_company(key: str, name: str, questions: list[Question], others: list[Question], today: date, has_hub: bool, attributed: bool) -> dict[str, str]:
+    """One company's folder: what its online assessment asked, then the listed
+    questions it is only known to ask elsewhere."""
+    company = esc(name)
     columns = ["OA question", "Last reported", "Format", "Difficulty", "Level", "Role", "Platform", "Also reported at"]
     # A column nothing on this page fills is noise on a phone.
     for column, filled in (
         ("Role", any(role_values(q) for q in questions)),
         ("Platform", any(q.platform for q in questions)),
-        ("Also reported at", any(len(q.companies) > 1 for q in questions)),
+        ("Also reported at", any(len(q.oa) > 1 for q in questions)),
     ):
         if not filled:
             columns.remove(column)
     folder = f"companies/{key}"
 
     def head(n: int, path: str) -> list[str]:
+        back = f"Back to [all companies]({relative('README.md', path)})."
+        if not questions:
+            text = f"No question has been reported from the {company} online assessment yet. {back}"
+        elif attributed:
+            text = f"{questions_phrase(len(questions))} reported at {company}, newest first. The same rows as data: [oa.csv](oa.csv). {back}"
+        else:
+            verb = "is" if len(questions) == 1 else "are"
+            text = (
+                f"{questions_phrase(len(questions), 'question')} reported at {company} that {verb} asked in online assessments, newest first. "
+                f"The same rows as data: [oa.csv](oa.csv). {back}"
+            )
+        return [f"# {company} OA Questions{year_tag(questions, today)}", "", practice_line(key, name, has_hub), "", text, ""]
+
+    def foot(n: int, path: str) -> list[str]:
+        if n > 1 or not others:
+            return []
         return [
-            f"# {esc(name)} OA Questions{year_tag(questions, today)}",
+            *([""] if questions else []),
+            f"## Also asked at {company}",
             "",
-            practice_line(key, name, has_hub),
+            f"Asked at {company} in another round, or in a round the report does not name, and in the online assessment of the companies listed.",
             "",
-            f"{questions_phrase(len(questions))} reported at {esc(name)}, newest first. "
-            f"The same rows as data: [oa.csv](oa.csv). Back to [all companies]({relative('README.md', path)}).",
-            "",
+            *table(others, ("Question", "Last reported", "Round", "Format", "OA reported at"), path, today),
         ]
 
-    pages = list_pages(lambda n: f"{folder}/README.md" if n == 1 else f"{folder}/page-{n}.md", questions, tuple(columns), today, head)
-    return {**pages, f"{folder}/oa.csv": to_csv(COLUMNS, [csv_row(q, today) for q in questions])}
+    files = list_pages(lambda n: f"{folder}/README.md" if n == 1 else f"{folder}/page-{n}.md", questions, tuple(columns), today, head, foot)
+    if questions:
+        files[f"{folder}/oa.csv"] = to_csv(COLUMNS, [csv_row(q, today) for q in questions])
+    return files
 
 
 #: What the rows of a cut have in common, and the columns that still tell them apart.
@@ -356,13 +414,13 @@ def build_cut(directory: str, name: str, label: str, questions: list[Question], 
 
 
 def build_data(questions: list[Question], today: date) -> dict[str, str]:
-    """Every OA row once, with its companies. ``questions.jsonl`` carries the
-    same fields under lower-case keys, lists kept as lists."""
-    ordered = sorted(questions, key=lambda q: (tuple(c.lower() for c in q.companies), q.title.lower(), q.slug))
-    rows = [["; ".join(q.companies), *csv_row(q, today)] for q in ordered]
-    jsonl = "".join(
-        json.dumps({"company": list(q.companies), **record(q, today)}, ensure_ascii=False, sort_keys=True) + "\n" for q in ordered
-    )
+    """Every OA row once, with the companies whose assessment it was reported in.
+    ``questions.jsonl`` carries the same fields under lower-case keys, lists kept
+    as lists."""
+    named = [([r.name for r in q.oa], q) for q in questions]
+    named.sort(key=lambda pair: ([c.lower() for c in pair[0]], pair[1].title.lower(), pair[1].slug))
+    rows = [["; ".join(companies), *csv_row(q, today)] for companies, q in named]
+    jsonl = "".join(json.dumps({"company": companies, **record(q, today)}, ensure_ascii=False, sort_keys=True) + "\n" for companies, q in named)
     return {"data/questions.csv": to_csv((COMPANY_COLUMN, *COLUMNS), rows), "data/questions.jsonl": jsonl}
 
 
@@ -372,8 +430,23 @@ def season(today: date) -> str:
     return f"{start}–{start + 1}"
 
 
-def build_list(questions: list[Question], groups: dict[str, tuple[str, list[Question]]], today: date) -> dict[str, str]:
+#: What the README says of its two columns that depend on the catalog: whether
+#: it records each company's own reports, or one round and month per question.
+COLUMN_NOTES = {
+    True: (
+        "every company whose online assessment the question was reported in, most recent first.",
+        "the date of its most recent report in an online assessment.",
+    ),
+    False: (
+        "every company that asked the question, in its online assessment or in a later round.",
+        "the month of its most recent report.",
+    ),
+}
+
+
+def build_list(questions: list[Question], groups: Groups, today: date, attributed: bool) -> dict[str, str]:
     """The README and its continuation pages: every question, newest first."""
+    company_note, date_note = COLUMN_NOTES[attributed]
 
     def company(key: str) -> str:
         name, rows = groups[key]
@@ -392,7 +465,7 @@ def build_list(questions: list[Question], groups: dict[str, tuple[str, list[Ques
         return [
             f"# Tech OA Questions {season(today)}",
             "",
-            "Online assessment (OA) questions reported at tech companies, with the day each was last reported. "
+            "Online assessment (OA) questions reported at tech companies, with the date each was last reported. "
             "One row per question, with every company that asked it.",
             "",
             f"**{num(len(questions))} OA questions from {num(len(groups))} companies. Updated {readable_date(today.isoformat())}.**",
@@ -420,9 +493,9 @@ def build_list(questions: list[Question], groups: dict[str, tuple[str, list[Ques
             "",
             "## Columns",
             "",
-            "- **Company**: every company the question was reported at. Each links to its folder, which also has the role, the platform and a CSV.",
+            f"- **Company**: {company_note} Each links to its folder, which also has the role, the platform and a CSV.",
             "- **OA question**: the title, linked to the question's page.",
-            "- **Last reported**: the day of the most recent report.",
+            f"- **Last reported**: {date_note}",
             f"- **Format**: {', '.join(label for _, label, _ in cuts(questions)['formats'])}.",
             "- **Level**: the levels it was reported at. Mid is L4, E4 or SDE II.",
             "",
@@ -453,14 +526,16 @@ def build_list(questions: list[Question], groups: dict[str, tuple[str, list[Ques
 
 def build(catalog: Catalog, today: date) -> dict[str, str]:
     questions = oa_questions(catalog, today)
-    groups = by_company(questions)
-    files = build_list(questions, groups, today)
+    groups, others = by_company(questions, today), also_asked(questions, today)
+    files = build_list(questions, groups, today, catalog.attributed)
     for directory, pages in cuts(questions).items():
         for name, label, rows in pages:
             files.update(build_cut(directory, name, label, rows, today))
     hubs = hub_keys(catalog)
-    for key, (name, rows) in groups.items():
-        files.update(build_company(key, name, rows, today, key in hubs))
+    for key in sorted({*groups, *others}):
+        name = (groups.get(key) or others[key])[0]
+        rows, elsewhere = (side.get(key, ("", []))[1] for side in (groups, others))
+        files.update(build_company(key, name, rows, elsewhere, today, key in hubs, catalog.attributed))
     files.update(build_data(questions, today))
     return files
 

@@ -136,16 +136,16 @@ def main(argv: list[str] | None = None) -> int:
     listed = [q for q in catalog.questions if q.is_oa]
     problems = build.over_budget(files) + [f"broken link: {p}" for p in broken_links(files)]
     if not listed:
-        # A catalog that reads fine but tags nothing as OA would prune every
-        # company folder. That is a broken read, not an empty list.
-        problems.append("the catalog tags no question with the OA round")
+        # A catalog that reads fine but reports nothing in an OA would prune
+        # every company folder. That is a broken read, not an empty list.
+        problems.append("the catalog reports no question in an online assessment")
     if problems:
         print("sync: refusing to write —", *problems[:40], sep="\n  ", file=sys.stderr)
         return 3
 
     writes, deletes = plan(files)
     future = [q.slug for q in listed if model.is_future(q, today)]
-    companies = {key for q in listed for key in q.company_keys}
+    companies = {r.key for q in listed for r in q.oa}
     summary = (
         f"{len(listed):,} OA questions · {len(companies)} companies · {len(writes)} file(s) changed · {len(deletes)} removed"
         + (f" · future-dated upstream (shown undated): {', '.join(future[:5])}" if future else "")

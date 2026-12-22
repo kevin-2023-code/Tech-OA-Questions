@@ -51,7 +51,20 @@ def q(slug, companies, *, seniority=(), roles=("Software",), titles=("Software E
         "addedAt": "2026-07-01T00:00:00+00:00",
     }
     row.update(extra)
+    newest = last if last and last > (reported or "")[:7] else reported
+    row.setdefault("companyReports", [report(company, round_, newest) for company in companies for round_ in rounds])
     return row
+
+
+def report(company, round_, last):
+    return {"company": company, "round": round_, "lastReported": last}
+
+
+def without_reports(snap):
+    """The same catalog as the API served it before it had ``companyReports``."""
+    for row in snap["questions"]:
+        row.pop("companyReports", None)
+    return snap
 
 
 def snapshot():
@@ -203,7 +216,7 @@ class Readme(unittest.TestCase):
         self.assertEqual(rows[0], ["Company", "OA question", "Last reported", "Format", "Level"])
         self.assertEqual(len(rows) - 1, 10)
         self.assertEqual([row[2] for row in rows[1:]],
-                         ["Oct 5, 2026", "Oct 1, 2026", "Sep 1, 2026", "Sep 2026", "Aug 2026", "Jul 2, 2026", "Jun 10, 2026", "Apr 1, 2026", "-", "-"])
+                         ["Oct 5, 2026", "Oct 1, 2026", "Sep 1, 2026", "Sep 2026", "Aug 2026", "Jul 2, 2026", "Jun 10, 2026", "Apr 2026", "-", "-"])
 
     def test_a_question_at_several_companies_is_one_row_naming_them_all(self):
         rows = [row for row in table(render()["README.md"]) if "Lru Cache" in row[1]]
@@ -256,31 +269,105 @@ class Readme(unittest.TestCase):
 class Dates(unittest.TestCase):
     """The day when the day is known, the month when only the month is, else nothing."""
 
+    def shown(self, last):
+        snap = snapshot()
+        snap["questions"] = [q("subject", ["acme"], companyReports=[report("acme", "oa", last)])]
+        return rows_of(render(snap)["companies/acme/oa.csv"])[1][6]
+
+    def test_a_day_stays_a_day_and_a_month_a_month(self):
+        self.assertEqual(self.shown("2026-10-01"), "2026-10-01")
+        self.assertEqual(self.shown("2026-10"), "2026-10")
+        for unknown in (None, "", "2026", "soon", "2026-13", "2126-02-23"):
+            self.assertEqual(self.shown(unknown), "", unknown)
+
+    def test_the_readable_form(self):
+        self.assertEqual(model.readable_date("2026-10-01"), "Oct 1, 2026")
+        self.assertEqual(model.readable_date("2026-10"), "Oct 2026")
+        self.assertEqual(model.readable_date(""), "")
+
+
+class Reports(unittest.TestCase):
+    """Who asked it in which round, and when, stay together."""
+
+    def render(self, *questions):
+        snap = snapshot()
+        snap["questions"] = list(questions)
+        return render(snap)
+
+    def test_a_company_counts_only_for_its_own_assessment(self):
+        files = self.render(q("shared", ["bloomberg", "amazon", "meta"], companyReports=[
+            report("bloomberg", "onsite", "2026-10-05"), report("amazon", "oa", "2026-10-01"), report("bloomberg", "phone-screen", "2026-09"),
+            report("meta", None, None)]))
+        self.assertEqual(table(files["README.md"])[1][0::2], ["[Amazon](companies/amazon/README.md)", "Oct 1, 2026", "-"])
+        self.assertIn("**1 OA questions from 1 companies.", files["README.md"])
+        self.assertNotIn("Bloomberg", files["README.md"] + files["data/questions.csv"])
+
+        page = files["companies/bloomberg/README.md"]
+        self.assertIn("No question has been reported from the Bloomberg online assessment yet.", page)
+        self.assertIn("## Also asked at Bloomberg", page)
+        self.assertEqual(table(page)[0], ["Question", "Last reported", "Round", "Format", "OA reported at"])
+        self.assertEqual(table(page)[1][1:], ["Oct 5, 2026", "Phone screen, Onsite", "Coding", "[Amazon](../amazon/README.md)"])
+        self.assertNotIn("companies/bloomberg/oa.csv", files)
+        self.assertEqual(table(files["companies/meta/README.md"])[1][1:3], ["-", "-"])
+        self.assertNotIn("Also asked", files["companies/amazon/README.md"])
+
+    def test_each_company_keeps_its_own_date(self):
+        files = self.render(q("shared", ["microsoft", "amazon"], companyReports=[
+            report("microsoft", "oa", "2026-08"), report("amazon", "oa", "2026-10-01"), report("microsoft", "onsite", "2026-10-09")]))
+        row = table(files["README.md"])[1]
+        self.assertEqual(row[0], "[Amazon](companies/amazon/README.md), [Microsoft](companies/microsoft/README.md)")   # most recent first
+        self.assertEqual(row[2], "Oct 1, 2026")
+        self.assertEqual(rows_of(files["companies/microsoft/oa.csv"])[1][6], "2026-08")
+
+    def test_the_newest_report_wins_and_a_day_beats_its_bare_month(self):
+        for dates, want in ((("2026-09-05", "2026-10"), "Oct 2026"), (("2026-09", "2026-09-05"), "Sep 5, 2026"), ((None, "2026-09"), "Sep 2026")):
+            files = self.render(q("shared", ["a", "b"], companyReports=[report(c, "oa", d) for c, d in zip("ab", dates)]))
+            self.assertEqual(table(files["README.md"])[1][2], want)
+
+    def test_two_spellings_of_a_company_are_one(self):
+        files = self.render(q("shared", ["purestorage"], companyReports=[report("purestorage", "oa", "2026-08"), report("pure-storage", "oa", "2026-09-02")]))
+        self.assertEqual(table(files["README.md"])[1][0], "[Pure Storage](companies/pure-storage/README.md)")
+        self.assertEqual(rows_of(files["companies/pure-storage/oa.csv"])[1][6], "2026-09-02")
+
+    def test_a_round_the_catalog_inferred_is_not_a_report(self):
+        files = self.render(q("known", ["acme"]), q("inferred", ["acme"], roundsSource="derived", companyReports=[]))
+        self.assertNotIn("Inferred", "".join(files.values()))
+
+    def test_a_reported_round_with_no_company_on_record_keeps_its_row(self):
+        files = self.render(q("known", ["acme"]), q("older", ["acme"], reported="2026-06-03", companyReports=[]))
+        self.assertEqual([r[6] for r in rows_of(files["companies/acme/oa.csv"])[1:]], ["2026-06", ""])
+
+
+class WithoutReports(unittest.TestCase):
+    """A catalog that does not say who asked it in which round: the question's
+    own rounds, companies and month stand in, and the pages say so."""
+
     def shown(self, reported, last=None, extra=()):
         snap = snapshot()
         snap["questions"] = [q("subject", ["acme"], reported=reported, last=last), *extra]
-        return next(r[6] for r in rows_of(render(snap)["companies/acme/oa.csv"])[1:] if r[0] == "Subject")
+        return next(r[6] for r in rows_of(render(without_reports(snap))["companies/acme/oa.csv"])[1:] if r[0] == "Subject")
 
-    def test_the_day_is_kept(self):
-        self.assertEqual(self.shown("2026-10-01"), "2026-10-01")
-        self.assertEqual(self.shown("2026-10-01", "2026-10"), "2026-10-01")
-
-    def test_a_month_never_becomes_a_day(self):
+    def test_a_day_is_never_claimed(self):
+        self.assertEqual(self.shown("2026-10-01"), "2026-10")
         self.assertEqual(self.shown("2026-10"), "2026-10")
-        self.assertEqual(self.shown(None, "2026-09"), "2026-09")
-        self.assertEqual(model.readable_date("2026-10"), "Oct 2026")
-        self.assertEqual(model.readable_date("2026-10-01"), "Oct 1, 2026")
-        self.assertEqual(model.readable_date(""), "")
-
-    def test_a_later_month_wins_over_an_earlier_day(self):
         self.assertEqual(self.shown("2026-05-05", "2026-09"), "2026-09")
+        self.assertEqual(self.shown(None), "")
 
     def test_a_day_the_whole_catalog_shares_is_not_a_report(self):
         batch = [q(f"batch-{i}", ["other"], rounds=["onsite"], reported="2026-08-19") for i in range(model.BATCH_DAY_MIN)]
         self.assertEqual(self.shown("2026-08-19", "2026-08", batch), "")
         self.assertEqual(self.shown("2026-08-19", "2026-09", batch), "2026-09")   # a later report still counts
-        self.assertEqual(self.shown("2026-08-19", "2026-08", batch[2:]), "2026-08-19")
-        self.assertEqual(self.shown("2026-08-20", "2026-08", batch), "2026-08-20")
+        self.assertEqual(self.shown("2026-08-19", "2026-08", batch[2:]), "2026-08")
+        self.assertEqual(self.shown("2026-08-20", "2026-08", batch), "2026-08")
+
+    def test_the_same_rows_are_listed_and_the_wording_claims_less(self):
+        files, full = render(without_reports(snapshot())), render()
+        self.assertEqual(set(files), set(full))
+        self.assertEqual({row[1] for row in table(files["README.md"])}, {row[1] for row in table(full["README.md"])})
+        self.assertIn("in its online assessment or in a later round", files["README.md"])
+        self.assertIn("the month of its most recent report", files["README.md"])
+        self.assertIn("2 questions reported at Citadel that are asked in online assessments", files["companies/citadel/README.md"])
+        self.assertIn("1 question reported at OpenAI that is asked in online assessments", files["companies/openai/README.md"])
 
 
 class Formats(unittest.TestCase):
