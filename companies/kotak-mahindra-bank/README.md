@@ -4,8 +4,10 @@
 
 [Practice Kotak Mahindra Bank OA questions on TrueInterview →](https://trueinterview.io/problems/company/kotak-mahindra-bank?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Kotak Mahindra Bank, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at Kotak Mahindra Bank, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Longest Common Prefix](https://trueinterview.io/questions/wellsfargo-longest-common-prefix--68bdb137?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, Mid | - | 2026-11 |
+| [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | 2026-11 |
+| [Determine Whether an Integer Is a Palindrome](https://trueinterview.io/questions/bytedance-determine-whether-an-integer-is-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |

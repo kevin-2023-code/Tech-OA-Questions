@@ -82,7 +82,6 @@ Airbnb,Most Booked Origin-Destination Route,SQL,,Medium,New grad; Mid,,2026-11,h
 Airbnb,Paginate Search Results by Unique Host,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/airbnb-paginate-search-results--8b861d8e
 Airbnb,Parcel Attribute Store,OOD / LLD,,Medium,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/oa-parcel-attribute-store
 Airbnb,Parcel Tracking System,OOD / LLD,CodeSignal,Medium,Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/oa-parcel-tracking-system
-Airbnb,Progressive Banking System,OOD / LLD,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/oa-banking-system-2
 Airbnb,Recipe Management System,OOD / LLD,,Medium,New grad,Software Engineer,2026-07,https://trueinterview.io/questions/oa-recipe-management-system
 Airbnb,Replace Text for Review,Coding,,Easy,Intern; New grad,Software Engineer,2026-02,https://trueinterview.io/questions/airbnb-replace-text-for-review
 Airbnb,Server Selection,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/airbnb-server-selection--0da16a96
@@ -91,6 +90,7 @@ Airbnb,Validate BST Node Descriptions,Coding,,Medium,Mid; Senior,,2026-11,https:
 Airbnb,"Worker Management (Promotion Track), Part 3: Promotions and Salary",Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/airbnb-worker-management-level-3--581284a9
 Airbnb,"Worker Management (Promotion Track), Part 4: Full-Shift Double Pay",OOD / LLD,,Hard,New grad,,2026-11,https://trueinterview.io/questions/airbnb-worker-management-full-shift-grants--22e8ba7b
 Airbnb; Goldman Sachs,Fraction to Recurring Decimal,Coding,,Medium,Intern; Mid; Senior,,2026-11,https://trueinterview.io/questions/airbnb-fraction-to-recurring-decimal--5484e922
+Airbnb; Meta,Progressive Banking System,OOD / LLD,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/oa-banking-system-2
 Airbnb; Roblox,Common Prefix Length,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/airbnb-common-prefix-length--c8070b27
 Airwallex,AI-Assisted Build: Tic-Tac-Toe Logic Grown Into a Frontend and Backend App,Coding,,Easy,New grad; Mid,Backend Engineer,2026-09,https://trueinterview.io/questions/ai-assisted-build-tic-tac-toe-logic-grown-into-a-frontend-and-backend-app
 Akuna Capital,Advanced Math and Reasoning Brain Teasers,Behavioral / concept,,,Intern; New grad,Quantitative Finance,2025-10,https://trueinterview.io/questions/qr-video-oa-advanced-math-and-reasoning
@@ -397,7 +397,7 @@ ByteDance,Two-Direction Justified Newspaper Layout,Coding,,Medium,Mid,Software E
 ByteDance; Amazon,Plus One,Coding,,Easy,Senior,Software Engineer,2026-09,https://trueinterview.io/questions/bytedance-plus-one
 ByteDance; Capital One,Sort Cyclic Shift Absolute-Difference Costs,Coding,,Easy,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/bytedance-sort-cyclic-shift-absolute-difference-costs
 ByteDance; Databricks; Roblox,Count Cyclic Rotation Pairs,Coding,,Medium,Intern; New grad,Software Engineer,2026-09,https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs
-ByteDance; Google,Determine Whether an Integer Is a Palindrome,Coding,,Easy,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/bytedance-determine-whether-an-integer-is-a-palindrome
+ByteDance; Google; Kotak Mahindra Bank,Determine Whether an Integer Is a Palindrome,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/bytedance-determine-whether-an-integer-is-a-palindrome
 ByteDance; Microsoft,k-Means from scratch,Coding,,Medium,New grad; Senior,Machine Learning Engineer,2026-04,https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch
 ByteDance; Rubrik,Remove Duplicates from Sorted Linked List,Coding,,Easy,Mid,Software Engineer,2025-02,https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list
 ByteDance; ZipRecruiter,Center of the Largest Perfect X-Shape,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba
@@ -654,9 +654,9 @@ eBay; ZipRecruiter,Find Matching Skeletons,Coding,,Medium,Intern; New grad,Softw
 eBay; ZipRecruiter,Fit Saved Rectangles in a Box,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/fit-saved-rectangles-in-a-box
 Ec Eat Club,Grandmaster's Choice,Coding,,Hard,Mid; Senior,,2026-09,https://trueinterview.io/questions/eat-club-grandmasters-choice--5f7ec676
 Ec Eat Club,Newton's Beautiful Sequence,Coding,,Medium,Mid; Senior,,2026-09,https://trueinterview.io/questions/eat-club-calculate-sequence-beauty--9c0c8651
-ElevenLabs,Cheapest Shirt Color Sequence With No Color Repeated on Consecutive Days,Coding,,Medium,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/cheapest-shirt-color-sequence-with-no-color-repeated-on-consecutive-days
 ElevenLabs,Fewest Stones Left After Merging Equal-Level Pairs,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/fewest-stones-left-after-merging-equal-level-pairs
 ElevenLabs,Smallest Larger Integer That Uses None of the Digits of n,Coding,,Hard,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/smallest-larger-integer-that-uses-none-of-the-digits-of-n
+ElevenLabs; OpenAI,Cheapest Shirt Color Sequence With No Color Repeated on Consecutive Days,Coding,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/cheapest-shirt-color-sequence-with-no-color-repeated-on-consecutive-days
 EPAM,Nonzero Totals by Name,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/epam-nonzero-totals-by-name--08d606f8
 EPAM,Rob Houses Without Getting Caught,Coding,,Hard,Intern,,2026-11,https://trueinterview.io/questions/epam-rob-house--021d1c70
 Epifi,Request Redirection,Coding,,Hard,New grad; Mid,,2026-11,https://trueinterview.io/questions/epifi-get-min-latency--167ca4cb
@@ -730,7 +730,6 @@ Goldman Sachs,Compute the Arc Length of a Curve,Behavioral / concept,,,Mid,Quant
 Goldman Sachs,Count Redundant File Backups,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/goldman-sachs-count-redundant-file-backups--a34b5831
 Goldman Sachs,Count Unique Pairs With Difference K,Coding,,Easy,Intern; New grad,Software Engineer,2024-10,https://trueinterview.io/questions/unique-pairs-difference-k
 Goldman Sachs,Data Reorganization,Coding,,Hard,Mid; Senior,,2026-08,https://trueinterview.io/questions/goldman-get-minimum-value--7f13a57d
-Goldman Sachs,Efficient Tasks / Three-Server Difficulty Split,Coding,,Medium,New grad; Mid,Software Engineer,2025-11,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty
 Goldman Sachs,Encyclopedia Removal Grid,Coding,,Medium,New grad,Software Engineer,2025-09,https://trueinterview.io/questions/encyclopedia-removal-grid
 Goldman Sachs,Equalize Letter Frequencies With Add / Remove,Coding,,Medium,New grad,Software Engineer,2025-09,https://trueinterview.io/questions/equalize-letter-frequencies
 Goldman Sachs,Ethernet Cable Square Count,Coding,,Easy,Intern; New grad,Software Engineer,2025-09,https://trueinterview.io/questions/ethernet-cable-square-count
@@ -751,6 +750,7 @@ Goldman Sachs; Airbnb; Amazon; Citadel; Meta; Pure Storage; Purestorage; Voleon,
 Goldman Sachs; Amazon; Bloomberg; Meta; Netflix; Uber,Meeting Rooms,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
 Goldman Sachs; Chubb,Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes,Coding,,Medium,Intern; New grad,Software Engineer,2026-11,https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes
 Goldman Sachs; Google,Longest Subarray With Sum ≤ K,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/longest-subarray-sum-at-most-k
+Goldman Sachs; JPMorgan,Efficient Tasks / Three-Server Difficulty Split,Coding,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty
 Goldman Sachs; Snapchat; Tesla,Decode Ways / Alphanumeric Combination,Coding,,Medium,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/decode-ways
 Goldman Sachs; Visa,Lock Code,Coding,,Hard,New grad; Mid,,2026-10,https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5
 Goldman Sachs; WeRide,Preprocess Dates,Coding,,Easy,Intern,Software Engineer,2025-11,https://trueinterview.io/questions/goldman-sachs-preprocess-dates
@@ -1168,10 +1168,10 @@ MathWorks; Moveworks,Good Strings,Coding,,Medium,New grad; Mid; Senior,Software 
 MathWorks; Salesforce,Optimize Repeated Mirrored XOR Updates,Coding,HireVue,Hard,New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/optimize-repeated-mirrored-xor-updates
 Matroid,Count Good Tuples,Coding,,Easy,Intern; New grad,,2026-11,https://trueinterview.io/questions/matroid-count-good-tuples--9457d742
 Maven Securities,Resource Allocation,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/maven-securities-resource-allocation--bdc13f3c
-Mckinsey Company,Count Repeated Request IDs (Data Science OA),Coding,,Medium,New grad,,2026-10,https://trueinterview.io/questions/mckinsey-count-repeated-request-ids--fe259605
-Mckinsey Company,Weekend Appointments for Consular Services Rescheduling,SQL,,Easy,New grad; Mid,,2026-11,https://trueinterview.io/questions/mckinsey-weekend-appointments--d45d4d4a
-Mckinsey Company; Expedia; IMC,Minimum Knight Moves,Coding,,Medium,Intern; New grad,,2026-10,https://trueinterview.io/questions/mckinsey-minimum-knight-moves--58439f94
-Mckinsey Company; Microsoft; Scale AI,Minimize Adjacent Squared-Difference Cost with One Insertion,Coding,,Hard,Intern,,2026-11,https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1
+Mckinsey,Count Repeated Request IDs (Data Science OA),Coding,,Medium,New grad,,2026-10,https://trueinterview.io/questions/mckinsey-count-repeated-request-ids--fe259605
+Mckinsey,Weekend Appointments for Consular Services Rescheduling,SQL,,Easy,New grad; Mid,,2026-11,https://trueinterview.io/questions/mckinsey-weekend-appointments--d45d4d4a
+Mckinsey; Expedia; IMC,Minimum Knight Moves,Coding,,Medium,Intern; New grad,,2026-10,https://trueinterview.io/questions/mckinsey-minimum-knight-moves--58439f94
+Mckinsey; Microsoft; Scale AI,Minimize Adjacent Squared-Difference Cost with One Insertion,Coding,,Hard,Intern,,2026-11,https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1
 Meesho; Flexport,Distinct Moves,Coding,,Medium,Mid; Senior,,2026-11,https://trueinterview.io/questions/meesho-distinct-moves--29fd875b
 Meta,Ads Impression SQL Query,SQL,,Easy,Intern; New grad,Data Scientist,,https://trueinterview.io/questions/meta-ads-impression-sql-query
 Meta,Arithmetic Expression Evaluator (Limited Operators),Coding,,Easy,Senior,Software Engineer,2026-03,https://trueinterview.io/questions/meta-arithmetic-expression-evaluator-limited-operators
@@ -1196,7 +1196,7 @@ Meta; Adobe; ByteDance; Microsoft; Uber,Majority Element,Coding,,Easy,Mid,Softwa
 Meta; Adobe; Expedia; JPMorgan,Unique Characters,Coding,,Easy,Mid; Senior,Software Engineer,2026-03,https://trueinterview.io/questions/meta-unique-characters
 Meta; Airbnb; Lyft,Describe proudest project and cross-team work,Behavioral / concept,,,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work
 Meta; Anthropic,In-Memory Database with Historical Field Lookup,OOD / LLD,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/meta-in-memory-database-historical-fields--3cbc698b
-Meta; Microsoft; NVIDIA; Upstart,Remove Duplicates from Sorted Array,Coding,,Easy,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
+Meta; Microsoft; NVIDIA; Upstart; Getmyparking; Kotak Mahindra Bank; Nykaa,Remove Duplicates from Sorted Array,Coding,,Easy,New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
 Microsoft,Balance a Chemical Equation,Coding,,Hard,Intern,,2026-10,https://trueinterview.io/questions/microsoft-balance-chemical-equation--2b5872a0
 Microsoft,Count Non-Decreasing Arrays with Target Digit Sums,Coding,,Hard,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/non-decreasing-digit-sum-array-count
 Microsoft,Count Positive Pairs Satisfying 1/x + 1/y = 1/N,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/equations-reciprocal-pair-count
@@ -1250,7 +1250,7 @@ Molocoads,Longest Consecutive Ones with Distributed Processing Follow-up,Coding,
 Money Forward,Compute Number of Locations,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/money-forward-compute-number-of-locations--4e75c8b7
 Money Forward,Count Tiles in 1D Othello,Coding,,Medium,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/money-forward-count-tiles--46440c3d
 MongoDB,Find a Value by Key in Nested JSON,Coding,,Easy,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/mongodb-find-a-value-by-key-in-nested-json
-MongoDB,Suppress repeat log messages printed within 10 seconds of their last printed occurrence,Coding,,Easy,New grad; Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/suppress-repeat-log-messages-printed-within-10-seconds-of-their-last-printed-occurrence
+MongoDB; Amazon,Suppress repeat log messages printed within 10 seconds of their last printed occurrence,Coding,,Easy,New grad; Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/suppress-repeat-log-messages-printed-within-10-seconds-of-their-last-printed-occurrence
 Morgan Stanley,All-Pairs Shortest Paths,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/morgan-stanley-all-pairs-shortest-paths--4fbf99f6
 Morgan Stanley,Count Palindromic Substrings of Length at Least Two,Coding,,Medium,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/morgan-stanley-count-palindromic-substrings--92dee80e
 Morgan Stanley,Count Shipment Schedules,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/morgan-stanley-count-shipment-schedules--705c1221
@@ -1484,8 +1484,8 @@ Ramp,Fetch and Display Hidden Flag with React,AI coding,,Medium,Mid; Senior,Fron
 Ramp,Frontend Hidden URL and React Wordle,OOD / LLD,CodeSignal,Medium,New grad; Mid,Frontend Engineer,2026-09,https://trueinterview.io/questions/frontend-challenge-dom-wordle
 Ramp,In-Memory Banking System (4 Levels),OOD / LLD,CodeSignal,Medium,New grad; Mid; Senior,Backend Engineer,2026-03,https://trueinterview.io/questions/oa-banking-system
 Ramp,Multi-Level Warehouse Storage with Weighted Retrieval,OOD / LLD,,Hard,New grad; Mid; Senior,Software Engineer,2026-02,https://trueinterview.io/questions/multi-level-warehouse-storage-with-weighted-retrieval
-Ramp,Task Management System II,OOD / LLD,CodeSignal,Medium,New grad,Software Engineer,2026-03,https://trueinterview.io/questions/oa-task-management-system-2
 Ramp,Task Manager with Timed Assignments,OOD / LLD,,Medium,Mid; Senior,,2026-11,https://trueinterview.io/questions/ramp-task-management-system--791930d9
+Ramp; Anthropic,Task Management System II,OOD / LLD,CodeSignal,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/oa-task-management-system-2
 Ramp; Bloomberg; Evenup; Retool; Scale AI,Implement Wordle Letter Feedback,Coding,CodeSignal,Easy,New grad; Mid,Frontend Engineer,2026-09,https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback
 Ramp; Citadel,Minimum Character Changes to Make Every k-Length Block a Palindrome,Coding,,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome
 Ramp; eBay,Convert Snake Case to Camel Case,Coding,,Easy,New grad; Mid,Software Engineer,2025-12,https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase

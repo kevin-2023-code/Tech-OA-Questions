@@ -4,7 +4,7 @@
 
 [Practice Amazon OA questions on TrueInterview →](https://trueinterview.io/problems/company/amazon?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-110 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+111 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -91,6 +91,7 @@
 | [K Highest Probability Winners in Lottery System](https://trueinterview.io/questions/amazon-k-highest-probability-winners-in-lottery-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Senior | Software Engineer | 2026-08 |
 | [Make Array Bitonic](https://trueinterview.io/questions/make-array-bitonic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad, Mid | Software Engineer | 2026-08 |
 | [Replace Values and Return Sums](https://trueinterview.io/questions/amazon-replace-values-and-return-sums--f98653ef?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-07 |
+| [Suppress repeat log messages printed within 10 seconds of their last printed occurrence](https://trueinterview.io/questions/suppress-repeat-log-messages-printed-within-10-seconds-of-their-last-printed-occurrence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | Software Engineer | 2026-07 |
 | [Detect Overlapping Time Intervals](https://trueinterview.io/questions/amazon-detect-overlapping-time-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
 | [Keyword List Membership Check](https://trueinterview.io/questions/amazon-keyword-list-membership-check?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-07 |
 | [Making a Large Island](https://trueinterview.io/questions/making-a-large-island?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, Mid, Senior | Software Engineer | 2026-07 |

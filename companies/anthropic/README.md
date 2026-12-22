@@ -4,13 +4,14 @@
 
 [Practice Anthropic OA questions on TrueInterview →](https://trueinterview.io/problems/company/anthropic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-17 online assessment questions reported at Anthropic, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+18 online assessment questions reported at Anthropic, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [In-Memory Database with Historical Field Lookup](https://trueinterview.io/questions/meta-in-memory-database-historical-fields--3cbc698b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | Mid, Senior | - | 2026-11 |
 | [Bank System](https://trueinterview.io/questions/bank-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Hard | New grad, Mid, Senior | Backend Engineer | 2026-10 |
 | [File Deduplication](https://trueinterview.io/questions/anthropic-file-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid, Senior | Software Engineer | 2026-09 |
+| [Task Management System II](https://trueinterview.io/questions/oa-task-management-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad | Software Engineer | 2026-08 |
 | [Task Manager (TTL + Snapshot)](https://trueinterview.io/questions/oa-task-management?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Mid | Backend Engineer | 2026-08 |
 | [Normalize a DNS Domain Name](https://trueinterview.io/questions/anthropic-normalize-dns-name--94fa0796?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | - | 2026-07 |
 | [File Systems](https://trueinterview.io/questions/oa-file-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | CodeSignal | Medium | New grad, Mid | Backend Engineer | 2026-07 |

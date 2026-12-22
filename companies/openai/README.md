@@ -4,7 +4,7 @@
 
 [Practice OpenAI OA questions on TrueInterview →](https://trueinterview.io/problems/company/openai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-22 online assessment questions reported at OpenAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+23 online assessment questions reported at OpenAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | Title | Format | Platform | Difficulty | Level | Role | Last Reported |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -20,6 +20,7 @@
 | [Simplify a Quadratic Expression](https://trueinterview.io/questions/openai-simplify-quadratic-expression--b06aa112?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid, Senior | - | 2026-11 |
 | [Count Matching Regions in Two Binary Grids](https://trueinterview.io/questions/openai-count-matching-grid-regions--fd71be38?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
 | [Password Clues and the Next Command](https://trueinterview.io/questions/openai-password-clues-next-command--848b8494?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-10 |
+| [Cheapest Shirt Color Sequence With No Color Repeated on Consecutive Days](https://trueinterview.io/questions/cheapest-shirt-color-sequence-with-no-color-repeated-on-consecutive-days?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | Software Engineer | 2026-10 |
 | [Simple Network: Endpoint or Cycle-Closing Node](https://trueinterview.io/questions/openai-simple-network-endpoint-or-cycle-closing-node?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-10 |
 | [Largest Sub-Grid](https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | HireVue | Medium | Mid, Senior | Software Engineer | 2026-09 |
 | [1-Nearest Neighbor Classification with Manhattan Distance](https://trueinterview.io/questions/openai-1-nearest-neighbor-classification-with-manhattan-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Mid | Software Engineer | 2026-09 |
