@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at HashiCorp, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 question reported at HashiCorp that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Versioned In-Memory File System](https://trueinterview.io/questions/hashicorp-versioned-in-memory-file-system--6af6fd89?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | OOD / LLD | - | Medium | Senior | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Versioned In-Memory File System](https://trueinterview.io/questions/hashicorp-versioned-in-memory-file-system--6af6fd89?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | OOD / LLD | Medium | Senior |

@@ -4,10 +4,10 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 online assessment questions reported at Box, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 questions reported at Box that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Box Fro~yo](https://trueinterview.io/questions/box-flavor-changer--0b3b11de?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | - | 2026-09 |
-| [Counterfeit Currency](https://trueinterview.io/questions/box-count-counterfeit--def72711?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-09 |
-| [Retention Policy Collision](https://trueinterview.io/questions/box-find-remaining-policies--262ed977?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | - | 2026-09 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Box Fro~yo](https://trueinterview.io/questions/box-flavor-changer--0b3b11de?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad, Mid |
+| [Counterfeit Currency](https://trueinterview.io/questions/box-count-counterfeit--def72711?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad |
+| [Retention Policy Collision](https://trueinterview.io/questions/box-find-remaining-policies--262ed977?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Mid, Senior |

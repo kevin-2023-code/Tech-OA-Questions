@@ -1,12 +1,4 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Drawing Edge,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d
-Minimum Node Deletions to Limit N-ary Tree Height,Coding,,Hard,Intern; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height
-Optimal Transfer,Coding,,Hard,Intern,,2026-11,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
-Safest Shortest Path Through a Grid,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5
-Max Element Indexes After Rotations,Coding,,Medium,Intern; New grad,,2026-09,https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f
-Minimum Height,Coding,,Hard,Intern,Software,2026-09,https://trueinterview.io/questions/snowflake-minimum-height--9e5a1b1f
-Vowel Substring,Coding,,Easy,Intern,Software Engineer,2026-09,https://trueinterview.io/questions/snowflake-vowel-substring
-Work Schedule,Coding,,Medium,Intern; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/work-schedule
 Wiki Hopper: Crawl All Reachable Pages,Coding,,Easy,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/snowflake-wiki-hopper-crawl-all-reachable-pages
 Maximize Pipeline Throughput,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/oa-pipeline-throughput
 Maximum Throughput,Coding,,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/maximum-throughput
@@ -18,3 +10,11 @@ Calculate Fibonacci Number,Coding,,Easy,Mid,Software Engineer,2025-04,https://tr
 Simple TypeScript Program,Coding,,Easy,Mid,Software Engineer,2025-04,https://trueinterview.io/questions/snowflake-simple-typescript-program
 Check Validity of Input String,Coding,,Easy,Mid,Software Engineer,2025-03,https://trueinterview.io/questions/snowflake-check-validity-of-input-string
 Determine Employees to Promote,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/snowflake-determine-employees-to-promote
+Drawing Edge,Coding,,Medium,Intern,,,https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d
+Max Element Indexes After Rotations,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f
+Minimum Height,Coding,,Hard,Intern,Software,,https://trueinterview.io/questions/snowflake-minimum-height--9e5a1b1f
+Minimum Node Deletions to Limit N-ary Tree Height,Coding,,Hard,Intern; Mid,Software Engineer,,https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height
+Optimal Transfer,Coding,,Hard,Intern,,,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
+Safest Shortest Path Through a Grid,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5
+Vowel Substring,Coding,,Easy,Intern,Software Engineer,,https://trueinterview.io/questions/snowflake-vowel-substring
+Work Schedule,Coding,,Medium,Intern; Mid,Software Engineer,,https://trueinterview.io/questions/work-schedule

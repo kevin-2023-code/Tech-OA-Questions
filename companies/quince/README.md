@@ -4,9 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at Quince, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 questions reported at Quince that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Check a Repeated String as a Subsequence](https://trueinterview.io/questions/quince-check-a-repeated-string-as-a-subsequence--fb7f89de?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
-| [Minimum Sprinklers to Cover an Interval](https://trueinterview.io/questions/quince-minimum-sprinklers-to-cover-an-interval--a917ece2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Check a Repeated String as a Subsequence](https://trueinterview.io/questions/quince-check-a-repeated-string-as-a-subsequence--fb7f89de?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad |
+| [Minimum Sprinklers to Cover an Interval](https://trueinterview.io/questions/quince-minimum-sprinklers-to-cover-an-interval--a917ece2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad |

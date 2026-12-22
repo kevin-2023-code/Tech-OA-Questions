@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Zorvyn, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 question reported at Zorvyn that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Shortest Path With K Free Edges](https://trueinterview.io/questions/zorvyn-shortest-path-with-k-free-edges--0f3c066b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-09 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Shortest Path With K Free Edges](https://trueinterview.io/questions/zorvyn-shortest-path-with-k-free-edges--0f3c066b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern |

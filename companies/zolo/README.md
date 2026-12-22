@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Zolo, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 question reported at Zolo that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Range Sum](https://trueinterview.io/questions/zolostays-range-sum--f1010e1d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Range Sum](https://trueinterview.io/questions/zolostays-range-sum--f1010e1d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern |

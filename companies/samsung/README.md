@@ -4,9 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at Samsung, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 questions reported at Samsung that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Finding a Hidden Benchmark Value](https://trueinterview.io/questions/samsung-find-hidden-benchmark-value--88790001?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
-| [Reach The Point](https://trueinterview.io/questions/samsung-reach-the-point--acf9e155?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Finding a Hidden Benchmark Value](https://trueinterview.io/questions/samsung-find-hidden-benchmark-value--88790001?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid |
+| [Reach The Point](https://trueinterview.io/questions/samsung-reach-the-point--acf9e155?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad, Mid |

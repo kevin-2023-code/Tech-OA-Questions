@@ -4,9 +4,9 @@
 
 [Practice Tower Research OA questions on TrueInterview →](https://trueinterview.io/problems/company/tower-research?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at Tower Research, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 questions reported at Tower Research that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Signal Walk in a Server Tree](https://trueinterview.io/questions/tower-research-capital-maximum-signal-walk-server-tree--0fb09dcd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
-| [Stable Workload Redistribution Trees](https://trueinterview.io/questions/tower-research-capital-stable-workload-redistribution-trees--e7a1aa0a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Maximum Signal Walk in a Server Tree](https://trueinterview.io/questions/tower-research-capital-maximum-signal-walk-server-tree--0fb09dcd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad |
+| [Stable Workload Redistribution Trees](https://trueinterview.io/questions/tower-research-capital-stable-workload-redistribution-trees--e7a1aa0a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad |

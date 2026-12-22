@@ -4,8 +4,8 @@
 
 [Practice Abnormal Security OA questions on TrueInterview →](https://trueinterview.io/problems/company/abnormal-security?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Abnormal Security, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 question reported at Abnormal Security that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [BEC Linguistic Pattern Scorer](https://trueinterview.io/questions/bec-linguistic-pattern-scorer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | Software Engineer | - |
+| OA question | Last reported | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [BEC Linguistic Pattern Scorer](https://trueinterview.io/questions/bec-linguistic-pattern-scorer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad, Mid | Software Engineer |

@@ -1,11 +1,11 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Count Palindromic Subsequences of Length K,Coding,,Hard,Intern; New grad; Mid,,2026-11,https://trueinterview.io/questions/c3-ai-count-palindromic-subsequences-of-length-k--b0360c52
-Drop Recent Duplicate Messages,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370
-Photo Album Insert Order,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/c3-ai-photo-album-insert-order--d4dbcb31
-Prefix Scores With the Running Maximum,Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/c3-ai-prefix-scores-with-running-max--0901d256
-Tree Node With Maximum Beauty,Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/c3-ai-tree-node-maximum-beauty--71f8f79a
+Evaluate Factual Accuracy and Consistency in a Domain-Specific RAG Chatbot,Machine learning,,,Mid; Senior,AI Engineer,2026-10,https://trueinterview.io/questions/evaluate-factual-accuracy-and-consistency-in-a-domain-specific-rag-chatbot
 Star Sum: Best k-Star Sum in a Graph,Coding,HackerRank,Medium,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/oa-star-sum-best-k-star
-Evaluate Factual Accuracy and Consistency in a Domain-Specific RAG Chatbot,Behavioral / concept,,,Mid; Senior,AI Engineer,2026-10,https://trueinterview.io/questions/evaluate-factual-accuracy-and-consistency-in-a-domain-specific-rag-chatbot
 Largest Sub-Grid,Coding,HireVue,Medium,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646
 Array Frequency Sort,Coding,,Easy,Intern; New grad; Mid,Quantitative Finance,2026-07,https://trueinterview.io/questions/array-frequency-sort
+Count Palindromic Subsequences of Length K,Coding,,Hard,Intern; New grad; Mid,,,https://trueinterview.io/questions/c3-ai-count-palindromic-subsequences-of-length-k--b0360c52
+Drop Recent Duplicate Messages,Coding,,Medium,New grad,,,https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370
 Find Sizes of Connected Components in Undirected Graph,Coding,,Easy,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/c3-ai-find-sizes-of-connected-components-in-undirected-graph
+Photo Album Insert Order,Coding,,Medium,New grad,,,https://trueinterview.io/questions/c3-ai-photo-album-insert-order--d4dbcb31
+Prefix Scores With the Running Maximum,Coding,,Hard,New grad,,,https://trueinterview.io/questions/c3-ai-prefix-scores-with-running-max--0901d256
+Tree Node With Maximum Beauty,Coding,,Hard,New grad,,,https://trueinterview.io/questions/c3-ai-tree-node-maximum-beauty--71f8f79a

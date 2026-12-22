@@ -4,11 +4,11 @@
 
 [Practice Superhuman OA questions on TrueInterview →](https://trueinterview.io/problems/company/superhuman?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 online assessment questions reported at Superhuman, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+4 questions reported at Superhuman that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Time on Two Processors](https://trueinterview.io/questions/superhuman-minimum-two-processor-time--105a2e9e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad | - | 2026-11 |
-| [Optimal Transfer](https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-11 |
-| [Lost Messages](https://trueinterview.io/questions/superhuman-lost-messages--15ce3da3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-09 |
-| [Math Homework](https://trueinterview.io/questions/superhuman-math-homework--49d2c8c9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-09 |
+| OA question | Last reported | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Lost Messages](https://trueinterview.io/questions/superhuman-lost-messages--15ce3da3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - |
+| [Math Homework](https://trueinterview.io/questions/superhuman-math-homework--49d2c8c9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - |
+| [Minimum Time on Two Processors](https://trueinterview.io/questions/superhuman-minimum-two-processor-time--105a2e9e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern, New grad | - |
+| [Optimal Transfer](https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern | [Snowflake](../snowflake/README.md), [Microsoft](../microsoft/README.md), [Visa](../visa/README.md) |

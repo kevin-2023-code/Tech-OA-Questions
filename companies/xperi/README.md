@@ -4,9 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at Xperi, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 questions reported at Xperi that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Integer Sequences](https://trueinterview.io/questions/xperi-count-integer-sequences--cce9eb65?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-11 |
-| [Make Numbers Equal](https://trueinterview.io/questions/xperi-make-numbers-equal--49228b21?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Count Integer Sequences](https://trueinterview.io/questions/xperi-count-integer-sequences--cce9eb65?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern |
+| [Make Numbers Equal](https://trueinterview.io/questions/xperi-make-numbers-equal--49228b21?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern |

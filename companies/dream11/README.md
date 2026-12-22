@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Dream11, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 question reported at Dream11 that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Reach Target Balance](https://trueinterview.io/questions/confluent-reach-target-balance--8a3a06fb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Senior | - | 2026-09 |
+| OA question | Last reported | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Reach Target Balance](https://trueinterview.io/questions/confluent-reach-target-balance--8a3a06fb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Senior | [Confluent](../confluent/README.md), [Goldman Sachs](../goldman-sachs/README.md) |

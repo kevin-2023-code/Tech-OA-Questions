@@ -1,8 +1,8 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Are They Pangrams,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/vanguard-are-they-pangrams--2ad27b93
-Binge Watching,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/vanguard-binge-watching--b0da3edd
-Minimum Moves Around a Circular Array,Coding,,Easy,Intern,,2026-11,https://trueinterview.io/questions/vanguard-minimum-circular-array-moves--bd75dbad
-Picking Tickets,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/vanguard-picking-tickets--181b3faf
-Find Words in String Not in Subsequence,Coding,,Easy,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence
-Spam Classification,Coding,,Easy,New grad; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/salesforce-spam-classification
 Maximum Occurring Character,Coding,,Easy,New grad; Mid,Software Engineer,2026-07,https://trueinterview.io/questions/sofi-maximum-occurring-character
+Are They Pangrams,Coding,,Easy,New grad,,,https://trueinterview.io/questions/vanguard-are-they-pangrams--2ad27b93
+Binge Watching,Coding,,Medium,New grad,,,https://trueinterview.io/questions/vanguard-binge-watching--b0da3edd
+Find Words in String Not in Subsequence,Coding,,Easy,New grad,Software Engineer,,https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence
+Minimum Moves Around a Circular Array,Coding,,Easy,Intern,,,https://trueinterview.io/questions/vanguard-minimum-circular-array-moves--bd75dbad
+Picking Tickets,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/vanguard-picking-tickets--181b3faf
+Spam Classification,Coding,,Easy,New grad; Senior,Software Engineer,,https://trueinterview.io/questions/salesforce-spam-classification

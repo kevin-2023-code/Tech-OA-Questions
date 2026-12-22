@@ -4,9 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at Sedemac, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 questions reported at Sedemac that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Palindromic Base Representations](https://trueinterview.io/questions/sedemac-count-palindromic-base-representations--3426e812?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
-| [Filter Isolated Interior Signal Bits](https://trueinterview.io/questions/sedemac-filter-isolated-interior-bits--64aa4592?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Count Palindromic Base Representations](https://trueinterview.io/questions/sedemac-count-palindromic-base-representations--3426e812?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad |
+| [Filter Isolated Interior Signal Bits](https://trueinterview.io/questions/sedemac-filter-isolated-interior-bits--64aa4592?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad |

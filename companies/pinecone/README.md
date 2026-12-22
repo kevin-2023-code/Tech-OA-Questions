@@ -4,9 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at Pinecone, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 questions reported at Pinecone that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Binary String Length After Pair Removals](https://trueinterview.io/questions/pinecone-minimum-binary-string-after-removals--71b765a6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
-| [Tic-Tac-Toe Board Status](https://trueinterview.io/questions/pinecone-tic-tac-toe-status--9c564cf6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Minimum Binary String Length After Pair Removals](https://trueinterview.io/questions/pinecone-minimum-binary-string-after-removals--71b765a6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad |
+| [Tic-Tac-Toe Board Status](https://trueinterview.io/questions/pinecone-tic-tac-toe-status--9c564cf6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad, Mid |

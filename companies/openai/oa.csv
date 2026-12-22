@@ -1,24 +1,24 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Cogwheel Rotation Directions,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/openai-cogwheel-rotation-directions--cd0f5cac
-Digit-Sum Sequence Join Point,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/openai-digit-sum-sequence-join--7a2b3190
-Invert or Blur an Image,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/openai-invert-or-blur-image--e10fb6b1
-Longest Increasing Price Subsequence,Coding,,Medium,New grad; Mid,,2026-11,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
-Macaron Order Price,Coding,,Medium,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/openai-macaron-order-price--6b1e7ffb
-Minimum Dining Table Rotations,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/openai-minimum-dining-table-rotations--cf155d92
-Optimal First-Player Card Score,Coding,,Hard,New grad; Mid,,2026-11,https://trueinterview.io/questions/openai-optimal-first-player-card-score--882257bb
-Repair One Movement Instruction,Coding,,Medium,New grad; Mid,,2026-11,https://trueinterview.io/questions/openai-repair-one-movement-instruction--8c6292ea
-Shortest Atom Action Path,Coding,,Hard,New grad; Mid,,2026-11,https://trueinterview.io/questions/openai-shortest-atom-action-path--404b5c5a
-Simplify a Quadratic Expression,Coding,,Easy,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/openai-simplify-quadratic-expression--b06aa112
-Count Matching Regions in Two Binary Grids,Coding,,Medium,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/openai-count-matching-grid-regions--fd71be38
-Password Clues and the Next Command,Coding,,Medium,New grad; Mid,,2026-10,https://trueinterview.io/questions/openai-password-clues-next-command--848b8494
 Cheapest Shirt Color Sequence With No Color Repeated on Consecutive Days,Coding,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/cheapest-shirt-color-sequence-with-no-color-repeated-on-consecutive-days
+Password Clues and the Next Command,Coding,,Medium,New grad; Mid,,2026-10,https://trueinterview.io/questions/openai-password-clues-next-command--848b8494
 Simple Network: Endpoint or Cycle-Closing Node,Coding,,Easy,Mid,Software Engineer,2026-10,https://trueinterview.io/questions/openai-simple-network-endpoint-or-cycle-closing-node
-Largest Sub-Grid,Coding,HireVue,Medium,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646
 1-Nearest Neighbor Classification with Manhattan Distance,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/openai-1-nearest-neighbor-classification-with-manhattan-distance
 Event Counting in a 15-Minute Sliding Window,Coding,,Easy,Senior,Software Engineer,2026-09,https://trueinterview.io/questions/openai-event-counting-in-a-15-minute-sliding-window
+Largest Sub-Grid,Coding,HireVue,Medium,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646
 Time-Based Key-Value Store with Production Testing,AI coding,,Hard,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/time-based-kv-store
 Backpropagation Through Sort and Median,Coding,,Hard,New grad; Mid; Senior,,2026-07,https://trueinterview.io/questions/openai-backpropagation-through-sort-and-median--e55d5726
 GPU Credit Calculator,Coding,,Easy,Senior,Software Engineer,2026-06,https://trueinterview.io/questions/openai-gpu-credit-calculator
 Toy Language Interpreter,Coding,,Easy,Mid; Senior,Software Engineer,2026-05,https://trueinterview.io/questions/openai-toy-language-interpreter
 "Basic SQL Querying (Filtering, Aggregation, Join, Window Functions)",SQL,,Medium,Senior,Data Scientist,2026-02,https://trueinterview.io/questions/openai-basic-sql-querying-filtering-aggregation-join-window-functions
 General Coding Interview,Coding,,Easy,Mid,Software Engineer,2026-02,https://trueinterview.io/questions/openai-general-coding-interview
+Cogwheel Rotation Directions,Coding,,Medium,Intern,,,https://trueinterview.io/questions/openai-cogwheel-rotation-directions--cd0f5cac
+Count Matching Regions in Two Binary Grids,Coding,,Medium,New grad; Mid; Senior,,,https://trueinterview.io/questions/openai-count-matching-grid-regions--fd71be38
+Digit-Sum Sequence Join Point,Coding,,Medium,Intern,,,https://trueinterview.io/questions/openai-digit-sum-sequence-join--7a2b3190
+Invert or Blur an Image,Coding,,Medium,New grad,,,https://trueinterview.io/questions/openai-invert-or-blur-image--e10fb6b1
+Longest Increasing Price Subsequence,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
+Macaron Order Price,Coding,,Medium,New grad; Mid; Senior,,,https://trueinterview.io/questions/openai-macaron-order-price--6b1e7ffb
+Minimum Dining Table Rotations,Coding,,Medium,Intern,,,https://trueinterview.io/questions/openai-minimum-dining-table-rotations--cf155d92
+Optimal First-Player Card Score,Coding,,Hard,New grad; Mid,,,https://trueinterview.io/questions/openai-optimal-first-player-card-score--882257bb
+Repair One Movement Instruction,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/openai-repair-one-movement-instruction--8c6292ea
+Shortest Atom Action Path,Coding,,Hard,New grad; Mid,,,https://trueinterview.io/questions/openai-shortest-atom-action-path--404b5c5a
+Simplify a Quadratic Expression,Coding,,Easy,New grad; Mid; Senior,,,https://trueinterview.io/questions/openai-simplify-quadratic-expression--b06aa112

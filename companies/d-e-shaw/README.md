@@ -4,20 +4,20 @@
 
 [Practice D. E. Shaw OA questions on TrueInterview →](https://trueinterview.io/problems/company/d-e-shaw?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-13 online assessment questions reported at D. E. Shaw, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+13 questions reported at D. E. Shaw that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Lucky Tickets](https://trueinterview.io/questions/de-shaw-count-lucky-tickets--947d09a1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
-| [Count Palindrome Addition Choices](https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
-| [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
-| [Minimum Frames for Equal Chunks](https://trueinterview.io/questions/deshaw-minimum-frames-for-equal-chunks--93e0a13b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern | - | 2026-11 |
-| [Non-Alternating Binary Partitions](https://trueinterview.io/questions/deshaw-non-alternating-binary-partitions--70e7d74e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
-| [Array Break](https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-09 |
-| [Count the Number of Incremovable Subarrays II](https://trueinterview.io/questions/deshaw-count-the-number-of-incremovable-subarrays-ii--b510a07a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern, New grad | - | 2026-09 |
-| [Find Number of Interesting Pairs](https://trueinterview.io/questions/deshaw-find-number-of-interesting-pairs--4f902b50?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-09 |
-| [Get Minimum Cost](https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid | - | 2026-09 |
-| [Maximum Size Subarray Sum](https://trueinterview.io/questions/deshaw-maximum-size-subarray-sum--dde65624?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-09 |
-| [Minimum Operations to Make Array Equal 🍋](https://trueinterview.io/questions/deshaw-minimum-operations-to-make-array-equal--ab26da60?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-09 |
-| [Police Station 🚓](https://trueinterview.io/questions/deshaw-min-acquire-cost--d52bc467?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad, Mid, Senior | - | 2026-09 |
-| [Tree Points](https://trueinterview.io/questions/deshaw-tree-points--f942c23f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-09 |
+| OA question | Last reported | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Array Break](https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | [Atlassian](../atlassian/README.md) |
+| [Count Lucky Tickets](https://trueinterview.io/questions/de-shaw-count-lucky-tickets--947d09a1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad | - |
+| [Count Palindrome Addition Choices](https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | [Hudson River Trading](../hudson-river-trading/README.md) |
+| [Count the Number of Incremovable Subarrays II](https://trueinterview.io/questions/deshaw-count-the-number-of-incremovable-subarrays-ii--b510a07a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern, New grad | - |
+| [Find Number of Interesting Pairs](https://trueinterview.io/questions/deshaw-find-number-of-interesting-pairs--4f902b50?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | - |
+| [Get Minimum Cost](https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad, Mid | [MathWorks](../mathworks/README.md) |
+| [Maximum Size Subarray Sum](https://trueinterview.io/questions/deshaw-maximum-size-subarray-sum--dde65624?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad | - |
+| [Minimum Frames for Equal Chunks](https://trueinterview.io/questions/deshaw-minimum-frames-for-equal-chunks--93e0a13b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern | - |
+| [Minimum Operations to Make Array Equal 🍋](https://trueinterview.io/questions/deshaw-minimum-operations-to-make-array-equal--ab26da60?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - |
+| [Non-Alternating Binary Partitions](https://trueinterview.io/questions/deshaw-non-alternating-binary-partitions--70e7d74e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | - |
+| [Police Station 🚓](https://trueinterview.io/questions/deshaw-min-acquire-cost--d52bc467?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad, Mid, Senior | - |
+| [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | [Patreon](../patreon/README.md) |
+| [Tree Points](https://trueinterview.io/questions/deshaw-tree-points--f942c23f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | - |

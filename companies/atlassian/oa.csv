@@ -1,36 +1,36 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-How Many Sentences? 🌿,Coding,,Medium,Intern; Mid,,2026-11,https://trueinterview.io/questions/zscaler-count-sentences--9e699f86
-Alternating Parity Permutations,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/atlassian-alternating-parity-permutations--3928f6a5
-Best Telescope Site,Coding,,Medium,New grad; Mid,,2026-11,https://trueinterview.io/questions/atlassian-best-telescope-site--bf4a3749
-Colorful Increasing Subsequences,Coding,,Hard,Intern,,2026-11,https://trueinterview.io/questions/atlassian-colorful-increasing-subsequences--ae553d3e
-Count Analogous Arrays,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/atlassian-count-analogous-arrays--7a6251a1
-Count Balanced Bracket Insertions,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/atlassian-count-balanced-insertions--5840f4c0
-Count Bitonic Subsequences,Coding,,Hard,Intern,,2026-11,https://trueinterview.io/questions/atlassian-count-bitonic-subsequences--0a513d1b
-Dice Roll Simulation,Coding,,Hard,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/atlassian-dice-roll-simulation--1d8fcdf6
-Drop-Off Centers,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/atlassian-drop-off-centers--0d3c6ece
-Error Digit Range,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/atlassian-error-digit-range--c376996c
-Get Maximum Score,Coding,,Medium,Mid; Senior,,2026-11,https://trueinterview.io/questions/atlassian-get-maximum-score--204a7198
-Greatest Common Divisor of Strings,Coding,,Medium,New grad; Mid,,2026-11,https://trueinterview.io/questions/atlassian-greatest-common-divisor-of-strings--d6e33ff0
-Keys and Rooms,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/atlassian-keys-and-rooms--c73344dd
-Leaf-Similar Trees,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/atlassian-leaf-similar-trees--59d06b57
-Longest Increasing Price Subsequence,Coding,,Medium,New grad; Mid,,2026-11,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
-Longest Sorted Adjacent-Difference Subsequence,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/atlassian-longest-sorted-adjacent-subsequence--92372002
-Make the Array Positive,Coding,,Hard,New grad; Mid,,2026-11,https://trueinterview.io/questions/atlassian-make-array-positive--85864e51
-Maximum MEX,Coding,,Medium,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/atlassian-maximum-mex--35de0a9d
-Maximum Satisfied Customers,Coding,,Hard,Intern; New grad,,2026-11,https://trueinterview.io/questions/atlassian-maximum-satisfied-customers--7534c4bc
-Merging Palindromes,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8
-Minimum Sorted Erasure Operations,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/atlassian-minimum-sorted-erasure-operations--253d9d5c
-Neighboring House Groups,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/atlassian-neighboring-house-groups--0e990ecf
-Peeking Iterator,Coding,,Easy,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/atlassian-peeking-iterator--390bcb30
-Rank Teams by Votes,Coding,,Medium,Mid; Senior; Staff+,,2026-11,https://trueinterview.io/questions/atlassian-rank-teams-by-votes--9524fced
-Timed Coin Collection in a 2×N Grid,Coding,,Hard,New grad; Mid,,2026-11,https://trueinterview.io/questions/atlassian-timed-coin-collection--ee5fd4d8
-Minimum Total Cost,Coding,,Hard,Intern; Senior,,2026-10,https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03
 Maximum Subarray,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-subarray-3
-Array Break,Coding,,Hard,Mid; Senior,,2026-09,https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4
-Modify Array,Coding,,Hard,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/paypal-modify-array
-Connected Sum,Coding,,Medium,New grad; Mid; Senior,,2026-09,https://trueinterview.io/questions/atlassian-connected-sum--f559ee7a
+Minimum Total Cost,Coding,,Hard,Intern; Senior,,2026-10,https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03
 Build a Twitter-Style Feed Layout with HTML and CSS,Coding,,Easy,Senior,Frontend Engineer,2026-09,https://trueinterview.io/questions/atlassian-build-a-twitter-style-feed-layout-with-html-and-css
+Connected Sum,Coding,,Medium,New grad; Mid; Senior,,2026-09,https://trueinterview.io/questions/atlassian-connected-sum--f559ee7a
 Calculate and Sort Customer Ratings,Coding,,Easy,Senior,Software Engineer,2026-02,https://trueinterview.io/questions/atlassian-calculate-and-sort-customer-ratings
 Generate all permutations of a list,Coding,,Easy,Senior,Software Engineer,2026-02,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list
 Maximum Subarray,Coding,,Easy,New grad; Mid,Software Engineer,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
 Is one string a subsequence of another?,Coding,,Easy,Senior,Software Engineer,2026-01,https://trueinterview.io/questions/atlassian-is-one-string-a-subsequence-of-another
+Alternating Parity Permutations,Coding,,Medium,Intern,,,https://trueinterview.io/questions/atlassian-alternating-parity-permutations--3928f6a5
+Array Break,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4
+Best Telescope Site,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/atlassian-best-telescope-site--bf4a3749
+Colorful Increasing Subsequences,Coding,,Hard,Intern,,,https://trueinterview.io/questions/atlassian-colorful-increasing-subsequences--ae553d3e
+Count Analogous Arrays,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/atlassian-count-analogous-arrays--7a6251a1
+Count Balanced Bracket Insertions,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/atlassian-count-balanced-insertions--5840f4c0
+Count Bitonic Subsequences,Coding,,Hard,Intern,,,https://trueinterview.io/questions/atlassian-count-bitonic-subsequences--0a513d1b
+Dice Roll Simulation,Coding,,Hard,New grad; Mid; Senior,,,https://trueinterview.io/questions/atlassian-dice-roll-simulation--1d8fcdf6
+Drop-Off Centers,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/atlassian-drop-off-centers--0d3c6ece
+Error Digit Range,Coding,,Medium,Intern,,,https://trueinterview.io/questions/atlassian-error-digit-range--c376996c
+Get Maximum Score,Coding,,Medium,Mid; Senior,,,https://trueinterview.io/questions/atlassian-get-maximum-score--204a7198
+Greatest Common Divisor of Strings,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/atlassian-greatest-common-divisor-of-strings--d6e33ff0
+How Many Sentences? 🌿,Coding,,Medium,Intern; Mid,,,https://trueinterview.io/questions/zscaler-count-sentences--9e699f86
+Keys and Rooms,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/atlassian-keys-and-rooms--c73344dd
+Leaf-Similar Trees,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/atlassian-leaf-similar-trees--59d06b57
+Longest Increasing Price Subsequence,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
+Longest Sorted Adjacent-Difference Subsequence,Coding,,Medium,Intern,,,https://trueinterview.io/questions/atlassian-longest-sorted-adjacent-subsequence--92372002
+Make the Array Positive,Coding,,Hard,New grad; Mid,,,https://trueinterview.io/questions/atlassian-make-array-positive--85864e51
+Maximum MEX,Coding,,Medium,New grad; Mid; Senior,,,https://trueinterview.io/questions/atlassian-maximum-mex--35de0a9d
+Maximum Satisfied Customers,Coding,,Hard,Intern; New grad,,,https://trueinterview.io/questions/atlassian-maximum-satisfied-customers--7534c4bc
+Merging Palindromes,Coding,,Medium,Intern,,,https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8
+Minimum Sorted Erasure Operations,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/atlassian-minimum-sorted-erasure-operations--253d9d5c
+Modify Array,Coding,,Hard,Mid; Senior,Software Engineer,,https://trueinterview.io/questions/paypal-modify-array
+Neighboring House Groups,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/atlassian-neighboring-house-groups--0e990ecf
+Peeking Iterator,Coding,,Easy,New grad; Mid; Senior,,,https://trueinterview.io/questions/atlassian-peeking-iterator--390bcb30
+Rank Teams by Votes,Coding,,Medium,Mid; Senior; Staff+,,,https://trueinterview.io/questions/atlassian-rank-teams-by-votes--9524fced
+Timed Coin Collection in a 2×N Grid,Coding,,Hard,New grad; Mid,,,https://trueinterview.io/questions/atlassian-timed-coin-collection--ee5fd4d8

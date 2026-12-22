@@ -1,42 +1,42 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Count Digit Replacements with No Equal Adjacent Digits,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/microsoft-count-digit-replacements-with-no-equal-adjacent-digits--4d6d560d
-Count Servers With No Requests in a Time Window,Coding,,Medium,New grad; Mid,,2026-11,https://trueinterview.io/questions/ibm-count-zero-request-servers--5e79db0a
-Count Subarrays With Product Equal to K,Coding,,Medium,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/salesforce-count-subarrays-product-equals-k--ce4db0e6
-Drop Recent Duplicate Messages,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370
-Minimum Replacements for Adjacent Duplicate Characters,Coding,,Medium,Mid,Software Engineer,2026-11,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
-Optimize Repeated Mirrored XOR Updates,Coding,HireVue,Hard,New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/optimize-repeated-mirrored-xor-updates
-Deployment Window Scheduler II,Coding,,Hard,Intern; New grad,Software Engineer,2026-11,https://trueinterview.io/questions/deployment-window-scheduler-oa
-String Compression III,Coding,,Medium,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/string-compression-oa
-Collect Opportunity Data in a Tree,Coding,,Hard,New grad,,2026-09,https://trueinterview.io/questions/salesforce-collect-opportunity-data-in-a-tree--8a0d51fc
-Count Palindromic Concatenation Pairs,Coding,,Medium,Mid; Senior,,2026-09,https://trueinterview.io/questions/salesforce-count-palindromic-concatenation-pairs--d1cccb0c
-Find Words in String Not in Subsequence,Coding,,Easy,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence
-Get Maximum Sum of Strengths,Coding,,Medium,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths
-Get Minimum Time,Coding,,Hard,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/salesforce-get-minimum-time
-Get Node To Remove,Coding,,Hard,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/salesforce-get-node-to-remove
-Integrity Score,Coding,,Medium,Mid,,2026-09,https://trueinterview.io/questions/salesforce-integrity-score--6194aaf7
-Key Teams in Tree,Coding,,Medium,New grad; Mid,,2026-09,https://trueinterview.io/questions/salesforce-key-teams-in-tree--371e593d
-Min Elements to Remove to Make Almost Sorted Array,Coding,,Hard,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/salesforce-min-elements-to-remove-to-make-almost-sorted-array
-Spam Classification,Coding,,Easy,New grad; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/salesforce-spam-classification
-Split Array into K Parts with Minimum Sum of Maxima,Coding,,Medium,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/salesforce-split-array-into-k-parts-with-minimum-sum-of-maxima
-Strings With No k Consecutive Identical Characters,Coding,,Medium,New grad,,2026-09,https://trueinterview.io/questions/salesforce-strings-with-no-k-consecutive-identical-characters--90ff7abe
 "Delete One Character Type, Minimize Unique-Character Segments",Coding,,Medium,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/delete-character-minimize-unique-segments
 Maximum Requests in a Time Window,Coding,HackerRank,Easy,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/maximum-requests-in-time-window
-Minimum Removals to Balance Array,Coding,,Hard,Mid,,2026-08,https://trueinterview.io/questions/salesforce-minimum-removals-to-balance-array--fb1c2ddd
-Minimum Idleness After K Flips,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-idleness-after-k-flips
+String Compression III,Coding,,Medium,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/string-compression-oa
 Determine Whether a Date Falls on a Weekend,Coding,HackerRank,Easy,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/salesforce-determine-whether-a-date-falls-on-a-weekend
-TypeScript Test and Code Refactor,AI coding,,Medium,Senior,Frontend Engineer,2026-07,https://trueinterview.io/questions/typescript-refactor-oa
+Minimum Idleness After K Flips,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-idleness-after-k-flips
+Minimum Removals to Balance Array,Coding,,Hard,Mid,,2026-08,https://trueinterview.io/questions/salesforce-minimum-removals-to-balance-array--fb1c2ddd
 Minimum Knight Moves,Coding,,Medium,Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/minimum-knight-moves
+TypeScript Test and Code Refactor,AI coding,,Medium,Senior,Frontend Engineer,2026-07,https://trueinterview.io/questions/typescript-refactor-oa
 Array Left / Right Duplicate Check (Binary Strings),Coding,,Easy,New grad; Senior,Software Engineer,2026-05,https://trueinterview.io/questions/array-left-right-duplicate-check
 Binary String Synchronous '01' → '10' Replacement,Coding,,Hard,New grad,Software Engineer,2026-05,https://trueinterview.io/questions/binary-string-01-10-swap
 Solve Two Coding Problems,Coding,,Medium,Senior,Software Engineer,2026-04,https://trueinterview.io/questions/solve-two-oa-coding-problems
-Maximum Number of Palindromic Strings,Coding,,Medium,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/maximum-palindromic-strings
 Code Review of a Python Repository,AI coding,,Medium,New grad,Software Engineer,2026-03,https://trueinterview.io/questions/code-review-oa
-Singly Linked List — Remove Duplicate Values,Coding,HackerRank,Easy,Mid; Senior,Software Engineer,2026-01,https://trueinterview.io/questions/linked-list-remove-duplicates
+Maximum Number of Palindromic Strings,Coding,,Medium,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/maximum-palindromic-strings
 Longest Subsequence of X That Is a Substring of Y,Coding,HackerRank,Medium,Mid; Senior,Software Engineer,2026-01,https://trueinterview.io/questions/longest-subsequence-substring
+Singly Linked List — Remove Duplicate Values,Coding,HackerRank,Easy,Mid; Senior,Software Engineer,2026-01,https://trueinterview.io/questions/linked-list-remove-duplicates
 Solve array duplicate flags and binary swaps,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2025-12,https://trueinterview.io/questions/solve-array-duplicate-flags-and-binary-swaps
 Bit Pattern (MTS),Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/salesforce-bit-pattern-mts
+Collect Opportunity Data in a Tree,Coding,,Hard,New grad,,,https://trueinterview.io/questions/salesforce-collect-opportunity-data-in-a-tree--8a0d51fc
+Count Digit Replacements with No Equal Adjacent Digits,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/microsoft-count-digit-replacements-with-no-equal-adjacent-digits--4d6d560d
 Count Numbers with Unique Digits,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/salesforce-count-numbers-with-unique-digits
+Count Palindromic Concatenation Pairs,Coding,,Medium,Mid; Senior,,,https://trueinterview.io/questions/salesforce-count-palindromic-concatenation-pairs--d1cccb0c
+Count Servers With No Requests in a Time Window,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/ibm-count-zero-request-servers--5e79db0a
+Count Subarrays With Product Equal to K,Coding,,Medium,New grad; Mid; Senior,,,https://trueinterview.io/questions/salesforce-count-subarrays-product-equals-k--ce4db0e6
+Deployment Window Scheduler II,Coding,,Hard,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/deployment-window-scheduler-oa
+Drop Recent Duplicate Messages,Coding,,Medium,New grad,,,https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370
+Find Words in String Not in Subsequence,Coding,,Easy,New grad,Software Engineer,,https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence
+Get Maximum Sum of Strengths,Coding,,Medium,Mid,Software Engineer,,https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths
+Get Minimum Time,Coding,,Hard,Mid; Senior,Software Engineer,,https://trueinterview.io/questions/salesforce-get-minimum-time
+Get Node To Remove,Coding,,Hard,Mid; Senior,Software Engineer,,https://trueinterview.io/questions/salesforce-get-node-to-remove
+Integrity Score,Coding,,Medium,Mid,,,https://trueinterview.io/questions/salesforce-integrity-score--6194aaf7
+Key Teams in Tree,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/salesforce-key-teams-in-tree--371e593d
 Min Cost to Complete All Projects,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/salesforce-min-cost-to-complete-all-projects
+Min Elements to Remove to Make Almost Sorted Array,Coding,,Hard,New grad; Mid,Software Engineer,,https://trueinterview.io/questions/salesforce-min-elements-to-remove-to-make-almost-sorted-array
+Minimum Replacements for Adjacent Duplicate Characters,Coding,,Medium,Mid,Software Engineer,,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
 Most Visited Marker in Sprint Training,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/salesforce-most-visited-marker-in-sprint-training
+Optimize Repeated Mirrored XOR Updates,Coding,HireVue,Hard,New grad; Mid,Software Engineer,,https://trueinterview.io/questions/optimize-repeated-mirrored-xor-updates
 Schedule Batch Difference,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/salesforce-schedule-batch-difference
+Spam Classification,Coding,,Easy,New grad; Senior,Software Engineer,,https://trueinterview.io/questions/salesforce-spam-classification
+Split Array into K Parts with Minimum Sum of Maxima,Coding,,Medium,Mid,Software Engineer,,https://trueinterview.io/questions/salesforce-split-array-into-k-parts-with-minimum-sum-of-maxima
+Strings With No k Consecutive Identical Characters,Coding,,Medium,New grad,,,https://trueinterview.io/questions/salesforce-strings-with-no-k-consecutive-identical-characters--90ff7abe
 Tool Changer,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/salesforce-tool-changer

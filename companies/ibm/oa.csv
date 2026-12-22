@@ -1,36 +1,14 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Missing Intervals,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/ibm-missing-intervals--3900594b
 Count Peaks and Valleys,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/ibm-count-peaks-and-valleys--72581e50
-Drawing Edge,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d
-Maximum Bounded One-to-One Pairs,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/ibm-maximum-bounded-one-to-one-pairs--b7233fd3
-Minimum Operations to Make Alternating Binary String,Coding,,Easy,Intern,,2026-11,https://trueinterview.io/questions/ibm-minimum-operations-to-make-alternating-binary-string--8a99254e
-Alphabetically Smallest Palindrome,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/ibm-alphabetically-smallest-palindrome--72384e54
-Count Digit Holes,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/ibm-count-digit-holes--11fb0c7f
-Count Invalid Log Groups,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/ibm-count-invalid-log-groups--e554956a
-Count Servers With No Requests in a Time Window,Coding,,Medium,New grad; Mid,,2026-11,https://trueinterview.io/questions/ibm-count-zero-request-servers--5e79db0a
-Count Strictly Increasing Contiguous Windows,Coding,,Easy,New grad; Mid,,2026-11,https://trueinterview.io/questions/ibm-count-increasing-contiguous-windows--8201006f
-Flight Delay Propagation,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/ibm-flight-delay-propagation--3b217cd1
-Maximum Easy Tasks After Rearranging,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/ibm-maximum-easy-tasks-after-rearranging--b3a2ac83
-Minimum Halvings for Alternating Parity,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/ibm-minimum-halvings-for-alternating-parity--f976ac08
-Minimum Power-of-Two Removal Operations,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/ibm-minimum-power-of-two-removal-operations--cfe6d815
-Minimum Replacements for Adjacent Duplicate Characters,Coding,,Medium,Mid,Software Engineer,2026-11,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
-Minimum Steps on a Circular Letter Dial,Coding,,Easy,Intern,,2026-11,https://trueinterview.io/questions/ibm-minimum-steps-on-circular-letter-dial--0696f139
-Social Network Relationship Statistics,SQL,,Medium,Intern,,2026-11,https://trueinterview.io/questions/ibm-social-network-relationship-statistics--f8f72c6b
-Sum of Remainders Across Integer Ranges,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/ibm-sum-remainders-integer-ranges--71302560
-Total Each Letter's Count in an Encoded String,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983
 Delete and Earn (LC 740),Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/delete-and-earn
+Missing Intervals,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/ibm-missing-intervals--3900594b
+Customers with High Average Resource Usage,SQL,,Easy,New grad,Data Scientist,2026-10,https://trueinterview.io/questions/sql-high-average-resource-usage
+Maximum Concurrent Processes / Meeting Rooms,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
 Process Scheduler II,Coding,,Medium,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/minimum-cpu-cores
 Query Type Frequency Window,Coding,,Medium,Intern,,2026-10,https://trueinterview.io/questions/ibm-query-type-frequency-window--89dc4b87
-Customers with High Average Resource Usage,SQL,,Easy,New grad,Data Scientist,2026-10,https://trueinterview.io/questions/sql-high-average-resource-usage
 Table of Contents from Markdown Headings II,Coding,,Easy,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/markdown-table-of-contents
-Maximum Concurrent Processes / Meeting Rooms,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
-"Six Timed Behavioral Prompts: AI Tools, Debugging, Teamwork, Explaining, Goals, Quality",Behavioral / concept,,,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/six-timed-behavioral-prompts-ai-tools-debugging-teamwork-explaining-goals-quality
-Count Unstable Processes,Coding,,Medium,Intern; New grad,,2026-09,https://trueinterview.io/questions/ibm-count-unstable-processes--a8e2bce3
-Longest Balanced Binary Subarray,Coding,,Hard,Intern; New grad,,2026-09,https://trueinterview.io/questions/ibm-longest-balanced-binary-subarray--c250ca8d
-Request Retry Count,Coding,,Easy,New grad,,2026-09,https://trueinterview.io/questions/ibm-request-retry-count--2a6da3e6
-Service Timeout Detection,Coding,,Easy,New grad,,2026-09,https://trueinterview.io/questions/ibm-service-timeout-detection--0a2306c2
-VM Rental Revenue from Changing Stock,Coding,,Medium,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/vm-rental-revenue
 Count Strictly Increasing Subsequences of Length 3,Coding,,Medium,New grad; Mid; Senior,,2026-09,https://trueinterview.io/questions/ibm-count-increasing-subsequences-length-three--e23a4153
+"Six Timed Behavioral Prompts: AI Tools, Debugging, Teamwork, Explaining, Goals, Quality",Behavioral,,,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/six-timed-behavioral-prompts-ai-tools-debugging-teamwork-explaining-goals-quality
 String-Pair Frequency Similarity,Coding,,Medium,New grad,,2026-09,https://trueinterview.io/questions/ibm-string-pair-frequency-similarity--38e8f59b
 Maximize Consecutive XOR,Coding,,Hard,New grad,,2026-08,https://trueinterview.io/questions/ibm-maximize-consecutive-xor--907748da
 Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
@@ -42,10 +20,32 @@ Reverse Last Two Characters with a Space,Coding,,Easy,New grad,Software Engineer
 JSON Prediction Diff,Coding,,Easy,Intern; New grad,Software Engineer,2025-11,https://trueinterview.io/questions/json-prediction-diff
 Minimum Insertions to Form Repeated abc Pattern,Coding,,Easy,New grad,Software Engineer,2025-11,https://trueinterview.io/questions/minimum-insertions-to-abc-pattern
 Process Execution Time (Merge Inclusive Intervals),Coding,,Medium,Mid,Software Engineer,2025-11,https://trueinterview.io/questions/process-execution-time-merge-intervals
-Frontend CSS Flexbox Layout Task,OOD / LLD,,Easy,,Data & AI; Software,2025-10,https://trueinterview.io/questions/frontend-css-flexbox-layout
 Find minimum operations to make array sorted,Coding,,Hard,Mid; Senior,Software Engineer,2025-10,https://trueinterview.io/questions/find-minimum-operations-to-make-array-sorted
-Minimum Link Reallocation to Connect Repositories,Coding,,Medium,New grad,Software Engineer,2025-09,https://trueinterview.io/questions/minimum-link-reallocation
+Frontend CSS Flexbox Layout Task,OOD / LLD,,Easy,,Data & AI; Software,2025-10,https://trueinterview.io/questions/frontend-css-flexbox-layout
 Earliest Coordinate Reach with Optional Moves,Coding,,Medium,Mid,Software Engineer,2025-09,https://trueinterview.io/questions/earliest-coordinate-reach-with-optional-moves
+Minimum Link Reallocation to Connect Repositories,Coding,,Medium,New grad,Software Engineer,2025-09,https://trueinterview.io/questions/minimum-link-reallocation
 Sliding-Window Rate Limiter / Abuse IP Detection,Coding,,Medium,Mid,Software Engineer,2025-09,https://trueinterview.io/questions/sliding-window-rate-limiter-and-abuse-ips
 Max Distinct Counts After Splitting Array,Coding,,Medium,New grad; Mid,Software Engineer,2025-07,https://trueinterview.io/questions/distinct-count-split
 Minimum Removal Rounds by Smallest Response Time,Coding,,Medium,New grad; Mid,Software Engineer,2025-07,https://trueinterview.io/questions/minimum-removal-rounds-by-smallest-response-time
+Alphabetically Smallest Palindrome,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/ibm-alphabetically-smallest-palindrome--72384e54
+Count Digit Holes,Coding,,Easy,New grad,,,https://trueinterview.io/questions/ibm-count-digit-holes--11fb0c7f
+Count Invalid Log Groups,Coding,,Easy,New grad,,,https://trueinterview.io/questions/ibm-count-invalid-log-groups--e554956a
+Count Servers With No Requests in a Time Window,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/ibm-count-zero-request-servers--5e79db0a
+Count Strictly Increasing Contiguous Windows,Coding,,Easy,New grad; Mid,,,https://trueinterview.io/questions/ibm-count-increasing-contiguous-windows--8201006f
+Count Unstable Processes,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/ibm-count-unstable-processes--a8e2bce3
+Drawing Edge,Coding,,Medium,Intern,,,https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d
+Flight Delay Propagation,Coding,,Medium,New grad,,,https://trueinterview.io/questions/ibm-flight-delay-propagation--3b217cd1
+Longest Balanced Binary Subarray,Coding,,Hard,Intern; New grad,,,https://trueinterview.io/questions/ibm-longest-balanced-binary-subarray--c250ca8d
+Maximum Bounded One-to-One Pairs,Coding,,Medium,New grad,,,https://trueinterview.io/questions/ibm-maximum-bounded-one-to-one-pairs--b7233fd3
+Maximum Easy Tasks After Rearranging,Coding,,Medium,Intern,,,https://trueinterview.io/questions/ibm-maximum-easy-tasks-after-rearranging--b3a2ac83
+Minimum Halvings for Alternating Parity,Coding,,Medium,New grad,,,https://trueinterview.io/questions/ibm-minimum-halvings-for-alternating-parity--f976ac08
+Minimum Operations to Make Alternating Binary String,Coding,,Easy,Intern,,,https://trueinterview.io/questions/ibm-minimum-operations-to-make-alternating-binary-string--8a99254e
+Minimum Power-of-Two Removal Operations,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/ibm-minimum-power-of-two-removal-operations--cfe6d815
+Minimum Replacements for Adjacent Duplicate Characters,Coding,,Medium,Mid,Software Engineer,,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
+Minimum Steps on a Circular Letter Dial,Coding,,Easy,Intern,,,https://trueinterview.io/questions/ibm-minimum-steps-on-circular-letter-dial--0696f139
+Request Retry Count,Coding,,Easy,New grad,,,https://trueinterview.io/questions/ibm-request-retry-count--2a6da3e6
+Service Timeout Detection,Coding,,Easy,New grad,,,https://trueinterview.io/questions/ibm-service-timeout-detection--0a2306c2
+Social Network Relationship Statistics,SQL,,Medium,Intern,,,https://trueinterview.io/questions/ibm-social-network-relationship-statistics--f8f72c6b
+Sum of Remainders Across Integer Ranges,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/ibm-sum-remainders-integer-ranges--71302560
+Total Each Letter's Count in an Encoded String,Coding,,Easy,New grad,,,https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983
+VM Rental Revenue from Changing Stock,Coding,,Medium,New grad; Mid,Software Engineer,,https://trueinterview.io/questions/vm-rental-revenue

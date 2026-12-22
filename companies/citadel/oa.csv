@@ -1,18 +1,17 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Binary Palindromic Subsequences of Length 5,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/citadel-binary-palindromic-subsequences-of-length-5--898f5744
 Employee With the Most Overlaps,Coding,,Medium,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/citadel-employee-with-most-overlaps--845af2b3
 Most Employees Working at Once,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/citadel-max-employees-working-at-once--e7ec93bd
 Sliding Window Maximum in a Matrix,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/citadel-matrix-sliding-window-maximum--884534ad
-Binary Palindromic Subsequences of Length 5,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/citadel-binary-palindromic-subsequences-of-length-5--898f5744
 Speed Up a Slow Function,Coding,,Hard,New grad; Mid; Senior,,2026-11,https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19
-Busy Intersection,Coding,,Medium,Mid,,2026-11,https://trueinterview.io/questions/citadel-busy-intersection--77322857
 Count Palindromic Substrings,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/palindromic-substrings
 Memory Blocks — Reachable MEX After One Increment,Coding,,Medium,New grad,Quantitative Finance,2026-10,https://trueinterview.io/questions/oa-memory-block-mex-one-increment
 Second Largest Distinct Value,Coding,,Easy,New grad; Mid; Senior,Quantitative Finance,2026-10,https://trueinterview.io/questions/citadel-second-largest-distinct-value
-SDE OA Fundamentals Quiz,Behavioral / concept,,,New grad,Quantitative Finance,2026-09,https://trueinterview.io/questions/sde-oa-fundamentals-quiz
 Palindrome Detection,Coding,HackerRank,Easy,Mid; Senior,Quantitative Finance,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
+SDE OA Fundamentals Quiz,CS fundamentals,,,New grad,Quantitative Finance,2026-09,https://trueinterview.io/questions/sde-oa-fundamentals-quiz
 Minimum Character Changes to Make Every k-Length Block a Palindrome,Coding,,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome
 Print a Message Repeatedly with Blank Lines,Coding,,Easy,Senior,Quantitative Finance,2026-08,https://trueinterview.io/questions/citadel-print-a-message-repeatedly-with-blank-lines
-Probability and Combinatorics Quickfire Quiz,Behavioral / concept,,,Intern; New grad,Quantitative Finance,2026-08,https://trueinterview.io/questions/trading-probability-quickfire
+Probability and Combinatorics Quickfire Quiz,Probability,,,Intern; New grad,Quantitative Finance,2026-08,https://trueinterview.io/questions/trading-probability-quickfire
 Square and Reverse a List,Coding,,Easy,Senior,Quantitative Finance,2026-08,https://trueinterview.io/questions/citadel-square-and-reverse-a-list
 Word Frequency Counter,Coding,,Easy,Senior,Quantitative Finance,2026-08,https://trueinterview.io/questions/citadel-word-frequency-counter
 Maximum Throughput,Coding,,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/maximum-throughput
@@ -20,3 +19,4 @@ Largest Team Built Around a Core Employee,Coding,HackerRank,Medium,New grad,Quan
 Refactor Obfuscated C++ Code (Hidden Best-Time-To-Buy-Sell),Coding,,Medium,Mid,Quantitative Finance,2026-02,https://trueinterview.io/questions/obfuscated-code-refactor
 Find Earliest Available Meeting Slot,Coding,,Medium,New grad; Mid; Senior,Quantitative Finance,2026-01,https://trueinterview.io/questions/find-earliest-available-meeting-slot
 Non-Consecutive Process Scheduling,Coding,HackerRank,Medium,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/grace-hopper-non-consecutive-processes
+Busy Intersection,Coding,,Medium,Mid,,,https://trueinterview.io/questions/citadel-busy-intersection--77322857

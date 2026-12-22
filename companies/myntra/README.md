@@ -4,8 +4,8 @@
 
 [Practice Myntra OA questions on TrueInterview →](https://trueinterview.io/problems/company/myntra?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Myntra, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 question reported at Myntra that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Capped Histogram Area After One Removal](https://trueinterview.io/questions/myntra-max-capped-histogram-after-removal--00380654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Intern | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Maximum Capped Histogram Area After One Removal](https://trueinterview.io/questions/myntra-max-capped-histogram-after-removal--00380654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern |

@@ -4,9 +4,9 @@
 
 [Practice Adyen OA questions on TrueInterview →](https://trueinterview.io/problems/company/adyen?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at Adyen, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 questions reported at Adyen that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Best TV Show in a Genre](https://trueinterview.io/questions/adyen-best-tv-show-in-genre--4adfaf68?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | - | 2026-11 |
-| [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid | Software Engineer | 2026-09 |
+| [Best TV Show in a Genre](https://trueinterview.io/questions/adyen-best-tv-show-in-genre--4adfaf68?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Mid | - | - |
+| [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Mid | Software Engineer | [Salesforce](../salesforce/README.md), [Canva](../canva/README.md), [Microsoft](../microsoft/README.md) |

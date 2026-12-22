@@ -4,9 +4,9 @@
 
 [Practice ServiceNow OA questions on TrueInterview →](https://trueinterview.io/problems/company/servicenow?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at ServiceNow, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 questions reported at ServiceNow that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Max Minimum Value Using K Elements 🐴](https://trueinterview.io/questions/service-now-find-max-minimum-value-using-k-elements--c16c5507?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid | - | 2026-11 |
-| [Maximum Sum of Balanced Subsequence](https://trueinterview.io/questions/service-now-maximum-sum-of-balanced-subsequence--c217ee6e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-09 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Find Max Minimum Value Using K Elements 🐴](https://trueinterview.io/questions/service-now-find-max-minimum-value-using-k-elements--c16c5507?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid |
+| [Maximum Sum of Balanced Subsequence](https://trueinterview.io/questions/service-now-maximum-sum-of-balanced-subsequence--c217ee6e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior |

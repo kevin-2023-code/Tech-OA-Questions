@@ -1,21 +1,14 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Jump Game with Prime-3 Steps,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/agoda-jump-game-prime-3-steps--9aab6cd7
-Minimum Plate Collection Time,Coding,,Medium,Mid,,2026-11,https://trueinterview.io/questions/uber-minimum-plate-collection-time--bd00ea6b
-Graph Palindrome Queries,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/uber-graph-palindrome-queries--5ab999b4
-Team Ranking Based on Scores and Goal Difference,Coding,,Medium,Mid,Software Engineer,2026-11,https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference
 Squares of a Sorted Array,Coding,,Easy,Mid; Senior,Software Engineer,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
 Find k-th recipient in command propagation order,Coding,,Medium,Intern; New grad,Quantitative Finance,2026-10,https://trueinterview.io/questions/find-k-th-recipient-in-command-propagation-order
 Meeting Rooms,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
 Purchase Optimization,Coding,,Easy,Intern,Software Engineer,2026-10,https://trueinterview.io/questions/purchase-optimization
-Minimum Euclidean Plate Collection Time,Coding,,Medium,Mid,,2026-09,https://trueinterview.io/questions/uber-minimum-euclidean-plate-collection-time--23c45e24
-Minimum Spanning Tree Weight in a Complete Binary Graph,Coding,,Medium,New grad,,2026-09,https://trueinterview.io/questions/uber-minimum-spanning-tree-weight-in-complete-binary-graph--5e6ca762
-Shopkeeper Final Price,Coding,,Medium,Intern; New grad,,2026-09,https://trueinterview.io/questions/uber-shopkeeper-final-price--36dc5582
 Kth Greater Element Indexes,Coding,,Hard,New grad,,2026-09,https://trueinterview.io/questions/uber-kth-greater-element-indexes--8d061306
 Time-Based Key-Value Store with Production Testing,AI coding,,Hard,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/time-based-kv-store
-Minimum Root Edges Reversal,Coding,,Hard,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/uber-minimum-root-edges-reversal
 Count Paths That Can Form a Palindrome in a Tree,Coding,HackerRank,Hard,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree
 Jump Game Prime,Coding,,Medium,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/jump-game-prime
 Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
+Minimum Root Edges Reversal,Coding,,Hard,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/uber-minimum-root-edges-reversal
 Kth Largest Subarray Bitwise OR,Coding,,Hard,New grad,,2026-07,https://trueinterview.io/questions/uber-kth-largest-subarray-bitwise-or--ceab4469
 Making a Large Island,Coding,,Medium,Intern; Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/making-a-large-island
 Minimum Knight Moves,Coding,,Medium,Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/minimum-knight-moves
@@ -39,3 +32,10 @@ Meeting Rooms Allocation with Delay,Coding,,Easy,Senior,Software Engineer,2025-0
 Find Combinations After Flip,Coding,,Easy,New grad,Software Engineer,2025-02,https://trueinterview.io/questions/uber-find-combinations-after-flip
 Find Target with Rotation,Coding,,Easy,New grad,Software Engineer,2025-02,https://trueinterview.io/questions/uber-find-target-with-rotation
 Paint Line and Count Adjacent Same Colors,Coding,,Easy,New grad,Software Engineer,2025-02,https://trueinterview.io/questions/uber-paint-line-and-count-adjacent-same-colors
+Graph Palindrome Queries,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/uber-graph-palindrome-queries--5ab999b4
+Jump Game with Prime-3 Steps,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/agoda-jump-game-prime-3-steps--9aab6cd7
+Minimum Euclidean Plate Collection Time,Coding,,Medium,Mid,,,https://trueinterview.io/questions/uber-minimum-euclidean-plate-collection-time--23c45e24
+Minimum Plate Collection Time,Coding,,Medium,Mid,,,https://trueinterview.io/questions/uber-minimum-plate-collection-time--bd00ea6b
+Minimum Spanning Tree Weight in a Complete Binary Graph,Coding,,Medium,New grad,,,https://trueinterview.io/questions/uber-minimum-spanning-tree-weight-in-complete-binary-graph--5e6ca762
+Shopkeeper Final Price,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/uber-shopkeeper-final-price--36dc5582
+Team Ranking Based on Scores and Goal Difference,Coding,,Medium,Mid,Software Engineer,,https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference

@@ -1,39 +1,31 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Fraction to Recurring Decimal,Coding,,Medium,Intern; Mid; Senior,,2026-11,https://trueinterview.io/questions/airbnb-fraction-to-recurring-decimal--5484e922
-Count Redundant File Backups,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/goldman-sachs-count-redundant-file-backups--a34b5831
-Knight Survival Probability,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b
-Maximum Ones After K Operations,Coding,,Hard,Intern; New grad,,2026-11,https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3
-Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes,Coding,,Medium,Intern; New grad,Software Engineer,2026-11,https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes
 Squares of a Sorted Array,Coding,,Easy,Mid; Senior,Software Engineer,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
-Lock Code,Coding,,Hard,New grad; Mid,,2026-10,https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5
-Count Palindromic Substrings,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/palindromic-substrings
-Process Scheduler II,Coding,,Medium,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/minimum-cpu-cores
 Check Whether an Integer Is a Power of Ten,Coding,,Easy,Senior,Software Engineer,2026-10,https://trueinterview.io/questions/goldman-sachs-check-whether-an-integer-is-a-power-of-ten
 Climbing Stairs,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/climbing-stairs
+Count Palindromic Substrings,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/palindromic-substrings
 Efficient Tasks / Three-Server Difficulty Split,Coding,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty
 Highest Average Score Per Person,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/max-average-score-per-person
+Lock Code,Coding,,Hard,New grad; Mid,,2026-10,https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5
 Meeting Rooms,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
-String Compression III,Coding,,Medium,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/string-compression-oa
-Longest Subarray With Sum ≤ K,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/longest-subarray-sum-at-most-k
-Reach Target Balance,Coding,,Medium,Senior,,2026-09,https://trueinterview.io/questions/confluent-reach-target-balance--8a3a06fb
-Valid Binary Prefix,Coding,,Hard,Mid; Senior,,2026-09,https://trueinterview.io/questions/goldman-valid-binary-prefix--5c080352
-Bound the Rank of BA Given Rank of AB,Behavioral / concept,,,Mid,Data Scientist,2026-09,https://trueinterview.io/questions/bound-the-rank-of-ba-given-rank-of-ab
-Compute the Arc Length of a Curve,Behavioral / concept,,,Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/compute-the-arc-length-of-a-curve
-Expected Number of Runs in Coin Tosses,Behavioral / concept,,,New grad; Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/expected-number-of-runs-in-coin-tosses
-Infer BA When AB Is the Identity,Behavioral / concept,,,New grad; Mid; Senior,Data Scientist,2026-09,https://trueinterview.io/questions/infer-ba-when-ab-is-the-identity
-Integrate a Two-Sided Exponential Density,Behavioral / concept,,,Mid,Data Scientist,2026-09,https://trueinterview.io/questions/integrate-a-two-sided-exponential-density
+Process Scheduler II,Coding,,Medium,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/minimum-cpu-cores
+Bound the Rank of BA Given Rank of AB,CS fundamentals,,,Mid,Data Scientist,2026-09,https://trueinterview.io/questions/bound-the-rank-of-ba-given-rank-of-ab
+Compute the Arc Length of a Curve,Probability,,,Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/compute-the-arc-length-of-a-curve
+Expected Number of Runs in Coin Tosses,Probability,,,New grad; Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/expected-number-of-runs-in-coin-tosses
 Find the Winner of an Array Game,Coding,,Medium,Mid,,2026-09,https://trueinterview.io/questions/goldman-sachs-find-the-winner-of-an-array-game--409fb437
+Infer BA When AB Is the Identity,Machine learning,,,New grad; Mid; Senior,Data Scientist,2026-09,https://trueinterview.io/questions/infer-ba-when-ab-is-the-identity
+Integrate a Two-Sided Exponential Density,Probability,,,Mid,Data Scientist,2026-09,https://trueinterview.io/questions/integrate-a-two-sided-exponential-density
+String Compression III,Coding,,Medium,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/string-compression-oa
 Data Reorganization,Coding,,Hard,Mid; Senior,,2026-08,https://trueinterview.io/questions/goldman-get-minimum-value--7f13a57d
 Alternating Parity Permutations,Coding,,Medium,Intern,,2026-07,https://trueinterview.io/questions/goldman-sachs-alternating-parity-permutations--82b05b07
-Math and Probability Multiple Choice Bank,Behavioral / concept,,,Intern; New grad,Quantitative Finance,2026-05,https://trueinterview.io/questions/quant-oa-math-probability-bank
+Math and Probability Multiple Choice Bank,Probability,,,Intern; New grad,Quantitative Finance,2026-05,https://trueinterview.io/questions/quant-oa-math-probability-bank
 Decode Ways / Alphanumeric Combination,Coding,,Medium,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/decode-ways
-Transaction Segments / Increasing Subarrays of Length K,Coding,,Easy,Mid,Software Engineer,2025-11,https://trueinterview.io/questions/transaction-segments-increasing-subarrays
 Preprocess Dates,Coding,,Easy,Intern,Software Engineer,2025-11,https://trueinterview.io/questions/goldman-sachs-preprocess-dates
+Transaction Segments / Increasing Subarrays of Length K,Coding,,Easy,Mid,Software Engineer,2025-11,https://trueinterview.io/questions/transaction-segments-increasing-subarrays
 Complete decision tree and gradient descent functions,Coding,,Medium,New grad; Mid; Senior,Machine Learning Engineer,2025-10,https://trueinterview.io/questions/complete-decision-tree-and-gradient-descent-functions
+Encyclopedia Removal Grid,Coding,,Medium,New grad,Software Engineer,2025-09,https://trueinterview.io/questions/encyclopedia-removal-grid
+Equalize Letter Frequencies With Add / Remove,Coding,,Medium,New grad,Software Engineer,2025-09,https://trueinterview.io/questions/equalize-letter-frequencies
 Ethernet Cable Square Count,Coding,,Easy,Intern; New grad,Software Engineer,2025-09,https://trueinterview.io/questions/ethernet-cable-square-count
 Process Starvation Time,Coding,,Medium,New grad; Mid,Software Engineer,2025-09,https://trueinterview.io/questions/process-starvation-time
-Equalize Letter Frequencies With Add / Remove,Coding,,Medium,New grad,Software Engineer,2025-09,https://trueinterview.io/questions/equalize-letter-frequencies
-Encyclopedia Removal Grid,Coding,,Medium,New grad,Software Engineer,2025-09,https://trueinterview.io/questions/encyclopedia-removal-grid
 Anagram Queries on Word List,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2024-10,https://trueinterview.io/questions/anagram-queries
 Chairs / Restaurant Order Simulation,Coding,,Easy,Intern; New grad,Software Engineer,2024-10,https://trueinterview.io/questions/chairs-restaurant-simulation
 Compliance Alert / Trailing-Average Sliding Window,Coding,,Easy,Intern; New grad,Software Engineer,2024-10,https://trueinterview.io/questions/compliance-alert-sliding-window
@@ -41,3 +33,11 @@ Count Unique Pairs With Difference K,Coding,,Easy,Intern; New grad,Software Engi
 Min × Max Product After Push / Pop,Coding,,Hard,New grad,Software Engineer,2024-10,https://trueinterview.io/questions/min-max-product-stream
 Plus-Multiply Even / Odd Parity,Coding,,Medium,New grad,Software Engineer,2024-10,https://trueinterview.io/questions/plus-multiply-even-odd-parity
 Valid Triangle + Point Inclusion,Coding,,Medium,New grad; Mid,Quantitative Finance,2024-10,https://trueinterview.io/questions/valid-triangle-point-inclusion
+Count Redundant File Backups,Coding,,Medium,Intern,,,https://trueinterview.io/questions/goldman-sachs-count-redundant-file-backups--a34b5831
+Fraction to Recurring Decimal,Coding,,Medium,Intern; Mid; Senior,,,https://trueinterview.io/questions/airbnb-fraction-to-recurring-decimal--5484e922
+Knight Survival Probability,Coding,,Medium,New grad,,,https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b
+Longest Subarray With Sum ≤ K,Coding,,Medium,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/longest-subarray-sum-at-most-k
+Maximum Ones After K Operations,Coding,,Hard,Intern; New grad,,,https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3
+Reach Target Balance,Coding,,Medium,Senior,,,https://trueinterview.io/questions/confluent-reach-target-balance--8a3a06fb
+Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes,Coding,,Medium,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes
+Valid Binary Prefix,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/goldman-valid-binary-prefix--5c080352

@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at General Motors, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 question reported at General Motors that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Come Looking for the Smallest Num Which Must Be > Than a Specific Num. 🔎](https://trueinterview.io/questions/gms-find-the-tinest-greater-than-a-specifc-num--76fec7a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad, Mid | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Come Looking for the Smallest Num Which Must Be > Than a Specific Num. 🔎](https://trueinterview.io/questions/gms-find-the-tinest-greater-than-a-specifc-num--76fec7a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad, Mid | [Marshall Wace](../marshall-wace/README.md) |

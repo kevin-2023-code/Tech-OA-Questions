@@ -4,14 +4,14 @@
 
 [Practice Accenture OA questions on TrueInterview →](https://trueinterview.io/problems/company/accenture?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-7 online assessment questions reported at Accenture, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+7 questions reported at Accenture that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Validate Email Address](https://trueinterview.io/questions/accenture-validate-email-address--7c16e984?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
-| [Closest Rhyming Word](https://trueinterview.io/questions/accenture-closest-rhyming-word--e1fcb241?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
-| [Customers Who Never Ordered](https://trueinterview.io/questions/accenture-customers-who-never-ordered--889f253b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | SQL | - | Easy | Intern | - | 2026-11 |
-| [Economical Trip](https://trueinterview.io/questions/accenture-economical-trip--98ef484c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
-| [Minimum Password Increments](https://trueinterview.io/questions/accenture-minimum-password-increments--50074274?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern | - | 2026-11 |
-| [Nearest Composite Number](https://trueinterview.io/questions/accenture-nearest-composite-number--737a2563?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
-| [Reduce a Number to One Digit](https://trueinterview.io/questions/accenture-reduce-number-to-one-digit--1fa3d3aa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | Intern, New grad | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Closest Rhyming Word](https://trueinterview.io/questions/accenture-closest-rhyming-word--e1fcb241?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | - |
+| [Customers Who Never Ordered](https://trueinterview.io/questions/accenture-customers-who-never-ordered--889f253b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Easy | Intern | - |
+| [Economical Trip](https://trueinterview.io/questions/accenture-economical-trip--98ef484c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad | - |
+| [Minimum Password Increments](https://trueinterview.io/questions/accenture-minimum-password-increments--50074274?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | - |
+| [Nearest Composite Number](https://trueinterview.io/questions/accenture-nearest-composite-number--737a2563?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - |
+| [Reduce a Number to One Digit](https://trueinterview.io/questions/accenture-reduce-number-to-one-digit--1fa3d3aa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad | [Adobe](../adobe/README.md), [Arcesium](../arcesium/README.md) |
+| [Validate Email Address](https://trueinterview.io/questions/accenture-validate-email-address--7c16e984?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - |

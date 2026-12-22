@@ -4,11 +4,11 @@
 
 [Practice PhonePe OA questions on TrueInterview →](https://trueinterview.io/problems/company/phonepe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 online assessment questions reported at PhonePe, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+4 questions reported at PhonePe that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Luna and the Colorful Socks](https://trueinterview.io/questions/phonepe-colorful-socks--a0c849f0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid | - | 2026-11 |
-| [Constrained Jump Sequences](https://trueinterview.io/questions/phonepe-constrained-jump-sequences--36f53ae9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
-| [Maximum Payout with Context Switches](https://trueinterview.io/questions/phonepe-maximum-payout-with-context-switches--d6968062?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
-| [Substrings Without a Target Subsequence](https://trueinterview.io/questions/phonepe-substrings-without-target-subsequence--9d277bf8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Constrained Jump Sequences](https://trueinterview.io/questions/phonepe-constrained-jump-sequences--36f53ae9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad |
+| [Luna and the Colorful Socks](https://trueinterview.io/questions/phonepe-colorful-socks--a0c849f0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid |
+| [Maximum Payout with Context Switches](https://trueinterview.io/questions/phonepe-maximum-payout-with-context-switches--d6968062?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad |
+| [Substrings Without a Target Subsequence](https://trueinterview.io/questions/phonepe-substrings-without-target-subsequence--9d277bf8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad |

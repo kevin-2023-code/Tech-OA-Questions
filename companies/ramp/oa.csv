@@ -1,6 +1,4 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Bank Requests with Delayed Cashback,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/ramp-bank-requests-with-delayed-cashback--c2b0bbc9
-Task Manager with Timed Assignments,OOD / LLD,,Medium,Mid; Senior,,2026-11,https://trueinterview.io/questions/ramp-task-management-system--791930d9
 Count Mentions in Chat Messages,Coding,CodeSignal,Easy,New grad,Software Engineer,2026-11,https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages
 Purchase Optimization,Coding,,Easy,Intern,Software Engineer,2026-10,https://trueinterview.io/questions/purchase-optimization
 "Build a Wordle Guess Checker with Green, Yellow and Red Letter Feedback",Coding,,Medium,New grad; Mid,Frontend Engineer,2026-09,https://trueinterview.io/questions/build-a-wordle-guess-checker-with-green-yellow-and-red-letter-feedback
@@ -17,3 +15,5 @@ In-Memory Banking System (4 Levels),OOD / LLD,CodeSignal,Medium,New grad; Mid; S
 Multi-Level Warehouse Storage with Weighted Retrieval,OOD / LLD,,Hard,New grad; Mid; Senior,Software Engineer,2026-02,https://trueinterview.io/questions/multi-level-warehouse-storage-with-weighted-retrieval
 Convert Snake Case to Camel Case,Coding,,Easy,New grad; Mid,Software Engineer,2025-12,https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase
 Fetch and Display Hidden Flag with React,AI coding,,Medium,Mid; Senior,Frontend Engineer,2025-12,https://trueinterview.io/questions/ramp-fetch-and-display-hidden-flag-with-react
+Bank Requests with Delayed Cashback,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/ramp-bank-requests-with-delayed-cashback--c2b0bbc9
+Task Manager with Timed Assignments,OOD / LLD,,Medium,Mid; Senior,,,https://trueinterview.io/questions/ramp-task-management-system--791930d9

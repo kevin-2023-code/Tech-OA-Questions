@@ -2,7 +2,6 @@ Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Last Object to Fall Off the Table,Coding,,Hard,New grad; Mid,,2026-11,https://trueinterview.io/questions/confluent-last-object-off-table--5112bfd2
 Count Ways to Reach a Total with Parts 1..k,Coding,,Medium,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/oa-count-ways-to-total
 Sum of i mod j + j mod i over All Pairs,Coding,,Hard,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/oa-sum-of-mutual-mods
-Reach Target Balance,Coding,,Medium,Senior,,2026-09,https://trueinterview.io/questions/confluent-reach-target-balance--8a3a06fb
 Array Left / Right Duplicate Check (Binary Strings),Coding,,Easy,New grad; Senior,Software Engineer,2026-05,https://trueinterview.io/questions/array-left-right-duplicate-check
 Implement n-tail (return last n elements),Coding,,Easy,Mid; Senior,Software Engineer,2026-05,https://trueinterview.io/questions/confluent-implement-n-tail-return-last-n-elements
 Pod Load Events with Global Increment,Coding,HackerRank,Medium,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/oa-pod-load-global-increment
@@ -10,4 +9,5 @@ Duplicate Message Filter,Coding,,Easy,New grad,Software Engineer,2025-11,https:/
 Minimum Value to Get Positive Step by Step Sum,Coding,,Easy,New grad,Software Engineer,2025-11,https://trueinterview.io/questions/confluent-minimum-value-to-get-positive-step-by-step-sum
 Rank Songs by Popularity,Coding,,Medium,New grad; Mid,Software Engineer,2025-11,https://trueinterview.io/questions/expedia-rank-songs-by-popularity
 Office Chair Purchases from Staff Events,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/office-chairs-minimum-purchase
+Reach Target Balance,Coding,,Medium,Senior,,,https://trueinterview.io/questions/confluent-reach-target-balance--8a3a06fb
 Starting Health to Survive a Rank-Based Gauntlet,Coding,,Medium,New grad; Mid,Software Engineer,,https://trueinterview.io/questions/min-health-kth-strongest-opponent

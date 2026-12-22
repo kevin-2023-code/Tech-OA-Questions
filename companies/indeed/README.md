@@ -4,19 +4,19 @@
 
 [Practice Indeed OA questions on TrueInterview →](https://trueinterview.io/problems/company/indeed?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-12 online assessment questions reported at Indeed, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+12 questions reported at Indeed that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Bleeding Ink](https://trueinterview.io/questions/indeed-bleeding-ink--91d635a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
-| [Calculating Quantiles](https://trueinterview.io/questions/indeed-calculating-quantiles--16384d7b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
-| [Cheapest Visiting Order with Prerequisites](https://trueinterview.io/questions/indeed-ordered-visit-min-cost--7e04d892?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | - | 2026-11 |
-| [Company Score with Manager Caps](https://trueinterview.io/questions/indeed-manager-capped-company-score--97bd1bd6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
-| [Count Integers Covered by Merged Intervals](https://trueinterview.io/questions/indeed-covered-integer-count-after-merging--fbd6a69b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad | - | 2026-11 |
-| [Fewest Pointer Changes to Make Every Node Good](https://trueinterview.io/questions/indeed-good-node-pointer-changes--69b01269?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
-| [Maximum Consecutive Sum Within a Threshold](https://trueinterview.io/questions/indeed-maximum-consecutive-sum-within-threshold--2490b95e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
-| [Most Books Within a Budget](https://trueinterview.io/questions/indeed-budget-shopping-most-books--89aa8c4b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
-| [Most Money from One Stock Trade](https://trueinterview.io/questions/indeed-stock-trade-whole-shares--54c0edef?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad | - | 2026-11 |
-| [Odd or Even Card Game Winner](https://trueinterview.io/questions/indeed-odd-even-card-winner--251cd8d8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Easy | New grad, Mid | - | 2026-11 |
-| [Possible Timer Intervals with One Wrong Reading](https://trueinterview.io/questions/indeed-timer-intervals-one-wrong-reading--a03fd7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | New grad | - | 2026-11 |
-| [Modify Array](https://trueinterview.io/questions/paypal-modify-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Hard | Mid, Senior | Software Engineer | 2026-09 |
+| [Bleeding Ink](https://trueinterview.io/questions/indeed-bleeding-ink--91d635a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad | - | - |
+| [Calculating Quantiles](https://trueinterview.io/questions/indeed-calculating-quantiles--16384d7b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad | - | - |
+| [Cheapest Visiting Order with Prerequisites](https://trueinterview.io/questions/indeed-ordered-visit-min-cost--7e04d892?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | - | - |
+| [Company Score with Manager Caps](https://trueinterview.io/questions/indeed-manager-capped-company-score--97bd1bd6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - | - |
+| [Count Integers Covered by Merged Intervals](https://trueinterview.io/questions/indeed-covered-integer-count-after-merging--fbd6a69b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad | - | - |
+| [Fewest Pointer Changes to Make Every Node Good](https://trueinterview.io/questions/indeed-good-node-pointer-changes--69b01269?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - | - |
+| [Maximum Consecutive Sum Within a Threshold](https://trueinterview.io/questions/indeed-maximum-consecutive-sum-within-threshold--2490b95e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - | - |
+| [Modify Array](https://trueinterview.io/questions/paypal-modify-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | Software Engineer | [PayPal](../paypal/README.md), [Atlassian](../atlassian/README.md) |
+| [Most Books Within a Budget](https://trueinterview.io/questions/indeed-budget-shopping-most-books--89aa8c4b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - | - |
+| [Most Money from One Stock Trade](https://trueinterview.io/questions/indeed-stock-trade-whole-shares--54c0edef?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - | - |
+| [Odd or Even Card Game Winner](https://trueinterview.io/questions/indeed-odd-even-card-winner--251cd8d8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad, Mid | - | - |
+| [Possible Timer Intervals with One Wrong Reading](https://trueinterview.io/questions/indeed-timer-intervals-one-wrong-reading--a03fd7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - | - |

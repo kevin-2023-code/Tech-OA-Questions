@@ -1,16 +1,5 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Stock Marking Position Monitor,Coding,,Easy,Intern,,2026-11,https://trueinterview.io/questions/akuna-stock-marking-position-monitor--b9a192ae
-Competitive Foraging,Coding,,Hard,Intern; New grad,,2026-11,https://trueinterview.io/questions/akuna-competitive-foraging--3762f516
-Match Orders by Price and Arrival Time,Coding,,Hard,New grad,,2026-11,https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634
-Maximum Remaining Drone Power,Coding,,Medium,Intern; New grad,,2026-11,https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69
-Minimum Absolute Difference Pairs,Coding,,Medium,Intern; Staff+,,2026-11,https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c
-Minimum Replacements for Adjacent Duplicate Characters,Coding,,Medium,Mid,Software Engineer,2026-11,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
-Profitable Project Pairs,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/akuna-profitable-project-pairs--6be25a10
-Rolling Metrics,Coding,,Hard,Intern,,2026-11,https://trueinterview.io/questions/akuna-rolling-metrics--0cae505f
-Vowel Substring Game,Coding,,Hard,Intern; New grad,,2026-11,https://trueinterview.io/questions/akuna-vowel-substring-game--7d5e2c79
 Maximum Subarray,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-subarray-3
-Get Node To Remove,Coding,,Hard,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/salesforce-get-node-to-remove
-K Smallest Substring,Coding,,Medium,Intern,Quantitative Finance,2026-09,https://trueinterview.io/questions/akuna-capital-k-smallest-substring
 Minimum Swaps to Sort (Cycle Decomposition),Coding,,Medium,Intern; New grad; Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/minimum-swaps-to-sort-cycle
 Array Frequency Sort,Coding,,Easy,Intern; New grad; Mid,Quantitative Finance,2026-07,https://trueinterview.io/questions/array-frequency-sort
 Exchange Order Matching Engine,OOD / LLD,HackerRank,Medium,New grad; Mid; Senior,Quantitative Finance,2026-06,https://trueinterview.io/questions/exchange-order-matching-engine
@@ -18,18 +7,29 @@ Cloud Resource Utilization Dashboard,SQL,,Easy,Mid,Data Scientist,2026-05,https:
 Maximum Difference Across Connected Components,Coding,,Medium,Mid,Quantitative Finance,2026-05,https://trueinterview.io/questions/maximum-difference-connected-components
 Portfolio Rebalancer,OOD / LLD,,Medium,Mid,Quantitative Finance,2026-05,https://trueinterview.io/questions/portfolio-rebalancer
 QR HackerRank: Profitable Pairs and Delivery Order,Coding,HackerRank,Medium,Mid,Quantitative Finance,2025-12,https://trueinterview.io/questions/qr-hackerrank-profitable-pairs-and-delivery-order
-Trader Fair-Bet Probability and Number Sequences,Behavioral / concept,,,Intern; Mid,Quantitative Finance,2025-11,https://trueinterview.io/questions/trader-fair-bet-probability-and-number-sequences
 Communications Handler (CommsHandler),OOD / LLD,,Medium,New grad,Quantitative Finance,2025-11,https://trueinterview.io/questions/communications-handler
 Fun With Anagrams (Deduplicate Anagrams),Coding,,Easy,New grad,Quantitative Finance,2025-11,https://trueinterview.io/questions/fun-with-anagrams-dedup
 Min Mod and Max,Coding,,Easy,Mid,Quantitative Finance,2025-11,https://trueinterview.io/questions/akuna-capital-min-mod-and-max
-Max Subsequence Sum Without Skipping Two in a Row,Coding,,Medium,New grad,Quantitative Finance,2025-10,https://trueinterview.io/questions/max-sum-no-two-consecutive-skips
-Maximum Distinct Elements After K Swaps,Coding,,Medium,Intern; New grad,Quantitative Finance,2025-10,https://trueinterview.io/questions/maximum-distinct-after-k-swaps
-Minimum Days to Release Updates,Coding,,Medium,Intern,Quantitative Finance,2025-10,https://trueinterview.io/questions/minimum-days-to-release-updates
-Advanced Math and Reasoning Brain Teasers,Behavioral / concept,,,Intern; New grad,Quantitative Finance,2025-10,https://trueinterview.io/questions/qr-video-oa-advanced-math-and-reasoning
+Trader Fair-Bet Probability and Number Sequences,Probability,,,Intern; Mid,Quantitative Finance,2025-11,https://trueinterview.io/questions/trader-fair-bet-probability-and-number-sequences
+Advanced Math and Reasoning Brain Teasers,Probability,,,Intern; New grad,Quantitative Finance,2025-10,https://trueinterview.io/questions/qr-video-oa-advanced-math-and-reasoning
 C++ Object Pool Debugging,AI coding,,Medium,Mid,Software Engineer,2025-10,https://trueinterview.io/questions/c-plus-plus-object-pool-debugging
 Calculate Positive Profit Combinations,Coding,,Easy,Mid,Quantitative Finance,2025-10,https://trueinterview.io/questions/akuna-capital-calculate-positive-profit-combinations
 Earliest Completion Date,Coding,,Easy,New grad,Quantitative Finance,2025-10,https://trueinterview.io/questions/akuna-capital-earliest-completion-date
+Max Subsequence Sum Without Skipping Two in a Row,Coding,,Medium,New grad,Quantitative Finance,2025-10,https://trueinterview.io/questions/max-sum-no-two-consecutive-skips
+Maximum Distinct Elements After K Swaps,Coding,,Medium,Intern; New grad,Quantitative Finance,2025-10,https://trueinterview.io/questions/maximum-distinct-after-k-swaps
+Minimum Days to Release Updates,Coding,,Medium,Intern,Quantitative Finance,2025-10,https://trueinterview.io/questions/minimum-days-to-release-updates
 Array Challenge: Left-Comparison Running Counter,Coding,HackerRank,Medium,Intern; New grad; Mid,Quantitative Finance,2025-09,https://trueinterview.io/questions/left-comparison-running-counter
 Round Price to Nearest Valid Tick,Coding,,Medium,New grad,Quantitative Finance,2025-09,https://trueinterview.io/questions/round-price-to-nearest-tick
 Track Best Bid/Ask with Cancellations,OOD / LLD,,Hard,New grad; Mid,Quantitative Finance,2025-09,https://trueinterview.io/questions/track-best-bid-ask-with-cancels
 Segregate Binary String (Move Ones to End),Coding,,Easy,Mid,Quantitative Finance,2025-08,https://trueinterview.io/questions/segregate-binary-string-move-ones
+Competitive Foraging,Coding,,Hard,Intern; New grad,,,https://trueinterview.io/questions/akuna-competitive-foraging--3762f516
+Get Node To Remove,Coding,,Hard,Mid; Senior,Software Engineer,,https://trueinterview.io/questions/salesforce-get-node-to-remove
+K Smallest Substring,Coding,,Medium,Intern,Quantitative Finance,,https://trueinterview.io/questions/akuna-capital-k-smallest-substring
+Match Orders by Price and Arrival Time,Coding,,Hard,New grad,,,https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634
+Maximum Remaining Drone Power,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69
+Minimum Absolute Difference Pairs,Coding,,Medium,Intern; Staff+,,,https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c
+Minimum Replacements for Adjacent Duplicate Characters,Coding,,Medium,Mid,Software Engineer,,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
+Profitable Project Pairs,Coding,,Medium,Intern,,,https://trueinterview.io/questions/akuna-profitable-project-pairs--6be25a10
+Rolling Metrics,Coding,,Hard,Intern,,,https://trueinterview.io/questions/akuna-rolling-metrics--0cae505f
+Stock Marking Position Monitor,Coding,,Easy,Intern,,,https://trueinterview.io/questions/akuna-stock-marking-position-monitor--b9a192ae
+Vowel Substring Game,Coding,,Hard,Intern; New grad,,,https://trueinterview.io/questions/akuna-vowel-substring-game--7d5e2c79

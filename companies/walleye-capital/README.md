@@ -4,10 +4,10 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 online assessment questions reported at Walleye Capital, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 questions reported at Walleye Capital that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| Title | Format | Platform | Difficulty | Level | Role | Last Reported |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Testers to Find the Poisoned Bottle](https://trueinterview.io/questions/walleye-poison-bottle-minimum-testers--744a5d14?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Mid, Senior | - | 2026-11 |
-| [Posterior of a Poisson Rate After Observing a Total](https://trueinterview.io/questions/walleye-gamma-poisson-posterior--2eed8fa3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | Intern, New grad | - | 2026-11 |
-| [Squared Frobenius Norm of a Reflect-and-Stretch Map](https://trueinterview.io/questions/walleye-reflect-stretch-frobenius-norm--0b4578ad?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Coding | - | Medium | New grad, Mid, Senior | - | 2026-11 |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Minimum Testers to Find the Poisoned Bottle](https://trueinterview.io/questions/walleye-poison-bottle-minimum-testers--744a5d14?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Mid, Senior |
+| [Posterior of a Poisson Rate After Observing a Total](https://trueinterview.io/questions/walleye-gamma-poisson-posterior--2eed8fa3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad |
+| [Squared Frobenius Norm of a Reflect-and-Stretch Map](https://trueinterview.io/questions/walleye-reflect-stretch-frobenius-norm--0b4578ad?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior |
