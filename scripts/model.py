@@ -217,12 +217,24 @@ def parse_reports(row: dict[str, Any], labels: dict[str, str]) -> tuple[Report, 
     return tuple(sorted(found.values(), key=lambda r: recency(r.seen, r.month_only), reverse=True))
 
 
+#: The catalog says who asked what where once this share of its reported
+#: assessment questions does. Below it the field is still being filled in, or
+#: half of the pages come from a cache older than it, and going by it would drop
+#: rows that are there.
+ATTRIBUTED_MIN = 0.9
+
+
+def is_attributed(rows: list[dict[str, Any]]) -> bool:
+    reported = [r for r in rows if OA_ROUND in (r.get("rounds") or []) and r.get("roundsSource") != "derived"]
+    return bool(reported) and sum(bool(r.get("companyReports")) for r in reported) >= ATTRIBUTED_MIN * len(reported)
+
+
 def load(snapshot: dict[str, Any]) -> Catalog:
     rows = snapshot["questions"]
     batch = batch_days(rows)
     # Newer than this repository: a catalog without the field still renders, from
     # the rounds, companies and month of the question as a whole.
-    attributed = any(row.get("companyReports") for row in rows)
+    attributed = is_attributed(rows)
     labels: dict[str, str] = {}
     for row in snapshot.get("companies", []):
         slug, name = row.get("slug"), row.get("name")
@@ -241,7 +253,7 @@ def load(snapshot: dict[str, Any]) -> Catalog:
             key = company_key(raw, labels)
             if key and key not in {k for k, _ in companies}:
                 companies.append((key, display_name(key, company_label(raw, labels))))
-        reports = parse_reports(row, labels)
+        reports = parse_reports(row, labels) if attributed else ()
         if reports or (attributed and row.get("roundsSource") == "derived"):
             # A round the catalog inferred is not a report of an assessment.
             newest = next((r for r in reports if r.round == OA_ROUND), None)

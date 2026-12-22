@@ -107,6 +107,9 @@ def check_questions(questions: list[dict[str, Any]]) -> None:
                 "so rendering without it would empty or blank them; restore the field in the "
                 "API and re-run."
             )
+    unread = sum("companyReports" in q and q["companyReports"] is None for q in questions)
+    if unread:
+        raise CatalogError(f"the API could not read `companyReports` for {unread} questions; the next run asks again")
     seen: set[str] = set()
     for q in questions:
         slug = q.get("slug")

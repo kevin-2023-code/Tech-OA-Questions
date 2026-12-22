@@ -334,8 +334,13 @@ class Reports(unittest.TestCase):
         self.assertNotIn("Inferred", "".join(files.values()))
 
     def test_a_reported_round_with_no_company_on_record_keeps_its_row(self):
-        files = self.render(q("known", ["acme"]), q("older", ["acme"], reported="2026-06-03", companyReports=[]))
-        self.assertEqual([r[6] for r in rows_of(files["companies/acme/oa.csv"])[1:]], ["2026-06", ""])
+        files = self.render(*[q(f"known-{i}", ["other"]) for i in range(9)], q("older", ["acme"], reported="2026-06-03", companyReports=[]))
+        self.assertEqual([r[6] for r in rows_of(files["companies/acme/oa.csv"])[1:]], ["2026-06"])
+
+    def test_a_field_still_being_filled_in_is_not_used_yet(self):
+        rows = [q("filled", ["acme"], reported="2026-10-01"), q("waiting", ["acme"], companyReports=[]),
+                q("inferred", ["acme"], roundsSource="derived", companyReports=[])]
+        self.assertEqual(self.render(*rows), render(without_reports({**snapshot(), "questions": copy.deepcopy(rows)})))
 
 
 class WithoutReports(unittest.TestCase):
@@ -534,6 +539,13 @@ class Safety(unittest.TestCase):
                 row.pop(field)
             with self.assertRaises(api.CatalogError):
                 api.check_questions(snap["questions"])
+
+    def test_refuses_reports_the_api_could_not_read(self):
+        rows = snapshot()["questions"]
+        rows[0]["companyReports"] = None
+        with self.assertRaises(api.CatalogError):
+            api.check_questions(rows)
+        api.check_questions(without_reports(snapshot())["questions"])   # a catalog older than the field
 
     def test_refuses_an_empty_catalog(self):
         with self.assertRaises(api.CatalogError):
