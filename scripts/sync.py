@@ -32,9 +32,9 @@ import model  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 
 #: Every directory the sync owns. A file in one of these that the render did not
-#: produce is an orphan (a company that lost its last OA question) and is
-#: deleted. Nothing outside them is ever touched.
-GENERATED_DIRS = ("companies", "data")
+#: produce is an orphan (a company that lost its last OA question, a list that
+#: needs one page fewer) and is deleted. Nothing outside them is ever touched.
+GENERATED_DIRS = ("companies", "data", "formats", "levels", "platforms", "questions")
 GENERATED_FILES = ("README.md",)
 
 #: Hand-written files a generated page may link to.

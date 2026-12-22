@@ -169,6 +169,59 @@ COMPANY_LABELS: dict[str, str] = {
     "generalmotors": "General Motors",
     "sigmacomputing": "Sigma Computing",
     "tradedesk": "The Trade Desk",
+    # Two spellings of one employer, filed under the one its page uses.
+    "at-t": "AT&T",
+    "purestorage": "Pure Storage",
+}
+
+#: Names for the pages only, by folder name. Unlike COMPANY_LABELS these never
+#: take part in :func:`company_key`, so an entry may add a space or an ampersand
+#: without moving a company's folder or its page on the site.
+DISPLAY_NAMES: dict[str, str] = {
+    "alarm-com": "Alarm.com",
+    "auxoai": "AuxoAI",
+    "bamtech-media": "BAMTECH Media",
+    "bank-of-america": "Bank of America",
+    "bitgo": "BitGo",
+    "blackrock": "BlackRock",
+    "bnp-paribas": "BNP Paribas",
+    "bny-mellon": "BNY Mellon",
+    "dtcc": "DTCC",
+    "evenup": "EvenUp",
+    "factset": "FactSet",
+    "fleetworks": "FleetWorks",
+    "flextrade": "FlexTrade",
+    "getmyparking": "GetMyParking",
+    "godaddy": "GoDaddy",
+    "goodscore": "GoodScore",
+    "goto": "GoTo",
+    "greyorange": "GreyOrange",
+    "hackerearth": "HackerEarth",
+    "hackerrank": "HackerRank",
+    "honda-r-d": "Honda R&D",
+    "hsbc": "HSBC",
+    "hyperverge": "HyperVerge",
+    "idfc-first-bank": "IDFC First Bank",
+    "inmobi": "InMobi",
+    "ixl-learning": "IXL Learning",
+    "jumptrading": "Jump Trading",
+    "lseg": "LSEG",
+    "mckinsey": "McKinsey",
+    "mckinsey-company": "McKinsey",
+    "multicoreware": "MulticoreWare",
+    "mygate": "MyGate",
+    "natwest": "NatWest",
+    "paypay": "PayPay",
+    "peoplestrong": "PeopleStrong",
+    "qrt": "QRT",
+    "ro-co": "Ro",
+    "squadstack-ai": "SquadStack.ai",
+    "tabapay": "TabaPay",
+    "tcs": "TCS",
+    "ukg": "UKG",
+    "wework": "WeWork",
+    "zomato-eternal": "Zomato (Eternal)",
+    "zopsmart": "ZopSmart",
 }
 
 # Practice formats, in the order every navigation block prints them. The order is
@@ -194,6 +247,11 @@ JUDGED_FORMATS: frozenset[str] = frozenset({"algorithm", "low-level-design", "sq
 
 DIFFICULTY_ORDER: tuple[str, ...] = ("easy", "medium", "hard")
 DIFFICULTY_LABELS: dict[str, str] = {"easy": "Easy", "medium": "Medium", "hard": "Hard"}
+
+
+def slugify(label: str) -> str:
+    slug = label.lower().replace("&", " and ")
+    return re.sub(r"[^a-z0-9]+", "-", slug).strip("-")
 
 
 def titleize(value: str) -> str:
@@ -225,10 +283,12 @@ def company_label(company: str, api_labels: dict[str, str] | None = None) -> str
 
 def company_key(company: str, api_labels: dict[str, str] | None = None) -> str:
     """The slug a company's page is filed under — the site's own derivation."""
-    label = company_label(company, api_labels)
-    slug = label.lower().replace("&", " and ")
-    slug = re.sub(r"[^a-z0-9]+", "-", slug)
-    return slug.strip("-")
+    return slugify(company_label(company, api_labels))
+
+
+def display_name(key: str, label: str) -> str:
+    """What the pages call the company filed under ``key``."""
+    return DISPLAY_NAMES.get(key, label)
 
 
 def format_label(question_type: str) -> str:

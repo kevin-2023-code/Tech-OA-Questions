@@ -9,11 +9,12 @@ a fixture and compare bytes.
 
 from __future__ import annotations
 
+from collections import Counter
 from dataclasses import dataclass
 from datetime import date
 from typing import Any
 
-from labels import COMPANY_LABELS, company_key, company_label
+from labels import COMPANY_LABELS, company_key, company_label, display_name
 
 #: The round this repository lists. Rows of the other rounds belong to the
 #: sibling repository (Tech-Interview-Questions).
@@ -40,6 +41,41 @@ def parse_sighting(value: str | None) -> tuple[date | None, bool]:
     return None, False
 
 
+#: A day this many questions share is the day records were edited in bulk, not a
+#: day candidates reported them. Counted over the whole catalog, where the
+#: busiest real day stays well under it.
+BATCH_DAY_MIN = 60
+
+
+def batch_days(rows: list[dict[str, Any]]) -> frozenset[date]:
+    """The days in ``reported`` that cannot be sightings."""
+    counts: Counter[date] = Counter()
+    for row in rows:
+        day, month_only = parse_sighting(row.get("reported"))
+        if day and not month_only:
+            counts[day] += 1
+    return frozenset(day for day, n in counts.items() if n >= BATCH_DAY_MIN)
+
+
+def sighting(row: dict[str, Any], batch: frozenset[date]) -> tuple[date | None, bool]:
+    """``(date, month_only)`` of the most recent report this row supports.
+
+    ``reported`` may name a day; ``lastReported`` is a month and is never behind
+    it. The day wins while both name the same month; a later month wins without
+    a day, because nobody told us the day. A batch day is dropped together with
+    the month it put into ``lastReported``.
+    """
+    day, month_only = parse_sighting(row.get("reported"))
+    last, _ = parse_sighting(row.get("lastReported"))
+    if day and not month_only and day in batch:
+        if last and last <= day.replace(day=1):
+            last = None
+        day = None
+    if last and (day is None or last > day.replace(day=1)):
+        return last, True
+    return day, bool(day) and month_only
+
+
 #: The site's seniority ladder, lowest first.
 LEVELS = ("intern", "new-grad", "junior", "senior", "staff-plus", "manager")
 LEVEL_SHORT = {
@@ -54,14 +90,52 @@ LEVEL_SHORT = {
 
 ROUNDS = ("oa", "phone-screen", "onsite", "take-home")
 
-FORMAT_SHORT = {
-    "algorithm": "Coding",
-    "system-design": "System design",
-    "object-oriented-programming": "OOD / LLD",
+#: Every kind of item an assessment can hold, in the order the pages list them:
+#: ``key -> name``. The key is the address of the format's page.
+FORMATS = {
+    "coding": "Coding",
     "sql": "SQL",
+    "ood-lld": "OOD / LLD",
     "ai-coding": "AI coding",
-    "blog": "Behavioral / concept",
+    "system-design": "System design",
+    "debugging": "Debugging",
+    "probability": "Probability",
+    "statistics": "Statistics",
+    "machine-learning": "Machine learning",
+    "cs-fundamentals": "CS fundamentals",
+    "product-case": "Product case",
+    "behavioral": "Behavioral",
+    "concept": "Concept",
 }
+
+FORMAT_BY_TYPE = {
+    "algorithm": "coding",
+    "sql": "sql",
+    "object-oriented-programming": "ood-lld",
+    "ai-coding": "ai-coding",
+    "system-design": "system-design",
+}
+
+#: Questions answered in writing share one ``type``; ``typeLabel`` says what they
+#: ask. A label not listed here reads as "Concept" until it is.
+FORMAT_BY_LABEL = {
+    "Production Troubleshooting": "debugging",
+    "Probability & Brainteasers": "probability",
+    "Statistics & Data Analysis": "statistics",
+    "ML & AI Fundamentals": "machine-learning",
+    "ML Coding": "machine-learning",
+    "CS Fundamentals": "cs-fundamentals",
+    "Data Structures & Algorithms": "cs-fundamentals",
+    "Product & Business Case": "product-case",
+    "Behavioral Stories": "behavioral",
+    "Motivation & Culture Fit": "behavioral",
+    "Project Deep Dive": "behavioral",
+}
+
+
+def parse_format(row: dict[str, Any]) -> str:
+    return FORMAT_BY_TYPE.get(row.get("type") or "") or FORMAT_BY_LABEL.get(row.get("typeLabel") or "", "concept")
+
 
 DIFFICULTY_SHORT = {"easy": "Easy", "medium": "Medium", "hard": "Hard"}
 
@@ -86,7 +160,7 @@ class Question:
     slug: str
     title: str
     url: str
-    format: str
+    format: str                       # a key of FORMATS
     difficulty: str | None
     companies: tuple[str, ...]        # display names, primary first
     company_keys: tuple[str, ...]     # folder names, same order
@@ -110,6 +184,7 @@ class Catalog:
 
 
 def load(snapshot: dict[str, Any]) -> Catalog:
+    batch = batch_days(snapshot["questions"])
     labels: dict[str, str] = {}
     for row in snapshot.get("companies", []):
         slug, name = row.get("slug"), row.get("name")
@@ -127,20 +202,14 @@ def load(snapshot: dict[str, Any]) -> Catalog:
                 continue
             key = company_key(raw, labels)
             if key and key not in {k for k, _ in companies}:
-                companies.append((key, company_label(raw, labels)))
-        reported_date, reported_month_only = parse_sighting(row.get("reported"))
-        last_date, _ = parse_sighting(row.get("lastReported"))
-        seen, month_only = reported_date, reported_month_only
-        # A later report outranks the first one; it is month-precision, so it
-        # takes over only when it lands in a LATER month than the first report.
-        if last_date and (seen is None or last_date > seen.replace(day=1)):
-            seen, month_only = last_date, True
+                companies.append((key, display_name(key, company_label(raw, labels))))
+        seen, month_only = sighting(row, batch)
         questions.append(
             Question(
                 slug=row["slug"],
                 title=" ".join(str(row["title"]).split()),
                 url=row["url"],
-                format=row.get("type") or "",
+                format=parse_format(row),
                 difficulty=row.get("difficulty"),
                 companies=tuple(name for _, name in companies),
                 company_keys=tuple(key for key, _ in companies),
@@ -178,12 +247,20 @@ def newest_first(questions, today: date) -> list[Question]:
 
 
 def last_reported(q: Question, today: date) -> str:
-    """The month of the most recent report as ``YYYY-MM``, or ``""``.
-
-    Month precision throughout, because that is what the API publishes for the
-    latest report. A date in the future is a typo upstream and is shown as
-    unknown rather than repeated.
-    """
+    """The most recent report as ``YYYY-MM-DD``, as ``YYYY-MM`` when only its
+    month is known, or ``""``. A date in the future is a typo upstream and is
+    shown as unknown rather than repeated."""
     if q.seen is None or q.seen > today:
         return ""
-    return f"{q.seen.year:04d}-{q.seen.month:02d}"
+    return q.seen.isoformat()[: 7 if q.seen_month_only else 10]
+
+
+MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+
+
+def readable_date(iso: str) -> str:
+    """``2026-12-19`` as ``Dec 19, 2026``, ``2026-12`` as ``Dec 2026``."""
+    if not iso:
+        return ""
+    year, month, *day = iso.split("-")
+    return f"{MONTHS[int(month) - 1]} {f'{int(day[0])}, ' if day else ''}{year}"

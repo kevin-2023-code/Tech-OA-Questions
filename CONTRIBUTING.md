@@ -24,17 +24,26 @@ verify the report. Reports that copy a prompt verbatim are closed.
 
 A wrong company, a wrong level, a duplicate row, a broken link: open an issue that
 links the row and says what should change. Please **do not open a pull request against
-a table or a CSV**. `README.md`, `companies/` and `data/` are generated from the
+a table or a CSV**. Every table, `companies/` and `data/` are generated from the
 TrueInterview catalog, so an edit to a generated file is overwritten on the next sync.
 The fix is made in the catalog and arrives here by itself.
 
 ## How the repository is built
 
 - A question is listed when the catalog tags it with the `oa` round (`rounds` in the
-  [public API](https://trueinterview.io/developers/api)). The tag belongs to the
-  question, so a question reported at several companies is listed under each of them.
-- `companies/<company>/README.md` and `companies/<company>/oa.csv` hold one company's
-  rows, newest first. `data/questions.csv` and `data/questions.jsonl` hold every row.
+  [public API](https://trueinterview.io/developers/api)). One row is one question: a
+  question reported at several companies has one row in the README that names them all,
+  and one row in each of those companies' folders.
+- The README, `questions/`, `formats/`, `levels/` and `platforms/` hold the same rows,
+  newest first, cut in different ways. `companies/<company>/README.md` and
+  `companies/<company>/oa.csv` hold one company's rows. `data/questions.csv` and
+  `data/questions.jsonl` hold every row.
+- **Last reported** is the day of the most recent report. When only the month is known,
+  the month is shown, never a day; when neither is known, the cell is empty. A day that
+  a large part of the catalog shares is a bulk edit, not a report, and is not shown.
+- Format covers every kind of item an assessment can hold: coding, SQL, object-oriented
+  design, AI coding, system design, debugging, probability, statistics, machine learning,
+  CS fundamentals, product cases and behavioral or work-style items.
 - Level and role are the catalog's own fields (`seniority`, `roleTitles`, `roles`).
   A value the catalog does not publish is left empty, never guessed.
 - Platform is the catalog's `oaPlatform`: the assessment platform (HackerRank,

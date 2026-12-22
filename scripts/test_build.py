@@ -63,7 +63,7 @@ def snapshot():
             q("dice-game", ["citadel"], seniority=["junior"], roles=["Quantitative Finance"], titles=[], reported="2026-07-02"),
             q("lru-cache", ["amazon", "microsoft"], seniority=["new-grad", "junior"], reported="2026-05-05", last="2026-09"),
             q("sql-funnel", ["amazon"], seniority=["senior"], roles=["Data & AI"], titles=["Data Scientist"], type_="sql", last="2026-08"),
-            q("tell-me-why", ["amazon"], type_="blog", difficulty=None, reported="2026-06-10"),
+            q("tell-me-why", ["amazon"], type_="blog", typeLabel="Behavioral Stories", difficulty=None, reported="2026-06-10"),
             q("rate-limiter", ["stripe"], seniority=["senior"], reported="2126-02-23"),  # a typo upstream
             q("undated", ["stripe"], seniority=["senior"]),
             q("pipe|title [x]", ["acme-widgets"], reported="2026-09-01", contentMd="SECRET STATEMENT", solution="SECRET SOLUTION"),
@@ -79,8 +79,20 @@ def snapshot():
     }
 
 
-def render(snap=None):
-    return build.build(model.load(snap or snapshot()), TODAY)
+def render(snap=None, today=TODAY):
+    return build.build(model.load(snap or snapshot()), today)
+
+
+def table(text):
+    """The rows of a page's table, header first, as lists of cells."""
+    return [[cell.strip() for cell in line.strip("|").split(" | ")] for line in text.splitlines() if line.startswith("| ") and ":--" not in line]
+
+
+def many(n, **kwargs):
+    """A catalog with ``n`` OA questions, for the pages that need several."""
+    snap = snapshot()
+    snap["questions"] = [q(f"question-{i:05d}", ["amazon"], reported=f"2026-{1 + i % 9:02d}-{1 + i % 28:02d}", **kwargs) for i in range(n)]
+    return snap
 
 
 def rows_of(text):
@@ -110,18 +122,18 @@ class OnlyOA(unittest.TestCase):
         names = sorted(path.split("/", 2)[2] for path in render() if path.startswith("companies/amazon/"))
         self.assertEqual(names, ["README.md", "oa.csv"])
 
-    def test_the_flat_and_cut_layouts_are_gone(self):
+    def test_company_folders_keep_their_address(self):
+        # Search engines send readers to these pages: the path must not move.
         for path in render():
-            self.assertFalse(path.startswith(("lists/", "rounds/", "formats/", "question-bank/")), path)
             if path.startswith("companies/"):
-                self.assertEqual(path.count("/"), 2, path)
+                self.assertRegex(path, r"^companies/[a-z0-9-]+/(README\.md|oa\.csv)$")
 
 
 class CompanyFiles(unittest.TestCase):
     def test_csv_columns(self):
         rows = rows_of(render()["companies/citadel/oa.csv"])
         self.assertEqual(rows[0], ["Title", "Format", "Platform", "Difficulty", "Level", "Role", "Last Reported", "Link"])
-        self.assertEqual(rows[1], ["Order Book", "Coding", "HackerRank", "Hard", "Senior", "Quantitative Finance", "2026-10", "https://trueinterview.io/questions/order-book"])
+        self.assertEqual(rows[1], ["Order Book", "Coding", "HackerRank", "Hard", "Senior", "Quantitative Finance", "2026-10-01", "https://trueinterview.io/questions/order-book"])
 
     def test_newest_first_in_table_and_csv(self):
         files = render()
@@ -149,8 +161,23 @@ class CompanyFiles(unittest.TestCase):
 
     def test_missing_values_stay_empty(self):
         row = next(r for r in rows_of(render()["companies/amazon/oa.csv"]) if r[0] == "Tell Me Why")
-        self.assertEqual(row[1:5], ["Behavioral / concept", "", "", ""])
-        self.assertIn("| Behavioral / concept | - | - | - |", render()["companies/amazon/README.md"])
+        self.assertEqual(row[1:5], ["Behavioral", "", "", ""])
+        self.assertIn("| Jun 10, 2026 | Behavioral | - | - |", render()["companies/amazon/README.md"])
+
+    def test_columns_nobody_fills_are_left_out(self):
+        head = table(render()["companies/amazon/README.md"])[0]
+        self.assertEqual(head, ["OA question", "Last reported", "Format", "Difficulty", "Level", "Role", "Also reported at"])
+        head = table(render()["companies/citadel/README.md"])[0]
+        self.assertEqual(head, ["OA question", "Last reported", "Format", "Difficulty", "Level", "Role", "Platform"])
+
+    def test_the_other_companies_are_named_and_linked(self):
+        self.assertIn("| [Microsoft](../microsoft/README.md) |", render()["companies/amazon/README.md"])
+        self.assertIn("| [Amazon](../amazon/README.md) |", render()["companies/microsoft/README.md"])
+
+    def test_the_title_carries_the_year_of_a_recent_report_only(self):
+        self.assertIn("# Citadel OA Questions (2026)\n", render()["companies/citadel/README.md"])
+        self.assertIn("# Stripe OA Questions\n", render()["companies/stripe/README.md"])
+        self.assertIn("# Citadel OA Questions\n", render(today=date(2029, 1, 1))["companies/citadel/README.md"])
 
     def test_future_and_undated_rows_sort_last_and_carry_no_date(self):
         rows = rows_of(render()["companies/stripe/oa.csv"])[1:]
@@ -163,37 +190,160 @@ class CompanyFiles(unittest.TestCase):
 
     def test_page_names_the_company_and_the_count(self):
         page = render()["companies/citadel/README.md"]
-        self.assertIn("# Citadel OA Questions", page)
         self.assertIn("2 online assessment questions reported at Citadel", page)
         self.assertIn("1 online assessment question reported at OpenAI", render()["companies/openai/README.md"])
 
 
 class Readme(unittest.TestCase):
     def test_snapshot_line_is_dated_and_counts_oa_only(self):
-        self.assertIn("**Snapshot as of 2026-10-11: 10 OA questions from 6 companies.**", render()["README.md"])
+        self.assertIn("**10 OA questions from 6 companies. Updated Oct 11, 2026.**", render()["README.md"])
 
-    def test_one_table_ranked_by_oa_count_linking_each_folder(self):
-        readme = render()["README.md"]
-        table = [line for line in readme.splitlines() if line.startswith("|")]
-        self.assertEqual(table[0], "| Company | OA questions | Newest OA |")
-        self.assertEqual(sum(line.startswith("| :--") for line in table), 1)
-        self.assertEqual(table[2], "| [Amazon](companies/amazon/README.md) | 3 | 2026-09 |")
-        self.assertEqual(table[3], "| [Citadel](companies/citadel/README.md) | 2 | 2026-10 |")
-        self.assertIn("| [Stripe](companies/stripe/README.md) | 2 | - |", table)
-        self.assertEqual(len(table), 2 + 6)
+    def test_one_row_per_question_newest_first(self):
+        rows = table(render()["README.md"])
+        self.assertEqual(rows[0], ["Company", "OA question", "Last reported", "Format", "Level"])
+        self.assertEqual(len(rows) - 1, 10)
+        self.assertEqual([row[2] for row in rows[1:]],
+                         ["Oct 5, 2026", "Oct 1, 2026", "Sep 1, 2026", "Sep 2026", "Aug 2026", "Jul 2, 2026", "Jun 10, 2026", "Apr 1, 2026", "-", "-"])
 
-    def test_short_and_plain(self):
+    def test_a_question_at_several_companies_is_one_row_naming_them_all(self):
+        rows = [row for row in table(render()["README.md"]) if "Lru Cache" in row[1]]
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0][0], "[Amazon](companies/amazon/README.md), [Microsoft](companies/microsoft/README.md)")
+
+    def test_a_long_company_list_is_folded_not_cut(self):
+        names = [f"maker-{n:02d}" for n in range(build.COMPANIES_SHOWN + 4)]
+        snap = snapshot()
+        snap["questions"] = [q("classic", names), q("edge", names[: build.COMPANIES_SHOWN + 1])]
+        rows = {row[1].split("]")[0]: row[0] for row in table(render(snap)["README.md"])[1:]}
+        self.assertIn("<details><summary>+4 more</summary>", rows["[Classic"])
+        self.assertEqual(rows["[Classic"].count("companies/maker-"), len(names))
+        self.assertNotIn("<details>", rows["[Edge"])   # folding a single name saves nothing
+
+    def test_a_question_with_no_company_keeps_its_row(self):
+        self.assertEqual(next(row[0] for row in table(render()["README.md"]) if "No Company" in row[1]), "-")
+
+    def test_every_company_is_linked_with_its_count_from_a_to_z(self):
         readme = render()["README.md"]
-        prose = [line for line in readme.splitlines() if not line.startswith("|")]
-        self.assertLessEqual(len(prose), 60)
-        for banned in ("🔥", "🆕", "hourly", "every hour", "![", ".svg", "lists/", "question-bank/"):
+        listed = readme[readme.index("<details>") : readme.index("</details>")]
+        self.assertIn("All 6 companies, A to Z", listed)
+        self.assertEqual(re.findall(r"\[([^\]]+)\]\(companies/[a-z0-9-]+/README\.md\) (\d+)", listed),
+                         [("Acme Widgets", "1"), ("Amazon", "3"), ("Citadel", "2"), ("Microsoft", "1"), ("OpenAI", "1"), ("Stripe", "2")])
+
+    def test_navigation_counts_match_the_pages_they_open(self):
+        files = render()
+        nav = [line for line in files["README.md"].splitlines() if line.startswith(("**Company:**", "**Format:**", "**Level:**"))]
+        self.assertEqual(len(nav), 3)
+        for path, count in re.findall(r"\]\(([^)]+)\) (\d+)", " ".join(nav)):
+            self.assertEqual(len(table(files[path])) - 1, int(count), path)
+
+    def test_plain(self):
+        readme = render()["README.md"]
+        for banned in ("hourly", "every hour", "![", ".svg"):
             self.assertNotIn(banned, readme)
-        self.assertTrue(all(ord(ch) < 0x2000 for ch in readme), "no emoji")
+        self.assertTrue(all(ord(ch) < 0x2000 or ch in "–→←" for ch in readme), "no emoji")
 
-    def test_site_and_sibling_are_linked_once(self):
+    def test_sibling_is_linked_once_and_the_site_only_from_questions(self):
         readme = render()["README.md"]
-        self.assertEqual(readme.count("trueinterview.io"), 1)
         self.assertEqual(readme.count(build.SISTER), 1)
+        self.assertEqual(set(re.findall(r"trueinterview\.io/([a-z]+)/", readme)), {"questions"})
+
+    def test_the_season_rolls_over_in_july(self):
+        self.assertEqual(build.season(date(2026, 12, 22)), "2026–2027")
+        self.assertEqual(build.season(date(2027, 6, 30)), "2026–2027")
+        self.assertEqual(build.season(date(2027, 7, 1)), "2027–2028")
+
+
+class Dates(unittest.TestCase):
+    """The day when the day is known, the month when only the month is, else nothing."""
+
+    def shown(self, reported, last=None, extra=()):
+        snap = snapshot()
+        snap["questions"] = [q("subject", ["acme"], reported=reported, last=last), *extra]
+        return next(r[6] for r in rows_of(render(snap)["companies/acme/oa.csv"])[1:] if r[0] == "Subject")
+
+    def test_the_day_is_kept(self):
+        self.assertEqual(self.shown("2026-10-01"), "2026-10-01")
+        self.assertEqual(self.shown("2026-10-01", "2026-10"), "2026-10-01")
+
+    def test_a_month_never_becomes_a_day(self):
+        self.assertEqual(self.shown("2026-10"), "2026-10")
+        self.assertEqual(self.shown(None, "2026-09"), "2026-09")
+        self.assertEqual(model.readable_date("2026-10"), "Oct 2026")
+        self.assertEqual(model.readable_date("2026-10-01"), "Oct 1, 2026")
+        self.assertEqual(model.readable_date(""), "")
+
+    def test_a_later_month_wins_over_an_earlier_day(self):
+        self.assertEqual(self.shown("2026-05-05", "2026-09"), "2026-09")
+
+    def test_a_day_the_whole_catalog_shares_is_not_a_report(self):
+        batch = [q(f"batch-{i}", ["other"], rounds=["onsite"], reported="2026-08-19") for i in range(model.BATCH_DAY_MIN)]
+        self.assertEqual(self.shown("2026-08-19", "2026-08", batch), "")
+        self.assertEqual(self.shown("2026-08-19", "2026-09", batch), "2026-09")   # a later report still counts
+        self.assertEqual(self.shown("2026-08-19", "2026-08", batch[2:]), "2026-08-19")
+        self.assertEqual(self.shown("2026-08-20", "2026-08", batch), "2026-08-20")
+
+
+class Formats(unittest.TestCase):
+    def test_every_kind_of_item_is_named(self):
+        for type_, label, want in (
+            ("algorithm", "Algorithm", "Coding"),
+            ("object-oriented-programming", "Object-Oriented Programming", "OOD / LLD"),
+            ("ai-coding", "AI Coding", "AI coding"),
+            ("blog", "Probability & Brainteasers", "Probability"),
+            ("blog", "ML & AI Fundamentals", "Machine learning"),
+            ("blog", "CS Fundamentals", "CS fundamentals"),
+            ("blog", "Behavioral Stories", "Behavioral"),
+            ("blog", "A Label Added Next Year", "Concept"),
+            ("a-type-added-next-year", None, "Concept"),
+        ):
+            snap = snapshot()
+            snap["questions"] = [q("subject", ["acme"], type_=type_, typeLabel=label)]
+            self.assertEqual(rows_of(render(snap)["companies/acme/oa.csv"])[1][1], want)
+
+    def test_each_format_has_a_page_with_only_its_rows(self):
+        files = render()
+        self.assertEqual(sorted(p for p in files if p.startswith("formats/")), ["formats/behavioral.md", "formats/coding.md", "formats/sql.md"])
+        self.assertEqual([row[1].split("]")[0] for row in table(files["formats/sql.md"])[1:]], ["[Sql Funnel"])
+
+    def test_a_format_without_difficulty_drops_the_column(self):
+        self.assertEqual(table(render()["formats/behavioral.md"])[0], ["Company", "OA question", "Last reported", "Level"])
+
+    def test_level_pages_hold_every_question_of_the_level(self):
+        files = render()
+        self.assertEqual(sorted(p for p in files if p.startswith("levels/")), ["levels/mid.md", "levels/new-grad.md", "levels/senior.md"])
+        self.assertEqual(len(table(files["levels/senior.md"])) - 1, 4)
+
+    def test_a_platform_gets_a_page_once_enough_reports_name_it(self):
+        self.assertFalse(any(p.startswith("platforms/") for p in render()))
+        files = render(many(build.PLATFORM_PAGE_MIN, oaPlatform="Code Signal"))
+        self.assertIn("platforms/code-signal.md", files)
+        self.assertIn(f"**Platform:** [Code Signal](platforms/code-signal.md) {build.PLATFORM_PAGE_MIN}", files["README.md"])
+
+
+class LongLists(unittest.TestCase):
+    """A list too long for one page continues on the next, losing and repeating nothing."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.files = render(many(3000))
+
+    def test_every_page_is_within_budget_and_every_link_resolves(self):
+        self.assertEqual(build.over_budget(self.files), [])
+        self.assertEqual(sync.broken_links(self.files), [])
+
+    def test_no_row_is_lost_or_repeated(self):
+        for first, rest in (("README.md", "questions/page-"), ("formats/coding.md", "formats/coding-"), ("companies/amazon/README.md", "companies/amazon/page-")):
+            pages = [first, *sorted(p for p in self.files if p.startswith(rest))]
+            self.assertGreater(len(pages), 1, first)
+            titles = [row[-4] if first.startswith("companies") else row[1] for p in pages for row in table(self.files[p])[1:]]
+            self.assertEqual(len(titles), 3000, first)
+            links = [url for p in pages for url in re.findall(r"/questions/(question-\d+)", self.files[p])]
+            self.assertEqual(len(set(links)), 3000, first)
+
+    def test_pages_link_each_other(self):
+        self.assertIn("[Older →](questions/page-2.md)", self.files["README.md"])
+        self.assertIn("[← Newer](../README.md)", self.files["questions/page-2.md"])
+        self.assertIn("(../companies/amazon/README.md)", self.files["questions/page-2.md"])
 
 
 class SiteLinks(unittest.TestCase):
@@ -212,7 +362,7 @@ class SiteLinks(unittest.TestCase):
 
     def test_company_page_opens_with_one_practice_line(self):
         lines = render()["companies/citadel/README.md"].splitlines()
-        i = lines.index("# Citadel OA Questions")
+        i = lines.index("# Citadel OA Questions (2026)")
         # Two Citadel questions in the fixture: below the site's hub gate, whose
         # company page is a 404, so the line links the catalog instead.
         self.assertEqual(lines[i + 2], f"[Practice OA questions on TrueInterview →](https://trueinterview.io/problems?{self.TAG})")
@@ -222,7 +372,7 @@ class SiteLinks(unittest.TestCase):
         snap["questions"] += [q(f"citadel-extra-{n}", ["citadel"], rounds=["onsite"]) for n in range(3)]
         files = build.build(model.load(snap), TODAY)
         lines = files["companies/citadel/README.md"].splitlines()
-        i = lines.index("# Citadel OA Questions")
+        i = lines.index("# Citadel OA Questions (2026)")
         self.assertEqual(lines[i + 2], f"[Practice Citadel OA questions on TrueInterview →](https://trueinterview.io/problems/company/citadel?{self.TAG})")
         for path, text in files.items():
             if path.endswith(".md") and path != "companies/citadel/README.md":
@@ -257,7 +407,7 @@ class Data(unittest.TestCase):
 class Platform(unittest.TestCase):
     def test_platform_renders_in_table_csv_and_jsonl(self):
         files = render()
-        self.assertIn("| Coding | HackerRank | Hard |", files["companies/citadel/README.md"])
+        self.assertEqual(table(files["companies/citadel/README.md"])[1][-1], "HackerRank")
         row = next(r for r in rows_of(files["data/questions.csv"]) if r[1] == "Order Book")
         self.assertEqual(row[3], "HackerRank")
         line = next(json.loads(x) for x in files["data/questions.jsonl"].splitlines() if "Order Book" in x)
@@ -388,11 +538,13 @@ class Structure(unittest.TestCase):
         self.assertEqual(build.over_budget(render()), [])
 
     def test_budget_is_enforced(self):
-        self.assertTrue(build.over_budget({"README.md": "x" * (build.README_MAX_BYTES + 1)}))
+        self.assertTrue(build.over_budget({"README.md": "x" * (build.PAGE_MAX_BYTES + 1)}))
         self.assertTrue(build.over_budget({"companies/a/README.md": "x" * (build.PAGE_MAX_BYTES + 1)}))
 
-    def test_generated_scope_is_two_directories(self):
-        self.assertEqual(sync.GENERATED_DIRS, ("companies", "data"))
+    def test_generated_scope_covers_every_rendered_file(self):
+        for path in render(many(3000)):
+            self.assertIn(path if "/" not in path else path.split("/")[0], (*sync.GENERATED_FILES, *sync.GENERATED_DIRS), path)
+        self.assertEqual(set(sync.GENERATED_DIRS) & {"scripts", "assets", ".github"}, set())
 
 
 if __name__ == "__main__":
