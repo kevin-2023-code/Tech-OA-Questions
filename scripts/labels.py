@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Display names and URL slugs for companies, formats and difficulties.
+"""Display names and URL slugs for companies.
 
 The company half is a transcription of the site's own ``formatCompany`` /
 ``companySlug`` (``web/lib/labels.ts`` in the app repository), and it is a
@@ -171,6 +171,8 @@ COMPANY_LABELS: dict[str, str] = {
     "tradedesk": "The Trade Desk",
     # Two spellings of one employer, filed under the one its page uses.
     "at-t": "AT&T",
+    "janestreet": "Jane Street",
+    "jumptrading": "Jump Trading",
     "purestorage": "Pure Storage",
 }
 
@@ -182,15 +184,23 @@ DISPLAY_NAMES: dict[str, str] = {
     "auxoai": "AuxoAI",
     "bamtech-media": "BAMTECH Media",
     "bank-of-america": "Bank of America",
+    "better-com": "Better.com",
+    "bharatpe": "BharatPe",
     "bitgo": "BitGo",
     "blackrock": "BlackRock",
     "bnp-paribas": "BNP Paribas",
     "bny-mellon": "BNY Mellon",
+    "cars24": "CARS24",
+    "character-ai": "Character.AI",
+    "clickhouse": "ClickHouse",
+    "coindcx": "CoinDCX",
+    "dp-world": "DP World",
     "dtcc": "DTCC",
     "evenup": "EvenUp",
     "factset": "FactSet",
     "fleetworks": "FleetWorks",
     "flextrade": "FlexTrade",
+    "gep": "GEP",
     "getmyparking": "GetMyParking",
     "godaddy": "GoDaddy",
     "goodscore": "GoodScore",
@@ -198,55 +208,55 @@ DISPLAY_NAMES: dict[str, str] = {
     "greyorange": "GreyOrange",
     "hackerearth": "HackerEarth",
     "hackerrank": "HackerRank",
+    "heygen": "HeyGen",
     "honda-r-d": "Honda R&D",
     "hsbc": "HSBC",
+    "huggingface": "Hugging Face",
     "hyperverge": "HyperVerge",
     "idfc-first-bank": "IDFC First Bank",
+    "indiamart": "IndiaMART",
     "inmobi": "InMobi",
     "ixl-learning": "IXL Learning",
-    "jumptrading": "Jump Trading",
+    "lotusflare": "LotusFlare",
     "lseg": "LSEG",
+    "makemytrip": "MakeMyTrip",
     "mckinsey": "McKinsey",
     "mckinsey-company": "McKinsey",
+    "media-net": "Media.net",
+    "mobilecoin": "MobileCoin",
+    "moodys": "Moody's",
     "multicoreware": "MulticoreWare",
     "mygate": "MyGate",
     "natwest": "NatWest",
+    "netapp": "NetApp",
+    "nike-inc": "Nike",
+    "onetrust": "OneTrust",
+    "oyo-rooms": "OYO Rooms",
     "paypay": "PayPay",
     "peoplestrong": "PeopleStrong",
+    "pony-ai": "Pony.ai",
     "qrt": "QRT",
+    "quitsure": "QuitSure",
+    "rednote": "RedNote",
     "ro-co": "Ro",
+    "sambanova-systems": "SambaNova Systems",
+    "seekout": "SeekOut",
+    "snap-inc": "Snap",
     "squadstack-ai": "SquadStack.ai",
     "tabapay": "TabaPay",
     "tcs": "TCS",
+    "theoremone": "TheoremOne",
+    "tripjack": "TripJack",
+    "truefoundry": "TrueFoundry",
     "ukg": "UKG",
     "wework": "WeWork",
+    "workboard": "WorkBoard",
+    "yellow-ai": "Yellow.ai",
     "zomato-eternal": "Zomato (Eternal)",
+    "zoominfo": "ZoomInfo",
     "zopsmart": "ZopSmart",
+    "zs": "ZS",
 }
-
-# Practice formats, in the order every navigation block prints them. The order is
-# the catalog's own shelf order rather than a count ranking, so the nav does not
-# reshuffle itself between syncs as counts move past each other.
-FORMAT_ORDER: tuple[str, ...] = ("algorithm", "sql", "system-design", "low-level-design", "ai-coding")
-
-FORMAT_LABELS: dict[str, str] = {
-    "algorithm": "Algorithm",
-    "sql": "SQL",
-    "system-design": "System Design",
-    "low-level-design": "Low-Level Design",
-    "ai-coding": "AI Coding",
-}
-
-#: The formats a submission is JUDGED on, as opposed to opened in. Algorithm and
-#: low-level design run on the external judge and SQL on an in-process Postgres;
-#: system design opens a whiteboard and AI coding opens a sandbox where a run's
-#: exit code is a diagnostic, never a verdict. The distinction is the site's own
-#: and is the reason no page here may promise "a server-judged verdict" over a
-#: bank in which 377 of 2,315 questions have no verdict to give.
-JUDGED_FORMATS: frozenset[str] = frozenset({"algorithm", "low-level-design", "sql"})
-
-DIFFICULTY_ORDER: tuple[str, ...] = ("easy", "medium", "hard")
-DIFFICULTY_LABELS: dict[str, str] = {"easy": "Easy", "medium": "Medium", "hard": "Hard"}
 
 
 def slugify(label: str) -> str:
@@ -289,13 +299,3 @@ def company_key(company: str, api_labels: dict[str, str] | None = None) -> str:
 def display_name(key: str, label: str) -> str:
     """What the pages call the company filed under ``key``."""
     return DISPLAY_NAMES.get(key, label)
-
-
-def format_label(question_type: str) -> str:
-    return FORMAT_LABELS.get(question_type, titleize(question_type))
-
-
-def difficulty_label(difficulty: str | None) -> str | None:
-    if not difficulty:
-        return None
-    return DIFFICULTY_LABELS.get(difficulty, titleize(difficulty))
