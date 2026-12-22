@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions candidates reported at tech companies, one folder per company.
 
-**Snapshot as of 2026-12-22: 2,045 OA questions from 288 companies.**
+**Snapshot as of 2026-12-22: 2,045 OA questions from 289 companies.**
 
 The question pages are on [TrueInterview](https://trueinterview.io?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions).
 
@@ -160,7 +160,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Bny Mellon](companies/bny-mellon/README.md) | 3 | 2026-11 |
 | [Box](companies/box/README.md) | 3 | 2026-09 |
 | [Commvault](companies/commvault/README.md) | 3 | 2026-09 |
-| [ElevenLabs](companies/elevenlabs/README.md) | 3 | 2026-10 |
+| [ElevenLabs](companies/elevenlabs/README.md) | 3 | 2026-09 |
 | [Figma](companies/figma/README.md) | 3 | 2026-11 |
 | [GEICO](companies/geico/README.md) | 3 | 2026-10 |
 | [Kickdrum](companies/kickdrum/README.md) | 3 | 2026-11 |
@@ -258,6 +258,7 @@ A question is listed when the catalog tags it with the OA round. The tag belongs
 | [Geneva Trading](companies/geneva-trading/README.md) | 1 | 2026-09 |
 | [Glean](companies/glean/README.md) | 1 | 2026-11 |
 | [Godaddy](companies/godaddy/README.md) | 1 | 2026-11 |
+| [Goodscore](companies/goodscore/README.md) | 1 | 2026-09 |
 | [Goto](companies/goto/README.md) | 1 | 2026-09 |
 | [Guidewire](companies/guidewire/README.md) | 1 | 2026-09 |
 | [Hackerearth](companies/hackerearth/README.md) | 1 | 2026-11 |

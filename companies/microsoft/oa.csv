@@ -18,7 +18,6 @@ Valid Time Combinations,Coding,,Medium,New grad; Mid,Software Engineer,2026-11,h
 Weighted LFU Cache,Coding,,Hard,Mid; Senior,,2026-11,https://trueinterview.io/questions/microsoft-weighted-lfu-cache--0aed5a1c
 Find Available Meeting Rooms,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/microsoft-find-available-meeting-rooms--f145636b
 Delete and Earn (LC 740),Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/delete-and-earn
-Remove Duplicates from Sorted Array,Coding,,Easy,New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
 Temporal Key-Value Store,Coding,,Hard,New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/temporal-key-value-store-online-assessment
 Grid Paths with Override Passes,Coding,,Medium,Intern; New grad,,2026-10,https://trueinterview.io/questions/imc-grid-paths-with-override-passes--18468c35
 Balance a Chemical Equation,Coding,,Hard,Intern,,2026-10,https://trueinterview.io/questions/microsoft-balance-chemical-equation--2b5872a0
@@ -28,7 +27,6 @@ Employee Attrition Prediction,Coding,CodeSignal,Medium,Staff+,Machine Learning E
 House Robber IV (LC 2560),Coding,HackerRank,Hard,Mid,Software Engineer,2026-10,https://trueinterview.io/questions/house-robber-iv
 Maximum Number of Occurrences of a Substring (LC 1297),Coding,HackerRank,Medium,Mid,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-number-of-occurrences-of-a-substring
 Climbing Stairs,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/climbing-stairs
-k-Means from scratch,Coding,,Medium,New grad; Senior,Machine Learning Engineer,2026-10,https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch
 Matrix Multiplication,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication
 Maximum Subarray,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 Purchase Optimization,Coding,,Easy,Intern,Software Engineer,2026-10,https://trueinterview.io/questions/purchase-optimization
@@ -43,6 +41,7 @@ Minimum Fuel Cost Across a Road Network,Coding,,Hard,New grad,Software Engineer,
 Find Common Free Days,Coding,,Medium,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/find-common-free-days-2
 Generate Lexicographically Sorted String Subsets,Coding,,Easy,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/microsoft-generate-lexicographically-sorted-string-subsets
 Jump Game Prime,Coding,,Medium,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/jump-game-prime
+Remove Duplicates from Sorted Array,Coding,,Easy,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
 Minimum Effort Task Schedule,Coding,,Medium,New grad,,2026-07,https://trueinterview.io/questions/microsoft-minimum-effort-task-schedule--0286a996
 Largest Subset with Positive Bitwise AND,Coding,,Medium,New grad; Mid; Senior,Quantitative Finance,2026-07,https://trueinterview.io/questions/oa-largest-positive-and-subset
 Two Sum Existence,Coding,,Easy,Mid,Quantitative Finance,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence
@@ -50,6 +49,7 @@ Design a replicated key-value store with quorums,System design,,Medium,Senior; S
 Design device telemetry pipeline for real-time and batch,System design,,Hard,Senior; Staff+,Backend Engineer,2026-06,https://trueinterview.io/questions/design-device-telemetry-pipeline-for-real-time-and-batch
 Hash Map Counting / Lookup Problem,Coding,,Easy,Mid,Software Engineer,2026-06,https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem
 Final Prices With a Special Discount in a Shop,Coding,,Easy,New grad,Software Engineer,2026-04,https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop
+k-Means from scratch,Coding,,Medium,New grad; Senior,Machine Learning Engineer,2026-04,https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch
 Rotate String (variant with two string arrays),Coding,,Easy,Mid,Software Engineer,2026-04,https://trueinterview.io/questions/microsoft-rotate-string-variant-with-two-string-arrays
 Count Positive Pairs Satisfying 1/x + 1/y = 1/N,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/equations-reciprocal-pair-count
 Check Prefix Permutation,Coding,,Easy,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/oa-permutation-prefix-balanced
