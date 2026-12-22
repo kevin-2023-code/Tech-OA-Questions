@@ -30,17 +30,22 @@ The fix is made in the catalog and arrives here by itself.
 
 ## How the repository is built
 
-- A question is listed when the catalog tags it with the `oa` round (`rounds` in the
-  [public API](https://trueinterview.io/developers/api)). One row is one question: a
-  question reported at several companies has one row in the README that names them all,
-  and one row in each of those companies' folders.
+- A question is listed when a report says it was asked in an online assessment
+  (`companyReports` in the [public API](https://trueinterview.io/developers/api): one
+  company, one round, one date per entry). One row is one question: a question reported
+  in several companies' assessments has one row in the README that names them all, and
+  one row in each of those companies' folders, with that company's own date.
+- A company that asked a listed question in another round is not counted for it. Its
+  folder lists the question under "Also asked at", with the round.
 - The README, `questions/`, `formats/`, `levels/` and `platforms/` hold the same rows,
   newest first, cut in different ways. `companies/<company>/README.md` and
   `companies/<company>/oa.csv` hold one company's rows. `data/questions.csv` and
   `data/questions.jsonl` hold every row.
 - **Last reported** is the day of the most recent report. When only the month is known,
-  the month is shown, never a day; when neither is known, the cell is empty. A day that
-  a large part of the catalog shares is a bulk edit, not a report, and is not shown.
+  the month is shown, never a day; when neither is known, the cell is empty.
+- On a catalog without `companyReports`, the question's own rounds, companies and month
+  are used, the pages say what that means, and a day that a large part of the catalog
+  shares is taken for a bulk edit, not a report.
 - Format covers every kind of item an assessment can hold: coding, SQL, object-oriented
   design, AI coding, system design, debugging, probability, statistics, machine learning,
   CS fundamentals, product cases and behavioral or work-style items.
