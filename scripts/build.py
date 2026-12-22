@@ -13,6 +13,7 @@ One row is one question, with every company that asked it:
     platforms/<platform>.md        ... one assessment platform per page
     companies/<key>/README.md      ... one company per folder, with its own dates
     companies/<key>/oa.csv         that company's rows as data
+    companies/<old key>/README.md  where a renamed folder went
     data/questions.csv|jsonl       every row as data
 
 A list longer than one page continues on ``<name>-2.md``. Only questions
@@ -31,7 +32,7 @@ from collections.abc import Callable
 from dataclasses import replace
 from datetime import date
 
-from labels import slugify
+from labels import MOVED_FOLDERS, company_key, slugify
 from model import (
     DIFFICULTY_SHORT,
     FORMATS,
@@ -389,6 +390,11 @@ def build_company(key: str, name: str, questions: list[Question], others: list[Q
     return files
 
 
+def moved_page(key: str, name: str) -> str:
+    """What stays at the address a company's folder had before."""
+    return f"{GENERATED}\n\n# {esc(name)} OA Questions\n\nThis page is now at [companies/{key}](../{key}/README.md).\n"
+
+
 #: What the rows of a cut have in common, and the columns that still tell them apart.
 CUTS = {
     "formats": ("{label} questions reported in online assessments", ("Company", "OA question", "Last reported", "Difficulty", "Level")),
@@ -532,10 +538,13 @@ def build(catalog: Catalog, today: date) -> dict[str, str]:
         for name, label, rows in pages:
             files.update(build_cut(directory, name, label, rows, today))
     hubs = hub_keys(catalog)
-    for key in sorted({*groups, *others}):
-        name = (groups.get(key) or others[key])[0]
+    names = {key: name for side in (others, groups) for key, (name, _) in side.items()}
+    for key in sorted(names):
         rows, elsewhere = (side.get(key, ("", []))[1] for side in (groups, others))
-        files.update(build_company(key, name, rows, elsewhere, today, key in hubs, catalog.attributed))
+        files.update(build_company(key, names[key], rows, elsewhere, today, key in hubs, catalog.attributed))
+    for old in MOVED_FOLDERS:
+        if (key := company_key(old)) in names:
+            files[f"companies/{old}/README.md"] = moved_page(key, names[key])
     files.update(build_data(questions, today))
     return files
 

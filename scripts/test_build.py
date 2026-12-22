@@ -141,6 +141,16 @@ class OnlyOA(unittest.TestCase):
             if path.startswith("companies/"):
                 self.assertRegex(path, r"^companies/[a-z0-9-]+/(README\.md|oa\.csv)$")
 
+    def test_a_folder_that_moved_leaves_a_page_that_says_where(self):
+        snap = snapshot()
+        snap["questions"] = [q("shared", ["jumptrading"], reported="2026-10-01")]
+        files = render(snap)
+        self.assertEqual({path for path in files if path.startswith("companies/")},
+                         {"companies/jump-trading/README.md", "companies/jump-trading/oa.csv", "companies/jumptrading/README.md"})
+        self.assertIn("[companies/jump-trading](../jump-trading/README.md)", files["companies/jumptrading/README.md"])
+        self.assertIn("from 1 companies", files["README.md"])
+        self.assertEqual(sync.broken_links(files), [])
+
 
 class CompanyFiles(unittest.TestCase):
     def test_csv_columns(self):
@@ -336,6 +346,11 @@ class Reports(unittest.TestCase):
     def test_a_reported_round_with_no_company_on_record_keeps_its_row(self):
         files = self.render(*[q(f"known-{i}", ["other"]) for i in range(9)], q("older", ["acme"], reported="2026-06-03", companyReports=[]))
         self.assertEqual([r[6] for r in rows_of(files["companies/acme/oa.csv"])[1:]], ["2026-06"])
+
+    def test_without_reports_of_its_own_a_question_counts_for_all_its_companies(self):
+        # Known to be asked in an assessment and by both: better than no row.
+        files = self.render(*[q(f"known-{i}", ["other"]) for i in range(9)], q("older", ["acme", "globex"], reported="2026-06-03", companyReports=[]))
+        self.assertEqual([r[0] for key in ("acme", "globex") for r in rows_of(files[f"companies/{key}/oa.csv"])[1:]], ["Older", "Older"])
 
     def test_a_field_still_being_filled_in_is_not_used_yet(self):
         rows = [q("filled", ["acme"], reported="2026-10-01"), q("waiting", ["acme"], companyReports=[]),
