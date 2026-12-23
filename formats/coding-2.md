@@ -2,13 +2,12 @@
 
 # Coding OA Questions (2026)
 
-1,795 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
+1,794 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
 [← Newer](coding.md) · Page 2 of 2
 
 | Company | OA question | Last reported | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [JPMorgan](../companies/jpmorgan/README.md) | [Maximum Information (DA)](https://trueinterview.io/questions/jpmorgan-maximum-information--de7bf7a4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 10, 2024 | Medium | Intern |
 | [Juspay](../companies/juspay/README.md) | [Converging Maze: Largest Sum Cycle](https://trueinterview.io/questions/juspay-converging-maze-largest-sum-cycle--a5f95e94?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 27, 2024 | Medium | New grad |
 | [Juspay](../companies/juspay/README.md) | [Converging Maze: Nearest meeting cell](https://trueinterview.io/questions/juspay-nearest-meeting-cell--57c7e5e5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 27, 2024 | Medium | New grad |
 | [Cisco](../companies/cisco/README.md) | [Process Queries to Find Critical Nodes](https://trueinterview.io/questions/cisco-process-queries-to-find-critical-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 25, 2024 | Hard | Mid, Senior |

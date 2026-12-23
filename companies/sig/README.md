@@ -4,7 +4,7 @@
 
 [Practice SIG OA questions on TrueInterview →](https://trueinterview.io/problems/company/sig?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-26 online assessment questions reported at SIG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+25 online assessment questions reported at SIG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🔥 last 14 days: 1 · 🆕 last 45 days: 16
 
@@ -32,7 +32,6 @@
 | [Probability Two Randomly Started Flower Bloom Periods Overlap](https://trueinterview.io/questions/probability-two-randomly-started-flower-bloom-periods-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 19, 2026 | Probability | - | Intern, New grad | Quantitative Finance | - |
 | [Probability You Picked the Strongest Cat Given Your Cat Lost the Race](https://trueinterview.io/questions/probability-you-picked-the-strongest-cat-given-your-cat-lost-the-race?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 19, 2026 | Probability | - | New grad, Mid | Quantitative Finance | - |
 | [Count Equal-Difference Triples After Each Add or Remove-All Operation](https://trueinterview.io/questions/count-equal-difference-triples-after-each-add-or-remove-all-operation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2026 | Coding | Hard | Mid, Senior | Software Engineer | [Capital One](../capital-one/README.md) |
-| [Compute the Probability Two Bloom Intervals Overlap](https://trueinterview.io/questions/compute-the-probability-two-bloom-intervals-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 16, 2026 | Probability | - | Intern, New grad | Quantitative Finance | - |
 | [Find a Green Triangle's Weight in a Balanced Mobile](https://trueinterview.io/questions/find-a-green-triangles-weight-in-a-balanced-mobile?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 16, 2026 | Probability | - | Intern, New grad | Quantitative Finance | - |
 | [Grid Paths Avoiding a Closed Point](https://trueinterview.io/questions/susquehanna-grid-paths-avoiding-closed-point--4f51c86a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad, Mid | - | - |
 | [Lines of Two Kinds of Cookies](https://trueinterview.io/questions/susquehanna-two-kind-cookie-lines--be72e58a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - | - |

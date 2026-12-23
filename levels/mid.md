@@ -2,7 +2,7 @@
 
 # Mid OA Questions (2026)
 
-960 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
+959 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 14 · 🆕 last 45 days: 75
 
@@ -542,7 +542,6 @@
 | [Uber](../companies/uber/README.md) | [Making a Large Island](https://trueinterview.io/questions/making-a-large-island?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 7, 2026 | Coding | Medium |
 | [Citadel](../companies/citadel/README.md) | [Find Earliest Available Meeting Slot](https://trueinterview.io/questions/find-earliest-available-meeting-slot?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 5, 2026 | Coding | Medium |
 | [ByteDance](../companies/bytedance/README.md) | [Local maximum on a 1-D stream](https://trueinterview.io/questions/codesignal-ml-rs-oa-local-maximum-on-a-1-d-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Coding | Medium |
-| [HubSpot](../companies/hubspot/README.md) | [Maximum Concurrent Calls](https://trueinterview.io/questions/maximum-concurrent-calls?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | Coding | Medium |
 | [Akuna Capital](../companies/akuna-capital/README.md), [JPMorgan](../companies/jpmorgan/README.md), [Postman](../companies/postman/README.md) | [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 27, 2025 | Coding | Medium |
 | [Google](../companies/google/README.md) | [Count Divisible Coin Selections](https://trueinterview.io/questions/google-count-divisible-coin-selections--c799462a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 24, 2025 | Coding | Hard |
 | [Google](../companies/google/README.md) | [Minimum Town Sum Difference](https://trueinterview.io/questions/google-minimum-town-sum-difference--3e4afc22?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 24, 2025 | Coding | Medium |

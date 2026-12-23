@@ -2,7 +2,7 @@
 
 # Coding OA Questions (2026)
 
-1,795 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
+1,794 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 30 · 🆕 last 45 days: 126
 
@@ -910,7 +910,6 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [ByteDance](../companies/bytedance/README.md) | [k-Means from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Medium | New grad, Senior |
 | [ByteDance](../companies/bytedance/README.md) | [Local maximum on a 1-D stream](https://trueinterview.io/questions/codesignal-ml-rs-oa-local-maximum-on-a-1-d-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Medium | Intern, New grad, Mid |
 | [ByteDance](../companies/bytedance/README.md) | [ML Multiple-Choice + Coding OA (Confusion Matrix, Tree Impurity, GBM vs RF)](https://trueinterview.io/questions/codesignal-ml-rs-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Hard | New grad |
-| [HubSpot](../companies/hubspot/README.md) | [Maximum Concurrent Calls](https://trueinterview.io/questions/maximum-concurrent-calls?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | Medium | New grad, Mid, Senior |
 | [Akuna Capital](../companies/akuna-capital/README.md), [JPMorgan](../companies/jpmorgan/README.md), [Postman](../companies/postman/README.md) | [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 27, 2025 | Medium | Intern, New grad, Mid |
 | [Citadel](../companies/citadel/README.md) | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 25, 2025 | Medium | New grad |
 | [Intuit](../companies/intuit/README.md) | [Total Cost to Convert All Substrings into Palindromes](https://trueinterview.io/questions/dna-substring-palindrome-cost-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 25, 2025 | Medium | New grad |
@@ -1284,5 +1283,6 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [HyperVerge](../companies/hyperverge/README.md) | [Reach a Given Number](https://trueinterview.io/questions/hyperverge-reach-a-given-number--6bf4ab96?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 18, 2024 | Medium | New grad, Mid, Senior |
 | [Google](../companies/google/README.md) | [Max Subarray Filled With Zeros](https://trueinterview.io/questions/google-max-subarray-filled-with-zeros?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 17, 2024 | Hard | Mid, Senior |
 | [Moveworks](../companies/moveworks/README.md), [MathWorks](../companies/mathworks/README.md) | [Good Strings](https://trueinterview.io/questions/mathworks-good-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2024 | Medium | New grad, Mid, Senior |
+| [JPMorgan](../companies/jpmorgan/README.md) | [Maximum Information (DA)](https://trueinterview.io/questions/jpmorgan-maximum-information--de7bf7a4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 10, 2024 | Medium | Intern |
 
 Page 1 of 2 · [Older →](coding-2.md)

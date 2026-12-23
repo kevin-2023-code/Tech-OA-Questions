@@ -2,7 +2,7 @@
 
 # Senior OA Questions (2026)
 
-563 online assessment questions reported at Senior level, newest first. Back to [all questions](../README.md).
+562 online assessment questions reported at Senior level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 6 · 🆕 last 45 days: 39
 
@@ -294,7 +294,6 @@
 | [Citadel](../companies/citadel/README.md) | [Find Earliest Available Meeting Slot](https://trueinterview.io/questions/find-earliest-available-meeting-slot?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 5, 2026 | Coding | Medium |
 | [ByteDance](../companies/bytedance/README.md) | [k-Means from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Coding | Medium |
 | [DoorDash](../companies/doordash/README.md) | [Design a multi-channel notification system](https://trueinterview.io/questions/design-a-multi-channel-notification-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | System design | Medium |
-| [HubSpot](../companies/hubspot/README.md) | [Maximum Concurrent Calls](https://trueinterview.io/questions/maximum-concurrent-calls?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | Coding | Medium |
 | [Oracle](../companies/oracle/README.md) | [First Balanced Removal Index](https://trueinterview.io/questions/oracle-first-balanced-removal-index--d87d3121?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 22, 2025 | Coding | Medium |
 | [Microsoft](../companies/microsoft/README.md) | [Design a replicated key-value store with quorums](https://trueinterview.io/questions/design-a-replicated-key-value-store-with-quorums?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 17, 2025 | System design | Medium |
 | [Microsoft](../companies/microsoft/README.md) | [Design device telemetry pipeline for real-time and batch](https://trueinterview.io/questions/design-device-telemetry-pipeline-for-real-time-and-batch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 17, 2025 | System design | Hard |

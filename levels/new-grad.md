@@ -2,7 +2,7 @@
 
 # New grad OA Questions (2026)
 
-1,368 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
+1,366 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 19 · 🆕 last 45 days: 92
 
@@ -423,7 +423,6 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Concentric AI](../companies/concentric-ai/README.md) | [Maximum Profit Under a Bitwise OR Limit](https://trueinterview.io/questions/concentric-ai-maximum-profit-under-or-limit--94a16e0b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 17, 2026 | Coding | Hard |
 | [BlackRock](../companies/blackrock/README.md) | [Road Trip (Analyst Program :P](https://trueinterview.io/questions/blackrock-calculate-distance--5526105f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 17, 2026 | Coding | Easy |
 | [Optiver](../companies/optiver/README.md) | [Zap-N Reaction & Memory Mini-Games](https://trueinterview.io/questions/zap-n-reaction-games?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 17, 2026 | Probability | - |
-| [SIG](../companies/sig/README.md) | [Compute the Probability Two Bloom Intervals Overlap](https://trueinterview.io/questions/compute-the-probability-two-bloom-intervals-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 16, 2026 | Probability | - |
 | [SIG](../companies/sig/README.md) | [Find a Green Triangle's Weight in a Balanced Mobile](https://trueinterview.io/questions/find-a-green-triangles-weight-in-a-balanced-mobile?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 16, 2026 | Probability | - |
 | [Arm](../companies/arm/README.md) | [Count Targets Formed by K Consecutive Positive Integers](https://trueinterview.io/questions/arm-count-k-consecutive-sum-targets--3abc9a68?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2026 | Coding | Medium |
 | [Salesforce](../companies/salesforce/README.md) | [Determine Whether a Date Falls on a Weekend](https://trueinterview.io/questions/salesforce-determine-whether-a-date-falls-on-a-weekend?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2026 | Coding | Easy |
@@ -736,7 +735,6 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [ByteDance](../companies/bytedance/README.md) | [k-Means from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Coding | Medium |
 | [ByteDance](../companies/bytedance/README.md) | [Local maximum on a 1-D stream](https://trueinterview.io/questions/codesignal-ml-rs-oa-local-maximum-on-a-1-d-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Coding | Medium |
 | [ByteDance](../companies/bytedance/README.md) | [ML Multiple-Choice + Coding OA (Confusion Matrix, Tree Impurity, GBM vs RF)](https://trueinterview.io/questions/codesignal-ml-rs-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Coding | Hard |
-| [HubSpot](../companies/hubspot/README.md) | [Maximum Concurrent Calls](https://trueinterview.io/questions/maximum-concurrent-calls?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | Coding | Medium |
 | [Akuna Capital](../companies/akuna-capital/README.md), [JPMorgan](../companies/jpmorgan/README.md), [Postman](../companies/postman/README.md) | [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 27, 2025 | Coding | Medium |
 | [Citadel](../companies/citadel/README.md) | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 25, 2025 | Coding | Medium |
 | [Intuit](../companies/intuit/README.md) | [Total Cost to Convert All Substrings into Palindromes](https://trueinterview.io/questions/dna-substring-palindrome-cost-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 25, 2025 | Coding | Medium |
@@ -1313,5 +1311,7 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Intuit](../companies/intuit/README.md) | [Complement the Significant Binary Digits](https://trueinterview.io/questions/intuit-integer-complement--135add1d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 8, 2016 | Coding | Easy |
 | [Intuit](../companies/intuit/README.md) | [Count Pasture Animal Arrangements](https://trueinterview.io/questions/intuit-pasture-animal-arrangements--ffecd907?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 8, 2016 | Coding | Medium |
 | [Intuit](../companies/intuit/README.md) | [Minimum Insertion Steps to Make a String Palindrome](https://trueinterview.io/questions/infosys-minimum-insertion-steps-to-make-palindrome--d67f0783?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 8, 2016 | Coding | Medium |
+| [Indeed](../companies/indeed/README.md) | [Fewest Pointer Changes to Make Every Node Good](https://trueinterview.io/questions/indeed-good-node-pointer-changes--69b01269?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 10, 2015 | Coding | Hard |
+| [Indeed](../companies/indeed/README.md) | [Most Money from One Stock Trade](https://trueinterview.io/questions/indeed-stock-trade-whole-shares--54c0edef?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2015 | Coding | Medium |
 
 Page 1 of 2 · [Older →](new-grad-2.md)

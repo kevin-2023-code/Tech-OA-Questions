@@ -2,7 +2,7 @@
 
 # Probability OA Questions (2026)
 
-27 Probability questions reported in online assessments, newest first. Back to [all questions](../README.md).
+26 Probability questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
 🆕 last 45 days: 4
 
@@ -21,7 +21,6 @@
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Integrate a Two-Sided Exponential Density](https://trueinterview.io/questions/integrate-a-two-sided-exponential-density?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2026 | Mid |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Math and Probability Multiple Choice Bank](https://trueinterview.io/questions/quant-oa-math-probability-bank?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Intern, New grad |
 | [Optiver](../companies/optiver/README.md) | [Zap-N Reaction & Memory Mini-Games](https://trueinterview.io/questions/zap-n-reaction-games?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 17, 2026 | Intern, New grad, Mid |
-| [SIG](../companies/sig/README.md) | [Compute the Probability Two Bloom Intervals Overlap](https://trueinterview.io/questions/compute-the-probability-two-bloom-intervals-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 16, 2026 | Intern, New grad |
 | [SIG](../companies/sig/README.md) | [Find a Green Triangle's Weight in a Balanced Mobile](https://trueinterview.io/questions/find-a-green-triangles-weight-in-a-balanced-mobile?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 16, 2026 | Intern, New grad |
 | [Optiver](../companies/optiver/README.md) | [Beat the Odds — Probability Test](https://trueinterview.io/questions/beat-the-odds-probability?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 16, 2026 | Intern, New grad, Mid |
 | [Optiver](../companies/optiver/README.md) | [Likelihood / Event-Ordering Test](https://trueinterview.io/questions/likelihood-ordering-test?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 16, 2026 | New grad |

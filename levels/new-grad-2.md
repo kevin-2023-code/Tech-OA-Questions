@@ -2,14 +2,12 @@
 
 # New grad OA Questions (2026)
 
-1,368 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
+1,366 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
 [← Newer](new-grad.md) · Page 2 of 2
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
-| [Indeed](../companies/indeed/README.md) | [Fewest Pointer Changes to Make Every Node Good](https://trueinterview.io/questions/indeed-good-node-pointer-changes--69b01269?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 10, 2015 | Coding | Hard |
-| [Indeed](../companies/indeed/README.md) | [Most Money from One Stock Trade](https://trueinterview.io/questions/indeed-stock-trade-whole-shares--54c0edef?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2015 | Coding | Medium |
 | [Morgan Stanley](../companies/morgan-stanley/README.md) | [Maximum Meetings from Start Times and Durations](https://trueinterview.io/questions/morgan-stanley-maximum-meetings--3dff2a63?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2015 | Coding | Medium |
 | [Morgan Stanley](../companies/morgan-stanley/README.md) | [Numbers Without Consecutive Binary Ones](https://trueinterview.io/questions/morgan-stanley-numbers-without-consecutive-ones--5dcf1775?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2015 | Coding | Medium |
 | [Intuit](../companies/intuit/README.md) | [Chemical Reaction Prefix Maxima](https://trueinterview.io/questions/intuit-chemical-reaction-prefix-maxima--4351e759?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 3, 2015 | Coding | Easy |

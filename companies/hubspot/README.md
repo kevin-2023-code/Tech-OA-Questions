@@ -4,7 +4,7 @@
 
 [Practice HubSpot OA questions on TrueInterview →](https://trueinterview.io/problems/company/hubspot?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-10 online assessment questions reported at HubSpot, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+9 online assessment questions reported at HubSpot, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -14,7 +14,6 @@
 | [Best Meeting Date by Country](https://trueinterview.io/questions/best-meeting-date-by-country?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 19, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
 | [Company Role Assignment](https://trueinterview.io/questions/company-role-assignment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 19, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
 | [Concurrent Calls](https://trueinterview.io/questions/concurrent-calls?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 19, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
-| [Maximum Concurrent Calls](https://trueinterview.io/questions/maximum-concurrent-calls?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | Coding | Medium | New grad, Mid, Senior | Data Scientist | - | - |
 | [In-Memory Database with TTL and Versioning](https://trueinterview.io/questions/oa-in-memory-database-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2025 | OOD / LLD | Hard | Intern, New grad | Backend Engineer | HackerRank | - |
 | [Cloud Storage System (4 Levels)](https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2025 | OOD / LLD | Hard | New grad, Mid, Senior | Software Engineer | - | [Airbnb](../airbnb/README.md), [The Trade Desk](../the-trade-desk/README.md), [Coinbase](../coinbase/README.md), [eBay](../ebay/README.md) |
 | [Design In-memory Database with Backup](https://trueinterview.io/questions/design-in-memory-database-with-backup-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 17, 2025 | OOD / LLD | Easy | Intern, New grad, Mid | Backend Engineer | - | [Anthropic](../anthropic/README.md), [Coinbase](../coinbase/README.md), [Microsoft AI](../microsoft-ai/README.md), [Ramp](../ramp/README.md) |

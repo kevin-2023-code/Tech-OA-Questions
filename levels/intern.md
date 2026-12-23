@@ -2,7 +2,7 @@
 
 # Intern OA Questions (2026)
 
-684 online assessment questions reported at Intern level, newest first. Back to [all questions](../README.md).
+683 online assessment questions reported at Intern level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 14 · 🆕 last 45 days: 57
 
@@ -220,7 +220,6 @@
 | [Optiver](../companies/optiver/README.md) | [Design Squirrel Nut Tracker](https://trueinterview.io/questions/squirrel-nut-storage?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 17, 2026 | OOD / LLD | Medium |
 | [BlackRock](../companies/blackrock/README.md) | [Road Trip (Analyst Program :P](https://trueinterview.io/questions/blackrock-calculate-distance--5526105f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 17, 2026 | Coding | Easy |
 | [Optiver](../companies/optiver/README.md) | [Zap-N Reaction & Memory Mini-Games](https://trueinterview.io/questions/zap-n-reaction-games?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 17, 2026 | Probability | - |
-| [SIG](../companies/sig/README.md) | [Compute the Probability Two Bloom Intervals Overlap](https://trueinterview.io/questions/compute-the-probability-two-bloom-intervals-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 16, 2026 | Probability | - |
 | [SIG](../companies/sig/README.md) | [Find a Green Triangle's Weight in a Balanced Mobile](https://trueinterview.io/questions/find-a-green-triangles-weight-in-a-balanced-mobile?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 16, 2026 | Probability | - |
 | [IBM](../companies/ibm/README.md) | [Minimum Steps on a Circular Letter Dial](https://trueinterview.io/questions/ibm-minimum-steps-on-circular-letter-dial--0696f139?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2026 | Coding | Easy |
 | [BlackRock](../companies/blackrock/README.md) | [Set Intersection](https://trueinterview.io/questions/blackrock-set-intersection--d1c51ccd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2026 | Coding | Easy |
