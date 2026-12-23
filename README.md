@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions reported at tech companies, with the date each was last reported. One row per question, with every company that asked it.
 
-**2,045 OA questions from 290 companies. Updated Dec 22, 2026.**
+**2,045 OA questions from 290 companies. Updated Dec 23, 2026.**
 
 **Company:** [Amazon](companies/amazon/README.md) 111 · [ZipRecruiter](companies/ziprecruiter/README.md) 89 · [Capital One](companies/capital-one/README.md) 71 · [Intuit](companies/intuit/README.md) 71 · [Microsoft](companies/microsoft/README.md) 61 · [Adobe](companies/adobe/README.md) 52 · [Visa](companies/visa/README.md) 52 · [Google](companies/google/README.md) 50 · [IBM](companies/ibm/README.md) 50 · [JPMorgan](companies/jpmorgan/README.md) 50 · [Stripe](companies/stripe/README.md) 47 · [Expedia](companies/expedia/README.md) 46 · [ByteDance](companies/bytedance/README.md) 42 · [Goldman Sachs](companies/goldman-sachs/README.md) 42 · [Salesforce](companies/salesforce/README.md) 41
 
