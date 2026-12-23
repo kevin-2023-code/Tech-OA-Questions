@@ -36,12 +36,14 @@ from labels import MOVED_FOLDERS, company_key, slugify
 from model import (
     DIFFICULTY_SHORT,
     FORMATS,
+    FRESH,
     LEVEL_SHORT,
     LEVELS,
     ROUND_SHORT,
     ROUNDS,
     Catalog,
     Question,
+    fresh_mark,
     last_reported,
     newest_first,
     readable_date,
@@ -167,13 +169,36 @@ def rounds_at(q: Question, key: str) -> str:
     return ", ".join(ROUND_SHORT[round_] for round_ in ROUNDS if round_ in named)
 
 
+def dated_cell(q: Question, today: date) -> str:
+    """The date of the last report, with its mark when it is recent."""
+    return f"{fresh_mark(q, today)} {readable_date(last_reported(q, today))}".strip()
+
+
+def fresh_legend(questions: list[Question], today: date) -> str:
+    """What the marks on these rows mean, with how many rows carry each. Empty
+    when no row carries one."""
+    marks = [fresh_mark(q, today) for q in questions]
+    parts, reached = [], 0
+    for days, mark in FRESH:
+        reached += marks.count(mark)
+        if mark in marks:
+            parts.append(f"{mark} last {days} days: {num(reached)}")
+    return " · ".join(parts)
+
+
+def legend(questions: list[Question], today: date) -> list[str]:
+    """The legend as the lines of a page: itself and a blank one, or nothing."""
+    text = fresh_legend(questions, today)
+    return [text, ""] if text else []
+
+
 #: The columns a table can have: ``heading -> cell(question, page path, today)``.
 #: The last three are for a company's own page and read its key from the path.
 CELLS: dict[str, Callable[[Question, str, date], str]] = {
     "Company": lambda q, path, today: company_links(q, path),
     "OA question": lambda q, path, today: f"[{esc(q.title)}]({site_link(q.url)})",
     "Question": lambda q, path, today: f"[{esc(q.title)}]({site_link(q.url)})",
-    "Last reported": lambda q, path, today: readable_date(last_reported(q, today)),
+    "Last reported": lambda q, path, today: dated_cell(q, today),
     "Format": lambda q, path, today: FORMATS[q.format],
     "Difficulty": lambda q, path, today: DIFFICULTY_SHORT.get(q.difficulty or "", q.difficulty or ""),
     "Level": lambda q, path, today: ", ".join(LEVEL_SHORT[level] for level in q.levels),
@@ -184,13 +209,16 @@ CELLS: dict[str, Callable[[Question, str, date], str]] = {
     "OA reported at": lambda q, path, today: company_links(q, path),
 }
 
+#: The same cells without the marks, which are for reports of an assessment.
+PLAIN_CELLS = {**CELLS, "Last reported": lambda q, path, today: readable_date(last_reported(q, today))}
 
-def table(questions: list[Question], columns: tuple[str, ...], path: str, today: date) -> list[str]:
+
+def table(questions: list[Question], columns: tuple[str, ...], path: str, today: date, cells: dict = CELLS) -> list[str]:
     """The lines of one table: header, rule, a line per question."""
     return [
         "| " + " | ".join(columns) + " |",
         "| " + " | ".join(":--" for _ in columns) + " |",
-        *("| " + " | ".join(CELLS[column](q, path, today) or "-" for column in columns) + " |" for q in questions),
+        *("| " + " | ".join(cells[column](q, path, today) or "-" for column in columns) + " |" for q in questions),
     ]
 
 
@@ -237,6 +265,13 @@ def also_asked(questions: list[Question], today: date) -> Groups:
 def company_order(groups: Groups) -> list[str]:
     """Most OA questions first, then by name, then by key so ties never move."""
     return sorted(groups, key=lambda key: (-len(groups[key][1]), groups[key][0].lower(), key))
+
+
+def reported_lately(groups: Groups, today: date) -> list[tuple[str, int]]:
+    """``[(company key, questions)]``: the companies whose assessment was
+    reported in the shortest window of FRESH, the busiest first."""
+    counts = {key: sum(fresh_mark(q, today) == FRESH[0][1] for q in rows) for key, (_, rows) in groups.items()}
+    return sorted(((key, n) for key, n in counts.items() if n), key=lambda pair: (-pair[1], groups[pair[0]][0].lower(), pair[0]))
 
 
 def cuts(questions: list[Question]) -> dict[str, list[tuple[str, str, list[Question]]]]:
@@ -308,6 +343,8 @@ def list_pages(
             GENERATED,
             "",
             *head(n, path),
+            # Counted over the whole list, and only where a row carries a mark.
+            *(legend(questions, today) if legend(rows, today) else []),
             *nav,
             *(table(rows, columns, path, today) if rows else []),
             *(["", *nav[:1]] if nav else []),
@@ -381,7 +418,7 @@ def build_company(key: str, name: str, questions: list[Question], others: list[Q
             "",
             f"Asked at {company} in another round, or in a round the report does not name, and in the online assessment of the companies listed.",
             "",
-            *table(others, ("Question", "Last reported", "Round", "Format", "OA reported at"), path, today),
+            *table(others, ("Question", "Last reported", "Round", "Format", "OA reported at"), path, today, PLAIN_CELLS),
         ]
 
     files = list_pages(lambda n: f"{folder}/README.md" if n == 1 else f"{folder}/page-{n}.md", questions, tuple(columns), today, head, foot)
@@ -461,6 +498,9 @@ def build_list(questions: list[Question], groups: Groups, today: date, attribute
     ranked = company_order(groups)
     alphabetical = sorted(groups, key=lambda key: (groups[key][0].lower(), key))
     nav = [f"**Company:** {' · '.join(company(key) for key in ranked[:TOP_COMPANIES])}", ""]
+    if lately := reported_lately(groups, today):
+        links = [f"[{esc(groups[key][0])}](companies/{key}/README.md) {num(count)}" for key, count in lately[:TOP_COMPANIES]]
+        nav += [f"**{FRESH[0][1]} Last {FRESH[0][0]} days:** {' · '.join(links)}", ""]
     for title, (directory, pages) in zip(("Format", "Level", "Platform"), cuts(questions).items()):
         if pages:
             nav += [f"**{title}:** " + " · ".join(f"[{esc(label)}]({directory}/{name}.md) {num(len(rows))}" for name, label, rows in pages), ""]
