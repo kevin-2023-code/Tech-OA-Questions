@@ -441,7 +441,7 @@ def season(today: date) -> str:
 COLUMN_NOTES = {
     True: (
         "every company whose online assessment the question was reported in, most recent first.",
-        "the date of its most recent report in an online assessment.",
+        "the date of its most recent report that names an online assessment.",
     ),
     False: (
         "every company that asked the question, in its online assessment or in a later round.",
