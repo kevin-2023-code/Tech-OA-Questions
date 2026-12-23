@@ -226,7 +226,7 @@ class Readme(unittest.TestCase):
         self.assertEqual(rows[0], ["Company", "OA question", "Last reported", "Format", "Level"])
         self.assertEqual(len(rows) - 1, 10)
         self.assertEqual([row[2] for row in rows[1:]],
-                         ["Oct 5, 2026", "Oct 1, 2026", "Sep 1, 2026", "Sep 2026", "Aug 2026", "Jul 2, 2026", "Jun 10, 2026", "Apr 2026", "-", "-"])
+                         ["🔥 Oct 5, 2026", "🔥 Oct 1, 2026", "🆕 Sep 1, 2026", "🆕 Sep 2026", "Aug 2026", "Jul 2, 2026", "Jun 10, 2026", "Apr 2026", "-", "-"])
 
     def test_a_question_at_several_companies_is_one_row_naming_them_all(self):
         rows = [row for row in table(render()["README.md"]) if "Lru Cache" in row[1]]
@@ -263,7 +263,7 @@ class Readme(unittest.TestCase):
         readme = render()["README.md"]
         for banned in ("hourly", "every hour", "![", ".svg"):
             self.assertNotIn(banned, readme)
-        self.assertTrue(all(ord(ch) < 0x2000 or ch in "–→←" for ch in readme), "no emoji")
+        self.assertTrue(all(ord(ch) < 0x2000 or ch in "–→←🔥🆕" for ch in readme), "no emoji but the two marks")
 
     def test_sibling_is_linked_once_and_the_site_only_from_questions(self):
         readme = render()["README.md"]
@@ -296,6 +296,38 @@ class Dates(unittest.TestCase):
         self.assertEqual(model.readable_date(""), "")
 
 
+class FreshMarks(unittest.TestCase):
+    """🔥 for the last 14 days, 🆕 for the last 45, on every page and in no data file."""
+
+    def render(self, *dates):
+        snap = snapshot()
+        snap["questions"] = [q(f"asked-{i}", ["acme"], companyReports=[report("acme", "oa", last)]) for i, last in enumerate(dates)]
+        return render(snap)
+
+    def test_the_edges_of_both_windows(self):
+        files = self.render("2026-10-11", "2026-09-27", "2026-09-26", "2026-08-27", "2026-08-26", None)
+        marks = ["".join(re.findall("🔥|🆕", row[2])) for row in table(files["README.md"])[1:]]
+        self.assertEqual(marks, ["🔥", "🔥", "🆕", "🆕", "", ""])
+        for page in ("README.md", "companies/acme/README.md", "formats/coding.md"):
+            self.assertIn("\n🔥 last 14 days: 2 · 🆕 last 45 days: 4\n", files[page])
+        self.assertNotRegex(files["companies/acme/oa.csv"] + files["data/questions.csv"] + files["data/questions.jsonl"], "🔥|🆕")
+
+    def test_a_month_counts_from_its_first_day(self):
+        # October 11: all of October is inside 14 days and all of September inside 45, August is not.
+        rows = table(self.render("2026-10", "2026-09", "2026-08")["README.md"])[1:]
+        self.assertEqual([row[2] for row in rows], ["🔥 Oct 2026", "🆕 Sep 2026", "Aug 2026"])
+
+    def test_companies_with_a_fresh_report_are_named_busiest_first(self):
+        snap = snapshot()
+        snap["questions"] = [q(f"n-{i}", [c], companyReports=[report(c, "oa", last)]) for i, (c, last) in enumerate(
+            [("acme", "2026-10-09"), ("stripe", "2026-10-08"), ("stripe", "2026-10-01"), ("citadel", "2026-08-01")])]
+        text = render(snap)["README.md"]
+        self.assertIn("**🔥 Last 14 days:** [Stripe](companies/stripe/README.md) 2 · [Acme](companies/acme/README.md) 1\n", text)
+
+    def test_nothing_recent_means_no_legend_and_no_line(self):
+        self.assertNotRegex(self.render("2026-01-05")["README.md"], "🔥|🆕|ast 14 days")
+
+
 class Reports(unittest.TestCase):
     """Who asked it in which round, and when, stay together."""
 
@@ -308,7 +340,7 @@ class Reports(unittest.TestCase):
         files = self.render(q("shared", ["bloomberg", "amazon", "meta"], companyReports=[
             report("bloomberg", "onsite", "2026-10-05"), report("amazon", "oa", "2026-10-01"), report("bloomberg", "phone-screen", "2026-09"),
             report("meta", None, None)]))
-        self.assertEqual(table(files["README.md"])[1][0::2], ["[Amazon](companies/amazon/README.md)", "Oct 1, 2026", "-"])
+        self.assertEqual(table(files["README.md"])[1][0::2], ["[Amazon](companies/amazon/README.md)", "🔥 Oct 1, 2026", "-"])
         self.assertIn("**1 OA questions from 1 companies.", files["README.md"])
         self.assertNotIn("Bloomberg", files["README.md"] + files["data/questions.csv"])
 
@@ -326,11 +358,11 @@ class Reports(unittest.TestCase):
             report("microsoft", "oa", "2026-08"), report("amazon", "oa", "2026-10-01"), report("microsoft", "onsite", "2026-10-09")]))
         row = table(files["README.md"])[1]
         self.assertEqual(row[0], "[Amazon](companies/amazon/README.md), [Microsoft](companies/microsoft/README.md)")   # most recent first
-        self.assertEqual(row[2], "Oct 1, 2026")
+        self.assertEqual(row[2], "🔥 Oct 1, 2026")
         self.assertEqual(rows_of(files["companies/microsoft/oa.csv"])[1][6], "2026-08")
 
     def test_the_newest_report_wins_and_a_day_beats_its_bare_month(self):
-        for dates, want in ((("2026-09-05", "2026-10"), "Oct 2026"), (("2026-09", "2026-09-05"), "Sep 5, 2026"), ((None, "2026-09"), "Sep 2026")):
+        for dates, want in ((("2026-09-05", "2026-10"), "🔥 Oct 2026"), (("2026-09", "2026-09-05"), "🆕 Sep 5, 2026"), ((None, "2026-09"), "🆕 Sep 2026")):
             files = self.render(q("shared", ["a", "b"], companyReports=[report(c, "oa", d) for c, d in zip("ab", dates)]))
             self.assertEqual(table(files["README.md"])[1][2], want)
 

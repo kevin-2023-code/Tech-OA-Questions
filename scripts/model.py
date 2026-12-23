@@ -316,6 +316,19 @@ def last_reported(q: Question, today: date) -> str:
     return q.seen.isoformat()[: 7 if q.seen_month_only else 10]
 
 
+#: ``(days, mark)``: how recent a report has to be for its row to carry a mark.
+FRESH = ((14, "🔥"), (45, "🆕"))
+
+
+def fresh_mark(q: Question, today: date) -> str:
+    """The mark of a recent report, or ``""``. A month without a day counts from
+    its first day, so a mark never claims more than the report says."""
+    if q.seen is None or q.seen > today:
+        return ""
+    age = (today - q.seen).days
+    return next((mark for days, mark in FRESH if age <= days), "")
+
+
 MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
 
 
