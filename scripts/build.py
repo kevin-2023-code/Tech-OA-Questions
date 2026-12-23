@@ -343,6 +343,8 @@ def list_pages(
             GENERATED,
             "",
             *head(n, path),
+            # Counted over the whole list, and only where a row carries a mark.
+            *(legend(questions, today) if legend(rows, today) else []),
             *nav,
             *(table(rows, columns, path, today) if rows else []),
             *(["", *nav[:1]] if nav else []),
@@ -405,7 +407,7 @@ def build_company(key: str, name: str, questions: list[Question], others: list[Q
                 f"{questions_phrase(len(questions), 'question')} reported at {company} that {verb} asked in online assessments, newest first. "
                 f"The same rows as data: [oa.csv](oa.csv). {back}"
             )
-        return [f"# {company} OA Questions{year_tag(questions, today)}", "", practice_line(key, name, has_hub), "", text, "", *legend(questions, today)]
+        return [f"# {company} OA Questions{year_tag(questions, today)}", "", practice_line(key, name, has_hub), "", text, ""]
 
     def foot(n: int, path: str) -> list[str]:
         if n > 1 or not others:
@@ -449,7 +451,6 @@ def build_cut(directory: str, name: str, label: str, questions: list[Question], 
             "",
             f"{num(len(questions))} {phrase.format(label=esc(label))}, newest first. Back to [all questions]({relative('README.md', path)}).",
             "",
-            *(legend(questions, today) if n == 1 else []),
         ]
 
     return list_pages(lambda n: f"{directory}/{name}.md" if n == 1 else f"{directory}/{name}-{n}.md", questions, columns, today, head)
@@ -529,7 +530,6 @@ def build_list(questions: list[Question], groups: Groups, today: date, attribute
             "",
             "A date without a day means only the month is known. `-` means no date is known.",
             "",
-            *legend(questions, today),
         ]
 
     def foot(n: int, path: str) -> list[str]:

@@ -324,6 +324,15 @@ class FreshMarks(unittest.TestCase):
         text = render(snap)["README.md"]
         self.assertIn("**🔥 Last 14 days:** [Stripe](companies/stripe/README.md) 2 · [Acme](companies/acme/README.md) 1\n", text)
 
+    def test_every_page_with_a_mark_explains_it(self):
+        files = self.render(*["2026-10-01"] * 3000, *["2026-01-05"] * 3000)
+        for first, rest in (("README.md", "questions/page-"), ("formats/coding.md", "formats/coding-"), ("companies/acme/README.md", "companies/acme/page-")):
+            pages = [first, *sorted(p for p in files if p.startswith(rest))]
+            marked = ["🔥" in "\n".join(line for line in files[p].split("\n") if line.startswith("| ")) for p in pages]
+            self.assertGreater(marked.count(True), 1, first)
+            self.assertIn(False, marked, first)
+            self.assertEqual([files[p].count("\n🔥 last 14 days: 3,000\n") for p in pages], [int(m) for m in marked], first)
+
     def test_nothing_recent_means_no_legend_and_no_line(self):
         self.assertNotRegex(self.render("2026-01-05")["README.md"], "🔥|🆕|ast 14 days")
 
