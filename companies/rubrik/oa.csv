@@ -1,6 +1,18 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Remove Duplicates from Sorted Linked List,Coding,,Easy,Mid,Software Engineer,2025-02,https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list
-String Shift,Coding,,Easy,Mid,Software Engineer,2025-02,https://trueinterview.io/questions/rubrik-string-shift
-Delete and Freeze Game,Coding,,Hard,Intern,,,https://trueinterview.io/questions/rubrik-delete-and-freeze-game--d75ccd7a
-Delete K Subsets for Maximum Score,Coding,,Hard,Intern,,,https://trueinterview.io/questions/rubrik-delete-k-subsets-maximum-score--6a73ab42
-Get Minimum Operations to Sort Array,Coding,,Medium,Intern,Software Engineer,,https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array
+Delete and Freeze Game,Coding,,Hard,Intern,,2026-11-14,https://trueinterview.io/questions/rubrik-delete-and-freeze-game--d75ccd7a
+Delete K Subsets for Maximum Score,Coding,,Hard,Intern,,2026-11-14,https://trueinterview.io/questions/rubrik-delete-k-subsets-maximum-score--6a73ab42
+Get Minimum Operations to Sort Array,Coding,,Medium,Intern,Software Engineer,2026-11-14,https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array
+Maximum Group Size by Overlapping Work Intervals (Connectivity via Overlap Paths),Coding,,Medium,New grad,Software Engineer,2026-02-12,https://trueinterview.io/questions/rubrik-maximum-group-size-by-overlapping-work-intervals-connectivity-via
+Validate BFS Order on a Tree Built from Two Parent Vectors,Coding,,Hard,New grad,Software Engineer,2026-02-12,https://trueinterview.io/questions/rubrik-validate-bfs-order-on-a-tree-built-from-two-parent-vectors
+Get Minimum Operations,Coding,,Hard,Mid; Senior,Software Engineer,2024-11-17,https://trueinterview.io/questions/rubrik-get-minimum-operations
+Energy Crisis,Coding,,Hard,Mid; Senior,Software Engineer,2024-09-29,https://trueinterview.io/questions/rubrik-energy-crisis
+Mike and Gems,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2024-09-29,https://trueinterview.io/questions/rubrik-mike-and-gems
+Salvage Humankind,Coding,,Hard,Senior; Staff+,Software Engineer,2024-09-29,https://trueinterview.io/questions/rubrik-salvage-humankind
+Redistribute Megaseeds,Coding,,Hard,Mid; Senior,Software Engineer,2024-09-13,https://trueinterview.io/questions/rubrik-redistribute-megaseeds
+Save the Universe,Coding,,Hard,Mid; Senior,Software Engineer,2024-09-13,https://trueinterview.io/questions/rubrik-save-the-universe
+Bitonic Partitioning,Coding,,Hard,Mid; Senior,Software Engineer,2024-09-08,https://trueinterview.io/questions/rubrik-bitonic-partitioning
+Chain Merge,Coding,,Hard,Mid; Senior,Software Engineer,2024-09-08,https://trueinterview.io/questions/rubrik-chain-merge
+Unaligned Dedupe,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2024-09-08,https://trueinterview.io/questions/rubrik-unaligned-dedupe
+Doing Smart Work,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2024-08-20,https://trueinterview.io/questions/rubrik-doing-smart-work
+Friendship String,Coding,,Hard,Mid; Senior,Software Engineer,2024-08-20,https://trueinterview.io/questions/rubrik-friendship-string
+Maximize Happiness,Coding,,Hard,Mid; Senior,Software Engineer,2024-08-20,https://trueinterview.io/questions/rubrik-maximize-happiness

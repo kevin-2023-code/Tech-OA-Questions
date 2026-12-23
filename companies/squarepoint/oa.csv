@@ -1,20 +1,14 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Longest Increasing Subsequence from Two Arrays,Coding,,Hard,New grad,,2026-10,https://trueinterview.io/questions/squarepoint-longest-subsequence-from-two-arrays--48e914a9
-Maximum Subarray,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-subarray-3
-Resolve Overlapping Price Ranges,Coding,,Medium,New grad,,2026-10,https://trueinterview.io/questions/squarepoint-resolve-overlapping-price-ranges--a64031f2
-Merge Two Sorted Vectors,Coding,,Easy,Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors
-Minimum Idleness After K Flips,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-idleness-after-k-flips
-Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
-Filter Numbers Greater Than the Average,Coding,,Easy,Mid,Quantitative Finance,2026-07,https://trueinterview.io/questions/squarepoint-filter-numbers-greater-than-the-average
-Maximum Occurring Character,Coding,,Easy,New grad; Mid,Software Engineer,2026-07,https://trueinterview.io/questions/sofi-maximum-occurring-character
-Auction Lots with Highest Bids,SQL,,Medium,New grad; Mid; Senior,Data Scientist,2026-05,https://trueinterview.io/questions/auction-lots-with-highest-bids
-Compute EMA Indicators and Detect Crossovers in Pandas,Coding,,Easy,Mid,Quantitative Finance,2026-05,https://trueinterview.io/questions/squarepoint-compute-ema-indicators-and-detect-crossovers-in-pandas
-Counting Words in a Text,Coding,,Easy,New grad,Software Engineer,2026-04,https://trueinterview.io/questions/squarepoint-counting-words-in-a-text
-Maximum Number of Palindromic Strings,Coding,,Medium,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/maximum-palindromic-strings
-Maximum Subarray,Coding,,Easy,New grad; Mid,Software Engineer,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
-Solve two coding assessment tasks,Coding,,Medium,Intern; New grad; Mid,Quantitative Finance,2026-02,https://trueinterview.io/questions/solve-two-coding-assessment-tasks
-Parse payroll file and answer queries,Coding,,Hard,New grad; Mid; Senior,Quantitative Finance,2025-12,https://trueinterview.io/questions/parse-payroll-file-and-answer-queries
-Generate Unique Usernames,Coding,,Medium,New grad,Software Engineer,2025-03,https://trueinterview.io/questions/squarepoint-generate-unique-usernames
-Grasshopper Problem,Coding,,Easy,Mid,Quantitative Finance,2025-03,https://trueinterview.io/questions/squarepoint-grasshopper-problem
-Evaluating Circuit Expressions,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/squarepoint-evaluating-circuit-expressions--72c69d7e
-Match an XOR-Adjusted Sum,Coding,,Medium,New grad,,,https://trueinterview.io/questions/squarepoint-match-xor-adjusted-sum--f595c2f2
+Evaluating Circuit Expressions,Coding,,Medium,New grad; Mid,,2026-07-29,https://trueinterview.io/questions/squarepoint-evaluating-circuit-expressions--72c69d7e
+Auction Lots with Highest Bids,SQL,,Medium,New grad; Mid; Senior,Data Scientist,2026-05-23,https://trueinterview.io/questions/auction-lots-with-highest-bids
+Counting Words in a Text,Coding,,Easy,New grad,Software Engineer,2026-04-13,https://trueinterview.io/questions/squarepoint-counting-words-in-a-text
+Maximize revenue by selling items with diminishing price,Coding,,Medium,New grad,Quantitative Finance,2026-04-13,https://trueinterview.io/questions/squarepoint-maximize-revenue-by-selling-items-with-diminishing-price
+Anagram Sentence Substitutions,Coding,,Medium,Mid,Software Engineer,2026-04-11,https://trueinterview.io/questions/anagram-sentence-substitutions
+Generate Unique Usernames,Coding,,Medium,New grad,Software Engineer,2026-04-11,https://trueinterview.io/questions/squarepoint-generate-unique-usernames
+Minimum Idleness After K Flips,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-04-11,https://trueinterview.io/questions/minimum-idleness-after-k-flips
+Solve two coding assessment tasks,Coding,,Medium,Intern; New grad; Mid,Quantitative Finance,2026-02-23,https://trueinterview.io/questions/solve-two-coding-assessment-tasks
+Parse payroll file and answer queries,Coding,,Hard,New grad; Mid; Senior,Quantitative Finance,2025-12-08,https://trueinterview.io/questions/parse-payroll-file-and-answer-queries
+Match an XOR-Adjusted Sum,Coding,,Medium,New grad,,2025-10-05,https://trueinterview.io/questions/squarepoint-match-xor-adjusted-sum--f595c2f2
+Maximum Number of Palindromic Strings,Coding,,Medium,New grad; Mid,Software Engineer,2025-10-05,https://trueinterview.io/questions/maximum-palindromic-strings
+Longest Increasing Subsequence from Two Arrays,Coding,,Hard,New grad,,2025-10-04,https://trueinterview.io/questions/squarepoint-longest-subsequence-from-two-arrays--48e914a9
+Resolve Overlapping Price Ranges,Coding,,Medium,New grad,,2024-12-12,https://trueinterview.io/questions/squarepoint-resolve-overlapping-price-ranges--a64031f2

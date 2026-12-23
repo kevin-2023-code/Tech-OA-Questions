@@ -4,10 +4,12 @@
 
 [Practice Autodesk OA questions on TrueInterview →](https://trueinterview.io/problems/company/autodesk?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 questions reported at Autodesk that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at Autodesk, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Interleave Array Halves](https://trueinterview.io/questions/autodesk-interleave-array-halves--fd65b725?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Easy | Intern | - | - |
-| [Diagonal Bounce Traversal](https://trueinterview.io/questions/autodesk-diagonal-bounce-traversal--62e94669?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern | - | - |
-| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Mid | Software Engineer | [Capital One](../capital-one/README.md), [Boston Consulting Group](../boston-consulting-group/README.md), [Persona](../persona/README.md), [Uber](../uber/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
+| [Diagonal Bounce Traversal](https://trueinterview.io/questions/autodesk-diagonal-bounce-traversal--62e94669?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 6, 2026 | Coding | Easy | Intern | - | - |
+| [Interleave Array Halves](https://trueinterview.io/questions/autodesk-interleave-array-halves--fd65b725?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 6, 2026 | Coding | Easy | Intern | - | - |
+| [Latest Arrival Time for a Shuttle](https://trueinterview.io/questions/google-latest-shuttle-arrival--f29d62ea?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 6, 2026 | Coding | Hard | New grad, Mid | - | - |
+| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 30, 2026 | Coding | Medium | Mid | Software Engineer | [Boston Consulting Group](../boston-consulting-group/README.md), [Capital One](../capital-one/README.md), [Persona](../persona/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
+| [Timed Cache / Expiring Key-Value Cache](https://trueinterview.io/questions/meta-timed-cache-expiring-key-value-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 18, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Meta](../meta/README.md) |

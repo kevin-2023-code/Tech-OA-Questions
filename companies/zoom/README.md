@@ -4,8 +4,8 @@
 
 [Practice Zoom OA questions on TrueInterview →](https://trueinterview.io/problems/company/zoom?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Zoom that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Zoom, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Stable Parity Partition](https://trueinterview.io/questions/zoom-stable-parity-partition--3bca2a41?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad, Mid | [Bloomberg](../bloomberg/README.md), [EPAM](../epam/README.md) |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Stable Parity Partition](https://trueinterview.io/questions/zoom-stable-parity-partition--3bca2a41?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 13, 2023 | Coding | Easy | New grad, Mid |

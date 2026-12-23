@@ -4,24 +4,39 @@
 
 [Practice InMobi OA questions on TrueInterview →](https://trueinterview.io/problems/company/inmobi?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-17 questions reported at InMobi that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+18 online assessment questions reported at InMobi, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Range Maximum Subarray Sum Queries](https://trueinterview.io/questions/inmobi-range-maximum-subarray-sum-queries--aa42bd5e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Hard | New grad | - |
-| [Check Bipartite Graph](https://trueinterview.io/questions/inmobi-check-bipartite-graph--547fa2a4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - |
-| [Choose One from Each Set to Minimize the Range](https://trueinterview.io/questions/inmobi-minimum-range-selection--a21d186d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad, Mid | - |
-| [Classify a Number Series and Return the Next Term](https://trueinterview.io/questions/inmobi-classify-number-series--a51aa2a6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad, Mid | - |
-| [Connected Components with Divisor Threshold](https://trueinterview.io/questions/inmobi-divisor-threshold-components--7c16ba6c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | - |
-| [Count Subarrays With Given XOR](https://trueinterview.io/questions/inmobi-count-subarrays-with-given-xor--3b28579a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - |
-| [Count Subarrays with Sum Divisible by K](https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Mid, Senior | [Visa](../visa/README.md) |
-| [Delivery Service](https://trueinterview.io/questions/inmobi-delivery-service--653a2462?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | - |
-| [Employee Subordinates](https://trueinterview.io/questions/inmobi-employee-subordinates--f95a6a70?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad | - |
-| [Knight Survival Probability](https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md) |
-| [Maximize Impression Value](https://trueinterview.io/questions/inmobi-maximize-impression-value--63482d67?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior | - |
-| [Maximum Subarray with Start and End Windows](https://trueinterview.io/questions/inmobi-maximum-subarray-with-start-end-windows--65e0b9c9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - |
-| [Minimum Service Cold Starts](https://trueinterview.io/questions/inmobi-minimum-service-cold-starts--a54f0a7a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - |
-| [Shared Interest](https://trueinterview.io/questions/inmobi-shared-interest--ce684831?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad, Mid | [Wolverine Trading](../wolverine-trading/README.md) |
-| [Supply Path Optimization](https://trueinterview.io/questions/inmobi-supply-path-optimization--44b17d1e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Mid, Senior | - |
-| [Temporal Anomalies](https://trueinterview.io/questions/inmobi-temporal-anomalies--6fc0bb6e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | - |
-| [Which Version Is Newer](https://trueinterview.io/questions/expedia-compare-version-strings--3945ecd4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, Senior | [Expedia](../expedia/README.md), [Adobe](../adobe/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Maximum Subarray with Start and End Windows](https://trueinterview.io/questions/inmobi-maximum-subarray-with-start-end-windows--65e0b9c9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2026 | Coding | Hard | New grad | - | - |
+| [Minimum Service Cold Starts](https://trueinterview.io/questions/inmobi-minimum-service-cold-starts--a54f0a7a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2026 | Coding | Hard | New grad | - | - |
+| [Range Maximum Subarray Sum Queries](https://trueinterview.io/questions/inmobi-range-maximum-subarray-sum-queries--aa42bd5e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2026 | Coding | Hard | New grad | - | - |
+| [Connected Components with Divisor Threshold](https://trueinterview.io/questions/inmobi-divisor-threshold-components--7c16ba6c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 10, 2026 | Coding | Hard | Mid, Senior | - | - |
+| [Maximize Impression Value](https://trueinterview.io/questions/inmobi-maximize-impression-value--63482d67?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 5, 2026 | Coding | Medium | New grad, Mid, Senior | - | - |
+| [Supply Path Optimization](https://trueinterview.io/questions/inmobi-supply-path-optimization--44b17d1e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 5, 2026 | Coding | Medium | Mid, Senior | - | - |
+| [Delivery Service](https://trueinterview.io/questions/inmobi-delivery-service--653a2462?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 14, 2026 | Coding | Hard | Mid, Senior | - | - |
+| [Shared Interest](https://trueinterview.io/questions/inmobi-shared-interest--ce684831?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 14, 2026 | Coding | Hard | New grad, Mid | - | [Wolverine Trading](../wolverine-trading/README.md) |
+| [Temporal Anomalies](https://trueinterview.io/questions/inmobi-temporal-anomalies--6fc0bb6e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 14, 2026 | Coding | Hard | Mid, Senior | - | - |
+| [Connect N Ropes With Minimum Cost](https://trueinterview.io/questions/amazon-connect-ropes-minimum-cost--5cd14810?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 28, 2021 | Coding | Medium | Mid | - | - |
+| [Employee Subordinates](https://trueinterview.io/questions/inmobi-employee-subordinates--f95a6a70?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 28, 2021 | Coding | Easy | New grad | - | - |
+| [Check Bipartite Graph](https://trueinterview.io/questions/inmobi-check-bipartite-graph--547fa2a4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2021 | Coding | Medium | New grad | - | - |
+| [Count Subarrays With Given XOR](https://trueinterview.io/questions/inmobi-count-subarrays-with-given-xor--3b28579a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2021 | Coding | Medium | New grad | - | - |
+| [Count Subarrays with Sum Divisible by K](https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 22, 2020 | Coding | Medium | Mid, Senior | - | [Visa](../visa/README.md) |
+| [Enumerate All Balanced Bracket Strings for N Pairs](https://trueinterview.io/questions/generate-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 22, 2020 | Coding | Medium | Mid, Senior | Software Engineer | [Disney](../disney/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md) |
+| [Minimum Edge Moves to Connect a Graph](https://trueinterview.io/questions/amazon-minimum-edge-moves-to-connect-a-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 22, 2020 | Coding | Medium | New grad, Senior | Platform Engineer | - |
+| [Choose One from Each Set to Minimize the Range](https://trueinterview.io/questions/inmobi-minimum-range-selection--a21d186d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 26, 2015 | Coding | Hard | New grad, Mid | - | - |
+| [Classify a Number Series and Return the Next Term](https://trueinterview.io/questions/inmobi-classify-number-series--a51aa2a6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 16, 2014 | Coding | Easy | New grad, Mid | - | - |
+
+## Also asked at InMobi
+
+Asked at InMobi in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Bus Station Seat Allotment](https://trueinterview.io/questions/inmobi-bus-station-seat-allotment--673b37b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 19, 2026 | Phone screen | Coding | [IMC](../imc/README.md) |
+| [Which Version Is Newer](https://trueinterview.io/questions/expedia-compare-version-strings--3945ecd4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 25, 2022 | Phone screen | Coding | [Expedia](../expedia/README.md) |
+| [Sudoku Solver](https://trueinterview.io/questions/nutanix-sudoku-solver--c817f596?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 8, 2022 | Phone screen | Coding | [JPMorgan](../jpmorgan/README.md) |
+| [Longest Palindromic Substring](https://trueinterview.io/questions/longest-palindromic-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 22, 2021 | Phone screen | Coding | [Cisco](../cisco/README.md), [Expedia](../expedia/README.md) |
+| [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 11, 2021 | Onsite | Coding | [Zolo](../zolo/README.md), [Google](../google/README.md) |
+| [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 11, 2021 | Onsite | Coding | [Atlassian](../atlassian/README.md) |
+| [Knight Survival Probability](https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 26, 2015 | Onsite | Coding | [Expedia](../expedia/README.md) |

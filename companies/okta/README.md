@@ -4,9 +4,19 @@
 
 [Practice Okta OA questions on TrueInterview →](https://trueinterview.io/problems/company/okta?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at Okta that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Okta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Build an Auth0-based MCP Server (Hands-on)](https://trueinterview.io/questions/oa-mcp-auth0-server?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 2025 | AI coding | Hard | New grad | Backend Engineer | CodeSignal | - |
-| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2025 | Coding | Easy | New grad, Mid, Senior | Software Engineer | - | [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [IMC](../imc/README.md), [Morgan Stanley](../morgan-stanley/README.md), [PeopleStrong](../peoplestrong/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Build an Auth0-based MCP Server (Hands-on)](https://trueinterview.io/questions/oa-mcp-auth0-server?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 15, 2025 | AI coding | Hard | New grad | Backend Engineer | CodeSignal |
+
+## Also asked at Okta
+
+Asked at Okta in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Reverse Substrings Between Each Pair of Parentheses](https://trueinterview.io/questions/reverse-substrings-in-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 24, 2026 | Phone screen | Coding | [Rippling](../rippling/README.md) |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2025 | Phone screen | Coding | [IBM](../ibm/README.md), [Ramp](../ramp/README.md), [General Motors](../general-motors/README.md), [Roblox](../roblox/README.md) |
+| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2025 | - | Coding | [PeopleStrong](../peoplestrong/README.md) |
+| [Topological Sorting of a Directed Graph](https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Intuit](../intuit/README.md) |

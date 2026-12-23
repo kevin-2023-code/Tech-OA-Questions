@@ -4,14 +4,13 @@
 
 [Practice Luma AI OA questions on TrueInterview →](https://trueinterview.io/problems/company/luma-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-7 questions reported at Luma AI that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at Luma AI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Build a Gaussian Blur Kernel](https://trueinterview.io/questions/luma-ai-gaussian-blur-kernel--f92d7255?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Easy | Mid, Senior | - | - |
-| [Impute Missing Values and Normalize Columns](https://trueinterview.io/questions/luma-ai-impute-and-normalize-columns--dc85e2b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Easy | New grad, Mid, Senior | - | - |
-| [Triangle Flags from Adjacent Elements](https://trueinterview.io/questions/luma-ai-adjacent-triangle-flags--731aeb44?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Easy | New grad, Mid, Senior | - | - |
-| [Copy an Image Matrix](https://trueinterview.io/questions/luma-ai-copy-an-image-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Easy | New grad | Software Engineer | - |
-| [Implement Softmax](https://trueinterview.io/questions/luma-ai-implement-softmax?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Easy | New grad | Machine Learning Engineer | [Amazon](../amazon/README.md) |
-| [Transpose an Image Matrix](https://trueinterview.io/questions/luma-ai-transpose-an-image-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Easy | New grad | Software Engineer | - |
-| [Center Crop a Grayscale Image](https://trueinterview.io/questions/luma-ai-center-crop--89c2dd61?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Build a Gaussian Blur Kernel](https://trueinterview.io/questions/luma-ai-gaussian-blur-kernel--f92d7255?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Easy | Mid, Senior | - |
+| [Center Crop a Grayscale Image](https://trueinterview.io/questions/luma-ai-center-crop--89c2dd61?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Easy | Intern, New grad | - |
+| [Closest Pair of Points](https://trueinterview.io/questions/closest-pair-of-points?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Hard | New grad, Senior | Quantitative Finance |
+| [Impute Missing Values and Normalize Columns](https://trueinterview.io/questions/luma-ai-impute-and-normalize-columns--dc85e2b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Easy | New grad, Mid, Senior | - |
+| [Rotate a Flat Image Clockwise](https://trueinterview.io/questions/google-rotate-flat-image-clockwise--8f1c2288?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Easy | New grad, Mid, Senior | - |
+| [Triangle Flags from Adjacent Elements](https://trueinterview.io/questions/luma-ai-adjacent-triangle-flags--731aeb44?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Easy | New grad, Mid, Senior | - |

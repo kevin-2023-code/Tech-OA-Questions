@@ -4,10 +4,18 @@
 
 [Practice Zomato (Eternal) OA questions on TrueInterview →](https://trueinterview.io/problems/company/zomato-eternal?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 questions reported at Zomato (Eternal) that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at Zomato (Eternal), newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Robot Warehouse Optimization](https://trueinterview.io/questions/zomato-robot-warehouse-optimization--8ddde08c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Hard | New grad |
-| [Maximum Production Within Power](https://trueinterview.io/questions/zomato-eternal-maximum-production-within-power--a81474c6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid |
-| [Rearrange Songs by Author](https://trueinterview.io/questions/zomato-eternal-rearrange-songs-by-author--1fb1a2ba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior |
+| [Maximum Production Within Power](https://trueinterview.io/questions/zomato-eternal-maximum-production-within-power--a81474c6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 27, 2026 | Coding | Medium | New grad, Mid |
+| [Rearrange Songs by Author](https://trueinterview.io/questions/zomato-eternal-rearrange-songs-by-author--1fb1a2ba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 27, 2026 | Coding | Hard | Mid, Senior |
+| [Robot Warehouse Optimization](https://trueinterview.io/questions/zomato-robot-warehouse-optimization--8ddde08c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2026 | Coding | Hard | New grad |
+
+## Also asked at Zomato (Eternal)
+
+Asked at Zomato (Eternal) in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2026 | Onsite | OOD / LLD | [Snowflake](../snowflake/README.md), [Arista](../arista/README.md) |

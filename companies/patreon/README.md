@@ -4,8 +4,16 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Patreon that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Patreon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | [D. E. Shaw](../d-e-shaw/README.md) |
+| [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 18, 2024 | Coding | Medium | Intern | [D. E. Shaw](../d-e-shaw/README.md) |
+
+## Also asked at Patreon
+
+Asked at Patreon in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [IBM](../ibm/README.md), [Ramp](../ramp/README.md), [General Motors](../general-motors/README.md), [Roblox](../roblox/README.md) |

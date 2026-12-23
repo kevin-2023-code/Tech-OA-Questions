@@ -1,6 +1,12 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Palindrome Detection,Coding,HackerRank,Easy,Mid; Senior,Quantitative Finance,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
-Two Sum Existence,Coding,,Easy,Mid,Quantitative Finance,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence
-"Python Basics, Moving Points, Naive Bayes Spam Classifier",Coding,,Hard,New grad,Machine Learning Engineer,2025-12,https://trueinterview.io/questions/mle-oa-python-moving-points-naive-bayes
-Convert an Integer to Binary,Coding,HackerRank,Easy,Mid,Software Engineer,2025-10,https://trueinterview.io/questions/integer-to-binary-hackerrank
-Next Greater Element III,Coding,,Medium,Senior,,,https://trueinterview.io/questions/the-walt-disney-company-next-greater-element-iii--e52f6fea
+Coin Change (LC 322),Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-06-19,https://trueinterview.io/questions/coin-change
+Enumerate All Balanced Bracket Strings for N Pairs,Coding,,Medium,Mid; Senior,Software Engineer,2026-06-19,https://trueinterview.io/questions/generate-parentheses
+Merge K Sorted Lists (incl. K = 3),Coding,,Medium,Intern; New grad; Mid; Senior,Software,2026-06-19,https://trueinterview.io/questions/merge-k-sorted-lists-3
+Merge Two Sorted Lists,Coding,,Easy,New grad; Mid; Senior,Software Engineer,2026-06-19,https://trueinterview.io/questions/merge-two-sorted-lists
+Minimum Meeting Rooms,Coding,,Medium,Intern; New grad; Mid; Senior,,2026-06-19,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
+Next Greater Element III,Coding,,Medium,Senior,,2026-06-19,https://trueinterview.io/questions/the-walt-disney-company-next-greater-element-iii--e52f6fea
+Palindrome Detection,Coding,HackerRank,Easy,Mid; Senior,Quantitative Finance,2026-06-19,https://trueinterview.io/questions/citadel-palindrome-detection
+Reverse a Linked List,Coding,,Easy,Intern; New grad; Mid; Senior,Software Engineer,2026-06-19,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
+Reverse a String In Place (LC 344),Coding,,Easy,Mid; Senior,Software Engineer,2026-06-19,https://trueinterview.io/questions/reverse-string-in-place
+Two Sum Existence,Coding,,Easy,Mid,Quantitative Finance,2026-06-19,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence
+"Python Basics, Moving Points, Naive Bayes Spam Classifier",Coding,,Hard,New grad,Machine Learning Engineer,2025-12-18,https://trueinterview.io/questions/mle-oa-python-moving-points-naive-bayes

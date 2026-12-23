@@ -1,13 +1,7 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Rearrange an Array by Alternating Signs,Coding,,Easy,Senior,Software Engineer,2026-08,https://trueinterview.io/questions/tesla-rearrange-an-array-by-alternating-signs
-Distance from 3D Points to a Plane,Coding,,Easy,Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/tesla-distance-from-3d-points-to-a-plane
-Largest Subset with Positive Bitwise AND,Coding,,Medium,New grad; Mid; Senior,Quantitative Finance,2026-07,https://trueinterview.io/questions/oa-largest-positive-and-subset
-Maximum Even-Sum Neighboring Pairs,Coding,,Hard,Mid; Senior,,2026-07,https://trueinterview.io/questions/drw-maximum-even-sum-neighboring-pairs--b8f82319
+Count Zero-Sum Fragments,Coding,,Medium,Intern; New grad,,2026-06-04,https://trueinterview.io/questions/tesla-count-zero-sum-fragments--0f6be6c9
+Maximum Insertions Without Three Consecutive A,Coding,,Medium,Intern; New grad; Mid,,2026-06-04,https://trueinterview.io/questions/tesla-maximum-insertions-without-three-consecutive-a--00c7e5d7
+Largest Subset with Positive Bitwise AND,Coding,,Medium,New grad; Mid; Senior,Quantitative Finance,2026-06-01,https://trueinterview.io/questions/oa-largest-positive-and-subset
 Find Size of Largest Subset,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-06,https://trueinterview.io/questions/find-size-of-largest-subset
-Cumulative Monthly Sales by Store with Month Reset,SQL,,Medium,Mid,Data Scientist,2026-04,https://trueinterview.io/questions/tesla-cumulative-monthly-sales-by-store-with-month-reset
-Daily Metrics by Order Status in a Single SQL Pass,SQL,,Easy,Mid,Data Scientist,2026-04,https://trueinterview.io/questions/tesla-daily-metrics-by-order-status-in-a-single-sql-pass
-Find All Reports Under a Manager (n-level) and Return Hierarchy Path,SQL,,Medium,Mid,Data Scientist,2026-04,https://trueinterview.io/questions/tesla-find-all-reports-under-a-manager-n-level-and-return-hierarchy-path
-Fuel Station Queue Simulation,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-04,https://trueinterview.io/questions/fuel-station-queue-simulation
-Decode Ways / Alphanumeric Combination,Coding,,Medium,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/decode-ways
-Count Zero-Sum Fragments,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/tesla-count-zero-sum-fragments--0f6be6c9
-Maximum Insertions Without Three Consecutive A,Coding,,Medium,Intern; New grad; Mid,,,https://trueinterview.io/questions/tesla-maximum-insertions-without-three-consecutive-a--00c7e5d7
+Fuel Station Queue Simulation,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-04-18,https://trueinterview.io/questions/fuel-station-queue-simulation
+Maximum Even-Sum Neighboring Pairs,Coding,,Hard,Mid; Senior,,2021-10-17,https://trueinterview.io/questions/drw-maximum-even-sum-neighboring-pairs--b8f82319

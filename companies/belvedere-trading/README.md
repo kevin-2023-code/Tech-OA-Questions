@@ -4,10 +4,10 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 questions reported at Belvedere Trading that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at Belvedere Trading, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Realized PnL with Oldest Inventory First](https://trueinterview.io/questions/belvedere-trading-realized-pnl-oldest-inventory-first--9605dc36?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Medium | Mid, Senior |
-| [Daily Settlement for Long and Short Positions](https://trueinterview.io/questions/belvedere-trading-daily-settlement-long-and-short--1a47c104?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid |
-| [Minimum Amount](https://trueinterview.io/questions/belvedere-trading-minimum-amount--1eb9b84e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid |
+| [Daily Settlement for Long and Short Positions](https://trueinterview.io/questions/belvedere-trading-daily-settlement-long-and-short--1a47c104?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Medium | New grad, Mid |
+| [Minimum Amount](https://trueinterview.io/questions/belvedere-trading-minimum-amount--1eb9b84e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Medium | New grad, Mid |
+| [Realized PnL with Oldest Inventory First](https://trueinterview.io/questions/belvedere-trading-realized-pnl-oldest-inventory-first--9605dc36?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Medium | Mid, Senior |

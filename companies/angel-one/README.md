@@ -4,8 +4,13 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Angel One that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+No question has been reported from the Angel One online assessment yet. Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | [OpenAI](../openai/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Atlassian](../atlassian/README.md), [ByteDance](../bytedance/README.md)<details><summary>+4 more</summary>[Expedia](../expedia/README.md), [Microsoft](../microsoft/README.md), [PeopleStrong](../peoplestrong/README.md), [Shopify](../shopify/README.md)</details> |
+## Also asked at Angel One
+
+Asked at Angel One in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Longest Substring Without Repeating Characters II](https://trueinterview.io/questions/longest-substring-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Phone screen | Coding | [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md) |
+| [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 23, 2026 | Phone screen | Coding | [OpenAI](../openai/README.md), [Shopify](../shopify/README.md), [Atlassian](../atlassian/README.md), [Apple](../apple/README.md) |

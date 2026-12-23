@@ -1,11 +1,11 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Cloud Storage System (4 Levels),OOD / LLD,,Hard,New grad; Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels
-Design In-memory Database with Backup,OOD / LLD,,Easy,Intern; New grad; Mid,Backend Engineer,2026-06,https://trueinterview.io/questions/design-in-memory-database-with-backup-2
 Recipe Manager,OOD / LLD,CodeSignal,Medium,New grad; Mid; Senior,Software Engineer,2026-06,https://trueinterview.io/questions/recipe-manager
-Design a Task Assignment System,OOD / LLD,,Medium,Mid; Senior,,2026-05,https://trueinterview.io/questions/design-a-task-assignment-system
-Best Meeting Date by Country,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-01,https://trueinterview.io/questions/best-meeting-date-by-country
-Company Role Assignment,Coding,,Medium,New grad; Mid,Software Engineer,2026-01,https://trueinterview.io/questions/company-role-assignment
+Banking System with Payments and Account Merging,OOD / LLD,,Medium,New grad; Mid; Senior,Backend Engineer,2026-05-22,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging
+Design a Task Assignment System,OOD / LLD,,Medium,Mid; Senior,,2026-05-21,https://trueinterview.io/questions/design-a-task-assignment-system
+Best Meeting Date by Country,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-01-19,https://trueinterview.io/questions/best-meeting-date-by-country
+Company Role Assignment,Coding,,Medium,New grad; Mid,Software Engineer,2026-01-19,https://trueinterview.io/questions/company-role-assignment
+Concurrent Calls,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-01-19,https://trueinterview.io/questions/concurrent-calls
 Maximum Concurrent Calls,Coding,,Medium,New grad; Mid; Senior,Data Scientist,2026-01,https://trueinterview.io/questions/maximum-concurrent-calls
-Snippet Vault,OOD / LLD,,Medium,New grad,Backend Engineer,2025-12,https://trueinterview.io/questions/snippet-vault
 In-Memory Database with TTL and Versioning,OOD / LLD,HackerRank,Hard,Intern; New grad,Backend Engineer,2025-11,https://trueinterview.io/questions/oa-in-memory-database-2
-Concurrent Calls,Coding,,Medium,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/concurrent-calls
+Cloud Storage System (4 Levels),OOD / LLD,,Hard,New grad; Mid; Senior,Software Engineer,2025-10-22,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels
+Design In-memory Database with Backup,OOD / LLD,,Easy,Intern; New grad; Mid,Backend Engineer,2025-08-17,https://trueinterview.io/questions/design-in-memory-database-with-backup-2

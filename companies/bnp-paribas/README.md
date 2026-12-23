@@ -4,8 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at BNP Paribas that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at BNP Paribas, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Good Binary Strings](https://trueinterview.io/questions/bnp-largest-good--f605364f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern, New grad |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Leveling Piles Down to the Shortest Height](https://trueinterview.io/questions/piles-of-boxes-equalize?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 24, 2024 | Coding | Medium | Mid | Software Engineer | [American Express](../american-express/README.md), [Roblox](../roblox/README.md) |
+| [Good Binary Strings](https://trueinterview.io/questions/bnp-largest-good--f605364f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Coding | Hard | Intern, New grad | - | - |

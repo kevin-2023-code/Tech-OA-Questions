@@ -4,23 +4,33 @@
 
 [Practice eBay OA questions on TrueInterview →](https://trueinterview.io/problems/company/ebay?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-16 questions reported at eBay that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+11 online assessment questions reported at eBay, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Easy | Mid, Senior | Software Engineer | - | [Microsoft](../microsoft/README.md), [Adobe](../adobe/README.md), [GEICO](../geico/README.md), [Modular](../modular/README.md), [WeRide](../weride/README.md) |
-| [Cloud Storage System (4 Levels)](https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | OOD / LLD | Hard | New grad, Mid, Senior | Software Engineer | - | [The Trade Desk](../the-trade-desk/README.md), [Airbnb](../airbnb/README.md), [Coinbase](../coinbase/README.md), [HubSpot](../hubspot/README.md) |
-| [Max Matrix Border Distinct Sum](https://trueinterview.io/questions/max-matrix-border-distinct-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Medium | Intern, New grad | Software Engineer | - | [Capital One](../capital-one/README.md) |
-| [Fit Saved Rectangles in a Box](https://trueinterview.io/questions/fit-saved-rectangles-in-a-box?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | [ZipRecruiter](../ziprecruiter/README.md) |
-| [Find Matching Skeletons](https://trueinterview.io/questions/find-matching-skeletons?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Medium | Intern, New grad | Software Engineer | - | [ZipRecruiter](../ziprecruiter/README.md) |
-| [Circular Storage Allocator](https://trueinterview.io/questions/circular-storage-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | OOD / LLD | Medium | Mid | Software Engineer | - | - |
-| [Count and Flip Binary Operations](https://trueinterview.io/questions/count-and-flip-binary-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
-| [Hash Map Counting / Lookup Problem](https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Easy | Mid | Software Engineer | - | [Microsoft](../microsoft/README.md), [Visa](../visa/README.md) |
-| [Match Cyclic Shift to Descending Sequence](https://trueinterview.io/questions/match-cyclic-shift-to-descending-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Easy | Intern, New grad | Software Engineer | - | - |
-| [Obstacle Placement and Block Check](https://trueinterview.io/questions/obstacle-placement-and-block-check?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Hard | New grad, Mid, Senior | Software Engineer | - | - |
-| [In-Memory File System](https://trueinterview.io/questions/in-memory-file-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 2026 | OOD / LLD | Medium | Mid | Software Engineer | - | - |
-| [Validate US Phone Numbers with Regular Expression](https://trueinterview.io/questions/ebay-validate-us-phone-numbers-with-regular-expression?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | Coding | Easy | Mid | Software Engineer | - | - |
-| [Convert Snake Case to Camel Case](https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 2025 | Coding | Easy | New grad, Mid | Software Engineer | - | [Ramp](../ramp/README.md) |
-| [Count Difference in Uppercase and Lowercase Letters](https://trueinterview.io/questions/ebay-count-difference-in-uppercase-and-lowercase-letters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 2025 | Coding | Easy | New grad | Software Engineer | CodeSignal | - |
-| [Snippet Vault](https://trueinterview.io/questions/snippet-vault?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 2025 | OOD / LLD | Medium | New grad | Backend Engineer | - | [Coinbase](../coinbase/README.md), [HubSpot](../hubspot/README.md) |
-| [Ticket Reference Tally](https://trueinterview.io/questions/ticket-reference-tally?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad, Mid | Software Engineer | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Max Matrix Border Distinct Sum](https://trueinterview.io/questions/max-matrix-border-distinct-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Medium | Intern, New grad | Software Engineer | [Capital One](../capital-one/README.md) |
+| [Circular Storage Allocator](https://trueinterview.io/questions/circular-storage-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | OOD / LLD | Medium | Mid | Software Engineer | - |
+| [Count and Flip Binary Operations](https://trueinterview.io/questions/count-and-flip-binary-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - |
+| [Find Matching Skeletons](https://trueinterview.io/questions/find-matching-skeletons?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Medium | Intern, New grad | Software Engineer | [ZipRecruiter](../ziprecruiter/README.md) |
+| [Fit Saved Rectangles in a Box](https://trueinterview.io/questions/fit-saved-rectangles-in-a-box?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | [ZipRecruiter](../ziprecruiter/README.md) |
+| [Match Cyclic Shift to Descending Sequence](https://trueinterview.io/questions/match-cyclic-shift-to-descending-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Easy | Intern, New grad | Software Engineer | - |
+| [Obstacle Placement and Block Check](https://trueinterview.io/questions/obstacle-placement-and-block-check?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Hard | New grad, Mid, Senior | Software Engineer | - |
+| [Convert Snake Case to Camel Case](https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 21, 2026 | Coding | Easy | New grad, Mid | Software Engineer | [Ramp](../ramp/README.md) |
+| [In-Memory File System](https://trueinterview.io/questions/in-memory-file-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 1, 2026 | OOD / LLD | Medium | Mid | Software Engineer | - |
+| [Cloud Storage System (4 Levels)](https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 18, 2025 | OOD / LLD | Hard | New grad, Mid, Senior | Software Engineer | [Airbnb](../airbnb/README.md), [The Trade Desk](../the-trade-desk/README.md), [Coinbase](../coinbase/README.md), [HubSpot](../hubspot/README.md) |
+| [Ticket Reference Tally](https://trueinterview.io/questions/ticket-reference-tally?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad, Mid | Software Engineer | - |
+
+## Also asked at eBay
+
+Asked at eBay in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Minimum Meeting Rooms](https://trueinterview.io/questions/ramp-minimum-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 31, 2026 | Phone screen | Coding | [JPMorgan](../jpmorgan/README.md), [Wise](../wise/README.md), [Disney](../disney/README.md) |
+| [Find Leaves of a Binary Tree](https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 16, 2026 | Onsite | Coding | [Atlassian](../atlassian/README.md) |
+| [Longest Palindromic Substring](https://trueinterview.io/questions/longest-palindromic-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 26, 2026 | Phone screen | Coding | [Cisco](../cisco/README.md), [Expedia](../expedia/README.md) |
+| [Search in Rotated Sorted Array](https://trueinterview.io/questions/search-in-rotated-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 30, 2026 | Phone screen | Coding | [Expedia](../expedia/README.md) |
+| [Topological Sort / Course Schedule for Ads](https://trueinterview.io/questions/topological-sort-course-schedule-ads?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 4, 2026 | - | Coding | [Amazon](../amazon/README.md) |
+| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2025 | Phone screen | Coding | [Abridge](../abridge/README.md) |
+| [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | System design | [Roblox](../roblox/README.md) |
+| [In-Flight Movie Pair (Two Sum Variant)](https://trueinterview.io/questions/in-flight-movie-pair-two-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Amazon](../amazon/README.md) |

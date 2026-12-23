@@ -4,15 +4,30 @@
 
 [Practice PeopleStrong OA questions on TrueInterview →](https://trueinterview.io/problems/company/peoplestrong?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-8 questions reported at PeopleStrong that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+8 online assessment questions reported at PeopleStrong, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Delete and Earn (LC 740)](https://trueinterview.io/questions/delete-and-earn?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2026 | Coding | Medium | Intern, New grad, Mid | Software Engineer | [Microsoft](../microsoft/README.md), [IBM](../ibm/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Walmart Labs](../walmart-labs/README.md) |
-| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2025 | Coding | Easy | New grad, Mid, Senior | Software Engineer | [Okta](../okta/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [IMC](../imc/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
-| [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | - | [OpenAI](../openai/README.md), [Amazon](../amazon/README.md), [Angel One](../angel-one/README.md), [Apple](../apple/README.md), [Atlassian](../atlassian/README.md)<details><summary>+4 more</summary>[ByteDance](../bytedance/README.md), [Expedia](../expedia/README.md), [Microsoft](../microsoft/README.md), [Shopify](../shopify/README.md)</details> |
-| [Minimum Travel Time with Flashing Traffic Lights](https://trueinterview.io/questions/peoplestrong-minimum-traffic-light-travel-time--e4e9048a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | - | - |
-| [Shortest Path in an Unweighted Graph II](https://trueinterview.io/questions/peoplestrong-shortest-unweighted-path--ca47b796?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior | - | [Amazon](../amazon/README.md) |
-| [Spread Cows Across Stalls](https://trueinterview.io/questions/expedia-aggressive-cows--7dcaee80?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad, Mid | - | [Expedia](../expedia/README.md), [Amazon](../amazon/README.md) |
-| [Swap Two Array Elements](https://trueinterview.io/questions/peoplestrong-swap-array-elements--fc67f818?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern | - | - |
-| [Total Set Bits from 1 to N](https://trueinterview.io/questions/peoplestrong-count-total-set-bits--6a52cac5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | - | - |
+| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 25, 2026 | Coding | Easy | New grad, Mid, Senior | Software Engineer | - |
+| [Shortest Path in an Unweighted Graph II](https://trueinterview.io/questions/peoplestrong-shortest-unweighted-path--ca47b796?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2021 | Coding | Medium | New grad, Mid, Senior | - | - |
+| [Spread Cows Across Stalls](https://trueinterview.io/questions/expedia-aggressive-cows--7dcaee80?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2021 | Coding | Medium | Intern, New grad, Mid | - | [Expedia](../expedia/README.md) |
+| [Total Set Bits from 1 to N](https://trueinterview.io/questions/peoplestrong-count-total-set-bits--6a52cac5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2021 | Coding | Medium | New grad, Mid | - | - |
+| [Swap Two Array Elements](https://trueinterview.io/questions/peoplestrong-swap-array-elements--fc67f818?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 6, 2021 | Coding | Easy | Intern | - | - |
+| [All Paths Through a Maze](https://trueinterview.io/questions/expedia-rat-in-a-maze--08efea44?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2021 | Coding | Medium | Intern | - | - |
+| [Minimum Travel Time with Flashing Traffic Lights](https://trueinterview.io/questions/peoplestrong-minimum-traffic-light-travel-time--e4e9048a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2021 | Coding | Hard | Mid, Senior | - | - |
+| [Permutation in String](https://trueinterview.io/questions/microsoft-permutation-in-string--259b9dbe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2021 | Coding | Medium | Intern, Mid | - | - |
+
+## Also asked at PeopleStrong
+
+Asked at PeopleStrong in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 25, 2026 | Onsite | OOD / LLD | [Typesafe AI](../typesafe-ai/README.md), [Microsoft](../microsoft/README.md) |
+| [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2025 | Phone screen | Coding | [BlackRock](../blackrock/README.md), [Vanguard](../vanguard/README.md), [Shopify](../shopify/README.md), [JPMorgan](../jpmorgan/README.md), [Bank of America](../bank-of-america/README.md)<details><summary>+2 more</summary>[Expedia](../expedia/README.md), [Indeed](../indeed/README.md)</details> |
+| [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 28, 2025 | Onsite | Coding | [Amazon](../amazon/README.md), [JPMorgan](../jpmorgan/README.md), [Visa](../visa/README.md) |
+| [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 8, 2024 | Onsite | Coding | [OpenAI](../openai/README.md), [Shopify](../shopify/README.md), [Atlassian](../atlassian/README.md), [Apple](../apple/README.md) |
+| [Delete and Earn (LC 740)](https://trueinterview.io/questions/delete-and-earn?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 12, 2021 | Phone screen | Coding | [Walmart Labs](../walmart-labs/README.md), [Microsoft](../microsoft/README.md), [IBM](../ibm/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
+| [Longest Palindromic Substring](https://trueinterview.io/questions/longest-palindromic-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 12, 2021 | Onsite | Coding | [Cisco](../cisco/README.md), [Expedia](../expedia/README.md) |
+| [Maximum Falling Path Sum](https://trueinterview.io/questions/imc-maximum-falling-path-sum--993a5ec5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 6, 2021 | Onsite | Coding | [AMD](../amd/README.md) |
+| [Subarray Sum Equals K](https://trueinterview.io/questions/subarray-sum-equals-k?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2021 | Onsite | Coding | [Indeed](../indeed/README.md) |

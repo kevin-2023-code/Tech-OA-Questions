@@ -4,12 +4,23 @@
 
 [Practice Headlands OA questions on TrueInterview →](https://trueinterview.io/problems/company/headlands?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-5 questions reported at Headlands that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at Headlands, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Disaster Recovery](https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2026 | Coding | Hard | Mid, Senior | - | - |
-| [Job Runner Chain Reports](https://trueinterview.io/questions/headlands-job-runner--c7cf40ff?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2026 | Coding | Medium | New grad | - | - |
-| [As-Of Join](https://trueinterview.io/questions/headlands-asof-join--0c77253d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Mid, Senior | - | - |
-| [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Mid | Software Engineer | [IBM](../ibm/README.md), [Akuna Capital](../akuna-capital/README.md), [Expedia](../expedia/README.md), [Palantir](../palantir/README.md), [Salesforce](../salesforce/README.md) |
-| [Sliding-Window Means with IEEE Special Values](https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Mid, Senior | - | - |
+| [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2026 | Coding | Medium | Mid | Software Engineer | [IBM](../ibm/README.md), [Palantir](../palantir/README.md), [Salesforce](../salesforce/README.md), [Akuna Capital](../akuna-capital/README.md) |
+| [Sliding-Window Means with IEEE Special Values](https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2026 | Coding | Medium | Mid, Senior | - | - |
+| [Disaster Recovery](https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 22, 2026 | Coding | Hard | Mid, Senior | - | - |
+| [Range Sum Queries With Prefix Sums](https://trueinterview.io/questions/adobe-range-sum-queries--bccd2c24?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Easy | Intern, Mid | - | [Intuit](../intuit/README.md) |
+| [Job Runner Chain Reports](https://trueinterview.io/questions/headlands-job-runner--c7cf40ff?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2026 | Coding | Medium | New grad | - | - |
+| [As-Of Join](https://trueinterview.io/questions/headlands-asof-join--0c77253d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 13, 2026 | Coding | Medium | Mid, Senior | - | - |
+
+## Also asked at Headlands
+
+Asked at Headlands in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Closest Pairs in an Integer Array](https://trueinterview.io/questions/min-absolute-difference-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2026 | - | Coding | [Adobe](../adobe/README.md) |
+| [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 5, 2024 | Phone screen, Onsite | Coding | [FlexTrade](../flextrade/README.md), [Expedia](../expedia/README.md) |
+| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 5, 2024 | Onsite | Coding | [Micro1](../micro1/README.md), [JPMorgan](../jpmorgan/README.md), [Morgan Stanley](../morgan-stanley/README.md) |

@@ -4,9 +4,18 @@
 
 [Practice ServiceNow OA questions on TrueInterview →](https://trueinterview.io/problems/company/servicenow?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at ServiceNow that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at ServiceNow, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Find Max Minimum Value Using K Elements 🐴](https://trueinterview.io/questions/service-now-find-max-minimum-value-using-k-elements--c16c5507?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid |
-| [Maximum Sum of Balanced Subsequence](https://trueinterview.io/questions/service-now-maximum-sum-of-balanced-subsequence--c217ee6e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior |
+| [Find Max Minimum Value Using K Elements 🐴](https://trueinterview.io/questions/service-now-find-max-minimum-value-using-k-elements--c16c5507?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 15, 2024 | Coding | Medium | New grad, Mid |
+| [Maximum Sum of Balanced Subsequence](https://trueinterview.io/questions/service-now-maximum-sum-of-balanced-subsequence--c217ee6e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 15, 2024 | Coding | Hard | Mid, Senior |
+
+## Also asked at ServiceNow
+
+Asked at ServiceNow in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 20, 2026 | Phone screen, Onsite | OOD / LLD | [Typesafe AI](../typesafe-ai/README.md), [Microsoft](../microsoft/README.md) |
+| [Subarray Sum Equals K](https://trueinterview.io/questions/subarray-sum-equals-k?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 20, 2026 | Onsite | Coding | [Indeed](../indeed/README.md) |

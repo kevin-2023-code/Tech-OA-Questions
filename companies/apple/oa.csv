@@ -1,21 +1,10 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Maximum Subarray,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-subarray-3
-Merge Two Strings by Maximum Edge Overlap,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/apple-merge-two-strings-by-maximum-edge-overlap
-Palindrome Detection,Coding,HackerRank,Easy,Mid; Senior,Quantitative Finance,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
-Swap Two Variables Without Using Temporary Variable,Coding,,Easy,New grad; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable
-Trade In Payouts,SQL,,Easy,Intern; New grad; Mid,Data Scientist,2026-08,https://trueinterview.io/questions/trade-in-payouts
-Constrain an Increasing Array With Minimum Adjacent Difference,Coding,,Easy,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/apple-constrain-an-increasing-array-with-minimum-adjacent-difference
-Number of 1 Bits,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2026-07,https://trueinterview.io/questions/number-of-1-bits
-Two Sum Existence,Coding,,Easy,Mid,Quantitative Finance,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence
-Write a One-Hot SystemVerilog Constraint Without $onehot,Coding,,Easy,Mid,Software,2026-07,https://trueinterview.io/questions/apple-write-a-one-hot-systemverilog-constraint-without-onehot
-Design a Concurrent Image Upload System,System design,,Medium,Mid; Senior,Backend Engineer,2026-04,https://trueinterview.io/questions/design-a-concurrent-image-upload-system
-Generate all permutations of a list,Coding,,Easy,Senior,Software Engineer,2026-02,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list
-Maximum Subarray,Coding,,Easy,New grad; Mid,Software Engineer,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
-Classify the Difference Between Two Calendar Dates,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/apple-classify-the-difference-between-two-calendar-dates
-Clone an Undirected Graph State,Coding,,Medium,New grad,,,https://trueinterview.io/questions/apple-clone-undirected-graph-state--7db047cb
-Collect Letters Along a Unique Grid Path,Coding,,Medium,Senior,,,https://trueinterview.io/questions/apple-collect-letters-along-grid-path--5279e12a
-First Unique Element IV,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/apple-first-unique-element-iv
-Longest Increasing Price Subsequence,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
-Maximum Weight in Two Bags,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/apple-two-bag-knapsack--5269feae
-Python Debugging — Fix a Loop Condition Bug,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/apple-python-debugging-fix-a-loop-condition-bug
-Reverse String Using Stream,Coding,,Easy,,,,https://trueinterview.io/questions/apple-reverse-string-using-stream
+Merge Intervals,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-11-23,https://trueinterview.io/questions/merge-intervals
+Merge Two Strings by Maximum Edge Overlap,Coding,,Easy,Mid,Software Engineer,2026-09-15,https://trueinterview.io/questions/apple-merge-two-strings-by-maximum-edge-overlap
+Trade In Payouts,SQL,,Easy,Intern; New grad; Mid,Data Scientist,2026-08-13,https://trueinterview.io/questions/trade-in-payouts
+Design a Concurrent Image Upload System,System design,,Medium,Mid; Senior,Backend Engineer,2025-11-30,https://trueinterview.io/questions/design-a-concurrent-image-upload-system
+Collect Letters Along a Unique Grid Path,Coding,,Medium,Senior,,2025-08-14,https://trueinterview.io/questions/apple-collect-letters-along-grid-path--5279e12a
+Maximum Weight in Two Bags,Coding,,Hard,Mid; Senior,,2025-08-14,https://trueinterview.io/questions/apple-two-bag-knapsack--5269feae
+House Robber II (Circular),Coding,,Medium,Intern; New grad; Mid; Senior,Quantitative Finance,2021-11-16,https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d
+Clone an Undirected Graph State,Coding,,Medium,New grad,,2021-03-10,https://trueinterview.io/questions/apple-clone-undirected-graph-state--7db047cb
+Longest Increasing Price Subsequence,Coding,,Medium,New grad; Mid,,2021-02-01,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279

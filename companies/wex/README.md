@@ -4,9 +4,17 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at WEX that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at WEX, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [List All Permutations of an Alphanumeric String in Digit, Lowercase, Uppercase Order](https://trueinterview.io/questions/list-all-permutations-of-an-alphanumeric-string-in-digit-lowercase-uppercase-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Medium | New grad, Mid | Software Engineer |
-| [Simulate a Stack from Push, Pop and End-of-Input Commands](https://trueinterview.io/questions/simulate-a-stack-from-push-pop-and-end-of-input-commands?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Easy | New grad, Mid | Software Engineer |
+| [List All Permutations of an Alphanumeric String in Digit, Lowercase, Uppercase Order](https://trueinterview.io/questions/list-all-permutations-of-an-alphanumeric-string-in-digit-lowercase-uppercase-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Medium | New grad, Mid | Software Engineer |
+| [Simulate a Stack from Push, Pop and End-of-Input Commands](https://trueinterview.io/questions/simulate-a-stack-from-push-pop-and-end-of-input-commands?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Easy | New grad, Mid | Software Engineer |
+
+## Also asked at WEX
+
+Asked at WEX in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Longest Substring Without Repeating Characters II](https://trueinterview.io/questions/longest-substring-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2026 | Phone screen | Coding | [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md) |

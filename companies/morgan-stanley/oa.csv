@@ -1,21 +1,23 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Count Pairs with Sum K,Coding,,Easy,New grad,,2026-11,https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee
-Delete and Earn (LC 740),Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/delete-and-earn
-Maximum Subarray,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-subarray-3
-Delete Node in a Linked List,Coding,,Easy,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list
-Unique Paths,Coding,,Easy,New grad; Mid; Senior,Software Engineer,2025-08,https://trueinterview.io/questions/okta-unique-paths
-All-Pairs Shortest Paths,Coding,,Medium,Intern,,,https://trueinterview.io/questions/morgan-stanley-all-pairs-shortest-paths--4fbf99f6
-Count Palindromic Substrings of Length at Least Two,Coding,,Medium,New grad; Mid; Senior,,,https://trueinterview.io/questions/morgan-stanley-count-palindromic-substrings--92dee80e
-Count Shipment Schedules,Coding,,Medium,Intern,,,https://trueinterview.io/questions/morgan-stanley-count-shipment-schedules--705c1221
-Find an Entry of Pascal’s Triangle,Coding,,Easy,New grad; Mid; Senior,,,https://trueinterview.io/questions/morgan-stanley-pascal-triangle-entry--6c4dc6ed
-Find the Earliest Formatted Date,Coding,,Easy,Intern; New grad,,,https://trueinterview.io/questions/morgan-stanley-earliest-formatted-date--90604771
-Format Chemical Symbols,Coding,,Easy,Intern,,,https://trueinterview.io/questions/morgan-stanley-format-chemical-symbols--c35e3db7
-Get Patch Sequence,Coding,,Hard,Intern; New grad,,,https://trueinterview.io/questions/stanley-get-sequence--9eae9150
-Interleave Array Halves,Coding,,Easy,Intern,,,https://trueinterview.io/questions/morgan-stanley-interleave-array-halves--546e2749
-Maximum Meetings from Start Times and Durations,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/morgan-stanley-maximum-meetings--3dff2a63
-Maximum Total of Nonadjacent Ratings,Coding,,Medium,New grad; Mid; Senior,,,https://trueinterview.io/questions/morgan-stanley-max-nonadjacent-ratings--259124ca
-Maximum Value from Recursive Coin Exchange,Coding,,Medium,Mid; Senior,,,https://trueinterview.io/questions/morgan-stanley-max-coin-exchange--52a3b335
-Numbers Without Consecutive Binary Ones,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/morgan-stanley-numbers-without-consecutive-ones--5dcf1775
-Slope of a Nonvertical Line,Coding,,Easy,Intern,,,https://trueinterview.io/questions/morgan-stanley-slope-of-a-line--6b4891a8
-String Subsequences 🐳,Coding,,Medium,Intern,,,https://trueinterview.io/questions/stanley-get-subsequence-count--0f87dd12
-Three-Resource 0/1 Knapsack,Coding,,Hard,Intern,,,https://trueinterview.io/questions/morgan-stanley-three-resource-knapsack--716c295f
+Three-Resource 0/1 Knapsack,Coding,,Hard,Intern,,2026-09-24,https://trueinterview.io/questions/morgan-stanley-three-resource-knapsack--716c295f
+Maximum Concurrent Processes from Intervals,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-09-12,https://trueinterview.io/questions/max-concurrent-processes-sweep-line
+Maximum Total of Nonadjacent Ratings,Coding,,Medium,New grad; Mid; Senior,,2026-07-05,https://trueinterview.io/questions/morgan-stanley-max-nonadjacent-ratings--259124ca
+Count Shipment Schedules,Coding,,Medium,Intern,,2026-04-13,https://trueinterview.io/questions/morgan-stanley-count-shipment-schedules--705c1221
+Delete and Earn (LC 740),Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-04-13,https://trueinterview.io/questions/delete-and-earn
+Interleave Array Halves,Coding,,Easy,Intern,,2026-04-13,https://trueinterview.io/questions/morgan-stanley-interleave-array-halves--546e2749
+Get Patch Sequence,Coding,,Hard,Intern; New grad,,2025-02-25,https://trueinterview.io/questions/stanley-get-sequence--9eae9150
+String Subsequences 🐳,Coding,,Medium,Intern,,2024-03-16,https://trueinterview.io/questions/stanley-get-subsequence-count--0f87dd12
+Binary Tree Level Order Traversal,Coding,,Easy,Intern; Mid; Senior,,2024-02-15,https://trueinterview.io/questions/microsoft-binary-tree-level-order-traversal--e72be29b
+Merge Intervals,Coding,,Medium,Intern; New grad; Mid; Senior,,2024-02-15,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end
+Format Chemical Symbols,Coding,,Easy,Intern,,2023-02-10,https://trueinterview.io/questions/morgan-stanley-format-chemical-symbols--c35e3db7
+All-Pairs Shortest Paths,Coding,,Medium,Intern,,2022-02-28,https://trueinterview.io/questions/morgan-stanley-all-pairs-shortest-paths--4fbf99f6
+Longest Common Subsequence,Coding,,Medium,Intern; Mid,,2021-07-20,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211
+Slope of a Nonvertical Line,Coding,,Easy,Intern,,2021-06-23,https://trueinterview.io/questions/morgan-stanley-slope-of-a-line--6b4891a8
+Maximum Subarray,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2018-05-11,https://trueinterview.io/questions/maximum-subarray-3
+Maximum Meetings from Start Times and Durations,Coding,,Medium,New grad; Mid,,2015-10-10,https://trueinterview.io/questions/morgan-stanley-maximum-meetings--3dff2a63
+Numbers Without Consecutive Binary Ones,Coding,,Medium,Intern; New grad,,2015-10-10,https://trueinterview.io/questions/morgan-stanley-numbers-without-consecutive-ones--5dcf1775
+Count Palindromic Substrings of Length at Least Two,Coding,,Medium,New grad; Mid; Senior,,2014-09-14,https://trueinterview.io/questions/morgan-stanley-count-palindromic-substrings--92dee80e
+Find an Entry of Pascal’s Triangle,Coding,,Easy,New grad; Mid; Senior,,2014-09-14,https://trueinterview.io/questions/morgan-stanley-pascal-triangle-entry--6c4dc6ed
+Count Pairs with Sum K,Coding,,Easy,New grad,,2014-09-11,https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee
+Find the Earliest Formatted Date,Coding,,Easy,Intern; New grad,,2014-09-11,https://trueinterview.io/questions/morgan-stanley-earliest-formatted-date--90604771
+Maximum Value from Recursive Coin Exchange,Coding,,Medium,Mid; Senior,,2014-09-11,https://trueinterview.io/questions/morgan-stanley-max-coin-exchange--52a3b335

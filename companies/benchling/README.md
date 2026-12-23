@@ -4,9 +4,17 @@
 
 [Practice Benchling OA questions on TrueInterview →](https://trueinterview.io/problems/company/benchling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at Benchling that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Benchling, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [2048 Move Simulator](https://trueinterview.io/questions/benchling-2048-game-simulator--46cdc1a0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad |
-| [Minimum Genetic Mutation](https://trueinterview.io/questions/benchling-minimum-genetic-mutation--895a18b2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad |
+| [2048 Move Simulator](https://trueinterview.io/questions/benchling-2048-game-simulator--46cdc1a0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 3, 2019 | Coding | Medium | New grad |
+| [Minimum Genetic Mutation](https://trueinterview.io/questions/benchling-minimum-genetic-mutation--895a18b2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 3, 2019 | Coding | Medium | New grad |
+
+## Also asked at Benchling
+
+Asked at Benchling in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Longest Substring Without Repeating Characters II](https://trueinterview.io/questions/longest-substring-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 30, 2021 | Onsite | Coding | [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md) |

@@ -1,3 +1,6 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Palindrome String Check (Handle Empty and Null),Coding,,Easy,Mid,Software Engineer,2026-03,https://trueinterview.io/questions/arista-palindrome-string-check-handle-empty-and-null
-Remove all occurrences of a target value from a linked list,Coding,,Easy,Mid,Software Engineer,2026-03,https://trueinterview.io/questions/arista-remove-all-occurrences-of-a-target-value-from-a-linked-list
+"Missing Number (Not Starting From 0, Binary Search Variant)",Coding,,Medium,New grad; Mid,Software Engineer,2026-10-15,https://trueinterview.io/questions/arista-missing-number-not-starting-from-0-binary-search-variant
+LFU Cache (LC 460),OOD / LLD,,Hard,New grad; Mid; Senior; Staff+,Software Engineer,2026-09-27,https://trueinterview.io/questions/lfu-cache-3
+Fewest Adjacent-Sum Merges to Turn an Array Into a Palindrome,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-08-15,https://trueinterview.io/questions/fewest-adjacent-sum-merges-to-turn-an-array-into-a-palindrome
+Split Tasks Into Contiguous Server Blocks to Maximize the Total of Top-m Times,Coding,,Hard,Mid; Senior,Software Engineer,2026-08-15,https://trueinterview.io/questions/split-tasks-into-contiguous-server-blocks-to-maximize-the-total-of-top-m-times
+Generate Matrix B,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2021-06-21,https://trueinterview.io/questions/arista-generate-matrix-b

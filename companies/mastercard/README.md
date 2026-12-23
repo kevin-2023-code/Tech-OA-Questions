@@ -4,8 +4,8 @@
 
 [Practice Mastercard OA questions on TrueInterview →](https://trueinterview.io/problems/company/mastercard?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Mastercard that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Mastercard, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Special Sum of an Array](https://trueinterview.io/questions/mastercard-special-sum-of-array--39db1e72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad |
+| [Special Sum of an Array](https://trueinterview.io/questions/mastercard-special-sum-of-array--39db1e72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 13, 2020 | Coding | Easy | New grad |

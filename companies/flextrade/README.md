@@ -4,8 +4,10 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at FlexTrade that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at FlexTrade, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Easy | Mid | Quantitative Finance | [Squarepoint](../squarepoint/README.md), [Capgemini](../capgemini/README.md), [DocuSign](../docusign/README.md), [MyGate](../mygate/README.md), [Rippling](../rippling/README.md) |
+| [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 4, 2026 | Coding | Easy | New grad, Mid, Senior, Staff+ | Software Engineer | [Expedia](../expedia/README.md) |
+| [Reverse a String](https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 14, 2026 | Coding | Easy | New grad, Mid, Senior | - | [Capital One](../capital-one/README.md) |
+| [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Easy | Mid | Quantitative Finance | - |

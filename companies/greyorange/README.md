@@ -4,9 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at GreyOrange that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at GreyOrange, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Array Operations](https://trueinterview.io/questions/greyorange-array-operations--9df287bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad |
-| [Roman Numerals in Strings](https://trueinterview.io/questions/greayorange-roman-numeral-in-strings--fece734d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad |
+| [Array Operations](https://trueinterview.io/questions/greyorange-array-operations--9df287bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 12, 2024 | Coding | Medium | Intern, New grad |
+| [Roman Numerals in Strings](https://trueinterview.io/questions/greayorange-roman-numeral-in-strings--fece734d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 12, 2024 | Coding | Easy | Intern, New grad |

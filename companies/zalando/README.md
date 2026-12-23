@@ -4,9 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at Zalando that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Zalando, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Longest String Without AAA or BBB](https://trueinterview.io/questions/zolando-longest-string--8c45e033?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | - |
-| [Zolando Manipulation](https://trueinterview.io/questions/zolando-string-manipulation--bdea371a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior | [Jane Street](../jane-street/README.md) |
+| [Longest String Without AAA or BBB](https://trueinterview.io/questions/zolando-longest-string--8c45e033?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 28, 2024 | Coding | Hard | Mid, Senior | - |
+| [Zolando Manipulation](https://trueinterview.io/questions/zolando-string-manipulation--bdea371a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 28, 2024 | Coding | Medium | New grad, Mid, Senior | [Jane Street](../jane-street/README.md) |

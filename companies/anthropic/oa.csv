@@ -1,19 +1,17 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Bank System,OOD / LLD,,Hard,New grad; Mid; Senior,Backend Engineer,2026-10,https://trueinterview.io/questions/bank-system
-File Deduplication,Coding,,Easy,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/anthropic-file-deduplication
+Task Manager (TTL + Snapshot),OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-08-21,https://trueinterview.io/questions/oa-task-management
 Task Management System II,OOD / LLD,CodeSignal,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/oa-task-management-system-2
-Task Manager (TTL + Snapshot),OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-08,https://trueinterview.io/questions/oa-task-management
-File Systems,OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-07,https://trueinterview.io/questions/oa-file-systems
-In-Memory Database,OOD / LLD,CodeSignal,Medium,New grad; Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/in-memory-database
-Normalize a DNS Domain Name,Coding,,Easy,Intern,,2026-07,https://trueinterview.io/questions/anthropic-normalize-dns-name--94fa0796
-Token Usage Calculation,Coding,,Easy,Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/anthropic-token-usage-calculation
-Worker / Employee Grant Management,OOD / LLD,CodeSignal,Medium,New grad; Senior; Manager,Software Engineer,2026-07,https://trueinterview.io/questions/oa-worker-management
-Bank System with Transfer/Accept and Merge,OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-06,https://trueinterview.io/questions/oa-bank-system
-Design In-memory Database with Backup,OOD / LLD,,Easy,Intern; New grad; Mid,Backend Engineer,2026-06,https://trueinterview.io/questions/design-in-memory-database-with-backup-2
+In-Memory Database with Backup and Restore,OOD / LLD,,Medium,New grad; Senior,Backend Engineer,2026-07-18,https://trueinterview.io/questions/anthropic-in-memory-database-with-backup-and-restore
+Bank System with Transfer/Accept and Merge,OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-06-15,https://trueinterview.io/questions/oa-bank-system
+"DNS Resolver (Fellows CodeSignal, Round 1)",OOD / LLD,CodeSignal,Hard,Mid,Software Engineer,2026-06,https://trueinterview.io/questions/oa-fellows-dns-resolver
 Recipe Manager,OOD / LLD,CodeSignal,Medium,New grad; Mid; Senior,Software Engineer,2026-06,https://trueinterview.io/questions/recipe-manager
-Route Multiple Prompt Calls to Multiple GPT Servers Using a Hash Table,Coding,,Easy,New grad,Backend Engineer,2026-06,https://trueinterview.io/questions/anthropic-route-multiple-prompt-calls-to-multiple-gpt-servers-using-a-hash-table
-Design a Task Assignment System,OOD / LLD,,Medium,Mid; Senior,,2026-05,https://trueinterview.io/questions/design-a-task-assignment-system
-"DNS Resolver (Fellows CodeSignal, Round 1)",OOD / LLD,CodeSignal,Hard,Mid,Software Engineer,2026-05,https://trueinterview.io/questions/oa-fellows-dns-resolver
-File Profiler,Coding,,Easy,Senior,Backend Engineer,2025-03,https://trueinterview.io/questions/anthropic-file-profiler
-Basic SQL Exercise + Learning/Skill-Growth Discussion,SQL,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/anthropic-basic-sql-exercise-learning-skill-growth-discussion
-In-Memory Database with Historical Field Lookup,OOD / LLD,,Hard,Mid; Senior,,,https://trueinterview.io/questions/meta-in-memory-database-historical-fields--3cbc698b
+File Systems,OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-05-28,https://trueinterview.io/questions/oa-file-systems
+Design a Task Assignment System,OOD / LLD,,Medium,Mid; Senior,,2026-05-21,https://trueinterview.io/questions/design-a-task-assignment-system
+Normalize a DNS Domain Name,Coding,,Easy,Intern,,2026-05-17,https://trueinterview.io/questions/anthropic-normalize-dns-name--94fa0796
+Worker / Employee Grant Management,OOD / LLD,CodeSignal,Medium,New grad; Senior; Manager,Software Engineer,2026-05-10,https://trueinterview.io/questions/oa-worker-management
+Worker Management with Promotions and Double-Paid Time,Coding,,Hard,Mid; Senior,,2026-05-10,https://trueinterview.io/questions/instacart-worker-management-double-paid-intervals--f7d22cf6
+In-Memory Database with Historical Field Lookup,OOD / LLD,,Hard,Mid; Senior,,2025-11-15,https://trueinterview.io/questions/meta-in-memory-database-historical-fields--3cbc698b
+Design In-memory Database with Backup,OOD / LLD,,Easy,Intern; New grad; Mid,Backend Engineer,2025-08-17,https://trueinterview.io/questions/design-in-memory-database-with-backup-2
+Banking System with Payments and Account Merging,OOD / LLD,,Medium,New grad; Mid; Senior,Backend Engineer,2025-07-23,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging
+Banking System with Pending Transfer Acceptance,OOD / LLD,,Medium,Mid; Senior,,2024-07-20,https://trueinterview.io/questions/circle-banking-pending-transfers--c51d45ed

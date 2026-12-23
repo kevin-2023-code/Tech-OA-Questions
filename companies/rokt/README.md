@@ -4,8 +4,17 @@
 
 [Practice Rokt OA questions on TrueInterview →](https://trueinterview.io/problems/company/rokt?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Rokt that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Rokt, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [A Time Your First Technical Approach Failed and How You Changed Course](https://trueinterview.io/questions/a-time-your-first-technical-approach-failed-and-how-you-changed-course?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Behavioral | - | Mid, Senior | Software Engineer |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [A Time Your First Technical Approach Failed and How You Changed Course](https://trueinterview.io/questions/a-time-your-first-technical-approach-failed-and-how-you-changed-course?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Behavioral | - | Mid, Senior | Software Engineer | - |
+| [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Behavioral | - | Senior, Staff+ | Product Manager | [Uber](../uber/README.md) |
+
+## Also asked at Rokt
+
+Asked at Rokt in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Binary Search — Rightmost Index of Duplicate](https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 28, 2026 | - | Coding | [Jefferies](../jefferies/README.md) |

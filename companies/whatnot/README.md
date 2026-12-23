@@ -4,9 +4,24 @@
 
 [Practice Whatnot OA questions on TrueInterview →](https://trueinterview.io/problems/company/whatnot?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at Whatnot that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at Whatnot, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Squares of a Sorted Array](https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2026 | Coding | Easy | Mid, Senior | Software Engineer | [Adobe](../adobe/README.md), [Bloomberg](../bloomberg/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Instacart](../instacart/README.md)<details><summary>+2 more</summary>[Stryker](../stryker/README.md), [Uber](../uber/README.md)</details> |
-| [Count Obstacles in Each Row and Column](https://trueinterview.io/questions/whatnot-count-obstacles-in-each-row-and-column?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Easy | Mid | Software Engineer | - |
+| OA question | Last reported | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Minimum Stores to Complete a Shopping List](https://trueinterview.io/questions/whatnot-minimum-stores-to-complete-a-shopping-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 30, 2026 | Coding | Hard | Mid | Software Engineer |
+| [Visit Required Attractions Without Reusing a Trail](https://trueinterview.io/questions/whatnot-visit-required-attractions-without-reusing-a-trail?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 30, 2026 | Coding | Hard | Mid | Software Engineer |
+| [Red and Black Tile Moves on a 1-D Board](https://trueinterview.io/questions/red-black-tile-moves?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2025 | Coding | Medium | Mid | Software Engineer |
+
+## Also asked at Whatnot
+
+Asked at Whatnot in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Remove All Adjacent Duplicates in String Repeatedly](https://trueinterview.io/questions/meta-remove-all-adjacent-duplicates-in-string-repeatedly?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 23, 2026 | Phone screen | Coding | [Hudson River Trading](../hudson-river-trading/README.md) |
+| [Number of Islands (LC 200)](https://trueinterview.io/questions/number-of-islands-4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Phone screen, Onsite | Coding | [Visa](../visa/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Amazon](../amazon/README.md) |
+| [Remove Repeated Letters in First-occurrence Order](https://trueinterview.io/questions/amd-stable-string-deduplication--841d64c7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 19, 2025 | Phone screen | Coding | [NatWest](../natwest/README.md) |
+| [Merge Two Sorted Lists](https://trueinterview.io/questions/merge-two-sorted-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 19, 2024 | Onsite | Coding | [Disney](../disney/README.md) |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 1, 2023 | Phone screen, Onsite | Coding | [Roblox](../roblox/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Vanguard](../vanguard/README.md) |
+| [Word Search in 2D Grid](https://trueinterview.io/questions/word-search-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 7, 2023 | Phone screen | Coding | [Bloomberg](../bloomberg/README.md), [Intuit](../intuit/README.md) |
+| [Reflow Text with Unpadded Singletons](https://trueinterview.io/questions/indeed-reflow-fully-justified-text--a1cc9ea9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Phone screen | Coding | [Intuit](../intuit/README.md) |

@@ -2,8 +2,9 @@
 
 # Product case OA Questions
 
-1 Product case questions reported in online assessments, newest first. Back to [all questions](../README.md).
+2 Product case questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
 | Company | OA question | Last reported | Level |
 | :-- | :-- | :-- | :-- |
 | [Amazon](../companies/amazon/README.md) | [Drive stakeholder alignment under trade-offs](https://trueinterview.io/questions/drive-stakeholder-alignment-under-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Senior, Staff+, Manager |
+| [Stripe](../companies/stripe/README.md) | [Navigate an ambiguous take-home assessment](https://trueinterview.io/questions/navigate-an-ambiguous-take-home-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Mid, Senior |

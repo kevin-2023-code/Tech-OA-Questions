@@ -4,11 +4,12 @@
 
 [Practice Klaviyo OA questions on TrueInterview →](https://trueinterview.io/problems/company/klaviyo?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 questions reported at Klaviyo that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at Klaviyo, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Banking Transfers, Account Merges, and Historical Balances](https://trueinterview.io/questions/klaviyo-banking-transfers-merges-history--68456a4c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | OOD / LLD | Hard | Mid, Senior |
-| [Key-Value Locks with Waiting Queues](https://trueinterview.io/questions/klaviyo-key-value-lock-wait-queues--933ea4f3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | OOD / LLD | Medium | Mid, Senior |
-| [In-Memory Database with Permanent and Expiring Values](https://trueinterview.io/questions/klaviyo-in-memory-database-with-ttl--0abef78d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | OOD / LLD | Hard | Mid, Senior |
-| [Progressive Parcel Tracking Operations](https://trueinterview.io/questions/klaviyo-progressive-parcel-tracking-operations--0ac93e10?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | OOD / LLD | Medium | Mid, Senior |
+| OA question | Last reported | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Progressive Parcel Tracking Operations](https://trueinterview.io/questions/klaviyo-progressive-parcel-tracking-operations--0ac93e10?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 18, 2026 | OOD / LLD | Medium | Mid, Senior | - |
+| [Banking Transfers, Account Merges, and Historical Balances](https://trueinterview.io/questions/klaviyo-banking-transfers-merges-history--68456a4c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 14, 2025 | OOD / LLD | Hard | Mid, Senior | - |
+| [In-Memory Database with Permanent and Expiring Values](https://trueinterview.io/questions/klaviyo-in-memory-database-with-ttl--0abef78d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 13, 2025 | OOD / LLD | Hard | Mid, Senior | - |
+| [Cloud Storage System: User File Backup and Restore](https://trueinterview.io/questions/airbnb-cloud-storage-system-user-file-backup-and-restore?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 9, 2025 | OOD / LLD | Medium | New grad | Software Engineer |
+| [Key-Value Locks with Waiting Queues](https://trueinterview.io/questions/klaviyo-key-value-lock-wait-queues--933ea4f3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2024 | OOD / LLD | Medium | Mid, Senior | - |

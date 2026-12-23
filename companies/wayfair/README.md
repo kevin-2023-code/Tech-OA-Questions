@@ -4,15 +4,26 @@
 
 [Practice Wayfair OA questions on TrueInterview →](https://trueinterview.io/problems/company/wayfair?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-8 questions reported at Wayfair that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+10 online assessment questions reported at Wayfair, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Map Letters to Distinct Values to Minimize XOR](https://trueinterview.io/questions/oa-letter-mapping-min-xor?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Hard | Senior | Software Engineer | HackerRank | - |
-| [Solve SQL and Python Tasks](https://trueinterview.io/questions/solve-sql-and-python-oa-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2026 | SQL | Medium | New grad, Mid, Senior | Data Scientist | - | - |
+| [Map Letters to Distinct Values to Minimize XOR](https://trueinterview.io/questions/oa-letter-mapping-min-xor?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2026 | Coding | Hard | Senior | Software Engineer | HackerRank | - |
+| [Maximum Score from Two Array Indices](https://trueinterview.io/questions/wayfair-maximum-score-from-two-array-indices?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2026 | Coding | Medium | Senior | Software Engineer | - | - |
+| [Solve SQL and Python Tasks](https://trueinterview.io/questions/solve-sql-and-python-oa-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 16, 2026 | SQL | Medium | New grad, Mid, Senior | Data Scientist | - | - |
+| [DFS Subsequences of a String (For MLE)](https://trueinterview.io/questions/coindcx-generate-all-string-subsequences--d4e2a52a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 27, 2024 | Coding | Easy | Senior | - | - | - |
+| [Smash The Bricks(NG)](https://trueinterview.io/questions/wayfair-smash-the-bricks--825d099c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2024 | Coding | Hard | New grad, Mid, Senior | - | - | [Adobe](../adobe/README.md) |
+| [Validating Magical Binary Strings with RegEx (NG)](https://trueinterview.io/questions/wayfair-validating-magical-binary-strings-with-regex--6fcffd3f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2024 | Coding | Medium | Intern, New grad, Mid | - | - | - |
 | [Fewest Shipping Boxes for Item Weights + Warehouse Grid Reachability](https://trueinterview.io/questions/oa-min-boxes-and-grid-path?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad | Software Engineer | - | - |
 | [Parse Free-Text Supplier Lead Times into Calendar Days](https://trueinterview.io/questions/oa-supplier-lead-time-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad | Software Engineer | - | - |
 | [Priority-Based Warehouse Shelf Loading + Counting Open Grid Regions](https://trueinterview.io/questions/oa-shelf-allocator-empty-rectangles?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | Software Engineer | - | - |
 | [Reformat Ordinal Dates to ISO and Order Roman Numerals](https://trueinterview.io/questions/oa-date-format-roman-numeral-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad | Software Engineer | - | - |
-| [Smash The Bricks(NG)](https://trueinterview.io/questions/wayfair-smash-the-bricks--825d099c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad, Mid, Senior | - | - | [Adobe](../adobe/README.md) |
-| [Validating Magical Binary Strings with RegEx (NG)](https://trueinterview.io/questions/wayfair-validating-magical-binary-strings-with-regex--6fcffd3f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad, Mid | - | - | - |
+
+## Also asked at Wayfair
+
+Asked at Wayfair in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Word Path Moving Only Right or Down](https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 19, 2022 | Phone screen | Coding | [Intuit](../intuit/README.md) |
+| [Tree Nodes with Zero or One Parent](https://trueinterview.io/questions/wayfair-tree-zero-or-one-parent-groups--8539a20e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 20, 2021 | Phone screen | Coding | [Compass](../compass/README.md) |

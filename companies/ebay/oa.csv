@@ -1,17 +1,12 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Matrix Multiplication,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication
-Cloud Storage System (4 Levels),OOD / LLD,,Hard,New grad; Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels
 Max Matrix Border Distinct Sum,Coding,,Medium,Intern; New grad,Software Engineer,2026-09,https://trueinterview.io/questions/max-matrix-border-distinct-sum
-Fit Saved Rectangles in a Box,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/fit-saved-rectangles-in-a-box
-Find Matching Skeletons,Coding,,Medium,Intern; New grad,Software Engineer,2026-07,https://trueinterview.io/questions/find-matching-skeletons
-Circular Storage Allocator,OOD / LLD,,Medium,Mid,Software Engineer,2026-06,https://trueinterview.io/questions/circular-storage-allocator
-Count and Flip Binary Operations,Coding,,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/count-and-flip-binary-operations
-Hash Map Counting / Lookup Problem,Coding,,Easy,Mid,Software Engineer,2026-06,https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem
-Match Cyclic Shift to Descending Sequence,Coding,,Easy,Intern; New grad,Software Engineer,2026-06,https://trueinterview.io/questions/match-cyclic-shift-to-descending-sequence
-Obstacle Placement and Block Check,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-06,https://trueinterview.io/questions/obstacle-placement-and-block-check
-In-Memory File System,OOD / LLD,,Medium,Mid,Software Engineer,2026-04,https://trueinterview.io/questions/in-memory-file-system-2
-Validate US Phone Numbers with Regular Expression,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/ebay-validate-us-phone-numbers-with-regular-expression
-Convert Snake Case to Camel Case,Coding,,Easy,New grad; Mid,Software Engineer,2025-12,https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase
-Count Difference in Uppercase and Lowercase Letters,Coding,CodeSignal,Easy,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/ebay-count-difference-in-uppercase-and-lowercase-letters
-Snippet Vault,OOD / LLD,,Medium,New grad,Backend Engineer,2025-12,https://trueinterview.io/questions/snippet-vault
+Circular Storage Allocator,OOD / LLD,,Medium,Mid,Software Engineer,2026-06-12,https://trueinterview.io/questions/circular-storage-allocator
+Count and Flip Binary Operations,Coding,,Medium,New grad; Mid,Software Engineer,2026-06-12,https://trueinterview.io/questions/count-and-flip-binary-operations
+Find Matching Skeletons,Coding,,Medium,Intern; New grad,Software Engineer,2026-06-12,https://trueinterview.io/questions/find-matching-skeletons
+Fit Saved Rectangles in a Box,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-06-12,https://trueinterview.io/questions/fit-saved-rectangles-in-a-box
+Match Cyclic Shift to Descending Sequence,Coding,,Easy,Intern; New grad,Software Engineer,2026-06-12,https://trueinterview.io/questions/match-cyclic-shift-to-descending-sequence
+Obstacle Placement and Block Check,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-06-12,https://trueinterview.io/questions/obstacle-placement-and-block-check
+Convert Snake Case to Camel Case,Coding,,Easy,New grad; Mid,Software Engineer,2026-05-21,https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase
+In-Memory File System,OOD / LLD,,Medium,Mid,Software Engineer,2026-04-01,https://trueinterview.io/questions/in-memory-file-system-2
+Cloud Storage System (4 Levels),OOD / LLD,,Hard,New grad; Mid; Senior,Software Engineer,2025-08-18,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels
 Ticket Reference Tally,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/ticket-reference-tally

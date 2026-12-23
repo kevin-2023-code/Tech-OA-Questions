@@ -1,62 +1,57 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Delete and Earn (LC 740),Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/delete-and-earn
-Find Available Meeting Rooms,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/microsoft-find-available-meeting-rooms--f145636b
-Remove Duplicates from Sorted Array,Coding,,Easy,New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
-Temporal Key-Value Store,Coding,,Hard,New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/temporal-key-value-store-online-assessment
-Asteroid Collision (IMC Sydney 🐚),Coding,,Medium,Intern; Mid; Senior,,2026-10,https://trueinterview.io/questions/imc-asteroid-game--81c68d71
-Balance a Chemical Equation,Coding,,Hard,Intern,,2026-10,https://trueinterview.io/questions/microsoft-balance-chemical-equation--2b5872a0
-Climbing Stairs,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/climbing-stairs
-Count Non-Decreasing Arrays with Target Digit Sums,Coding,,Hard,New grad,Software Engineer,2026-10,https://trueinterview.io/questions/non-decreasing-digit-sum-array-count
-Employee Attrition Prediction,Coding,CodeSignal,Medium,Staff+,Machine Learning Engineer,2026-10,https://trueinterview.io/questions/employee-attrition-prediction
-Grid Paths with Override Passes,Coding,,Medium,Intern; New grad,,2026-10,https://trueinterview.io/questions/imc-grid-paths-with-override-passes--18468c35
-House Robber IV (LC 2560),Coding,HackerRank,Hard,Mid,Software Engineer,2026-10,https://trueinterview.io/questions/house-robber-iv
-Matrix Multiplication,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication
-Maximum Number of Occurrences of a Substring (LC 1297),Coding,HackerRank,Medium,Mid,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-number-of-occurrences-of-a-substring
-Maximum Subarray,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-subarray-3
-Purchase Optimization,Coding,,Easy,Intern,Software Engineer,2026-10,https://trueinterview.io/questions/purchase-optimization
-Minimum Jump Cost,Coding,,Medium,New grad; Mid; Senior,,2026-09,https://trueinterview.io/questions/microsoft-minimum-jump-cost--d3b9f497
-Find Common Free Days,Coding,,Medium,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/find-common-free-days-2
-Generate Lexicographically Sorted String Subsets,Coding,,Easy,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/microsoft-generate-lexicographically-sorted-string-subsets
-Jump Game Prime,Coding,,Medium,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/jump-game-prime
-Minimum Fuel Cost Across a Road Network,Coding,,Hard,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-fuel-cost-road-network
-Largest Subset with Positive Bitwise AND,Coding,,Medium,New grad; Mid; Senior,Quantitative Finance,2026-07,https://trueinterview.io/questions/oa-largest-positive-and-subset
-Minimum Effort Task Schedule,Coding,,Medium,New grad,,2026-07,https://trueinterview.io/questions/microsoft-minimum-effort-task-schedule--0286a996
-Two Sum Existence,Coding,,Easy,Mid,Quantitative Finance,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence
-Design a replicated key-value store with quorums,System design,,Medium,Senior; Staff+,Backend Engineer,2026-06,https://trueinterview.io/questions/design-a-replicated-key-value-store-with-quorums
-Design device telemetry pipeline for real-time and batch,System design,,Hard,Senior; Staff+,Backend Engineer,2026-06,https://trueinterview.io/questions/design-device-telemetry-pipeline-for-real-time-and-batch
-Hash Map Counting / Lookup Problem,Coding,,Easy,Mid,Software Engineer,2026-06,https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem
-Final Prices With a Special Discount in a Shop,Coding,,Easy,New grad,Software Engineer,2026-04,https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop
-k-Means from scratch,Coding,,Medium,New grad; Senior,Machine Learning Engineer,2026-04,https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch
-Rotate String (variant with two string arrays),Coding,,Easy,Mid,Software Engineer,2026-04,https://trueinterview.io/questions/microsoft-rotate-string-variant-with-two-string-arrays
-Check Prefix Permutation,Coding,,Easy,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/oa-permutation-prefix-balanced
-Count Positive Pairs Satisfying 1/x + 1/y = 1/N,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/equations-reciprocal-pair-count
-Longest Subsequence of X That Is a Substring of Y,Coding,HackerRank,Medium,Mid; Senior,Software Engineer,2026-01,https://trueinterview.io/questions/longest-subsequence-substring
-Majority Element,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/meta-majority-element
-Invert Binary Tree,Coding,,Easy,Mid,Software Engineer,2025-12,https://trueinterview.io/questions/microsoft-invert-binary-tree
-Calculate Fibonacci Number,Coding,,Easy,Mid,Software Engineer,2025-04,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number
-Alphabetically Smallest Palindrome,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/ibm-alphabetically-smallest-palindrome--72384e54
-Count Digit Replacements with No Equal Adjacent Digits,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/microsoft-count-digit-replacements-with-no-equal-adjacent-digits--4d6d560d
-Cut the Sticks,Coding,,Medium,Intern,,,https://trueinterview.io/questions/microsoft-cut-sticks--90ddae95
-Fill a Time Window with Songs,Coding,,Medium,Intern,,,https://trueinterview.io/questions/microsoft-fill-a-time-window-with-songs--bfb5e6ce
-Get Maximum Sum of Strengths,Coding,,Medium,Mid,Software Engineer,,https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths
-Get Minimum Time,Coding,,Hard,Mid; Senior,Software Engineer,,https://trueinterview.io/questions/salesforce-get-minimum-time
-Longest Increasing Price Subsequence,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
-Make Pixel Columns Strictly Increasing,Coding,,Medium,Intern,,,https://trueinterview.io/questions/microsoft-strictly-increasing-pixel-columns--d5bb6058
-Maximize Edge Sum in Graph,Coding,,Medium,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/microsoft-maximize-edge-sum-in-graph
-Maximum Decrypted Score,Coding,,Medium,New grad,,,https://trueinterview.io/questions/microsoft-maximum-decrypted-score--3fcac41d
-Metro Fare With a Daily Cap,Coding,,Medium,Intern,,,https://trueinterview.io/questions/microsoft-metro-daily-fare-cap--324057ca
-Minimal Board Length for Holes,Coding,,Medium,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes
-Minimize Adjacent Squared-Difference Cost with One Insertion,Coding,,Hard,Intern,,,https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1
-Minimum Round Trip Lengths,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/microsoft-minimum-round-trip-lengths--3e8f01c7
-Minimum Starting Coins to Buy All Products,Coding,,Hard,Intern,,,https://trueinterview.io/questions/microsoft-minimum-starting-coins-to-buy-all-products--905cf5c2
-Minimum-Cost Solar Rooftop Allocation,Coding,,Medium,New grad,,,https://trueinterview.io/questions/deloitte-minimum-cost-solar-rooftops--1e8f8bba
-Most Frequent Letter with First-Appearance Ties,Coding,,Easy,Intern; New grad,,,https://trueinterview.io/questions/roblox-most-frequent-letter-first-appearance--cbfedbc6
-Optimal Transfer,Coding,,Hard,Intern,,,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
-Programmer Strings,Coding,,Medium,New grad; Mid; Senior,,,https://trueinterview.io/questions/microsoft-programmer-strings--e2e89926
-Score Difference When Even Picks Reverse the List,Coding,,Medium,Intern,,,https://trueinterview.io/questions/microsoft-reverse-on-even-score-difference--93407f18
-Shopkeeper Final Price,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/uber-shopkeeper-final-price--36dc5582
+Minimum Round Trip Lengths,Coding,,Hard,Mid; Senior,,2026-12-14,https://trueinterview.io/questions/microsoft-minimum-round-trip-lengths--3e8f01c7
+Jump Game Prime,Coding,,Medium,New grad; Mid,Software Engineer,2026-12-01,https://trueinterview.io/questions/jump-game-prime
+Minimum Vulnerability of Non-Adjacent Servers,Coding,,Medium,Mid,Software Engineer,2026-12-01,https://trueinterview.io/questions/microsoft-minimum-vulnerability-of-non-adjacent-servers
+Get Minimum Time,Coding,,Hard,Mid; Senior,Software Engineer,2026-11-17,https://trueinterview.io/questions/salesforce-get-minimum-time
+Most Visited Position on a Sprint Track,Coding,,Medium,New grad,Software Engineer,2026-11-17,https://trueinterview.io/questions/microsoft-most-visited-position-on-a-sprint-track
+Delete and Earn (LC 740),Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-11-05,https://trueinterview.io/questions/delete-and-earn
+Find Available Meeting Rooms,Coding,,Medium,Intern,,2026-10-28,https://trueinterview.io/questions/microsoft-find-available-meeting-rooms--f145636b
+Count Digit Replacements with No Equal Adjacent Digits,Coding,,Medium,Intern; New grad,,2026-10-26,https://trueinterview.io/questions/microsoft-count-digit-replacements-with-no-equal-adjacent-digits--4d6d560d
+Minimum Capacity of Ship to Deliver Packages,Coding,,Medium,Senior,Software Engineer,2026-10-26,https://trueinterview.io/questions/meta-minimum-capacity-of-ship-to-deliver-packages
+Fixed-Size Least Recently Used Cache,OOD / LLD,,Medium,New grad; Mid; Senior; Staff+,,2026-10-17,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
+Balance a Chemical Equation,Coding,,Hard,Intern,,2026-10-15,https://trueinterview.io/questions/microsoft-balance-chemical-equation--2b5872a0
+Optimal Transfer,Coding,,Hard,Intern,,2026-10-11,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
+Maximum Number of Occurrences of a Substring (LC 1297),Coding,HackerRank,Medium,Mid,Software Engineer,2026-10-06,https://trueinterview.io/questions/maximum-number-of-occurrences-of-a-substring
+Count Non-Decreasing Arrays with Target Digit Sums,Coding,,Hard,New grad,Software Engineer,2026-10-03,https://trueinterview.io/questions/non-decreasing-digit-sum-array-count
+Minimum Operations to Transform an Integer Using ±2^i Steps,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10-03,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
+House Robber IV (LC 2560),Coding,HackerRank,Hard,Mid,Software Engineer,2026-10-01,https://trueinterview.io/questions/house-robber-iv
+Minimal Board Length for Holes,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10-01,https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes
+Top K Recent Unique Values,Coding,,Easy,New grad; Mid,,2026-10-01,https://trueinterview.io/questions/bloomberg-top-k-recent-unique-values--79e45639
+Final Prices With a Special Discount in a Shop,Coding,,Easy,New grad,Software Engineer,2026-09-28,https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop
+Grid Paths with Override Passes,Coding,,Medium,Intern; New grad,,2026-09-25,https://trueinterview.io/questions/imc-grid-paths-with-override-passes--18468c35
+Weighted LFU Cache,Coding,,Hard,Mid; Senior,,2026-09-25,https://trueinterview.io/questions/microsoft-weighted-lfu-cache--0aed5a1c
+Asteroid Collision (IMC Sydney 🐚),Coding,,Medium,Intern; Mid; Senior,,2026-09-17,https://trueinterview.io/questions/imc-asteroid-game--81c68d71
+Minimize Adjacent Squared-Difference Cost with One Insertion,Coding,,Hard,Intern,,2026-09-17,https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1
+Longest Substring with At Most K Distinct Characters,Coding,,Medium,Intern; Mid; Senior,Software Engineer,2026-09-06,https://trueinterview.io/questions/longest-substring-k-distinct
+Maximum Decrypted Score,Coding,,Medium,New grad,,2026-09-04,https://trueinterview.io/questions/microsoft-maximum-decrypted-score--3fcac41d
+Prefix-Length Letter Shifts,Coding,,Medium,New grad; Mid; Senior,,2026-08-27,https://trueinterview.io/questions/chewy-prefix-length-letter-shifts--c083a502
+Minimum Fuel Cost Across a Road Network,Coding,,Hard,New grad,Software Engineer,2026-08-23,https://trueinterview.io/questions/minimum-fuel-cost-road-network
+Maximum XOR Product,Coding,,Medium,New grad,Software Engineer,2026-07-31,https://trueinterview.io/questions/microsoft-maximum-xor-product
+Valid Time Combinations,Coding,,Medium,New grad; Mid,Software Engineer,2026-07-31,https://trueinterview.io/questions/valid-time-combinations
+Minimum Effort Task Schedule,Coding,,Medium,New grad,,2026-07-22,https://trueinterview.io/questions/microsoft-minimum-effort-task-schedule--0286a996
+Alphabetically Smallest Palindrome,Coding,,Medium,Intern; New grad,,2026-07-16,https://trueinterview.io/questions/ibm-alphabetically-smallest-palindrome--72384e54
+Minimum Starting Coins to Buy All Products,Coding,,Hard,Intern,,2026-06-09,https://trueinterview.io/questions/microsoft-minimum-starting-coins-to-buy-all-products--905cf5c2
+Longest Subsequence of X That Is a Substring of Y,Coding,HackerRank,Medium,Mid; Senior,Software Engineer,2026-05-30,https://trueinterview.io/questions/longest-subsequence-substring
+Temporal Key-Value Store,Coding,,Hard,New grad; Mid,Software Engineer,2026-05-21,https://trueinterview.io/questions/temporal-key-value-store-online-assessment
+Check Prefix Permutation,Coding,,Easy,New grad; Mid,Software Engineer,2026-03-26,https://trueinterview.io/questions/oa-permutation-prefix-balanced
+Count Positive Pairs Satisfying 1/x + 1/y = 1/N,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-03-26,https://trueinterview.io/questions/equations-reciprocal-pair-count
+Fill a Time Window with Songs,Coding,,Medium,Intern,,2026-03-03,https://trueinterview.io/questions/microsoft-fill-a-time-window-with-songs--bfb5e6ce
+Shopkeeper Final Price,Coding,,Medium,Intern; New grad,,2026-02-25,https://trueinterview.io/questions/uber-shopkeeper-final-price--36dc5582
+Unique Difference Pattern,Coding,,Easy,New grad; Mid,,2026-01-31,https://trueinterview.io/questions/microsoft-unique-difference-pattern--792a76f5
+Score Difference When Even Picks Reverse the List,Coding,,Medium,Intern,,2026-01-29,https://trueinterview.io/questions/microsoft-reverse-on-even-score-difference--93407f18
+Describe an innovation you drove end-to-end,Behavioral,,,Mid,Machine Learning Engineer,2025-12-17,https://trueinterview.io/questions/describe-an-innovation-you-drove-end-to-end
+Design a replicated key-value store with quorums,System design,,Medium,Senior; Staff+,Backend Engineer,2025-12-17,https://trueinterview.io/questions/design-a-replicated-key-value-store-with-quorums
+Design device telemetry pipeline for real-time and batch,System design,,Hard,Senior; Staff+,Backend Engineer,2025-12-17,https://trueinterview.io/questions/design-device-telemetry-pipeline-for-real-time-and-batch
+Processing Service Logs for Error Detection and Reporting,OOD / LLD,,Easy,New grad; Mid; Senior,Backend Engineer,2025-12-17,https://trueinterview.io/questions/microsoft-processing-service-logs-for-error-detection-and-reporting
+Find the Maximum Length of Subarray with Sum Less Than Target,Coding,,Medium,Mid,Software Engineer,2025-11-17,https://trueinterview.io/questions/microsoft-find-the-maximum-length-of-subarray-with-sum-less-than-target
+Cut the Sticks,Coding,,Medium,Intern,,2025-09-08,https://trueinterview.io/questions/microsoft-cut-sticks--90ddae95
+Get Maximum Sum of Strengths,Coding,,Medium,Mid,Software Engineer,2025-09-08,https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths
+Most Frequent Letter with First-Appearance Ties,Coding,,Easy,Intern; New grad,,2025-08-29,https://trueinterview.io/questions/roblox-most-frequent-letter-first-appearance--cbfedbc6
+Make Pixel Columns Strictly Increasing,Coding,,Medium,Intern,,2025-08-28,https://trueinterview.io/questions/microsoft-strictly-increasing-pixel-columns--d5bb6058
+Programmer Strings,Coding,,Medium,New grad; Mid; Senior,,2025-08-04,https://trueinterview.io/questions/microsoft-programmer-strings--e2e89926
+Find Common Free Days,Coding,,Medium,Mid,Software Engineer,2025-07-21,https://trueinterview.io/questions/find-common-free-days-2
+Maximize Edge Sum in Graph,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2025-04-16,https://trueinterview.io/questions/microsoft-maximize-edge-sum-in-graph
+Metro Fare With a Daily Cap,Coding,,Medium,Intern,,2025-01-02,https://trueinterview.io/questions/microsoft-metro-daily-fare-cap--324057ca
+Maximum Strength of Each Neuron in a Tree Network,Coding,,Hard,New grad,Software Engineer,,https://trueinterview.io/questions/microsoft-maximum-strength-of-each-neuron-in-a-tree-network
+Minimum Jump Cost,Coding,,Medium,New grad; Mid; Senior,,,https://trueinterview.io/questions/microsoft-minimum-jump-cost--d3b9f497
 Text Editor Operations,Coding,,Medium,Intern,,,https://trueinterview.io/questions/microsoft-text-editor-operations--97d10b8a
-Top K Relevant Apps by Keyword Scores,Coding,,Easy,Mid,Software Engineer,,https://trueinterview.io/questions/microsoft-top-k-relevant-apps-by-keyword-scores
-Unique Difference Pattern,Coding,,Easy,New grad; Mid,,,https://trueinterview.io/questions/microsoft-unique-difference-pattern--792a76f5
-Valid Time Combinations,Coding,,Medium,New grad; Mid,Software Engineer,,https://trueinterview.io/questions/valid-time-combinations
-Weighted LFU Cache,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/microsoft-weighted-lfu-cache--0aed5a1c

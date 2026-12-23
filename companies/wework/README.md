@@ -4,9 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at WeWork that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at WeWork, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Meeting Room](https://trueinterview.io/questions/wework-meeting-room--7bbc838e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad, Mid, Senior |
-| [Shopping and Billing](https://trueinterview.io/questions/wework-shopping-and-billing--2bb63970?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior |
+| [Meeting Room](https://trueinterview.io/questions/wework-meeting-room--7bbc838e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 21, 2024 | Coding | Hard | New grad, Mid, Senior |
+| [Shopping and Billing](https://trueinterview.io/questions/wework-shopping-and-billing--2bb63970?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 6, 2024 | Coding | Medium | New grad, Mid, Senior |

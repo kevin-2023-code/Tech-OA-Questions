@@ -1,15 +1,12 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Merge Two Sorted Vectors,Coding,,Easy,Mid,Quantitative Finance,2026-09,https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors
-Palindrome Detection,Coding,HackerRank,Easy,Mid; Senior,Quantitative Finance,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
-Alphabetize a Word List,Coding,,Easy,Intern,,,https://trueinterview.io/questions/docusign-alphabetize-word-list--28884f10
-Are All Words Anagrams?,Coding,,Easy,Intern,,,https://trueinterview.io/questions/docusign-all-words-anagrams--f6d6c45e
-Fewest Fountains to Water the Garden,Coding,,Medium,Intern,,,https://trueinterview.io/questions/docusign-fewest-fountains-to-water-garden--502921cb
-Fewest Student Groups Within a Level Gap,Coding,,Medium,Intern,,,https://trueinterview.io/questions/docusign-fewest-groups-within-level-gap--c88f750e
-Grid Path With the Most Clearance,Coding,,Hard,Intern,,,https://trueinterview.io/questions/docusign-grid-path-most-clearance--8c1afc9a
-How Many Primes Up to N,Coding,,Medium,Intern,,,https://trueinterview.io/questions/expedia-count-primes--06e4ba67
-Max Sum With No Two Adjacent Picks on a Circle,Coding,,Medium,Intern,,,https://trueinterview.io/questions/docusign-max-sum-no-adjacent-picks-circle--d5261291
-Maximum Sum of Non-Adjacent Values in a Row,Coding,,Easy,Intern; New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row
-Most Disjoint Intervals From Starts and Durations,Coding,,Medium,Intern,,,https://trueinterview.io/questions/docusign-most-disjoint-intervals-from-durations--8a478d84
-Number Digits Backward,Coding,,Easy,Intern,,,https://trueinterview.io/questions/docusign-number-digits-backward--0223b6e5
-Size-Weighted Random Server Picks,Coding,,Easy,Intern,,,https://trueinterview.io/questions/docusign-weighted-random-server-picks--d2a13e22
-Vehicle Mixes for a Wheel Total,Coding,,Easy,Intern,,,https://trueinterview.io/questions/docusign-vehicle-mixes-for-wheel-total--fbb1a8c0
+Max Sum With No Two Adjacent Picks on a Circle,Coding,,Medium,Intern,,2026-04-22,https://trueinterview.io/questions/docusign-max-sum-no-adjacent-picks-circle--d5261291
+Maximum Sum of Non-Adjacent Values in a Row,Coding,,Easy,Intern; New grad; Mid; Senior,Software Engineer,2026-04-22,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row
+Grid Path With the Most Clearance,Coding,,Hard,Intern,,2025-05-15,https://trueinterview.io/questions/docusign-grid-path-most-clearance--8c1afc9a
+Vehicle Mixes for a Wheel Total,Coding,,Easy,Intern,,2025-05-15,https://trueinterview.io/questions/docusign-vehicle-mixes-for-wheel-total--fbb1a8c0
+Most Disjoint Intervals From Starts and Durations,Coding,,Medium,Intern,,2021-02-18,https://trueinterview.io/questions/docusign-most-disjoint-intervals-from-durations--8a478d84
+Fewest Fountains to Water the Garden,Coding,,Medium,Intern,,2021-02-13,https://trueinterview.io/questions/docusign-fewest-fountains-to-water-garden--502921cb
+Fewest Student Groups Within a Level Gap,Coding,,Medium,Intern,,2020-11-04,https://trueinterview.io/questions/docusign-fewest-groups-within-level-gap--c88f750e
+Alphabetize a Word List,Coding,,Easy,Intern,,2020-05-01,https://trueinterview.io/questions/docusign-alphabetize-word-list--28884f10
+Are All Words Anagrams?,Coding,,Easy,Intern,,2020-05-01,https://trueinterview.io/questions/docusign-all-words-anagrams--f6d6c45e
+Number Digits Backward,Coding,,Easy,Intern,,2020-05-01,https://trueinterview.io/questions/docusign-number-digits-backward--0223b6e5
+Size-Weighted Random Server Picks,Coding,,Easy,Intern,,2019-01-31,https://trueinterview.io/questions/docusign-weighted-random-server-picks--d2a13e22

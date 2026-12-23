@@ -1,51 +1,39 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Squares of a Sorted Array,Coding,,Easy,Mid; Senior,Software Engineer,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
-Answer Google Behavioral Questions,Behavioral,,,New grad; Mid; Senior,Data Scientist,2026-10,https://trueinterview.io/questions/answer-google-behavioral-questions
-Climbing Stairs,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/climbing-stairs
-Count Evenings Needed to Finish Whole Chapters in Order,Coding,,Medium,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order
-"Count Failing, Passing, and Honor-Roll Scores",Coding,,Easy,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores
-Google Hiring Assessment (GHA / Work Styles),Behavioral,,,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/google-hiring-assessment-gha
+Email Checksum + Verification-String Lookup,Coding,HackerRank,Easy,Intern; New grad,Software Engineer,2026-12-15,https://trueinterview.io/questions/oa-email-checksum-verification-string
+Count Evenings Needed to Finish Whole Chapters in Order,Coding,,Medium,New grad; Mid,Software Engineer,2026-12-14,https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order
+"Count Failing, Passing, and Honor-Roll Scores",Coding,,Easy,Intern; New grad,Software Engineer,2026-12-14,https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores
+Minimum Cars to Satisfy Rental Requests + Assignment Records,Coding,,Medium,Mid; Senior,Backend Engineer,2026-11-30,https://trueinterview.io/questions/google-minimum-cars-to-satisfy-rental-requests-assignment-records
+Shortest Path in Binary Matrix,Coding,,Medium,Mid; Senior,Software Engineer,2026-11-02,https://trueinterview.io/questions/shortest-path-in-binary-matrix
+"Work-style and ethics judgment: customer gifts, harassment, coworker growth",Behavioral,,,Intern; New grad,Software Engineer,2026-10-28,https://trueinterview.io/questions/work-style-and-ethics-judgment-customer-gifts-harassment-coworker-growth
+Robot Assembly Line Conflicts,Coding,,Medium,New grad,,2026-10-20,https://trueinterview.io/questions/google-robot-assembly-line-conflicts--99adadd2
+Assign Locker,Coding,,Medium,Mid,Software Engineer,2026-10-18,https://trueinterview.io/questions/google-assign-locker
+Consolidate On-call Rotations into Maximal Constant Segments,Coding,,Hard,Mid,Software Engineer,2026-10-10,https://trueinterview.io/questions/google-consolidate-on-call-rotations-into-maximal-constant-segments
 Maximum Concurrent Processes / Meeting Rooms,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
-Maximum Subarray,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-subarray-3
-"Work-style and ethics judgment: customer gifts, harassment, coworker growth",Behavioral,,,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/work-style-and-ethics-judgment-customer-gifts-harassment-coworker-growth
-Choose best/worst actions in workplace ethics scenarios,Behavioral,,,New grad; Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/choose-best-worst-actions-in-workplace-ethics-scenarios
-Determine Whether an Integer Is a Palindrome,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/bytedance-determine-whether-an-integer-is-a-palindrome
-Palindrome Detection,Coding,HackerRank,Easy,Mid; Senior,Quantitative Finance,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
-Shortest Hexadecimal Color Shorthand,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/google-shortest-hexadecimal-color-shorthand
-Top K Most Active Users,Coding,,Easy,New grad; Mid,Software Engineer,2026-09,https://trueinterview.io/questions/google-top-k-most-active-users
-Count Paths That Can Form a Palindrome in a Tree,Coding,HackerRank,Hard,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree
-Find Common Free Days,Coding,,Medium,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/find-common-free-days-2
-Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
-Partition Numbers by Distinct Frequencies,Coding,,Easy,Senior,Software Engineer,2026-08,https://trueinterview.io/questions/google-partition-numbers-by-distinct-frequencies
-Array Frequency Sort,Coding,,Easy,Intern; New grad; Mid,Quantitative Finance,2026-07,https://trueinterview.io/questions/array-frequency-sort
-Count Divisible Coin Selections,Coding,,Hard,Mid,,2026-07,https://trueinterview.io/questions/google-count-divisible-coin-selections--c799462a
-Making a Large Island,Coding,,Medium,Intern; Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/making-a-large-island
+Google Hiring Assessment (GHA / Work Styles),Behavioral,,,New grad; Mid,Software Engineer,2026-09-03,https://trueinterview.io/questions/google-hiring-assessment-gha
+Longest Subarray With Sum ≤ K,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-07-29,https://trueinterview.io/questions/longest-subarray-sum-at-most-k
 Minimum Machines for Task Scheduling,Coding,,Medium,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling
-Choose Your Workplace Style,Behavioral,,,Intern; New grad; Mid,Software Engineer,2026-05,https://trueinterview.io/questions/choose-your-workplace-style
-Collect Coins on 1D Board,Coding,,Medium,New grad; Mid,Software Engineer,2026-05,https://trueinterview.io/questions/oa-collect-coins-1d-board
-Email Checksum + Verification-String Lookup,Coding,HackerRank,Easy,Intern; New grad,Software Engineer,2026-05,https://trueinterview.io/questions/oa-email-checksum-verification-string
-Feature Rollout with Dependency Cycle Detection,Coding,HackerRank,Medium,New grad,Software Engineer,2026-05,https://trueinterview.io/questions/oa-feature-rollout-dependency-cycle-report
-Largest Group Sharing a Digit,Coding,,Medium,New grad,Software Engineer,2026-05,https://trueinterview.io/questions/oa-group-two-digit-numbers-shared-digit
-Minimum Distance Between People and Cakes,Coding,,Easy,Mid,Software Engineer,2026-05,https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes
-Range Updates Using Difference Array (Template Problem),Coding,,Easy,New grad,Software Engineer,2026-04,https://trueinterview.io/questions/google-range-updates-using-difference-array-template-problem
-Chunking with an Unsplittable Header,Coding,,Easy,New grad,Software Engineer,2026-03,https://trueinterview.io/questions/google-chunking-with-an-unsplittable-header
-Find largest group of two-digit numbers sharing digits,Coding,,Medium,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/find-largest-group-of-two-digit-numbers-sharing-digits
-Maximum Coins Eaten,Coding,,Easy,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/google-maximum-coins-eaten
-Segregate Binary String (Move Ones to End),Coding,,Easy,Mid,Quantitative Finance,2025-08,https://trueinterview.io/questions/segregate-binary-string-move-ones
+Minimum Tree Value After Leaf Relocations,Coding,,Hard,Intern,,2026-06-18,https://trueinterview.io/questions/google-minimum-tree-value-after-leaf-relocations--cc740c53
+Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-05-20,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
+Feature Rollout with Dependency Cycle Detection,Coding,HackerRank,Medium,New grad,Software Engineer,2026-05-17,https://trueinterview.io/questions/oa-feature-rollout-dependency-cycle-report
+Collect Coins on 1D Board,Coding,,Medium,New grad; Mid,Software Engineer,2026-05-07,https://trueinterview.io/questions/oa-collect-coins-1d-board
+Largest Group Sharing a Digit,Coding,,Medium,New grad,Software Engineer,2026-05-07,https://trueinterview.io/questions/oa-group-two-digit-numbers-shared-digit
+Choose Your Workplace Style,Behavioral,,,Intern; New grad; Mid,Software Engineer,2026-04-12,https://trueinterview.io/questions/choose-your-workplace-style
+Google Drive Folder Hierarchy Sync,Coding,,Hard,Intern,,2026-04-06,https://trueinterview.io/questions/google-drive-folder-hierarchy-sync--75e2a99f
+Compute Rainwater Held Between Bars of an Elevation Map,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-03-25,https://trueinterview.io/questions/trapping-rain-water-5
+Answer Google Behavioral Questions,Behavioral,,,New grad; Mid; Senior,Data Scientist,2026-02-08,https://trueinterview.io/questions/answer-google-behavioral-questions
+Guess the Word,Coding,,Hard,New grad,,2026-01-28,https://trueinterview.io/questions/google-guess-the-word--82a365a0
+Choose best/worst actions in workplace ethics scenarios,Behavioral,,,New grad; Mid; Senior,Software Engineer,2026-01-22,https://trueinterview.io/questions/choose-best-worst-actions-in-workplace-ethics-scenarios
+Count Divisible Coin Selections,Coding,,Hard,Mid,,2025-12-24,https://trueinterview.io/questions/google-count-divisible-coin-selections--c799462a
+Minimum Town Sum Difference,Coding,,Medium,Mid,,2025-12-24,https://trueinterview.io/questions/google-minimum-town-sum-difference--3e4afc22
+Find largest group of two-digit numbers sharing digits,Coding,,Medium,New grad,Software Engineer,2025-12-05,https://trueinterview.io/questions/find-largest-group-of-two-digit-numbers-sharing-digits
+Split Text into Lines,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2025-09-23,https://trueinterview.io/questions/document-line-wrap
+Minimum Operations to Flip Exactly K Bits,Coding,,Hard,Intern,,2025-07-22,https://trueinterview.io/questions/google-minimum-operations-flip-exactly-k-bits--318a12b5
+Power Update After K-th Largest Insertion,Coding,,Hard,Intern,,2025-07-22,https://trueinterview.io/questions/google-power-update-after-kth-largest-insertion--3b523091
+Find Common Free Days,Coding,,Medium,Mid,Software Engineer,2025-07-21,https://trueinterview.io/questions/find-common-free-days-2
+Count Permutations Without Three Equal Parities in a Row,Coding,,Hard,Intern,,2025-07-06,https://trueinterview.io/questions/google-count-permutations-without-three-same-parity--9b94c39c
+Count Subsequences Without Three Equal-Parity Elements in a Row,Coding,,Hard,Intern,,2025-07-05,https://trueinterview.io/questions/google-count-valid-parity-run-subsequences--50c37c8a
+Minimum Swaps to Sort a Ternary Array After Updates,Coding,,Hard,Intern,,2025-07-05,https://trueinterview.io/questions/google-minimum-swaps-to-sort-ternary-array-after-updates--5111ef8e
+Maximum Good Triplet Distance,Coding,,Hard,Intern,,2024-11-11,https://trueinterview.io/questions/google-maximum-good-triplet-distance--e217f2bd
+Max Subarray Filled With Zeros,Coding,,Hard,Mid; Senior,Software Engineer,2024-07-17,https://trueinterview.io/questions/google-max-subarray-filled-with-zeros
 Analyze video flags and reviews with SQL,SQL,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/analyze-video-flags-and-reviews-with-sql
-Busy Intersection,Coding,,Medium,Mid,,,https://trueinterview.io/questions/citadel-busy-intersection--77322857
-Count Permutations Without Three Equal Parities in a Row,Coding,,Hard,Intern,,,https://trueinterview.io/questions/google-count-permutations-without-three-same-parity--9b94c39c
-Count Subsequences Without Three Equal-Parity Elements in a Row,Coding,,Hard,Intern,,,https://trueinterview.io/questions/google-count-valid-parity-run-subsequences--50c37c8a
-Find First Greater or Equal Element,Coding,,Easy,Mid,Software Engineer,,https://trueinterview.io/questions/google-find-first-greater-or-equal-element
-Find the Safest Path in a Grid,Coding,,Hard,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/intuit-find-the-safest-path-in-a-grid
-Google Drive Folder Hierarchy Sync,Coding,,Hard,Intern,,,https://trueinterview.io/questions/google-drive-folder-hierarchy-sync--75e2a99f
-Guess the Word,Coding,,Hard,New grad,,,https://trueinterview.io/questions/google-guess-the-word--82a365a0
-Longest Subarray With Sum ≤ K,Coding,,Medium,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/longest-subarray-sum-at-most-k
-Maximum Good Triplet Distance,Coding,,Hard,Intern,,,https://trueinterview.io/questions/google-maximum-good-triplet-distance--e217f2bd
-Minimum Operations to Flip Exactly K Bits,Coding,,Hard,Intern,,,https://trueinterview.io/questions/google-minimum-operations-flip-exactly-k-bits--318a12b5
-Minimum Swaps to Sort a Ternary Array After Updates,Coding,,Hard,Intern,,,https://trueinterview.io/questions/google-minimum-swaps-to-sort-ternary-array-after-updates--5111ef8e
-Minimum Town Sum Difference,Coding,,Medium,Mid,,,https://trueinterview.io/questions/google-minimum-town-sum-difference--3e4afc22
-Minimum Tree Value After Leaf Relocations,Coding,,Hard,Intern,,,https://trueinterview.io/questions/google-minimum-tree-value-after-leaf-relocations--cc740c53
-Power Update After K-th Largest Insertion,Coding,,Hard,Intern,,,https://trueinterview.io/questions/google-power-update-after-kth-largest-insertion--3b523091
-Refactoring Exercise,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/google-refactoring-exercise
-Robot Assembly Line Conflicts,Coding,,Medium,New grad,,,https://trueinterview.io/questions/google-robot-assembly-line-conflicts--99adadd2
+Segregate Binary String (Move Ones to End),Coding,,Easy,Mid,Quantitative Finance,,https://trueinterview.io/questions/segregate-binary-string-move-ones

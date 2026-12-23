@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Unity that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Unity, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Directed Path Existence](https://trueinterview.io/questions/unity-directed-path-existence--27326d32?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad, Mid, Senior |
+| [Directed Path Existence](https://trueinterview.io/questions/unity-directed-path-existence--27326d32?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 7, 2022 | Coding | Easy | New grad, Mid, Senior |

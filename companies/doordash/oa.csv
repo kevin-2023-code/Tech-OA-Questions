@@ -1,8 +1,6 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Calculate Dasher Pay,Coding,,Easy,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/doordash-calculate-dasher-pay
-Design an API for pay computation with retries,System design,,Medium,Senior,Backend Engineer,2026-03,https://trueinterview.io/questions/design-an-api-for-pay-computation-with-retries
-Max Sum Sliding Window and Return Start Days (1-based),Coding,,Easy,New grad; Mid; Senior,Software Engineer,2026-03,https://trueinterview.io/questions/doordash-max-sum-sliding-window-and-return-start-days-1-based
-Count and Say,Coding,,Easy,Staff+,Software Engineer,2026-01,https://trueinterview.io/questions/doordash-count-and-say
+Find Closest Dashmart,Coding,,Medium,Mid,Software Engineer,2026-07-28,https://trueinterview.io/questions/find-closest-dashmart
+Design an API for pay computation with retries,System design,,Medium,Senior,Backend Engineer,2026-01-14,https://trueinterview.io/questions/design-an-api-for-pay-computation-with-retries
+Discuss proudest project and conflict handling,Behavioral,,,Mid,Software Engineer,2026-01-14,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling
 Design a multi-channel notification system,System design,,Medium,Senior,Backend Engineer,2026-01,https://trueinterview.io/questions/design-a-multi-channel-notification-system-2
-Basic SQL Queries for Orders,SQL,,Easy,Intern; New grad,Data Scientist,,https://trueinterview.io/questions/doordash-basic-sql-queries-for-orders
-Restaurant query (classic),SQL,,Easy,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/doordash-restaurant-query-classic
+Adjust Prices,Coding,,Hard,Mid; Senior,Software Engineer,2024-10-30,https://trueinterview.io/questions/doordash-adjust-prices

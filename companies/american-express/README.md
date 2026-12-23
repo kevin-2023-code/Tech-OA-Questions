@@ -4,13 +4,14 @@
 
 [Practice American Express OA questions on TrueInterview →](https://trueinterview.io/problems/company/american-express?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 questions reported at American Express that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+7 online assessment questions reported at American Express, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Crop Text at a Whole-Word Boundary](https://trueinterview.io/questions/american-express-crop-words--8b88f6a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Easy | Intern, New grad |
-| [Minimum Parking Roof Length](https://trueinterview.io/questions/american-express-minimum-parking-roof-length--57308746?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Medium | Intern, New grad |
-| [Largest Two Non-Overlapping Buildable Squares](https://trueinterview.io/questions/american-express-largest-two-non-overlapping-squares--7affd036?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern |
-| [Maximum Points in a Perimeter-Bounded Rectangle](https://trueinterview.io/questions/american-express-maximum-points-fixed-perimeter-rectangle--380efea9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern, New grad |
-| [Maximum Sum of Two Sign-Flipping Windows](https://trueinterview.io/questions/american-express-maximum-sign-flipped-window-sum--9cb45f6b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern |
-| [Minimum Moves to Spread Stones Across a Grid](https://trueinterview.io/questions/american-express-minimum-moves-spread-stones-grid--56218620?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Maximum Points in a Perimeter-Bounded Rectangle](https://trueinterview.io/questions/american-express-maximum-points-fixed-perimeter-rectangle--380efea9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 14, 2026 | Coding | Hard | Intern, New grad | - | - |
+| [Minimum Moves to Spread Stones Across a Grid](https://trueinterview.io/questions/american-express-minimum-moves-spread-stones-grid--56218620?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 14, 2026 | Coding | Medium | Intern, New grad | - | - |
+| [Largest Two Non-Overlapping Buildable Squares](https://trueinterview.io/questions/american-express-largest-two-non-overlapping-squares--7affd036?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 13, 2026 | Coding | Hard | Intern | - | - |
+| [Maximum Sum of Two Sign-Flipping Windows](https://trueinterview.io/questions/american-express-maximum-sign-flipped-window-sum--9cb45f6b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 13, 2026 | Coding | Hard | Intern | - | - |
+| [Crop Text at a Whole-Word Boundary](https://trueinterview.io/questions/american-express-crop-words--8b88f6a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 12, 2026 | Coding | Easy | Intern, New grad | - | - |
+| [Leveling Piles Down to the Shortest Height](https://trueinterview.io/questions/piles-of-boxes-equalize?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 12, 2026 | Coding | Medium | Mid | Software Engineer | [BNP Paribas](../bnp-paribas/README.md), [Roblox](../roblox/README.md) |
+| [Minimum Parking Roof Length](https://trueinterview.io/questions/american-express-minimum-parking-roof-length--57308746?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 12, 2026 | Coding | Medium | Intern, New grad | - | - |

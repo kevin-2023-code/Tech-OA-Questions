@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at HackerEarth that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at HackerEarth, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [The Prom](https://trueinterview.io/questions/hackerearth-the-prom--c634cce8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior |
+| [The Prom](https://trueinterview.io/questions/hackerearth-the-prom--c634cce8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2024 | Coding | Medium | New grad, Mid, Senior |

@@ -1,18 +1,19 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Range Maximum Subarray Sum Queries,Coding,,Hard,New grad,,2026-10,https://trueinterview.io/questions/inmobi-range-maximum-subarray-sum-queries--aa42bd5e
-Check Bipartite Graph,Coding,,Medium,New grad,,,https://trueinterview.io/questions/inmobi-check-bipartite-graph--547fa2a4
-Choose One from Each Set to Minimize the Range,Coding,,Hard,New grad; Mid,,,https://trueinterview.io/questions/inmobi-minimum-range-selection--a21d186d
-Classify a Number Series and Return the Next Term,Coding,,Easy,New grad; Mid,,,https://trueinterview.io/questions/inmobi-classify-number-series--a51aa2a6
-Connected Components with Divisor Threshold,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/inmobi-divisor-threshold-components--7c16ba6c
-Count Subarrays With Given XOR,Coding,,Medium,New grad,,,https://trueinterview.io/questions/inmobi-count-subarrays-with-given-xor--3b28579a
-Count Subarrays with Sum Divisible by K,Coding,,Medium,Mid; Senior,,,https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4
-Delivery Service,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/inmobi-delivery-service--653a2462
-Employee Subordinates,Coding,,Easy,New grad,,,https://trueinterview.io/questions/inmobi-employee-subordinates--f95a6a70
-Knight Survival Probability,Coding,,Medium,New grad,,,https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b
-Maximize Impression Value,Coding,,Medium,New grad; Mid; Senior,,,https://trueinterview.io/questions/inmobi-maximize-impression-value--63482d67
-Maximum Subarray with Start and End Windows,Coding,,Hard,New grad,,,https://trueinterview.io/questions/inmobi-maximum-subarray-with-start-end-windows--65e0b9c9
-Minimum Service Cold Starts,Coding,,Hard,New grad,,,https://trueinterview.io/questions/inmobi-minimum-service-cold-starts--a54f0a7a
-Shared Interest,Coding,,Hard,New grad; Mid,,,https://trueinterview.io/questions/inmobi-shared-interest--ce684831
-Supply Path Optimization,Coding,,Medium,Mid; Senior,,,https://trueinterview.io/questions/inmobi-supply-path-optimization--44b17d1e
-Temporal Anomalies,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/inmobi-temporal-anomalies--6fc0bb6e
-Which Version Is Newer,Coding,,Medium,Intern; Senior,,,https://trueinterview.io/questions/expedia-compare-version-strings--3945ecd4
+Maximum Subarray with Start and End Windows,Coding,,Hard,New grad,,2026-10-10,https://trueinterview.io/questions/inmobi-maximum-subarray-with-start-end-windows--65e0b9c9
+Minimum Service Cold Starts,Coding,,Hard,New grad,,2026-10-10,https://trueinterview.io/questions/inmobi-minimum-service-cold-starts--a54f0a7a
+Range Maximum Subarray Sum Queries,Coding,,Hard,New grad,,2026-10-10,https://trueinterview.io/questions/inmobi-range-maximum-subarray-sum-queries--aa42bd5e
+Connected Components with Divisor Threshold,Coding,,Hard,Mid; Senior,,2026-08-10,https://trueinterview.io/questions/inmobi-divisor-threshold-components--7c16ba6c
+Maximize Impression Value,Coding,,Medium,New grad; Mid; Senior,,2026-08-05,https://trueinterview.io/questions/inmobi-maximize-impression-value--63482d67
+Supply Path Optimization,Coding,,Medium,Mid; Senior,,2026-08-05,https://trueinterview.io/questions/inmobi-supply-path-optimization--44b17d1e
+Delivery Service,Coding,,Hard,Mid; Senior,,2026-06-14,https://trueinterview.io/questions/inmobi-delivery-service--653a2462
+Shared Interest,Coding,,Hard,New grad; Mid,,2026-06-14,https://trueinterview.io/questions/inmobi-shared-interest--ce684831
+Temporal Anomalies,Coding,,Hard,Mid; Senior,,2026-06-14,https://trueinterview.io/questions/inmobi-temporal-anomalies--6fc0bb6e
+Connect N Ropes With Minimum Cost,Coding,,Medium,Mid,,2021-12-28,https://trueinterview.io/questions/amazon-connect-ropes-minimum-cost--5cd14810
+Employee Subordinates,Coding,,Easy,New grad,,2021-12-28,https://trueinterview.io/questions/inmobi-employee-subordinates--f95a6a70
+Check Bipartite Graph,Coding,,Medium,New grad,,2021-08-15,https://trueinterview.io/questions/inmobi-check-bipartite-graph--547fa2a4
+Count Subarrays With Given XOR,Coding,,Medium,New grad,,2021-08-15,https://trueinterview.io/questions/inmobi-count-subarrays-with-given-xor--3b28579a
+Count Subarrays with Sum Divisible by K,Coding,,Medium,Mid; Senior,,2020-07-22,https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4
+Enumerate All Balanced Bracket Strings for N Pairs,Coding,,Medium,Mid; Senior,Software Engineer,2020-07-22,https://trueinterview.io/questions/generate-parentheses
+Minimum Edge Moves to Connect a Graph,Coding,,Medium,New grad; Senior,Platform Engineer,2020-07-22,https://trueinterview.io/questions/amazon-minimum-edge-moves-to-connect-a-graph
+Choose One from Each Set to Minimize the Range,Coding,,Hard,New grad; Mid,,2015-04-26,https://trueinterview.io/questions/inmobi-minimum-range-selection--a21d186d
+Classify a Number Series and Return the Next Term,Coding,,Easy,New grad; Mid,,2014-08-16,https://trueinterview.io/questions/inmobi-classify-number-series--a51aa2a6

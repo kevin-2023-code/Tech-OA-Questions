@@ -4,12 +4,20 @@
 
 [Practice IDFC First Bank OA questions on TrueInterview →](https://trueinterview.io/problems/company/idfc-first-bank?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-5 questions reported at IDFC First Bank that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at IDFC First Bank, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Find Consecutive Integer Sequences](https://trueinterview.io/questions/idfc-find-consecutive-integer-sequences--5eff5d65?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Medium | New grad, Mid |
-| [Special Binary String](https://trueinterview.io/questions/idfc-special-binary-string--38e71349?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Hard | New grad, Mid, Senior |
-| [Maximum Profit from Ticket Bundles](https://trueinterview.io/questions/idfc-maximum-profit-from-ticket-bundles--bc82613f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior |
-| [Minimum Cake Cuts](https://trueinterview.io/questions/idfc-minimum-cake-cuts--5641a59d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad |
-| [Smallest Adjacent Concatenation](https://trueinterview.io/questions/idfc-smallest-adjacent-concatenation--6ccce090?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad |
+| [Minimum Cake Cuts](https://trueinterview.io/questions/idfc-minimum-cake-cuts--5641a59d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 18, 2026 | Coding | Medium | New grad |
+| [Smallest Adjacent Concatenation](https://trueinterview.io/questions/idfc-smallest-adjacent-concatenation--6ccce090?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 18, 2026 | Coding | Easy | New grad |
+| [Special Binary String](https://trueinterview.io/questions/idfc-special-binary-string--38e71349?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 1, 2026 | Coding | Hard | New grad, Mid, Senior |
+| [Find Consecutive Integer Sequences](https://trueinterview.io/questions/idfc-find-consecutive-integer-sequences--5eff5d65?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2025 | Coding | Medium | New grad, Mid |
+| [Maximum Profit from Ticket Bundles](https://trueinterview.io/questions/idfc-maximum-profit-from-ticket-bundles--bc82613f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2025 | Coding | Medium | New grad, Mid, Senior |
+
+## Also asked at IDFC First Bank
+
+Asked at IDFC First Bank in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Rotate Any m×n 2D Matrix](https://trueinterview.io/questions/rotate-matrix-rectangle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Onsite | Coding | [Visa](../visa/README.md), [ZipRecruiter](../ziprecruiter/README.md) |

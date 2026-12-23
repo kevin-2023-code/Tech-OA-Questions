@@ -4,18 +4,26 @@
 
 [Practice Netflix OA questions on TrueInterview →](https://trueinterview.io/problems/company/netflix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-11 questions reported at Netflix that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at Netflix, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Meeting Rooms](https://trueinterview.io/questions/goldman-sachs-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Easy | Mid, Senior | Software Engineer | [Goldman Sachs](../goldman-sachs/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Meta](../meta/README.md), [Uber](../uber/README.md) |
-| [Homepage Title Deduplication](https://trueinterview.io/questions/homepage-title-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 2026 | Coding | Easy | Mid | Software Engineer | - |
-| [Versioned File System](https://trueinterview.io/questions/versioned-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 2026 | OOD / LLD | Medium | Mid, Senior | Software Engineer | - |
-| [Highest Scoring Movie Group](https://trueinterview.io/questions/highest-scoring-movie-group?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 2025 | Coding | Easy | Intern, New grad, Mid | Software Engineer | - |
-| [One-Hot Encoding of An Array](https://trueinterview.io/questions/one-hot-encoding-of-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 2025 | Coding | Easy | Intern, New grad | Software Engineer | - |
-| [Tree Depth Calculation](https://trueinterview.io/questions/netflix-tree-depth-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 2025 | Coding | Easy | Senior | Software Engineer | [LinkedIn](../linkedin/README.md) |
-| [Sort Dictionary Keys](https://trueinterview.io/questions/netflix-sort-dictionary-keys?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 2025 | Coding | Easy | Senior | Backend Engineer | - |
-| [Calculate Kullback-Leibler Divergence Between Two Distributions](https://trueinterview.io/questions/netflix-calculate-kullback-leibler-divergence-between-two-distributions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | AI coding | Easy | - | - | - |
-| [Convert Sparse Records to a Filled Table](https://trueinterview.io/questions/netflix-records-to-filled-table--f71cf168?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - | - |
-| [SQL Query to Retrieve User IDs and Names from Users Table](https://trueinterview.io/questions/netflix-sql-query-to-retrieve-user-ids-and-names-from-users-table?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Easy | Intern, New grad | Data Scientist | - |
-| [User Last Order Date and Order Count SQL Query](https://trueinterview.io/questions/netflix-user-last-order-date-and-order-count-sql-query?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Easy | New grad, Mid, Senior | Data Scientist | - |
+| OA question | Last reported | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Convert Sparse Records to a Filled Table](https://trueinterview.io/questions/netflix-records-to-filled-table--f71cf168?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 22, 2026 | Coding | Medium | New grad | - |
+| [Sparse Matrix Multiplication](https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-sparse-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 22, 2026 | Coding | Medium | Intern, Mid, Senior | Machine Learning Engineer |
+| [Versioned File System](https://trueinterview.io/questions/versioned-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 21, 2026 | OOD / LLD | Medium | Mid, Senior | Software Engineer |
+| [User Engagement Patterns](https://trueinterview.io/questions/user-engagement-patterns?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2026 | Coding | Easy | New grad, Mid, Senior | Data Scientist |
+| [Highest Scoring Movie Group](https://trueinterview.io/questions/highest-scoring-movie-group?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 5, 2025 | Coding | Easy | Intern, New grad, Mid | Software Engineer |
+| [One-Hot Encoding of An Array](https://trueinterview.io/questions/one-hot-encoding-of-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 5, 2025 | Coding | Easy | Intern, New grad | Software Engineer |
+
+## Also asked at Netflix
+
+Asked at Netflix in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Topological Sort / Course Schedule for Ads](https://trueinterview.io/questions/topological-sort-course-schedule-ads?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Phone screen, Onsite | Coding | [Amazon](../amazon/README.md) |
+| [Timed Cache / Expiring Key-Value Cache](https://trueinterview.io/questions/meta-timed-cache-expiring-key-value-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 24, 2026 | Phone screen | Coding | [Meta](../meta/README.md), [Autodesk](../autodesk/README.md) |
+| [Longest Run of Identical Characters](https://trueinterview.io/questions/netflix-longest-run-of-identical-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2026 | Phone screen | Coding | [Pinterest](../pinterest/README.md) |
+| [Longest Substring Without Repeating Characters II](https://trueinterview.io/questions/longest-substring-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2026 | Phone screen, Onsite | Coding | [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md) |
+| [Course Schedule](https://trueinterview.io/questions/course-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 15, 2026 | - | Coding | [JPMorgan](../jpmorgan/README.md), [Intuit](../intuit/README.md) |
+| [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 3, 2026 | Phone screen, Onsite | Coding | [Amazon](../amazon/README.md) |

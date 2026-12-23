@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Ethos that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Ethos, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Array Elements Uniquely Determined by Known Range Sums](https://trueinterview.io/questions/find-array-elements-uniquely-determined-by-known-range-sums?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Hard | New grad, Mid | Software Engineer |
+| [Find Array Elements Uniquely Determined by Known Range Sums](https://trueinterview.io/questions/find-array-elements-uniquely-determined-by-known-range-sums?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2, 2026 | Coding | Hard | New grad, Mid | Software Engineer |

@@ -4,10 +4,10 @@
 
 [Practice PayPay OA questions on TrueInterview →](https://trueinterview.io/problems/company/paypay?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 questions reported at PayPay that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at PayPay, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Calculate Change](https://trueinterview.io/questions/paypay-calculate-change--e77131e9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid |
-| [Palindromic Array Transformation](https://trueinterview.io/questions/paypay-palindromic-array-transformation--d57dea33?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad |
-| [Sum Consecutive Identical Digits](https://trueinterview.io/questions/paypay-sum-consecutive-identical-digits--cc3c59b6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad, Mid |
+| [Sum Consecutive Identical Digits](https://trueinterview.io/questions/paypay-sum-consecutive-identical-digits--cc3c59b6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 29, 2024 | Coding | Easy | New grad, Mid |
+| [Palindromic Array Transformation](https://trueinterview.io/questions/paypay-palindromic-array-transformation--d57dea33?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 1, 2023 | Coding | Hard | New grad |
+| [Calculate Change](https://trueinterview.io/questions/paypay-calculate-change--e77131e9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 8, 2022 | Coding | Medium | New grad, Mid |

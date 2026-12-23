@@ -4,8 +4,20 @@
 
 [Practice Lyft OA questions on TrueInterview →](https://trueinterview.io/problems/company/lyft?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Lyft that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Lyft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Behavioral | - | Mid, Senior | Software Engineer | [Meta](../meta/README.md), [Airbnb](../airbnb/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Rotting Oranges](https://trueinterview.io/questions/rotting-oranges?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 1, 2026 | Coding | Medium | New grad, Mid, Senior | Software |
+
+## Also asked at Lyft
+
+Asked at Lyft in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Minimum Window Substring](https://trueinterview.io/questions/minimum-window-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2026 | Phone screen, Onsite | Coding | [Expedia](../expedia/README.md) |
+| [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2026 | Onsite | Behavioral | [Meta](../meta/README.md) |
+| [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 19, 2026 | Phone screen, Onsite | Coding | [Atlassian](../atlassian/README.md) |
+| [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 30, 2026 | - | Coding | [Amazon](../amazon/README.md) |
+| [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | System design | [Roblox](../roblox/README.md) |

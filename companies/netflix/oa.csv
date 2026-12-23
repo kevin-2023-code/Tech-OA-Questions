@@ -1,12 +1,7 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Meeting Rooms,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
-Homepage Title Deduplication,Coding,,Easy,Mid,Software Engineer,2026-05,https://trueinterview.io/questions/homepage-title-deduplication
-Versioned File System,OOD / LLD,,Medium,Mid; Senior,Software Engineer,2026-05,https://trueinterview.io/questions/versioned-file-system
-Highest Scoring Movie Group,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2025-12,https://trueinterview.io/questions/highest-scoring-movie-group
-One-Hot Encoding of An Array,Coding,,Easy,Intern; New grad,Software Engineer,2025-12,https://trueinterview.io/questions/one-hot-encoding-of-an-array
-Tree Depth Calculation,Coding,,Easy,Senior,Software Engineer,2025-12,https://trueinterview.io/questions/netflix-tree-depth-calculation
-Sort Dictionary Keys,Coding,,Easy,Senior,Backend Engineer,2025-05,https://trueinterview.io/questions/netflix-sort-dictionary-keys
-Calculate Kullback-Leibler Divergence Between Two Distributions,AI coding,,Easy,,,,https://trueinterview.io/questions/netflix-calculate-kullback-leibler-divergence-between-two-distributions
-Convert Sparse Records to a Filled Table,Coding,,Medium,New grad,,,https://trueinterview.io/questions/netflix-records-to-filled-table--f71cf168
-SQL Query to Retrieve User IDs and Names from Users Table,SQL,,Easy,Intern; New grad,Data Scientist,,https://trueinterview.io/questions/netflix-sql-query-to-retrieve-user-ids-and-names-from-users-table
-User Last Order Date and Order Count SQL Query,SQL,,Easy,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/netflix-user-last-order-date-and-order-count-sql-query
+Convert Sparse Records to a Filled Table,Coding,,Medium,New grad,,2026-09-22,https://trueinterview.io/questions/netflix-records-to-filled-table--f71cf168
+Sparse Matrix Multiplication,Coding,,Medium,Intern; Mid; Senior,Machine Learning Engineer,2026-09-22,https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-sparse-matrix-multiplication
+Versioned File System,OOD / LLD,,Medium,Mid; Senior,Software Engineer,2026-05-21,https://trueinterview.io/questions/versioned-file-system
+User Engagement Patterns,Coding,,Easy,New grad; Mid; Senior,Data Scientist,2026-03,https://trueinterview.io/questions/user-engagement-patterns
+Highest Scoring Movie Group,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2025-12-05,https://trueinterview.io/questions/highest-scoring-movie-group
+One-Hot Encoding of An Array,Coding,,Easy,Intern; New grad,Software Engineer,2025-12-05,https://trueinterview.io/questions/one-hot-encoding-of-an-array

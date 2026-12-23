@@ -4,8 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Jefferies that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Jefferies, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Income from Asset Trading](https://trueinterview.io/questions/jefferies-maximum-income-from-asset-trading--e71555fd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Medium | Mid, Senior |
+| [Binary Search — Rightmost Index of Duplicate](https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2026 | Coding | Medium | Mid, Senior |
+| [Maximum Income from Asset Trading](https://trueinterview.io/questions/jefferies-maximum-income-from-asset-trading--e71555fd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2026 | Coding | Medium | Mid, Senior |

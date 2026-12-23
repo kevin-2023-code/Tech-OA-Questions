@@ -4,14 +4,14 @@
 
 [Practice Jump Trading OA questions on TrueInterview →](https://trueinterview.io/problems/company/jump-trading?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-7 questions reported at Jump Trading that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+7 online assessment questions reported at Jump Trading, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [File Sync Comparison (Source vs. Destination Listings)](https://trueinterview.io/questions/oa-file-sync?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Easy | New grad | Quantitative Finance | - | - |
-| [Workflow Task Composition Parser](https://trueinterview.io/questions/oa-workflow-task-composition?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Hard | New grad | Quantitative Finance | - | - |
-| [Largest Subset with Positive Bitwise AND](https://trueinterview.io/questions/oa-largest-positive-and-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | - | [Microsoft](../microsoft/README.md), [Tesla](../tesla/README.md) |
-| [Most Frequent Equal Fraction](https://trueinterview.io/questions/oa-most-frequent-equal-fraction?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Easy | Intern, New grad | Quantitative Finance | Codility | - |
-| [Stack Machine Emulator](https://trueinterview.io/questions/oa-stack-machine-emulator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Easy | Intern, New grad | Quantitative Finance | - | - |
+| [File Sync Comparison (Source vs. Destination Listings)](https://trueinterview.io/questions/oa-file-sync?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 22, 2026 | Coding | Easy | New grad | Quantitative Finance | - | - |
+| [Workflow Task Composition Parser](https://trueinterview.io/questions/oa-workflow-task-composition?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 22, 2026 | Coding | Hard | New grad | Quantitative Finance | - | - |
+| [Largest Subset with Positive Bitwise AND](https://trueinterview.io/questions/oa-largest-positive-and-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2026 | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | - | [Tesla](../tesla/README.md) |
+| [Most Frequent Equal Fraction](https://trueinterview.io/questions/oa-most-frequent-equal-fraction?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2026 | Coding | Easy | Intern, New grad | Quantitative Finance | Codility | - |
+| [Stack Machine Emulator](https://trueinterview.io/questions/oa-stack-machine-emulator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2026 | Coding | Easy | Intern, New grad | Quantitative Finance | - | - |
 | [Executable File Query Analyzer](https://trueinterview.io/questions/executable-file-query-analyzer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad, Mid, Senior | Quantitative Finance | - | - |
 | [User Creation Endpoint](https://trueinterview.io/questions/user-creation-endpoint?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | OOD / LLD | Medium | Mid, Senior | Backend Engineer | - | - |

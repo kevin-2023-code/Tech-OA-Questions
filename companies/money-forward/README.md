@@ -4,9 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at Money Forward that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Money Forward, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Compute Number of Locations](https://trueinterview.io/questions/money-forward-compute-number-of-locations--4e75c8b7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior |
-| [Count Tiles in 1D Othello](https://trueinterview.io/questions/money-forward-count-tiles--46440c3d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior |
+| [Compute Number of Locations](https://trueinterview.io/questions/money-forward-compute-number-of-locations--4e75c8b7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 6, 2023 | Coding | Hard | Mid, Senior |
+| [Count Tiles in 1D Othello](https://trueinterview.io/questions/money-forward-count-tiles--46440c3d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 29, 2021 | Coding | Medium | New grad, Mid, Senior |

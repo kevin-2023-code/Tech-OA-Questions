@@ -4,8 +4,16 @@
 
 [Practice Airwallex OA questions on TrueInterview →](https://trueinterview.io/problems/company/airwallex?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Airwallex that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Airwallex, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [AI-Assisted Build: Tic-Tac-Toe Logic Grown Into a Frontend and Backend App](https://trueinterview.io/questions/ai-assisted-build-tic-tac-toe-logic-grown-into-a-frontend-and-backend-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Easy | New grad, Mid | Backend Engineer |
+| [Name-Keyed Async Task Scheduler with Sequential Lanes, Cancel and Clear by Name](https://trueinterview.io/questions/name-keyed-async-task-scheduler-with-sequential-lanes-cancel-and-clear-by-name?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2026 | OOD / LLD | Hard | Mid, Senior | Frontend Engineer |
+
+## Also asked at Airwallex
+
+Asked at Airwallex in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Maximal Square (LeetCode 221)](https://trueinterview.io/questions/maximal-square?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2026 | Phone screen | Coding | [OpenAI](../openai/README.md) |

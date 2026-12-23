@@ -1,25 +1,37 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Laser Grid Robot Max Safe Run,Coding,CodeSignal,Medium,Intern; New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/laser-grid-robot-max-safe-run
-Count Cyclic Rotation Pairs,Coding,,Medium,Intern; New grad,Software Engineer,2026-09,https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs
-File Chunk Range Tracking,Coding,CodeSignal,Medium,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/file-chunks-consecutive-byte-ranges
-Largest Sub-Grid,Coding,HireVue,Medium,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646
-Handle Release Risks and Cross-Team Blockers,Behavioral,,,Mid; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/handle-release-risks-and-cross-team-blockers
-Design Real-time Like Interation System,System design,,Medium,Senior; Staff+,Software Engineer,2026-07,https://trueinterview.io/questions/design-like-unlike-favorite-system
-Generate all permutations of a list,Coding,,Easy,Senior,Software Engineer,2026-02,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list
-Customized Programming Challenge for Roblox Business,Coding,,Easy,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/roblox-customized-programming-challenge-for-roblox-business
-Implement four DS coding tasks,Coding,,Hard,Mid; Senior,Data Scientist,2025-10,https://trueinterview.io/questions/implement-four-ds-coding-tasks
-Common Prefix Length,Coding,,Medium,Intern,,,https://trueinterview.io/questions/airbnb-common-prefix-length--c8070b27
-Consecutive Positive Integer Sums,Coding,,Medium,New grad,,,https://trueinterview.io/questions/roblox-consecutive-positive-integer-sums--1d5059da
-Count Distinct Palindromic Substrings,Coding,,Medium,New grad,,,https://trueinterview.io/questions/roblox-count-distinct-palindromic-substrings--c62115ab
+Obstacle Checks for Centered Blocks on an Infinite Number Line,Coding,,Medium,Mid,Software Engineer,2026-10-08,https://trueinterview.io/questions/roblox-obstacle-checks-for-centered-blocks-on-an-infinite-number-line
+Laser Grid Robot Max Safe Run,Coding,CodeSignal,Medium,Intern; New grad; Mid,Software Engineer,2026-10-03,https://trueinterview.io/questions/laser-grid-robot-max-safe-run
+File Chunk Range Tracking,Coding,CodeSignal,Medium,Mid,Software Engineer,2026-09-09,https://trueinterview.io/questions/file-chunks-consecutive-byte-ranges
+Handle Release Risks and Cross-Team Blockers,Behavioral,,,Mid; Senior,Software Engineer,2026-08-30,https://trueinterview.io/questions/handle-release-risks-and-cross-team-blockers
+Count Cyclic Rotation Pairs,Coding,,Medium,Intern; New grad,Software Engineer,2026-08-12,https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs
+Bucket Words That Share the Same Letters,Coding,,Easy,New grad; Mid; Senior,Software Engineer,2026-08,https://trueinterview.io/questions/group-anagrams-2
+Design Real-time Like Interation System,System design,,Medium,Senior; Staff+,Software Engineer,2026-07-23,https://trueinterview.io/questions/design-like-unlike-favorite-system
+Per-Client Sliding-Window Rate Limiter Verdicts,Coding,,Easy,New grad; Mid; Senior; Staff+,Backend Engineer,2026-07-09,https://trueinterview.io/questions/snowflake-rate-limiter
+Design Instagram,System design,,Medium,Mid; Senior,Software Engineer,2026-05,https://trueinterview.io/questions/design-instagram
+Most Frequent Function Call Stack,Coding,,Hard,Mid; Senior,Machine Learning Engineer,2026-04,https://trueinterview.io/questions/most-frequent-function-call-stack
+Implement four DS coding tasks,Coding,,Hard,Mid; Senior,Data Scientist,2025-10-18,https://trueinterview.io/questions/implement-four-ds-coding-tasks
+Find Zero Cells in a 2×2 Grid,Coding,,Easy,Intern; New grad,,2025-10-04,https://trueinterview.io/questions/roblox-find-zero-cells--1d031950
+Maximize Distance to Closest Person,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2025-09,https://trueinterview.io/questions/maximize-distance-to-closest-person
+Minimum Height Difference Between Distant Peaks,Coding,,Medium,Intern; New grad,Software Engineer,2025-08-01,https://trueinterview.io/questions/minimum-height-difference-between-distant-peaks
+Phone Battery Discharge Scheduling,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2025-08-01,https://trueinterview.io/questions/phone-battery-discharge-scheduling
+Unexpected Demand,Coding,,Easy,New grad,,2021-03-14,https://trueinterview.io/questions/roblox-unexpected-demand--c5b65bf1
+Username Change,Coding,,Medium,New grad,,2021-03-11,https://trueinterview.io/questions/roblox-username-change--0968bd2b
+Largest Sub-Grid,Coding,HireVue,Medium,Mid; Senior,Software Engineer,2021-03-09,https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646
+Maximum Units on a Truck,Coding,,Medium,New grad,,2021-03-09,https://trueinterview.io/questions/roblox-maximum-units-on-truck--fe641b09
+Sort Ancestral Names,Coding,,Easy,New grad,,2021-03-09,https://trueinterview.io/questions/roblox-sort-ancestral-names--46eab135
+Slowest Key Press,Coding,,Easy,New grad,,2021-02-17,https://trueinterview.io/questions/roblox-slowest-key-press--0d1570c0
+Generate all permutations of a list,Coding,,Easy,Senior,Software Engineer,2021-01-19,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list
+Minimum Cost with Adjacent Choices Different,Coding,,Medium,New grad,,2021-01-19,https://trueinterview.io/questions/roblox-minimum-cost-adjacent-choices--c3a5320d
+Leveling Piles Down to the Shortest Height,Coding,,Medium,Mid,Software Engineer,2020-12-23,https://trueinterview.io/questions/piles-of-boxes-equalize
+University Career Fair,Coding,,Medium,New grad,,2020-12-23,https://trueinterview.io/questions/roblox-university-career-fair--c7d618bd
+Efficient Janitor Trips,Coding,,Medium,New grad,,2020-12-21,https://trueinterview.io/questions/roblox-efficient-janitor-trips--3aa9219c
+Remove m Elements to Minimize Unique Count,Coding,,Medium,Senior,Software Engineer,2020-12-21,https://trueinterview.io/questions/remove-m-minimize-unique-elements
+Common Prefix Length,Coding,,Medium,Intern,,2020-12-17,https://trueinterview.io/questions/airbnb-common-prefix-length--c8070b27
+Run-Length Encode Consecutive Letter Runs,Coding,,Easy,New grad; Mid; Senior,,2020-12-03,https://trueinterview.io/questions/morgan-stanley-run-length-encoding--0667baa4
+Optimal Office Placement,Coding,,Hard,New grad,,2020-09-19,https://trueinterview.io/questions/roblox-optimal-office-placement--143aa6fc
+Rod Cutting for Maximum Profit,Coding,,Hard,Mid; Senior,Software Engineer,2020-09-18,https://trueinterview.io/questions/rod-cutting-max-profit
+Maximum of Minimums of Every Window,Coding,,Medium,Mid; Staff+,Platform Engineer,2019-10-22,https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window
+Most Frequent Letter with First-Appearance Ties,Coding,,Easy,Intern; New grad,,2019-10-22,https://trueinterview.io/questions/roblox-most-frequent-letter-first-appearance--cbfedbc6
+Consecutive Positive Integer Sums,Coding,,Medium,New grad,,2019-10-16,https://trueinterview.io/questions/roblox-consecutive-positive-integer-sums--1d5059da
+Count Distinct Palindromic Substrings,Coding,,Medium,New grad,,2019-10-16,https://trueinterview.io/questions/roblox-count-distinct-palindromic-substrings--c62115ab
 Design leakage-free predictive maintenance pipeline,System design,,Hard,Senior; Staff+,Data Scientist,,https://trueinterview.io/questions/design-leakage-free-predictive-maintenance-pipeline
-Efficient Janitor Trips,Coding,,Medium,New grad,,,https://trueinterview.io/questions/roblox-efficient-janitor-trips--3aa9219c
-Find Zero Cells in a 2×2 Grid,Coding,,Easy,Intern; New grad,,,https://trueinterview.io/questions/roblox-find-zero-cells--1d031950
-Maximum Units on a Truck,Coding,,Medium,New grad,,,https://trueinterview.io/questions/roblox-maximum-units-on-truck--fe641b09
-Minimum Cost with Adjacent Choices Different,Coding,,Medium,New grad,,,https://trueinterview.io/questions/roblox-minimum-cost-adjacent-choices--c3a5320d
-Most Frequent Letter with First-Appearance Ties,Coding,,Easy,Intern; New grad,,,https://trueinterview.io/questions/roblox-most-frequent-letter-first-appearance--cbfedbc6
-Optimal Office Placement,Coding,,Hard,New grad,,,https://trueinterview.io/questions/roblox-optimal-office-placement--143aa6fc
-Slowest Key Press,Coding,,Easy,New grad,,,https://trueinterview.io/questions/roblox-slowest-key-press--0d1570c0
-Sort Ancestral Names,Coding,,Easy,New grad,,,https://trueinterview.io/questions/roblox-sort-ancestral-names--46eab135
-Unexpected Demand,Coding,,Easy,New grad,,,https://trueinterview.io/questions/roblox-unexpected-demand--c5b65bf1
-University Career Fair,Coding,,Medium,New grad,,,https://trueinterview.io/questions/roblox-university-career-fair--c7d618bd
-Username Change,Coding,,Medium,New grad,,,https://trueinterview.io/questions/roblox-username-change--0968bd2b

@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at IXL Learning that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at IXL Learning, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Growth in 2 Dimensions 🍂](https://trueinterview.io/questions/ixl-count-max--4db10285?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior |
+| [Growth in 2 Dimensions 🍂](https://trueinterview.io/questions/ixl-count-max--4db10285?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 20, 2024 | Coding | Medium | New grad, Mid, Senior |

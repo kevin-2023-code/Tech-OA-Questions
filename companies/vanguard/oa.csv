@@ -1,8 +1,12 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Maximum Occurring Character,Coding,,Easy,New grad; Mid,Software Engineer,2026-07,https://trueinterview.io/questions/sofi-maximum-occurring-character
-Are They Pangrams,Coding,,Easy,New grad,,,https://trueinterview.io/questions/vanguard-are-they-pangrams--2ad27b93
-Binge Watching,Coding,,Medium,New grad,,,https://trueinterview.io/questions/vanguard-binge-watching--b0da3edd
-Find Words in String Not in Subsequence,Coding,,Easy,New grad,Software Engineer,,https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence
-Minimum Moves Around a Circular Array,Coding,,Easy,Intern,,,https://trueinterview.io/questions/vanguard-minimum-circular-array-moves--bd75dbad
-Picking Tickets,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/vanguard-picking-tickets--181b3faf
-Spam Classification,Coding,,Easy,New grad; Senior,Software Engineer,,https://trueinterview.io/questions/salesforce-spam-classification
+Two Sum,Coding,,Easy,Intern; New grad; Mid; Senior,Software,2026-09-09,https://trueinterview.io/questions/solve-15-common-interview-problems
+Valid Parentheses with a Follow-Up,Coding,,Medium,Intern; New grad; Mid; Senior,Software Engineer,2026-09-09,https://trueinterview.io/questions/valid-parentheses-with-follow-up
+Are They Pangrams,Coding,,Easy,New grad,,2025-11-13,https://trueinterview.io/questions/vanguard-are-they-pangrams--2ad27b93
+Find Words in String Not in Subsequence,Coding,,Easy,New grad,Software Engineer,2025-11-13,https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence
+Spam Classification,Coding,,Easy,New grad; Senior,Software Engineer,2025-11-13,https://trueinterview.io/questions/salesforce-spam-classification
+Binge Watching,Coding,,Medium,New grad,,2023-01-02,https://trueinterview.io/questions/vanguard-binge-watching--b0da3edd
+Minimum Moves Around a Circular Array,Coding,,Easy,Intern,,2022-08-10,https://trueinterview.io/questions/vanguard-minimum-circular-array-moves--bd75dbad
+Maximum Occurring Character,Coding,,Easy,New grad; Mid,Software Engineer,2022-03-30,https://trueinterview.io/questions/sofi-maximum-occurring-character
+Picking Tickets,Coding,,Medium,Intern; New grad,,2022-03-30,https://trueinterview.io/questions/vanguard-picking-tickets--181b3faf
+Bucket Words That Share the Same Letters,Coding,,Easy,New grad; Mid; Senior,Software Engineer,2019-11-19,https://trueinterview.io/questions/group-anagrams-2
+Remove Later Anagrams From a List,Coding,,Medium,New grad; Mid; Senior,,2019-09-16,https://trueinterview.io/questions/bloomberg-remove-later-anagrams--ba3f05f3

@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Toshiba that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Toshiba, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Minimize Multiples Of Three](https://trueinterview.io/questions/toshiba-minimize-multiples-of-three--e6daa6e1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad |
+| [Minimize Multiples Of Three](https://trueinterview.io/questions/toshiba-minimize-multiples-of-three--e6daa6e1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 27, 2024 | Coding | Easy | Intern, New grad |

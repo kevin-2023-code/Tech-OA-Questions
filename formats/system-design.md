@@ -2,17 +2,19 @@
 
 # System design OA Questions (2026)
 
-10 System design questions reported in online assessments, newest first. Back to [all questions](../README.md).
+12 System design questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
 | Company | OA question | Last reported | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Amazon](../companies/amazon/README.md) | [Design a Food Order and Delivery Tracking System](https://trueinterview.io/questions/design-a-food-order-and-delivery-tracking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Medium | Mid, Senior |
+| [Amazon](../companies/amazon/README.md) | [Design a Food Order and Delivery Tracking System](https://trueinterview.io/questions/design-a-food-order-and-delivery-tracking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | Medium | Mid, Senior |
 | [Stripe](../companies/stripe/README.md) | [Specify Proximity-Based Request Routing](https://trueinterview.io/questions/specify-proximity-based-request-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Medium | New grad, Mid |
-| [Roblox](../companies/roblox/README.md) | [Design Real-time Like Interation System](https://trueinterview.io/questions/design-like-unlike-favorite-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Medium | Senior, Staff+ |
-| [Microsoft](../companies/microsoft/README.md) | [Design a replicated key-value store with quorums](https://trueinterview.io/questions/design-a-replicated-key-value-store-with-quorums?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Medium | Senior, Staff+ |
-| [Microsoft](../companies/microsoft/README.md) | [Design device telemetry pipeline for real-time and batch](https://trueinterview.io/questions/design-device-telemetry-pipeline-for-real-time-and-batch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Hard | Senior, Staff+ |
-| [Apple](../companies/apple/README.md) | [Design a Concurrent Image Upload System](https://trueinterview.io/questions/design-a-concurrent-image-upload-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 2026 | Medium | Mid, Senior |
-| [DoorDash](../companies/doordash/README.md) | [Design an API for pay computation with retries](https://trueinterview.io/questions/design-an-api-for-pay-computation-with-retries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2026 | Medium | Senior |
+| [Roblox](../companies/roblox/README.md) | [Design Real-time Like Interation System](https://trueinterview.io/questions/design-like-unlike-favorite-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2026 | Medium | Senior, Staff+ |
+| [Roblox](../companies/roblox/README.md) | [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 2026 | Medium | Mid, Senior |
+| [JPMorgan](../companies/jpmorgan/README.md) | [Shopping Cart Latency and Inventory](https://trueinterview.io/questions/shopping-cart-latency-and-inventory?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 9, 2026 | Hard | Senior |
+| [DoorDash](../companies/doordash/README.md) | [Design an API for pay computation with retries](https://trueinterview.io/questions/design-an-api-for-pay-computation-with-retries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 14, 2026 | Medium | Senior |
 | [DoorDash](../companies/doordash/README.md) | [Design a multi-channel notification system](https://trueinterview.io/questions/design-a-multi-channel-notification-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | Medium | Senior |
+| [Microsoft](../companies/microsoft/README.md) | [Design a replicated key-value store with quorums](https://trueinterview.io/questions/design-a-replicated-key-value-store-with-quorums?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 17, 2025 | Medium | Senior, Staff+ |
+| [Microsoft](../companies/microsoft/README.md) | [Design device telemetry pipeline for real-time and batch](https://trueinterview.io/questions/design-device-telemetry-pipeline-for-real-time-and-batch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 17, 2025 | Hard | Senior, Staff+ |
+| [Apple](../companies/apple/README.md) | [Design a Concurrent Image Upload System](https://trueinterview.io/questions/design-a-concurrent-image-upload-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 30, 2025 | Medium | Mid, Senior |
 | [Stripe](../companies/stripe/README.md) | [Design a model for subscription adoption prediction](https://trueinterview.io/questions/design-a-model-for-subscription-adoption-prediction?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Medium | Senior, Staff+ |
 | [Roblox](../companies/roblox/README.md) | [Design leakage-free predictive maintenance pipeline](https://trueinterview.io/questions/design-leakage-free-predictive-maintenance-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Hard | Senior, Staff+ |

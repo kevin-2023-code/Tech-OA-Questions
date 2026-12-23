@@ -4,10 +4,10 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 questions reported at Commvault that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at Commvault, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Count Good Strings](https://trueinterview.io/questions/commvault-count-good-strings--53fcedea?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior |
-| [Count Ways to Travel Cities](https://trueinterview.io/questions/commvault-count-ways-to-travel-cities--1b925eae?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad, Mid |
-| [Number of Good Pairs](https://trueinterview.io/questions/commvault-number-of-good-pairs--e4b03326?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior |
+| [Count Good Strings](https://trueinterview.io/questions/commvault-count-good-strings--53fcedea?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 27, 2024 | Coding | Medium | New grad, Mid, Senior |
+| [Count Ways to Travel Cities](https://trueinterview.io/questions/commvault-count-ways-to-travel-cities--1b925eae?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 27, 2024 | Coding | Medium | Intern, New grad, Mid |
+| [Number of Good Pairs](https://trueinterview.io/questions/commvault-number-of-good-pairs--e4b03326?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 27, 2024 | Coding | Medium | New grad, Mid, Senior |

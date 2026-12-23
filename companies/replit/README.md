@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Replit that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Replit, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Compress Editor Actions into Operational Transform Operations](https://trueinterview.io/questions/replit-compress-editor-actions-to-ot--8db656d4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2026 | Coding | Hard | New grad |
+| [Compress Editor Actions into Operational Transform Operations](https://trueinterview.io/questions/replit-compress-editor-actions-to-ot--8db656d4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2026 | Coding | Hard | New grad |

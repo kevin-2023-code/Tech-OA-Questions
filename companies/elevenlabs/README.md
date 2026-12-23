@@ -4,10 +4,10 @@
 
 [Practice ElevenLabs OA questions on TrueInterview →](https://trueinterview.io/problems/company/elevenlabs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 questions reported at ElevenLabs that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at ElevenLabs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Cheapest Shirt Color Sequence With No Color Repeated on Consecutive Days](https://trueinterview.io/questions/cheapest-shirt-color-sequence-with-no-color-repeated-on-consecutive-days?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Medium | New grad, Mid | Software Engineer | [OpenAI](../openai/README.md) |
-| [Fewest Stones Left After Merging Equal-Level Pairs](https://trueinterview.io/questions/fewest-stones-left-after-merging-equal-level-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
-| [Smallest Larger Integer That Uses None of the Digits of n](https://trueinterview.io/questions/smallest-larger-integer-that-uses-none-of-the-digits-of-n?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Hard | New grad, Mid | Software Engineer | - |
+| [Cheapest Shirt Color Sequence With No Color Repeated on Consecutive Days](https://trueinterview.io/questions/cheapest-shirt-color-sequence-with-no-color-repeated-on-consecutive-days?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2, 2026 | Coding | Medium | New grad, Mid | Software Engineer | [OpenAI](../openai/README.md) |
+| [Fewest Stones Left After Merging Equal-Level Pairs](https://trueinterview.io/questions/fewest-stones-left-after-merging-equal-level-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
+| [Smallest Larger Integer That Uses None of the Digits of n](https://trueinterview.io/questions/smallest-larger-integer-that-uses-none-of-the-digits-of-n?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2, 2026 | Coding | Hard | New grad, Mid | Software Engineer | - |

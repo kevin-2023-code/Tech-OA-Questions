@@ -4,9 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at Arm that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Arm, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Count Targets Formed by K Consecutive Positive Integers](https://trueinterview.io/questions/arm-count-k-consecutive-sum-targets--3abc9a68?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Medium | New grad |
-| [Triple-Position Alphabet Encoding](https://trueinterview.io/questions/arm-triple-position-alphabet-encoding--34f0a87c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad |
+| [Count Targets Formed by K Consecutive Positive Integers](https://trueinterview.io/questions/arm-count-k-consecutive-sum-targets--3abc9a68?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2026 | Coding | Medium | New grad |
+| [Triple-Position Alphabet Encoding](https://trueinterview.io/questions/arm-triple-position-alphabet-encoding--34f0a87c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2026 | Coding | Easy | New grad |

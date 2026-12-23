@@ -4,21 +4,32 @@
 
 [Practice DocuSign OA questions on TrueInterview →](https://trueinterview.io/problems/company/docusign?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-14 questions reported at DocuSign that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+11 online assessment questions reported at DocuSign, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Easy | Mid | Quantitative Finance | - | [Squarepoint](../squarepoint/README.md), [Capgemini](../capgemini/README.md), [FlexTrade](../flextrade/README.md), [MyGate](../mygate/README.md), [Rippling](../rippling/README.md) |
-| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Easy | Mid, Senior | Quantitative Finance | HackerRank | [Citadel](../citadel/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Bank of America](../bank-of-america/README.md)<details><summary>+8 more</summary>[Bloomberg](../bloomberg/README.md), [Capital One](../capital-one/README.md), [Cisco](../cisco/README.md), [Disney](../disney/README.md), [Google](../google/README.md), [JPMorgan](../jpmorgan/README.md), [Meta](../meta/README.md), [Motive](../motive/README.md)</details> |
-| [Alphabetize a Word List](https://trueinterview.io/questions/docusign-alphabetize-word-list--28884f10?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern | - | - | - |
-| [Are All Words Anagrams?](https://trueinterview.io/questions/docusign-all-words-anagrams--f6d6c45e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern | - | - | - |
-| [Fewest Fountains to Water the Garden](https://trueinterview.io/questions/docusign-fewest-fountains-to-water-garden--502921cb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | - | - | - |
-| [Fewest Student Groups Within a Level Gap](https://trueinterview.io/questions/docusign-fewest-groups-within-level-gap--c88f750e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | - | - | - |
-| [Grid Path With the Most Clearance](https://trueinterview.io/questions/docusign-grid-path-most-clearance--8c1afc9a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern | - | - | - |
-| [How Many Primes Up to N](https://trueinterview.io/questions/expedia-count-primes--06e4ba67?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | - | - | [Expedia](../expedia/README.md), [Capital One](../capital-one/README.md) |
-| [Max Sum With No Two Adjacent Picks on a Circle](https://trueinterview.io/questions/docusign-max-sum-no-adjacent-picks-circle--d5261291?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | - | - | - |
-| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | - | [Walmart Labs](../walmart-labs/README.md), [Amazon](../amazon/README.md), [Cisco](../cisco/README.md), [Databricks](../databricks/README.md), [Expedia](../expedia/README.md)<details><summary>+2 more</summary>[LSEG](../lseg/README.md), [Meta](../meta/README.md)</details> |
-| [Most Disjoint Intervals From Starts and Durations](https://trueinterview.io/questions/docusign-most-disjoint-intervals-from-durations--8a478d84?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | - | - | - |
-| [Number Digits Backward](https://trueinterview.io/questions/docusign-number-digits-backward--0223b6e5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern | - | - | - |
-| [Size-Weighted Random Server Picks](https://trueinterview.io/questions/docusign-weighted-random-server-picks--d2a13e22?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern | - | - | - |
-| [Vehicle Mixes for a Wheel Total](https://trueinterview.io/questions/docusign-vehicle-mixes-for-wheel-total--fbb1a8c0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern | - | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Max Sum With No Two Adjacent Picks on a Circle](https://trueinterview.io/questions/docusign-max-sum-no-adjacent-picks-circle--d5261291?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 22, 2026 | Coding | Medium | Intern | - | - |
+| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 22, 2026 | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Walmart Labs](../walmart-labs/README.md), [LSEG](../lseg/README.md) |
+| [Grid Path With the Most Clearance](https://trueinterview.io/questions/docusign-grid-path-most-clearance--8c1afc9a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 15, 2025 | Coding | Hard | Intern | - | - |
+| [Vehicle Mixes for a Wheel Total](https://trueinterview.io/questions/docusign-vehicle-mixes-for-wheel-total--fbb1a8c0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 15, 2025 | Coding | Easy | Intern | - | - |
+| [Most Disjoint Intervals From Starts and Durations](https://trueinterview.io/questions/docusign-most-disjoint-intervals-from-durations--8a478d84?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 18, 2021 | Coding | Medium | Intern | - | - |
+| [Fewest Fountains to Water the Garden](https://trueinterview.io/questions/docusign-fewest-fountains-to-water-garden--502921cb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 13, 2021 | Coding | Medium | Intern | - | - |
+| [Fewest Student Groups Within a Level Gap](https://trueinterview.io/questions/docusign-fewest-groups-within-level-gap--c88f750e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 4, 2020 | Coding | Medium | Intern | - | - |
+| [Alphabetize a Word List](https://trueinterview.io/questions/docusign-alphabetize-word-list--28884f10?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 1, 2020 | Coding | Easy | Intern | - | - |
+| [Are All Words Anagrams?](https://trueinterview.io/questions/docusign-all-words-anagrams--f6d6c45e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 1, 2020 | Coding | Easy | Intern | - | - |
+| [Number Digits Backward](https://trueinterview.io/questions/docusign-number-digits-backward--0223b6e5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 1, 2020 | Coding | Easy | Intern | - | - |
+| [Size-Weighted Random Server Picks](https://trueinterview.io/questions/docusign-weighted-random-server-picks--d2a13e22?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 31, 2019 | Coding | Easy | Intern | - | - |
+
+## Also asked at DocuSign
+
+Asked at DocuSign in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2026 | Phone screen, Onsite | Coding | [Vanguard](../vanguard/README.md), [Capital One](../capital-one/README.md) |
+| [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 12, 2026 | Phone screen | Coding | [Zolo](../zolo/README.md), [Google](../google/README.md) |
+| [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 13, 2026 | Onsite | Coding | [FlexTrade](../flextrade/README.md) |
+| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2022 | Phone screen, Onsite | Coding | [Disney](../disney/README.md) |
+| [Reverse a String](https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2022 | Phone screen, Onsite | Coding | [FlexTrade](../flextrade/README.md), [Capital One](../capital-one/README.md) |
+| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2020 | Onsite | Coding | [Disney](../disney/README.md) |
+| [How Many Primes Up to N](https://trueinterview.io/questions/expedia-count-primes--06e4ba67?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 21, 2018 | Phone screen | Coding | [Expedia](../expedia/README.md) |

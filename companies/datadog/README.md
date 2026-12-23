@@ -4,11 +4,18 @@
 
 [Practice Datadog OA questions on TrueInterview →](https://trueinterview.io/problems/company/datadog?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 questions reported at Datadog that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Datadog, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Implement Binary Focal Loss](https://trueinterview.io/questions/datadog-implement-binary-focal-loss?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Easy | Mid | Machine Learning Engineer |
-| [Geography Related Log Query](https://trueinterview.io/questions/datadog-geography-related-log-query?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2025 | Coding | Easy | Senior | Software Engineer |
-| [Detect Duplicate Words in Paragraph Ignoring Case](https://trueinterview.io/questions/datadog-detect-duplicate-words-in-paragraph-ignoring-case?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad, Mid | Software Engineer |
-| [Find Repeated Words in Text Using Regular Expressions](https://trueinterview.io/questions/datadog-find-repeated-words-in-text-using-regular-expressions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad, Mid | Software Engineer |
+| [Latency Bucket Counter](https://trueinterview.io/questions/datadog-latency-bucket-counter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 20, 2026 | Coding | Easy | Mid | Software Engineer |
+
+## Also asked at Datadog
+
+Asked at Datadog in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Longest Substring Without Repeating Characters II](https://trueinterview.io/questions/longest-substring-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 13, 2026 | Onsite | Coding | [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md) |
+| [House Robber II (Circular)](https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 7, 2025 | Phone screen | Coding | [Apple](../apple/README.md) |
+| [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | System design | [Roblox](../roblox/README.md) |

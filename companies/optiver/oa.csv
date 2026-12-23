@@ -1,29 +1,34 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Get Biggest Lions,OOD / LLD,,Medium,Intern,,2026-10,https://trueinterview.io/questions/get-biggest-lions--a6005157
-Currency Arbitrage Detection,Coding,HackerRank,Hard,New grad,Quantitative Finance,2026-08,https://trueinterview.io/questions/currency-arbitrage-detection
-Design Squirrel Nut Tracker,OOD / LLD,,Medium,Intern; New grad,Quantitative Finance,2026-08,https://trueinterview.io/questions/squirrel-nut-storage
-Implement a Level-Aware Expiring Inventory Store,OOD / LLD,,Medium,New grad; Mid; Senior,Software,2026-08,https://trueinterview.io/questions/implement-a-level-aware-expiring-inventory-store
-PowerBank Rack & Cell Management,OOD / LLD,,Medium,Mid,Quantitative Finance,2026-08,https://trueinterview.io/questions/powerbank-rack-cell-management
-Stock Transaction Sequence Counting (Catalan / DP),Coding,,Medium,New grad; Mid,Quantitative Finance,2026-08,https://trueinterview.io/questions/stock-transaction-counting
-Target Stock Portfolio Operations,Coding,,Medium,Intern; New grad; Mid,Quantitative Finance,2026-08,https://trueinterview.io/questions/target-stock-portfolio-operations
-Zap-N Reaction & Memory Mini-Games,Probability,HackerRank,,Intern; New grad; Mid,Quantitative Finance,2026-08,https://trueinterview.io/questions/zap-n-reaction-games
-Days Between Dates (Days Between 3.0 V2),Coding,,Medium,New grad; Mid,Quantitative Finance,2026-07,https://trueinterview.io/questions/optiver-days-between-dates-days-between-3-0-v2
-News Aggregation / Subscription System,OOD / LLD,,Medium,New grad,Quantitative Finance,2026-07,https://trueinterview.io/questions/news-subscription-system
-Build Binary Tree from Edges / S-Expression,Coding,,Hard,New grad; Senior,Quantitative Finance,2026-06,https://trueinterview.io/questions/binary-tree-from-edges
-Number Logic — Sequence / Find the Pattern,Probability,,,Intern; New grad; Mid,Quantitative Finance,2026-03,https://trueinterview.io/questions/number-logic-sequence
-Beat the Odds — Probability Test,Probability,HackerRank,,Intern; New grad; Mid,Quantitative Finance,2026-02,https://trueinterview.io/questions/beat-the-odds-probability
-Compute probabilities and expectations in random processes,Probability,,,Intern; New grad,Quantitative Finance,2026-02,https://trueinterview.io/questions/compute-probabilities-and-expectations-in-random-processes
-Likelihood / Event-Ordering Test,Probability,,,New grad,Quantitative Finance,2026-02,https://trueinterview.io/questions/likelihood-ordering-test
-Minimum Expected Asset Cost,Coding,,Hard,New grad; Mid,Quantitative Finance,2026-02,https://trueinterview.io/questions/minimum-expected-asset-cost
-Implement a News Publishing System with Topic Subscriptions and Delivery Limits,OOD / LLD,,Medium,New grad,Software,2025-11,https://trueinterview.io/questions/implement-a-news-publishing-system-with-topic-subscriptions-and-delivery-limits
-Order Book Matching Simulation,Coding,,Medium,New grad; Mid,Quantitative Finance,2025-11,https://trueinterview.io/questions/order-book-matching
-Programming & Computer-System Knowledge Quiz,CS fundamentals,,,New grad; Mid,Software Engineer,2025-11,https://trueinterview.io/questions/coding-knowledge-test
-Hot Air Balloon Festival Simulation,OOD / LLD,,Medium,Intern; New grad; Mid,Quantitative Finance,2025-09,https://trueinterview.io/questions/balloon-festival-simulation
-Satellite Message Propagation,OOD / LLD,,Medium,Intern; New grad,Quantitative Finance,2025-08,https://trueinterview.io/questions/satellite-message-propagation
-"Count Straight-Line Occurrences of a Word in a Letter Grid, Rows and Columns Only",Coding,,Medium,New grad,Quantitative Finance,,https://trueinterview.io/questions/count-straight-line-occurrences-of-a-word-in-a-letter-grid-rows-and-columns-only
-Dynamic Future Pricing,Coding,,Medium,Intern,,,https://trueinterview.io/questions/optiver-future-pricing--bc4ce013
-Numbers Station Message Decoder,Coding,,Medium,New grad,,,https://trueinterview.io/questions/optiver-numbers-station--52328c92
-Print Schedule,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/akuna-print-schedule--bd64c9ae
-Traveling the Graphs,Coding,,Medium,Mid; Senior,,,https://trueinterview.io/questions/optiver-traveling-the-graphs--20627ed2
-Truck Position Subscriber,OOD / LLD,,Medium,Mid; Senior,,,https://trueinterview.io/questions/optiver-truck-positions--b939fb92
-Worst Trade Reporter,Coding,,Medium,Mid; Senior,,,https://trueinterview.io/questions/optiver-worst-trade-reporter--cd9310e4
+Overheat Prevention Controller,Coding,,Hard,Intern; New grad; Mid,Quantitative Finance,2026-11-26,https://trueinterview.io/questions/optiver-overheat-prevention-controller
+"Count Straight-Line Occurrences of a Word in a Letter Grid, Rows and Columns Only",Coding,,Medium,New grad,Quantitative Finance,2026-09-27,https://trueinterview.io/questions/count-straight-line-occurrences-of-a-word-in-a-letter-grid-rows-and-columns-only
+Count the Occurrences of 'OPTIVER' in a Grid,Coding,,Medium,New grad,Quantitative Finance,2026-09-27,https://trueinterview.io/questions/optiver-count-the-occurrences-of-optiver-in-a-grid
+Fastest Rolling 1 km Running Speed,Coding,,Medium,New grad,Quantitative Finance,2026-09-22,https://trueinterview.io/questions/optiver-fastest-rolling-1-km-running-speed
+Design Squirrel Nut Tracker,OOD / LLD,,Medium,Intern; New grad,Quantitative Finance,2026-08-17,https://trueinterview.io/questions/squirrel-nut-storage
+Zap-N Reaction & Memory Mini-Games,Probability,HackerRank,,Intern; New grad; Mid,Quantitative Finance,2026-08-17,https://trueinterview.io/questions/zap-n-reaction-games
+PowerBank Rack & Cell Management,OOD / LLD,,Medium,Mid,Quantitative Finance,2026-08-12,https://trueinterview.io/questions/powerbank-rack-cell-management
+Implement a Level-Aware Expiring Inventory Store,OOD / LLD,,Medium,New grad; Mid; Senior,Software,2026-08-09,https://trueinterview.io/questions/implement-a-level-aware-expiring-inventory-store
+Combination Sum IV,Coding,,Medium,New grad; Mid,Software Engineer,2026-08-08,https://trueinterview.io/questions/combination-sum-iv
+Currency Arbitrage Detection,Coding,HackerRank,Hard,New grad,Quantitative Finance,2026-08-08,https://trueinterview.io/questions/currency-arbitrage-detection
+Proportional Momentum Investment,Coding,,Medium,Mid; Senior,Quantitative Finance,2026-08-08,https://trueinterview.io/questions/optiver-proportional-momentum-investment
+Stock Transaction Sequence Counting (Catalan / DP),Coding,,Medium,New grad; Mid,Quantitative Finance,2026-08-08,https://trueinterview.io/questions/stock-transaction-counting
+Target Stock Portfolio Operations,Coding,,Medium,Intern; New grad; Mid,Quantitative Finance,2026-08-08,https://trueinterview.io/questions/target-stock-portfolio-operations
+News Aggregation / Subscription System,OOD / LLD,,Medium,New grad,Quantitative Finance,2026-07-27,https://trueinterview.io/questions/news-subscription-system
+Build Binary Tree from Edges / S-Expression,Coding,,Hard,New grad; Senior,Quantitative Finance,2026-07-16,https://trueinterview.io/questions/binary-tree-from-edges
+Days Between Dates (Days Between 3.0 V2),Coding,,Medium,New grad; Mid,Quantitative Finance,2026-07-16,https://trueinterview.io/questions/optiver-days-between-dates-days-between-3-0-v2
+Beat the Odds — Probability Test,Probability,HackerRank,,Intern; New grad; Mid,Quantitative Finance,2026-02-16,https://trueinterview.io/questions/beat-the-odds-probability
+Likelihood / Event-Ordering Test,Probability,,,New grad,Quantitative Finance,2026-02-16,https://trueinterview.io/questions/likelihood-ordering-test
+Number Logic — Sequence / Find the Pattern,Probability,,,Intern; New grad; Mid,Quantitative Finance,2026-02-16,https://trueinterview.io/questions/number-logic-sequence
+Minimum Expected Asset Cost,Coding,,Hard,New grad; Mid,Quantitative Finance,2026-02-06,https://trueinterview.io/questions/minimum-expected-asset-cost
+Implement a News Publishing System with Topic Subscriptions and Delivery Limits,OOD / LLD,,Medium,New grad,Software,2025-11-25,https://trueinterview.io/questions/implement-a-news-publishing-system-with-topic-subscriptions-and-delivery-limits
+Compute probabilities and expectations in random processes,Probability,,,Intern; New grad,Quantitative Finance,2025-11-19,https://trueinterview.io/questions/compute-probabilities-and-expectations-in-random-processes
+Order Book Matching Simulation,Coding,,Medium,New grad; Mid,Quantitative Finance,2025-11-18,https://trueinterview.io/questions/order-book-matching
+Programming & Computer-System Knowledge Quiz,CS fundamentals,,,New grad; Mid,Software Engineer,2025-11-17,https://trueinterview.io/questions/coding-knowledge-test
+Hot Air Balloon Festival Simulation,OOD / LLD,,Medium,Intern; New grad; Mid,Quantitative Finance,2025-09-09,https://trueinterview.io/questions/balloon-festival-simulation
+Satellite Message Propagation,OOD / LLD,,Medium,Intern; New grad,Quantitative Finance,2025-08-05,https://trueinterview.io/questions/satellite-message-propagation
+Get Biggest Lions,OOD / LLD,,Medium,Intern,,2024-03-06,https://trueinterview.io/questions/get-biggest-lions--a6005157
+Print Schedule,Coding,,Hard,Mid; Senior,,2024-03-06,https://trueinterview.io/questions/akuna-print-schedule--bd64c9ae
+Numbers Station Message Decoder,Coding,,Medium,New grad,,2023-09-05,https://trueinterview.io/questions/optiver-numbers-station--52328c92
+Truck Position Subscriber,OOD / LLD,,Medium,Mid; Senior,,2023-07-25,https://trueinterview.io/questions/optiver-truck-positions--b939fb92
+Worst Trade Reporter,Coding,,Medium,Mid; Senior,,2023-07-25,https://trueinterview.io/questions/optiver-worst-trade-reporter--cd9310e4
+Dynamic Future Pricing,Coding,,Medium,Intern,,2022-10-21,https://trueinterview.io/questions/optiver-future-pricing--bc4ce013
+Traveling the Graphs,Coding,,Medium,Mid; Senior,,2022-02-13,https://trueinterview.io/questions/optiver-traveling-the-graphs--20627ed2

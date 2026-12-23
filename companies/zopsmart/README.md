@@ -4,10 +4,10 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 questions reported at ZopSmart that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at ZopSmart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Base36 Square Root](https://trueinterview.io/questions/zopsmart-base36-square-root--6b94b7a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 2025 | Coding | Medium | New grad |
-| [Minimum Hidden Roman Value](https://trueinterview.io/questions/zopsmart-minimum-hidden-roman-value--9eb8ee17?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad |
-| [Reverse Base36 Number](https://trueinterview.io/questions/zopsmart-reverse-base36-number--95f87b9c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad |
+| [Base36 Square Root](https://trueinterview.io/questions/zopsmart-base36-square-root--6b94b7a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 16, 2025 | Coding | Medium | New grad |
+| [Minimum Hidden Roman Value](https://trueinterview.io/questions/zopsmart-minimum-hidden-roman-value--9eb8ee17?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 16, 2025 | Coding | Medium | New grad |
+| [Reverse Base36 Number](https://trueinterview.io/questions/zopsmart-reverse-base36-number--95f87b9c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 16, 2025 | Coding | Medium | New grad |

@@ -4,9 +4,10 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at Concentric AI that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at Concentric AI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Kth Greater Element Indexes](https://trueinterview.io/questions/uber-kth-greater-element-indexes--8d061306?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Hard | New grad | [Uber](../uber/README.md) |
-| [Maximum Profit Under a Bitwise OR Limit](https://trueinterview.io/questions/concentric-ai-maximum-profit-under-or-limit--94a16e0b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Hard | New grad | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Kth Greater Element Indexes](https://trueinterview.io/questions/uber-kth-greater-element-indexes--8d061306?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 16, 2026 | Coding | Hard | New grad | - | [Uber](../uber/README.md) |
+| [Maximum Profit Under a Bitwise OR Limit](https://trueinterview.io/questions/concentric-ai-maximum-profit-under-or-limit--94a16e0b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 17, 2026 | Coding | Hard | New grad | - | - |
+| [Weighted Best Meeting Point](https://trueinterview.io/questions/walmart-labs-weighted-best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 17, 2026 | Coding | Medium | New grad, Mid | Software Engineer | [Walmart Labs](../walmart-labs/README.md) |

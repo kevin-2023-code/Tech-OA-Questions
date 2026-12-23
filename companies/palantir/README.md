@@ -4,19 +4,31 @@
 
 [Practice Palantir OA questions on TrueInterview →](https://trueinterview.io/problems/company/palantir?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-12 questions reported at Palantir that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+15 online assessment questions reported at Palantir, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Optimize Coupon Selection Under a Twenty-Point Budget](https://trueinterview.io/questions/optimize-coupon-selection-under-a-twenty-point-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Hard | New grad, Mid, Senior | Software Engineer | - |
-| [Apply Item Coupons with Exact Per-Item Cent Rounding](https://trueinterview.io/questions/apply-item-coupons-with-exact-per-item-cent-rounding?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad | Software Engineer | - |
-| [Benchmarking Tool Report](https://trueinterview.io/questions/palantir-benchmarking-tool-report--c01683db?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Easy | New grad | - | - |
-| [Count Fit Records Across Pages](https://trueinterview.io/questions/palantir-paginated-fit-count--3710dd6e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad | - | - |
-| [Country Population Density](https://trueinterview.io/questions/palantir-country-population-density--c5ea2da4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad | - | - |
-| [Cumulative Typosquatting Detection](https://trueinterview.io/questions/palantir-cumulative-typosquatting-detector--715f7fdb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - | - |
-| [Employee Names With Access Records](https://trueinterview.io/questions/palantir-employees-with-access-logs--0851e3cb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Easy | New grad | - | - |
-| [Extraordinary Substrings](https://trueinterview.io/questions/palantir-extraordinary-substrings--acb3a9a4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - | - |
-| [Freelance Candidate Review](https://trueinterview.io/questions/palantir-freelance-candidate-review--a437261a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Medium | Intern | - | - |
-| [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Mid | Software Engineer | [IBM](../ibm/README.md), [Akuna Capital](../akuna-capital/README.md), [Expedia](../expedia/README.md), [Headlands](../headlands/README.md), [Salesforce](../salesforce/README.md) |
-| [Network Formation](https://trueinterview.io/questions/palantir-network-formation--3fc56b14?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - | - |
-| [Stack Item and Category Coupons with an Eighty-Percent Cap](https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern | Software Engineer | - |
+| [Apply Item Coupons with Exact Per-Item Cent Rounding](https://trueinterview.io/questions/apply-item-coupons-with-exact-per-item-cent-rounding?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | Intern, New grad | Software Engineer | - |
+| [Optimize Coupon Selection Under a Twenty-Point Budget](https://trueinterview.io/questions/optimize-coupon-selection-under-a-twenty-point-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Hard | New grad, Mid, Senior | Software Engineer | - |
+| [Stack Item and Category Coupons with an Eighty-Percent Cap](https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Hard | Intern | Software Engineer | - |
+| [Minimize Path Value](https://trueinterview.io/questions/palantir-minimize-path-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2024 | Coding | Hard | Mid, Senior | Software Engineer | [Salesforce](../salesforce/README.md) |
+| [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2024 | Coding | Medium | Mid | Software Engineer | [Headlands](../headlands/README.md), [IBM](../ibm/README.md), [Salesforce](../salesforce/README.md), [Akuna Capital](../akuna-capital/README.md) |
+| [REST API: Country Codes](https://trueinterview.io/questions/palantir-rest-api-country-codes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 21, 2024 | OOD / LLD | Medium | Mid, Senior | Backend Engineer | - |
+| [Swap Parity](https://trueinterview.io/questions/palantir-swap-parity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 21, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
+| [Freelance Candidate Review](https://trueinterview.io/questions/palantir-freelance-candidate-review--a437261a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 13, 2023 | SQL | Medium | Intern | - | - |
+| [Benchmarking Tool Report](https://trueinterview.io/questions/palantir-benchmarking-tool-report--c01683db?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 7, 2023 | SQL | Easy | New grad | - | - |
+| [Count Fit Records Across Pages](https://trueinterview.io/questions/palantir-paginated-fit-count--3710dd6e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 7, 2023 | Coding | Easy | New grad | - | - |
+| [Network Formation](https://trueinterview.io/questions/palantir-network-formation--3fc56b14?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 7, 2023 | Coding | Hard | New grad | - | - |
+| [Country Population Density](https://trueinterview.io/questions/palantir-country-population-density--c5ea2da4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 11, 2023 | Coding | Easy | New grad | - | - |
+| [Employee Names With Access Records](https://trueinterview.io/questions/palantir-employees-with-access-logs--0851e3cb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 11, 2023 | SQL | Easy | New grad | - | - |
+| [Extraordinary Substrings](https://trueinterview.io/questions/palantir-extraordinary-substrings--acb3a9a4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 11, 2023 | Coding | Medium | New grad | - | - |
+| [Cumulative Typosquatting Detection](https://trueinterview.io/questions/palantir-cumulative-typosquatting-detector--715f7fdb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2020 | Coding | Hard | New grad | - | - |
+
+## Also asked at Palantir
+
+Asked at Palantir in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Minimum Meeting Rooms](https://trueinterview.io/questions/ramp-minimum-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 30, 2026 | Phone screen | Coding | [JPMorgan](../jpmorgan/README.md), [Wise](../wise/README.md), [Disney](../disney/README.md) |
+| [Merge K Sorted Lists (incl. K = 3)](https://trueinterview.io/questions/merge-k-sorted-lists-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Disney](../disney/README.md) |

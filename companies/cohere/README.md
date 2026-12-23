@@ -4,8 +4,16 @@
 
 [Practice Cohere OA questions on TrueInterview →](https://trueinterview.io/problems/company/cohere?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Cohere that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Cohere, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Remove One Five for the Largest Number](https://trueinterview.io/questions/cohere-remove-one-five--4d9e09fe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | [LSEG](../lseg/README.md) |
+| OA question | Last reported | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- |
+| [Remove One Five for the Largest Number](https://trueinterview.io/questions/cohere-remove-one-five--4d9e09fe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 6, 2024 | Coding | Medium | New grad |
+
+## Also asked at Cohere
+
+Asked at Cohere in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Delete One '5' From a Digit String to Get the Largest Number](https://trueinterview.io/questions/delete-one-5-from-a-digit-string-to-get-the-largest-number?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 22, 2026 | Onsite | Coding | [LSEG](../lseg/README.md) |

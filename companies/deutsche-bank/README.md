@@ -4,9 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at Deutsche Bank that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Deutsche Bank, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Generate Lexicographically Smallest String](https://trueinterview.io/questions/deutsche-bank-generate-lexicographically-smallest-string--c64b6598?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior |
-| [Give Minimum Sum](https://trueinterview.io/questions/deutsche-bank-give-minimum-sum--2ecc6e80?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid |
+| [Generate Lexicographically Smallest String](https://trueinterview.io/questions/deutsche-bank-generate-lexicographically-smallest-string--c64b6598?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Hard | Mid, Senior |
+| [Give Minimum Sum](https://trueinterview.io/questions/deutsche-bank-give-minimum-sum--2ecc6e80?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2024 | Coding | Medium | New grad, Mid |

@@ -4,9 +4,9 @@
 
 [Practice Quora OA questions on TrueInterview →](https://trueinterview.io/problems/company/quora?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at Quora that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Quora, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Count Powers of K (MLE)](https://trueinterview.io/questions/quora-count-powers-of-k--8bc139cf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern |
-| [Determine the Elimination Order (MLE)](https://trueinterview.io/questions/quora-determine-the-elimination-order--e5f95670?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern |
+| [Count Powers of K (MLE)](https://trueinterview.io/questions/quora-count-powers-of-k--8bc139cf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 5, 2024 | Coding | Easy | Intern |
+| [Determine the Elimination Order (MLE)](https://trueinterview.io/questions/quora-determine-the-elimination-order--e5f95670?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 5, 2024 | Coding | Medium | Intern |

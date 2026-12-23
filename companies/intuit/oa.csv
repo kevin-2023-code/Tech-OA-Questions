@@ -1,72 +1,88 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Friends and Candies,Coding,,Hard,Intern; New grad,,2026-11,https://trueinterview.io/questions/intuit-friends-and-candies--3a200dfd
-Parse Router Logs,Coding,,Easy,New grad; Mid,,2026-11,https://trueinterview.io/questions/intuit-parse-router-logs--29293418
-Team Outing,Coding,,Hard,Intern,,2026-11,https://trueinterview.io/questions/intuit-team-outing--ef165b32
-Array Reduction: Possible Final Positions,Coding,,Hard,New grad,,2026-10,https://trueinterview.io/questions/intuit-array-reduction-final-positions--b1ab2883
-Chemical Reaction Prefix Maxima,Coding,,Easy,Intern; New grad; Mid,,2026-10,https://trueinterview.io/questions/intuit-chemical-reaction-prefix-maxima--4351e759
-Climbing Stairs,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/climbing-stairs
-Count Ancestor Pairs under a Product Bound,Coding,,Hard,Mid; Senior,,2026-10,https://trueinterview.io/questions/intuit-ancestor-product-pairs--83544b83
-Count Distinct Selections,Coding,,Easy,Intern,,2026-10,https://trueinterview.io/questions/intuit-count-distinct-selections--2db672a4
-Count Strict Grid Maxima,Coding,,Medium,Intern,,2026-10,https://trueinterview.io/questions/intuit-count-grid-maxima--5547bf46
-Count True Boolean Parenthesizations,Coding,,Medium,Intern,,2026-10,https://trueinterview.io/questions/intuit-boolean-parenthesization--7e4af856
-Does Any Pattern Part Occur?,Coding,,Easy,New grad; Mid,,2026-10,https://trueinterview.io/questions/intuit-pattern-substring-exists--ee3d6e5f
-Empty Cells after Row and Column Marks,Coding,,Medium,Intern,,2026-10,https://trueinterview.io/questions/intuit-empty-cells-after-row-column-marks--c19615a9
-Heaters for Every Integer House,Coding,,Medium,Intern,,2026-10,https://trueinterview.io/questions/intuit-integer-house-heaters--4899003c
-Kth Node in a Subtree DFS,Coding,,Hard,Intern; New grad; Mid,,2026-10,https://trueinterview.io/questions/intuit-kth-node-in-dfs-subtree--67f87a00
-Largest Number with a Given Digit Sum,Coding,,Medium,New grad; Mid,,2026-10,https://trueinterview.io/questions/intuit-largest-number-with-digit-sum--985acb50
-Lost in the Woods,Coding,,Easy,Intern,,2026-10,https://trueinterview.io/questions/intuit-lost-in-the-woods--fee7f9fc
-Maximum Number after K Swaps,Coding,,Medium,Intern,,2026-10,https://trueinterview.io/questions/intuit-maximum-number-k-swaps--ee98cc9e
-Maximum Sum with Equal-Index Switches,Coding,,Medium,Intern,,2026-10,https://trueinterview.io/questions/intuit-maximum-switching-array-sum--64cf916b
-Missing Jewelry Serial Numbers,Coding,,Easy,Intern,,2026-10,https://trueinterview.io/questions/intuit-missing-jewelry-serials--1e4b8d2c
-One-Hot String Matrix,Coding,,Easy,Intern,,2026-10,https://trueinterview.io/questions/intuit-one-hot-string-matrix--f836e55d
-Permutations with Indexed Inequalities,Coding,,Medium,Intern,,2026-10,https://trueinterview.io/questions/intuit-permutations-with-indexed-inequalities--e8fc8890
-Two Tribes from Taller-Person Counts,Coding,,Hard,Intern; New grad; Mid,,2026-10,https://trueinterview.io/questions/intuit-two-tribes-taller-count-assignments--7a350454
-Bash Largest File from Listing Output,Coding,,Medium,New grad; Mid,Software Engineer,2026-01,https://trueinterview.io/questions/bash-largest-file-from-ls-output
-Total Cost to Convert All Substrings into Palindromes,Coding,,Medium,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/dna-substring-palindrome-cost-sum
-Transactions Status Report SQL,SQL,,Medium,New grad,Data Scientist,2025-12,https://trueinterview.io/questions/transactions-status-report-sql
-Clean String: Remove Punctuation and Stop Words,Coding,,Easy,New grad,Software Engineer,2025-11,https://trueinterview.io/questions/clean-string-remove-punctuation-stop-words
-Three-Column Grid Coloring Count,Coding,,Medium,New grad,Software Engineer,2025-11,https://trueinterview.io/questions/three-column-grid-coloring-count
-Look-and-Say Sequence,Coding,,Easy,Mid,Software Engineer,2025-09,https://trueinterview.io/questions/look-and-say-sequence
-Bounding Coordinates of Rectangular Regions,Coding,,Medium,New grad,,,https://trueinterview.io/questions/intuit-rectangular-region-bounds--6b24a80e
-Check Matrix Reflection Symmetry,Coding,,Easy,New grad; Mid; Senior,,,https://trueinterview.io/questions/intuit-matrix-reflection-symmetry--da4737b5
-Color a Grid with No Monochromatic Row or Column,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/intuit-no-monochromatic-rows-or-columns--686cd983
-Complement the Significant Binary Digits,Coding,,Easy,New grad,,,https://trueinterview.io/questions/intuit-integer-complement--135add1d
-Convert M/B Amount Strings to Numbers,SQL,,Medium,New grad,,,https://trueinterview.io/questions/intuit-magnitude-amount-conversion--76748c0d
-Cookie Monster Minimum Arrival Time,Coding,,Medium,Intern,,,https://trueinterview.io/questions/intuit-cookie-monster-escape--96b8a418
-Count Courses Without Taking One Course,Coding,,Medium,New grad,,,https://trueinterview.io/questions/intuit-courses-without-avoided-course--3060c7c6
-Count Each Person's Direct Parents,Coding,,Easy,New grad,,,https://trueinterview.io/questions/intuit-direct-parent-counts--573101aa
-Count Pasture Animal Arrangements,Coding,,Medium,New grad,,,https://trueinterview.io/questions/intuit-pasture-animal-arrangements--ffecd907
-Department Headcounts and External Friendships,Coding,,Medium,New grad,,,https://trueinterview.io/questions/intuit-department-friendship-stats--301a57d2
-Dynamic Weighted Range Scores,Coding,,Hard,New grad,,,https://trueinterview.io/questions/intuit-dynamic-weighted-range-scores--0f8e13dd
-Earliest Concurrent Workflow Stages,Coding,,Medium,New grad,,,https://trueinterview.io/questions/intuit-earliest-workflow-stages--f8199bb9
-Employee Friendship Adjacency from CSV,Coding,,Easy,New grad,,,https://trueinterview.io/questions/intuit-employee-friendship-adjacency--7653b73d
-Employee Promotion Opportunities,SQL,,Medium,New grad; Mid,,,https://trueinterview.io/questions/intuit-employee-promotion-opportunities--038d61ea
-Final Position after Grid Commands,Coding,,Easy,Intern,,,https://trueinterview.io/questions/intuit-grid-command-position--c9f25071
-Find the Safest Path in a Grid,Coding,,Hard,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/intuit-find-the-safest-path-in-a-grid
-Grouped Totals in Report Order,SQL,,Easy,New grad,,,https://trueinterview.io/questions/intuit-grouped-aggregate-report--ccb579c1
-Lazy Chef: Group One Ingredient,Coding,,Hard,Intern,,,https://trueinterview.io/questions/intuit-group-ingredient-adjacent-swaps--34ed8104
-Longest Anchored Song Chain,Coding,,Hard,New grad,,,https://trueinterview.io/questions/intuit-longest-song-chain--6f897261
-Longest Common Contiguous String Sequence,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/intuit-longest-common-string-sequence--5883c260
-Longest Repeated Letter Block with Adjacent Swaps,Coding,,Hard,New grad; Mid; Senior,,,https://trueinterview.io/questions/intuit-longest-repeated-block-adjacent-swaps--80e0e7b0
-Maximum Square-Free Divisor,Coding,,Medium,New grad; Mid; Senior,,,https://trueinterview.io/questions/intuit-maximum-square-free-divisor--ba94f30f
-Minimum Starting Health in a Grid,Coding,,Medium,Intern,,,https://trueinterview.io/questions/intuit-minimum-starting-health-grid--1310a826
-Nearest Different Maze Exit for a Snake,Coding,,Medium,New grad,,,https://trueinterview.io/questions/intuit-nearest-snake-exit--b9f3a50a
-Next Pascal Row Coefficient,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/intuit-next-pascal-row-coefficient--a44c63bf
-Oldest and Youngest Employees,SQL,,Easy,Intern,,,https://trueinterview.io/questions/intuit-oldest-and-youngest-employees--e7b6bdd2
-Paint a Grid with Three Colors,Coding,,Medium,New grad; Mid; Senior,,,https://trueinterview.io/questions/intuit-paint-grid-three-colors--9b322ed3
-Parse Comma-Separated Text,Coding,,Easy,New grad,,,https://trueinterview.io/questions/intuit-parse-delimited-text--8382ad28
-Playing with Zeroes and Ones,Coding,,Medium,Intern,,,https://trueinterview.io/questions/intuit-binary-subarray-ratio--3f3afcfe
-Pressure-Isolation Shutdown Order,Coding,,Hard,Intern; New grad,,,https://trueinterview.io/questions/intuit-pressure-isolation-shutdown-order--05e565d7
-Print a Shifted Number Rhombus,Coding,,Easy,Intern,,,https://trueinterview.io/questions/intuit-number-rhombus--df0b46ea
-Priority Graph: First Arrival Times,Coding,,Medium,New grad,,,https://trueinterview.io/questions/intuit-priority-graph-arrival-times--afe5bc01
-Race a Friend to a Shared Home,Coding,,Medium,New grad,,,https://trueinterview.io/questions/intuit-race-friend-home--cc6dce92
-Remove Character-Class Matches,Coding,,Easy,New grad; Mid; Senior,,,https://trueinterview.io/questions/intuit-remove-character-class-matches--d6191500
-Resolve Inherited Server Configuration,Coding,,Medium,New grad,,,https://trueinterview.io/questions/intuit-inherited-server-configuration--afa93943
-Return Duplicate Records,SQL,,Medium,New grad; Mid,,,https://trueinterview.io/questions/intuit-duplicate-records--5bb93385
-Robber on a Tree,Coding,,Hard,Intern,,,https://trueinterview.io/questions/intuit-robber-on-tree--8709db2f
-Shortest Path from an Encoded Graph,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/intuit-shortest-path-from-encoded-graph--6e193faa
-SQL Related Multiple Choice,SQL,,Easy,Intern; New grad,Data Scientist,,https://trueinterview.io/questions/intuit-sql-related-multiple-choice
-Submask Sum Queries,Coding,,Medium,Intern,,,https://trueinterview.io/questions/intuit-submask-sum-queries--86e62aca
-Sum Integer Strings,Coding,,Easy,New grad; Mid,,,https://trueinterview.io/questions/intuit-sum-integer-strings--4799aaf1
-Transform an Array with One Copy,Coding,,Hard,Mid,,,https://trueinterview.io/questions/intuit-transform-array-with-copy--f10f7336
-Upskilling Candidates,Coding,,Hard,Intern,,,https://trueinterview.io/questions/intuit-upskilling-candidates--54b8290a
+Employee Promotion Opportunities,SQL,,Medium,New grad; Mid,,2026-10-28,https://trueinterview.io/questions/intuit-employee-promotion-opportunities--038d61ea
+Next Pascal Row Coefficient,Coding,,Medium,New grad; Mid,,2026-10-28,https://trueinterview.io/questions/intuit-next-pascal-row-coefficient--a44c63bf
+Parse Router Logs,Coding,,Easy,New grad; Mid,,2026-10-28,https://trueinterview.io/questions/intuit-parse-router-logs--29293418
+Longest Repeated Letter Block with Adjacent Swaps,Coding,,Hard,New grad; Mid; Senior,,2026-10-14,https://trueinterview.io/questions/intuit-longest-repeated-block-adjacent-swaps--80e0e7b0
+Maximum Square-Free Divisor,Coding,,Medium,New grad; Mid; Senior,,2026-10-14,https://trueinterview.io/questions/intuit-maximum-square-free-divisor--ba94f30f
+Two Tribes from Taller-Person Counts,Coding,,Hard,Intern; New grad; Mid,,2026-10-14,https://trueinterview.io/questions/intuit-two-tribes-taller-count-assignments--7a350454
+Shortest Path from an Encoded Graph,Coding,,Medium,Intern; New grad,,2026-09-24,https://trueinterview.io/questions/intuit-shortest-path-from-encoded-graph--6e193faa
+Oldest and Youngest Employees,SQL,,Easy,Intern,,2026-09-22,https://trueinterview.io/questions/intuit-oldest-and-youngest-employees--e7b6bdd2
+Pressure-Isolation Shutdown Order,Coding,,Hard,Intern; New grad,,2026-09-22,https://trueinterview.io/questions/intuit-pressure-isolation-shutdown-order--05e565d7
+Submask Sum Queries,Coding,,Medium,Intern,,2026-09-22,https://trueinterview.io/questions/intuit-submask-sum-queries--86e62aca
+Minimum Starting Health in a Grid,Coding,,Medium,Intern,,2026-09-04,https://trueinterview.io/questions/intuit-minimum-starting-health-grid--1310a826
+Range Sum Queries With Prefix Sums,Coding,,Easy,Intern; Mid,,2026-07-28,https://trueinterview.io/questions/adobe-range-sum-queries--bccd2c24
+Find the Safest Path in a Grid,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-03-17,https://trueinterview.io/questions/intuit-find-the-safest-path-in-a-grid
+Bash Largest File from Listing Output,Coding,,Medium,New grad; Mid,Software Engineer,2026-03-02,https://trueinterview.io/questions/bash-largest-file-from-ls-output
+Kth Node in a Subtree DFS,Coding,,Hard,Intern; New grad; Mid,,2026-02-16,https://trueinterview.io/questions/intuit-kth-node-in-dfs-subtree--67f87a00
+Grouped Totals in Report Order,SQL,,Easy,New grad,,2026-02-11,https://trueinterview.io/questions/intuit-grouped-aggregate-report--ccb579c1
+Parse Comma-Separated Text,Coding,,Easy,New grad,,2026-02-11,https://trueinterview.io/questions/intuit-parse-delimited-text--8382ad28
+Sum Integer Strings,Coding,,Easy,New grad; Mid,,2026-02-10,https://trueinterview.io/questions/intuit-sum-integer-strings--4799aaf1
+Convert M/B Amount Strings to Numbers,SQL,,Medium,New grad,,2026-01-30,https://trueinterview.io/questions/intuit-magnitude-amount-conversion--76748c0d
+Total Cost to Convert All Substrings into Palindromes,Coding,,Medium,New grad,Software Engineer,2025-12-25,https://trueinterview.io/questions/dna-substring-palindrome-cost-sum
+Transactions Status Report SQL,SQL,,Medium,New grad,Data Scientist,2025-12-25,https://trueinterview.io/questions/transactions-status-report-sql
+Clean String: Remove Punctuation and Stop Words,Coding,,Easy,New grad,Software Engineer,2025-11-19,https://trueinterview.io/questions/clean-string-remove-punctuation-stop-words
+Color a Grid with No Monochromatic Row or Column,Coding,,Hard,Mid; Senior,,2025-11-19,https://trueinterview.io/questions/intuit-no-monochromatic-rows-or-columns--686cd983
+Return Duplicate Records,SQL,,Medium,New grad; Mid,,2025-11-19,https://trueinterview.io/questions/intuit-duplicate-records--5bb93385
+Three-Column Grid Coloring Count,Coding,,Medium,New grad,Software Engineer,2025-11-19,https://trueinterview.io/questions/three-column-grid-coloring-count
+Paint a Grid with Three Colors,Coding,,Medium,New grad; Mid; Senior,,2025-11-15,https://trueinterview.io/questions/intuit-paint-grid-three-colors--9b322ed3
+Remove Character-Class Matches,Coding,,Easy,New grad; Mid; Senior,,2025-11-12,https://trueinterview.io/questions/intuit-remove-character-class-matches--d6191500
+Look-and-Say Sequence,Coding,,Easy,Mid,Software Engineer,2025-09-29,https://trueinterview.io/questions/look-and-say-sequence
+Largest Number with a Given Digit Sum,Coding,,Medium,New grad; Mid,,2024-11-24,https://trueinterview.io/questions/intuit-largest-number-with-digit-sum--985acb50
+Transform an Array with One Copy,Coding,,Hard,Mid,,2024-11-16,https://trueinterview.io/questions/intuit-transform-array-with-copy--f10f7336
+Count Distinct Selections,Coding,,Easy,Intern,,2024-09-25,https://trueinterview.io/questions/intuit-count-distinct-selections--2db672a4
+Final Position after Grid Commands,Coding,,Easy,Intern,,2024-09-25,https://trueinterview.io/questions/intuit-grid-command-position--c9f25071
+Check Matrix Reflection Symmetry,Coding,,Easy,New grad; Mid; Senior,,2024-09-18,https://trueinterview.io/questions/intuit-matrix-reflection-symmetry--da4737b5
+Maximum Sum with Equal-Index Switches,Coding,,Medium,Intern,,2024-08-29,https://trueinterview.io/questions/intuit-maximum-switching-array-sum--64cf916b
+Smart Gardener (Intuit India),Coding,,Hard,New grad; Mid; Senior,Software Engineer,2024-02-29,https://trueinterview.io/questions/intuit-smart-gardener-intuit-india
+Missing Jewelry Serial Numbers,Coding,,Easy,Intern,,2023-09-13,https://trueinterview.io/questions/intuit-missing-jewelry-serials--1e4b8d2c
+Word Search in a Straight Line,Coding,,Medium,Mid; Senior,Software Engineer,2023-09-13,https://trueinterview.io/questions/phone-screen-word-search-straight-line
+Lazy Chef: Group One Ingredient,Coding,,Hard,Intern,,2023-02-11,https://trueinterview.io/questions/intuit-group-ingredient-adjacent-swaps--34ed8104
+Lost in the Woods,Coding,,Easy,Intern,,2023-02-11,https://trueinterview.io/questions/intuit-lost-in-the-woods--fee7f9fc
+Playing with Zeroes and Ones,Coding,,Medium,Intern,,2023-02-11,https://trueinterview.io/questions/intuit-binary-subarray-ratio--3f3afcfe
+Robber on a Tree,Coding,,Hard,Intern,,2023-02-11,https://trueinterview.io/questions/intuit-robber-on-tree--8709db2f
+Team Outing,Coding,,Hard,Intern,,2023-02-11,https://trueinterview.io/questions/intuit-team-outing--ef165b32
+Upskilling Candidates,Coding,,Hard,Intern,,2023-02-11,https://trueinterview.io/questions/intuit-upskilling-candidates--54b8290a
+Longest Anchored Song Chain,Coding,,Hard,New grad,,2022-10-16,https://trueinterview.io/questions/intuit-longest-song-chain--6f897261
+Race a Friend to a Shared Home,Coding,,Medium,New grad,,2022-10-15,https://trueinterview.io/questions/intuit-race-friend-home--cc6dce92
+Course Schedule,Coding,,Medium,Intern; New grad; Mid; Senior,Software,2022-10-14,https://trueinterview.io/questions/course-schedule
+Nearest Different Maze Exit for a Snake,Coding,,Medium,New grad,,2022-10-07,https://trueinterview.io/questions/intuit-nearest-snake-exit--b9f3a50a
+Count Courses Without Taking One Course,Coding,,Medium,New grad,,2022-10-06,https://trueinterview.io/questions/intuit-courses-without-avoided-course--3060c7c6
+Cookie Monster Minimum Arrival Time,Coding,,Medium,Intern,,2022-10-05,https://trueinterview.io/questions/intuit-cookie-monster-escape--96b8a418
+Count Disappearing Connected Tiles,Coding,,Easy,New grad; Mid; Senior,,2022-10-05,https://trueinterview.io/questions/indeed-disappearing-tile-component-count--3e766e2e
+Dynamic Weighted Range Scores,Coding,,Hard,New grad,,2022-07-02,https://trueinterview.io/questions/intuit-dynamic-weighted-range-scores--0f8e13dd
+Shortest Path in Unweighted Graph,Coding,,Easy,Mid; Senior,Software Engineer,2021-10-13,https://trueinterview.io/questions/shortest-path-in-unweighted-graph
+Count True Boolean Parenthesizations,Coding,,Medium,Intern,,2021-09-25,https://trueinterview.io/questions/intuit-boolean-parenthesization--7e4af856
+Maximum Number after K Swaps,Coding,,Medium,Intern,,2021-09-25,https://trueinterview.io/questions/intuit-maximum-number-k-swaps--ee98cc9e
+Heaters for Every Integer House,Coding,,Medium,Intern,,2021-08-25,https://trueinterview.io/questions/intuit-integer-house-heaters--4899003c
+N-Queens,Coding,,Medium,Intern; Mid,Software Engineer,2021-08-25,https://trueinterview.io/questions/n-queens
+One-Hot String Matrix,Coding,,Easy,Intern,,2021-08-25,https://trueinterview.io/questions/intuit-one-hot-string-matrix--f836e55d
+Permutations with Indexed Inequalities,Coding,,Medium,Intern,,2021-08-25,https://trueinterview.io/questions/intuit-permutations-with-indexed-inequalities--e8fc8890
+Topological Sorting of a Directed Graph,Coding,,Medium,New grad; Senior,Software Engineer,2021-05-08,https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph
+Array Reduction: Possible Final Positions,Coding,,Hard,New grad,,2021-04-29,https://trueinterview.io/questions/intuit-array-reduction-final-positions--b1ab2883
+Friends and Candies,Coding,,Hard,Intern; New grad,,2021-04-29,https://trueinterview.io/questions/intuit-friends-and-candies--3a200dfd
+Priority Graph: First Arrival Times,Coding,,Medium,New grad,,2021-04-29,https://trueinterview.io/questions/intuit-priority-graph-arrival-times--afe5bc01
+Empty Cells after Row and Column Marks,Coding,,Medium,Intern,,2021-03-30,https://trueinterview.io/questions/intuit-empty-cells-after-row-column-marks--c19615a9
+Reflow Text with Unpadded Singletons,Coding,,Medium,New grad; Mid,,2021-02-25,https://trueinterview.io/questions/indeed-reflow-fully-justified-text--a1cc9ea9
+Cart Routes Origin Destinations,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2021-02-24,https://trueinterview.io/questions/cart-routes-origin-destinations
+Word Path Moving Only Right or Down,Coding,,Medium,Mid; Senior,,2021-02-19,https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb
+Word Search in 2D Grid,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2020-10-03,https://trueinterview.io/questions/word-search-grid
+Climbing Stairs,Coding,,Easy,Mid; Senior,Software Engineer,2020-07-31,https://trueinterview.io/questions/climbing-stairs
+Count Strict Grid Maxima,Coding,,Medium,Intern,,2020-07-31,https://trueinterview.io/questions/intuit-count-grid-maxima--5547bf46
+Print a Shifted Number Rhombus,Coding,,Easy,Intern,,2020-07-31,https://trueinterview.io/questions/intuit-number-rhombus--df0b46ea
+Find All Anagrams in a String,Coding,,Medium,Mid; Senior,Software,2019-05-19,https://trueinterview.io/questions/find-all-anagrams-in-a-string
+Shared Ancestor of Two People,Coding,,Medium,New grad; Mid; Senior,,2019-02-10,https://trueinterview.io/questions/indeed-shared-ancestor--879c9098
+Earliest One-Hour Badge Alert Times,Coding,,Medium,New grad; Mid; Senior,,2018-12-30,https://trueinterview.io/questions/atlassian-earliest-one-hour-badge-times--d53c1a03
+Resolve Inherited Server Configuration,Coding,,Medium,New grad,,2018-11-03,https://trueinterview.io/questions/intuit-inherited-server-configuration--afa93943
+Longest Common Contiguous String Sequence,Coding,,Medium,Intern; New grad,,2018-09-29,https://trueinterview.io/questions/intuit-longest-common-string-sequence--5883c260
+Bounding Coordinates of Rectangular Regions,Coding,,Medium,New grad,,2017-11-02,https://trueinterview.io/questions/intuit-rectangular-region-bounds--6b24a80e
+Earliest Concurrent Workflow Stages,Coding,,Medium,New grad,,2017-11-02,https://trueinterview.io/questions/intuit-earliest-workflow-stages--f8199bb9
+Department Headcounts and External Friendships,Coding,,Medium,New grad,,2017-10-25,https://trueinterview.io/questions/intuit-department-friendship-stats--301a57d2
+Max Area of Island (LC 695),Coding,,Medium,Mid; Senior,Software Engineer,2017-10-24,https://trueinterview.io/questions/max-area-of-island-lc-695
+Employee Friendship Adjacency from CSV,Coding,,Easy,New grad,,2017-10-08,https://trueinterview.io/questions/intuit-employee-friendship-adjacency--7653b73d
+Count Each Person's Direct Parents,Coding,,Easy,New grad,,2017-09-17,https://trueinterview.io/questions/intuit-direct-parent-counts--573101aa
+Complement the Significant Binary Digits,Coding,,Easy,New grad,,2016-02-08,https://trueinterview.io/questions/intuit-integer-complement--135add1d
+Count Pasture Animal Arrangements,Coding,,Medium,New grad,,2016-02-08,https://trueinterview.io/questions/intuit-pasture-animal-arrangements--ffecd907
+Minimum Insertion Steps to Make a String Palindrome,Coding,,Medium,New grad; Mid; Senior,,2016-02-08,https://trueinterview.io/questions/infosys-minimum-insertion-steps-to-make-palindrome--d67f0783
+Chemical Reaction Prefix Maxima,Coding,,Easy,Intern; New grad; Mid,,2015-09-03,https://trueinterview.io/questions/intuit-chemical-reaction-prefix-maxima--4351e759
+Count Ancestor Pairs under a Product Bound,Coding,,Hard,Mid; Senior,,2015-09-03,https://trueinterview.io/questions/intuit-ancestor-product-pairs--83544b83
+Does Any Pattern Part Occur?,Coding,,Easy,New grad; Mid,,2015-09-03,https://trueinterview.io/questions/intuit-pattern-substring-exists--ee3d6e5f

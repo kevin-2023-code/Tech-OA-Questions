@@ -4,14 +4,22 @@
 
 [Practice MathWorks OA questions on TrueInterview →](https://trueinterview.io/problems/company/mathworks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-7 questions reported at MathWorks that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at MathWorks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Describe How You Assessed Code Quality and Added Tests](https://trueinterview.io/questions/describe-how-you-assessed-code-quality-and-added-tests?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Behavioral | - | New grad, Mid | Software Engineer | - | - |
-| [Why Does Software Development in Test Interest You?](https://trueinterview.io/questions/why-does-software-development-in-test-interest-you?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Behavioral | - | New grad, Mid | Software Engineer | - | - |
-| [Largest Sub-Grid](https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Medium | Mid, Senior | Software Engineer | HireVue | [C3 AI](../c3-ai/README.md), [IMC](../imc/README.md), [OpenAI](../openai/README.md), [Roblox](../roblox/README.md) |
-| [Get Minimum Cost](https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad, Mid | - | - | [D. E. Shaw](../d-e-shaw/README.md) |
-| [Good Strings](https://trueinterview.io/questions/2b8d59e5-ebcc-45c8-a2cd-ea0ebf869b88?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | [Moveworks](../moveworks/README.md) |
-| [Minimum Cost to Serve Requests on a Ring](https://trueinterview.io/questions/mathworks-minimum-cost-ring-requests--8856cd46?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - | - | - |
-| [Optimize Repeated Mirrored XOR Updates](https://trueinterview.io/questions/optimize-repeated-mirrored-xor-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad, Mid | Software Engineer | HireVue | [Salesforce](../salesforce/README.md) |
+| [Minimum Cost to Serve Requests on a Ring](https://trueinterview.io/questions/mathworks-minimum-cost-ring-requests--8856cd46?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Hard | New grad | - | - | - |
+| [Optimize Repeated Mirrored XOR Updates](https://trueinterview.io/questions/optimize-repeated-mirrored-xor-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 4, 2026 | Coding | Hard | New grad, Mid | Software Engineer | HireVue | [Salesforce](../salesforce/README.md) |
+| [Describe How You Assessed Code Quality and Added Tests](https://trueinterview.io/questions/describe-how-you-assessed-code-quality-and-added-tests?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 30, 2026 | Behavioral | - | New grad, Mid | Software Engineer | - | - |
+| [Why Does Software Development in Test Interest You?](https://trueinterview.io/questions/why-does-software-development-in-test-interest-you?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 30, 2026 | Behavioral | - | New grad, Mid | Software Engineer | - | - |
+| [Largest Sub-Grid](https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2025 | Coding | Medium | Mid, Senior | Software Engineer | HireVue | [IMC](../imc/README.md), [C3 AI](../c3-ai/README.md), [OpenAI](../openai/README.md), [Roblox](../roblox/README.md) |
+| [Good Strings](https://trueinterview.io/questions/2b8d59e5-ebcc-45c8-a2cd-ea0ebf869b88?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 6, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | [Moveworks](../moveworks/README.md) |
+
+## Also asked at MathWorks
+
+Asked at MathWorks in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Get Minimum Cost](https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 24, 2026 | Onsite | Coding | [D. E. Shaw](../d-e-shaw/README.md) |
+| [Count Vowels Permutation](https://trueinterview.io/questions/43f9abfb-1063-447b-89e6-bfaf17bb3155?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 16, 2025 | - | Coding | [C3 AI](../c3-ai/README.md) |

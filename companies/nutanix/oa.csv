@@ -1,32 +1,34 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Delete Node in a Linked List,Coding,,Easy,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list
-Beautiful Row,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-beautiful-row--649610b4
-Broken Calculator,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-broken-calculator--38bba124
-Cargo Port Ship Stops,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-cargo-port-ship-stops--f9bfb035
-Count Undominated Points,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-count-undominated-points--694a1459
-Delete Even-Valued Nodes From a Linked List,Coding,,Easy,Intern,,,https://trueinterview.io/questions/nutanix-delete-even-valued-nodes--b0dac85f
-Digit Changes for a Multiple of 9,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-digit-replacement-to-make-number-divisible--2523786e
-Every Loop in a Circular Jump Array,Coding,,Hard,Intern,,,https://trueinterview.io/questions/nutanix-every-loop-in-circular-jump-array--242d193e
-"Flip Rows and Columns, Count Zeros",Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-binary-matrix-flip-and-count-zeros--281bad9e
-Grumpy Owner's Calm Stretch,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-grumpy-owner-calm-window--2788a3b2
-Gumball Machines,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-gumball-machines--f4a61c4a
-Maximum Combined Distance Across Five Arrays,Coding,,Hard,Intern,,,https://trueinterview.io/questions/nutanix-five-array-max-distance--98fb5d9f
-Maximum Value of the Last Robot,Coding,,Hard,Intern,,,https://trueinterview.io/questions/nutanix-robots-eliminating-nearest-neighbours--f4b3ee7c
-Maximum Weight of a Binary String,Coding,,Hard,Intern,,,https://trueinterview.io/questions/nutanix-maximum-binary-string-weight--52f523b7
-Minimum Operations to Sort with Rotations Then Swaps,Coding,,Hard,New grad,,,https://trueinterview.io/questions/bnymellon-min-operations-rotate-then-swap--6341d207
-Minimum Starting Points to Cross a Grid,Coding,,Hard,Intern,,,https://trueinterview.io/questions/nutanix-minimum-positive-points-to-reach-destination--5d0b513d
-Minimum Time to Publish Comic Books,Coding,,Hard,Intern,,,https://trueinterview.io/questions/nutanix-comic-books-minimum-publishing-time--bf31dcf7
-No Adjacent Characters,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/nutanix-no-adjacent-characters--8a354d11
+Digit Changes for a Multiple of 9,Coding,,Medium,Intern,,2025-08-16,https://trueinterview.io/questions/nutanix-digit-replacement-to-make-number-divisible--2523786e
+Work Schedule,Coding,,Medium,Intern; Mid,Software Engineer,2024-10-03,https://trueinterview.io/questions/work-schedule
+Minimum Operations to Sort with Rotations Then Swaps,Coding,,Hard,New grad,,2024-04-27,https://trueinterview.io/questions/bnymellon-min-operations-rotate-then-swap--6341d207
+No Adjacent Characters,Coding,,Medium,Intern; New grad,,2024-04-27,https://trueinterview.io/questions/nutanix-no-adjacent-characters--8a354d11
+Delete Even-Valued Nodes From a Linked List,Coding,,Easy,Intern,,2022-11-02,https://trueinterview.io/questions/nutanix-delete-even-valued-nodes--b0dac85f
+Maximum Value of the Last Robot,Coding,,Hard,Intern,,2021-08-24,https://trueinterview.io/questions/nutanix-robots-eliminating-nearest-neighbours--f4b3ee7c
+Minimum Time to Publish Comic Books,Coding,,Hard,Intern,,2021-08-24,https://trueinterview.io/questions/nutanix-comic-books-minimum-publishing-time--bf31dcf7
+"Flip Rows and Columns, Count Zeros",Coding,,Medium,Intern,,2021-01-15,https://trueinterview.io/questions/nutanix-binary-matrix-flip-and-count-zeros--281bad9e
+Team Tournament,Coding,,Hard,Intern,,2020-08-26,https://trueinterview.io/questions/nutanix-team-tournament--71e94f80
+Maximum Combined Distance Across Five Arrays,Coding,,Hard,Intern,,2020-08-18,https://trueinterview.io/questions/nutanix-five-array-max-distance--98fb5d9f
+Broken Calculator,Coding,,Medium,Intern,,2020-03-19,https://trueinterview.io/questions/nutanix-broken-calculator--38bba124
+Gumball Machines,Coding,,Medium,Intern,,2020-03-19,https://trueinterview.io/questions/nutanix-gumball-machines--f4a61c4a
+Fewest Jumps to the Last Index,Coding,,Medium,New grad; Mid,,2020-02-15,https://trueinterview.io/questions/c3-ai-fewest-jumps-to-last-index--9cf004e6
+Beautiful Row,Coding,,Medium,Intern,,2020-02-07,https://trueinterview.io/questions/nutanix-beautiful-row--649610b4
+Cargo Port Ship Stops,Coding,,Medium,Intern,,2020-01-30,https://trueinterview.io/questions/nutanix-cargo-port-ship-stops--f9bfb035
+Paint Fence Work Split,Coding,,Medium,Intern,,2020-01-03,https://trueinterview.io/questions/nutanix-paint-fence-work-split--7b99f475
+Replace Characters With the Nearest Prime Code,Coding,,Medium,Intern,,2020-01-03,https://trueinterview.io/questions/nutanix-nearest-prime-character-codes--9177e4d2
+Grumpy Owner's Calm Stretch,Coding,,Medium,Intern,,2019-12-22,https://trueinterview.io/questions/nutanix-grumpy-owner-calm-window--2788a3b2
+Split a Number Into Deci-Binary Numbers,Coding,,Medium,Intern,,2019-11-22,https://trueinterview.io/questions/nutanix-split-into-deci-binary-numbers--fd9bf20b
+Pizza Discount Days,Coding,,Medium,Intern,,2019-05-10,https://trueinterview.io/questions/nutanix-pizza-discount-days--0a33beaf
+Every Loop in a Circular Jump Array,Coding,,Hard,Intern,,2018-11-19,https://trueinterview.io/questions/nutanix-every-loop-in-circular-jump-array--242d193e
+Smallest Number After Removing k Digits,Coding,,Medium,Intern; New grad; Mid,,2018-11-19,https://trueinterview.io/questions/adobe-remove-k-digits--bbd59c55
+Maximum Weight of a Binary String,Coding,,Hard,Intern,,2018-11-08,https://trueinterview.io/questions/nutanix-maximum-binary-string-weight--52f523b7
+"Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection",Coding,,Medium,New grad; Mid; Senior,Software Engineer,2018-10-15,https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection
+Office to Home Walk,Coding,,Hard,Intern,,2018-09-26,https://trueinterview.io/questions/nutanix-office-to-home-walk--c7a9ab0f
+Count inversions in a permutation,Coding,,Medium,New grad,Quantitative Finance,2018-08-17,https://trueinterview.io/questions/count-inversions-in-a-permutation
+Count Undominated Points,Coding,,Medium,Intern,,2017-09-17,https://trueinterview.io/questions/nutanix-count-undominated-points--694a1459
+Minimum Starting Points to Cross a Grid,Coding,,Hard,Intern,,2017-09-17,https://trueinterview.io/questions/nutanix-minimum-positive-points-to-reach-destination--5d0b513d
+Sum String Check,Coding,,Medium,Intern,,2016-08-31,https://trueinterview.io/questions/nutanix-sum-string-check--c3340980
 Nutanix Sports Meet,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-sports-meet--ea920899
-Office to Home Walk,Coding,,Hard,Intern,,,https://trueinterview.io/questions/nutanix-office-to-home-walk--c7a9ab0f
-Paint Fence Work Split,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-paint-fence-work-split--7b99f475
-Pizza Discount Days,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-pizza-discount-days--0a33beaf
 Preorder of Subtrees in an N-ary Tree,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-n-ary-tree-preorder-of-subtree--b78c489a
 Rebuild the Line From Taller-in-Front Counts,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-order-of-people-heights--5470b726
-Replace Characters With the Nearest Prime Code,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-nearest-prime-character-codes--9177e4d2
 Shuffle a String by Swapping Tree Children,Coding,,Hard,Intern,,,https://trueinterview.io/questions/nutanix-scramble-string--830bc708
-Split a Number Into Deci-Binary Numbers,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-split-into-deci-binary-numbers--fd9bf20b
-Sum String Check,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-sum-string-check--c3340980
-Team Tournament,Coding,,Hard,Intern,,,https://trueinterview.io/questions/nutanix-team-tournament--71e94f80
-Transform an Array with One Copy,Coding,,Hard,Mid,,,https://trueinterview.io/questions/intuit-transform-array-with-copy--f10f7336
-Work Schedule,Coding,,Medium,Intern; Mid,Software Engineer,,https://trueinterview.io/questions/work-schedule

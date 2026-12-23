@@ -6,8 +6,8 @@
 
 | Company | OA question | Last reported | Level |
 | :-- | :-- | :-- | :-- |
-| [Point72](../companies/point72/README.md) | [Overlapping Regressions, Missing Data, Encoding and L1 to LP](https://trueinterview.io/questions/qr-oa-quant-modeling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | New grad |
-| [Waymo](../companies/waymo/README.md) | [Evaluate Smart Wait Launch Impact](https://trueinterview.io/questions/evaluate-smart-wait-launch-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | New grad |
+| [Point72](../companies/point72/README.md) | [Overlapping Regressions, Missing Data, Encoding and L1 to LP](https://trueinterview.io/questions/qr-oa-quant-modeling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 28, 2026 | New grad |
+| [Waymo](../companies/waymo/README.md) | [Evaluate Smart Wait Launch Impact](https://trueinterview.io/questions/evaluate-smart-wait-launch-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 14, 2026 | New grad |
 | [Capital One](../companies/capital-one/README.md) | [Choose and compute correct t-test](https://trueinterview.io/questions/choose-and-compute-correct-t-test?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Mid, Senior |
 | [Capital One](../companies/capital-one/README.md) | [Compute and interpret 95% confidence intervals](https://trueinterview.io/questions/compute-and-interpret-95percent-confidence-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | New grad, Mid, Senior |
 | [Capital One](../companies/capital-one/README.md) | [Design and analyze ad A/B test](https://trueinterview.io/questions/design-and-analyze-ad-a-b-test?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Senior, Staff+ |

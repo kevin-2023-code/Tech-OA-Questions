@@ -1,12 +1,11 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Delete and Earn (LC 740),Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/delete-and-earn
-Most Employees Working at Once,Coding,,Medium,New grad,,2026-11,https://trueinterview.io/questions/citadel-max-employees-working-at-once--e7ec93bd
-AI-Assisted Full-Stack Project Debugging,AI coding,,Hard,Mid; Senior,Software Engineer,2026-09,https://trueinterview.io/questions/ai-assisted-fullstack-oa
-Minimum Talent-Complete Team from Every Start,Coding,,Medium,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/minimum-talent-complete-team-from-each-start
-Permutation Maximizing Σ B[i] where B[i] > A[i],Coding,,Easy,New grad,Software Engineer,2026-05,https://trueinterview.io/questions/permutation-max-greater-sum
-Find the First Corrupted Character,Coding,,Easy,Senior,Software Engineer,2025-12,https://trueinterview.io/questions/walmart-labs-find-the-first-corrupted-character
-"Last-Mile Business Queries (Aggregations, Joins, Windows, Dates, Optimization)",SQL,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/walmart-labs-last-mile-business-queries-aggregations-joins-windows-dates
-Maximum Sum of Non-Adjacent Values in a Row,Coding,,Easy,Intern; New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row
-Minimum Cost to Make Array Equal,Coding,,Medium,Mid,,,https://trueinterview.io/questions/walmart-minimum-cost-to-make-array-equal--aab1aead
-Nearest Different Maze Exit for a Snake,Coding,,Medium,New grad,,,https://trueinterview.io/questions/intuit-nearest-snake-exit--b9f3a50a
-Work Schedule,Coding,,Medium,Intern; Mid,Software Engineer,,https://trueinterview.io/questions/work-schedule
+Delete and Earn (LC 740),Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-12-05,https://trueinterview.io/questions/delete-and-earn
+AI-Assisted Full-Stack Project Debugging,AI coding,,Hard,Mid; Senior,Software Engineer,2026-11-21,https://trueinterview.io/questions/ai-assisted-fullstack-oa
+Most Employees Working at Once,Coding,,Medium,New grad,,2026-11-03,https://trueinterview.io/questions/citadel-max-employees-working-at-once--e7ec93bd
+Maximum Sum of Non-Adjacent Values in a Row,Coding,,Easy,Intern; New grad; Mid; Senior,Software Engineer,2026-09-25,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row
+Weighted Best Meeting Point,Coding,,Medium,New grad; Mid,Software Engineer,2026-09-03,https://trueinterview.io/questions/walmart-labs-weighted-best-meeting-point
+Minimum Cost to Make Array Equal,Coding,,Medium,Mid,,2026-09-02,https://trueinterview.io/questions/walmart-minimum-cost-to-make-array-equal--aab1aead
+Minimum Total Manhattan Travel to a Shared Meeting Cell,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-09-02,https://trueinterview.io/questions/best-meeting-point
+Longest Even-Length Word,Coding,,Easy,New grad,Software Engineer,2026-08-05,https://trueinterview.io/questions/longest-even-length-word
+Minimum Talent-Complete Team from Every Start,Coding,,Medium,Mid,Software Engineer,2026-07-07,https://trueinterview.io/questions/minimum-talent-complete-team-from-each-start
+Permutation Maximizing Σ B[i] where B[i] > A[i],Coding,,Easy,New grad,Software Engineer,2026-05-07,https://trueinterview.io/questions/permutation-max-greater-sum

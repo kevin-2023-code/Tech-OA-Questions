@@ -1,19 +1,23 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Count Mentions in Chat Messages,Coding,CodeSignal,Easy,New grad,Software Engineer,2026-11,https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages
-Purchase Optimization,Coding,,Easy,Intern,Software Engineer,2026-10,https://trueinterview.io/questions/purchase-optimization
+Count Mentions in Chat Messages,Coding,CodeSignal,Easy,New grad,Software Engineer,2026-11-17,https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages
+Count Overlapping 2x2 Squares,Coding,,Hard,New grad,Software Engineer,2026-11-17,https://trueinterview.io/questions/ramp-count-overlapping-2x2-squares
+Per-Client Sliding-Window Rate Limiter Verdicts,Coding,,Easy,New grad; Mid; Senior; Staff+,Backend Engineer,2026-09-30,https://trueinterview.io/questions/snowflake-rate-limiter
+Frontend Hidden URL and React Wordle,OOD / LLD,CodeSignal,Medium,New grad; Mid,Frontend Engineer,2026-09-27,https://trueinterview.io/questions/frontend-challenge-dom-wordle
+Implement Wordle Letter Feedback,Coding,CodeSignal,Easy,New grad; Mid,Frontend Engineer,2026-09-27,https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback
+Design Wordle from Scratch,Coding,,Medium,New grad; Mid,Frontend Engineer,2026-09-17,https://trueinterview.io/questions/design-wordle-from-scratch
 "Build a Wordle Guess Checker with Green, Yellow and Red Letter Feedback",Coding,,Medium,New grad; Mid,Frontend Engineer,2026-09,https://trueinterview.io/questions/build-a-wordle-guess-checker-with-green-yellow-and-red-letter-feedback
-Design Wordle from Scratch,Coding,,Medium,New grad; Mid,Frontend Engineer,2026-09,https://trueinterview.io/questions/design-wordle-from-scratch
-Frontend Hidden URL and React Wordle,OOD / LLD,CodeSignal,Medium,New grad; Mid,Frontend Engineer,2026-09,https://trueinterview.io/questions/frontend-challenge-dom-wordle
-Implement Wordle Letter Feedback,Coding,CodeSignal,Easy,New grad; Mid,Frontend Engineer,2026-09,https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback
-Minimum Character Changes to Make Every k-Length Block a Palindrome,Coding,,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome
-Task Management System II,OOD / LLD,CodeSignal,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/oa-task-management-system-2
-Design In-memory Database with Backup,OOD / LLD,,Easy,Intern; New grad; Mid,Backend Engineer,2026-06,https://trueinterview.io/questions/design-in-memory-database-with-backup-2
+Package Fitting Feasibility,Coding,,Medium,Mid,Quantitative Finance,2026-07-03,https://trueinterview.io/questions/ramp-package-fitting-feasibility
 Recipe Manager,OOD / LLD,CodeSignal,Medium,New grad; Mid; Senior,Software Engineer,2026-06,https://trueinterview.io/questions/recipe-manager
-Correct Bedroom Counts from Descriptions,Coding,,Easy,Intern; New grad,Software Engineer,2026-05,https://trueinterview.io/questions/correct-bedroom-counts-from-descriptions
-Design a Task Assignment System,OOD / LLD,,Medium,Mid; Senior,,2026-05,https://trueinterview.io/questions/design-a-task-assignment-system
-In-Memory Banking System (4 Levels),OOD / LLD,CodeSignal,Medium,New grad; Mid; Senior,Backend Engineer,2026-03,https://trueinterview.io/questions/oa-banking-system
+Convert Snake Case to Camel Case,Coding,,Easy,New grad; Mid,Software Engineer,2026-05-21,https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase
+Correct Bedroom Counts from Descriptions,Coding,,Easy,Intern; New grad,Software Engineer,2026-05-21,https://trueinterview.io/questions/correct-bedroom-counts-from-descriptions
+Design a Task Assignment System,OOD / LLD,,Medium,Mid; Senior,,2026-05-21,https://trueinterview.io/questions/design-a-task-assignment-system
+Maximum Earnings After Converting Days Off to Workdays,Coding,,Medium,New grad,Quantitative Finance,2026-03-11,https://trueinterview.io/questions/ramp-maximum-earnings-after-converting-days-off-to-workdays
+Minimum Character Changes to Make Every k-Length Block a Palindrome,Coding,,Medium,New grad,Software Engineer,2026-03-11,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome
 Multi-Level Warehouse Storage with Weighted Retrieval,OOD / LLD,,Hard,New grad; Mid; Senior,Software Engineer,2026-02,https://trueinterview.io/questions/multi-level-warehouse-storage-with-weighted-retrieval
-Convert Snake Case to Camel Case,Coding,,Easy,New grad; Mid,Software Engineer,2025-12,https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase
-Fetch and Display Hidden Flag with React,AI coding,,Medium,Mid; Senior,Frontend Engineer,2025-12,https://trueinterview.io/questions/ramp-fetch-and-display-hidden-flag-with-react
-Bank Requests with Delayed Cashback,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/ramp-bank-requests-with-delayed-cashback--c2b0bbc9
-Task Manager with Timed Assignments,OOD / LLD,,Medium,Mid; Senior,,,https://trueinterview.io/questions/ramp-task-management-system--791930d9
+Task Management System II,OOD / LLD,CodeSignal,Medium,New grad,Software Engineer,2026-01-22,https://trueinterview.io/questions/oa-task-management-system-2
+In-Memory Banking System (4 Levels),OOD / LLD,CodeSignal,Medium,New grad; Mid; Senior,Backend Engineer,2026-01-17,https://trueinterview.io/questions/oa-banking-system
+Task Manager with Timed Assignments,OOD / LLD,,Medium,Mid; Senior,,2026-01-17,https://trueinterview.io/questions/ramp-task-management-system--791930d9
+Banking System with Payments and Account Merging,OOD / LLD,,Medium,New grad; Mid; Senior,Backend Engineer,2026-01,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging
+Bank Requests with Delayed Cashback,Coding,,Medium,Intern; New grad,,2025-12-21,https://trueinterview.io/questions/ramp-bank-requests-with-delayed-cashback--c2b0bbc9
+Fetch and Display Hidden Flag with React,AI coding,,Medium,Mid; Senior,Frontend Engineer,2025-10-26,https://trueinterview.io/questions/ramp-fetch-and-display-hidden-flag-with-react
+Design In-memory Database with Backup,OOD / LLD,,Easy,Intern; New grad; Mid,Backend Engineer,2025-08-17,https://trueinterview.io/questions/design-in-memory-database-with-backup-2

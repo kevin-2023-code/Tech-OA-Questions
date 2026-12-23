@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Observe AI that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Observe AI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Choose the Best Flask](https://trueinterview.io/questions/observerai-choose-the-best-flask--cdcc3867?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid |
+| [Choose the Best Flask](https://trueinterview.io/questions/observerai-choose-the-best-flask--cdcc3867?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 29, 2024 | Coding | Medium | New grad, Mid |

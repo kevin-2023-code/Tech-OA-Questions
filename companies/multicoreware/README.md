@@ -4,8 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at MulticoreWare that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at MulticoreWare, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Easy | New grad, Mid, Senior | Quantitative Finance | [Citadel](../citadel/README.md), [Amazon](../amazon/README.md), [Bank of America](../bank-of-america/README.md), [Celebal Technologies](../celebal-technologies/README.md), [Expedia](../expedia/README.md), [HSBC](../hsbc/README.md) |
+| [Coin Change (LC 322)](https://trueinterview.io/questions/coin-change?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Accenture](../accenture/README.md), [Disney](../disney/README.md) |
+| [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2, 2026 | Coding | Easy | New grad, Mid, Senior | Quantitative Finance | - |

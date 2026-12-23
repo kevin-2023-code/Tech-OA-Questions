@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at HyperVerge that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at HyperVerge, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Reach a Given Number](https://trueinterview.io/questions/hyperverge-reach-a-given-number--6bf4ab96?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior |
+| [Reach a Given Number](https://trueinterview.io/questions/hyperverge-reach-a-given-number--6bf4ab96?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 18, 2024 | Coding | Medium | New grad, Mid, Senior |

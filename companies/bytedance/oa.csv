@@ -1,43 +1,33 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Center of the Largest Perfect X-Shape,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba
-Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer),Coding,,Hard,New grad; Mid,,2026-11,https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5
-Count Suffix Word Pairs,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/tiktok-count-suffix-word-pairs--6c437539
+Recursively Expanded Shell Command Counts,Coding,,Medium,New grad,,2026-12-14,https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4
+Center of the Largest Perfect X-Shape,Coding,,Medium,Intern,,2026-11-09,https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba
+Count Suffix Word Pairs,Coding,,Medium,Intern,,2026-11-09,https://trueinterview.io/questions/tiktok-count-suffix-word-pairs--6c437539
+Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer),Coding,,Hard,New grad; Mid,,2026-10-11,https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5
 Maximum Concurrent Processes / Meeting Rooms,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
-Maximum Subarray,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-subarray-3
-Sort Cyclic Shift Absolute-Difference Costs,Coding,,Easy,New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/bytedance-sort-cyclic-shift-absolute-difference-costs
-Convert Identifier Naming in Docstrings,Coding,,Medium,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/bytedance-convert-identifier-naming-in-docstrings
-Count Cyclic Rotation Pairs,Coding,,Medium,Intern; New grad,Software Engineer,2026-09,https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs
-Determine Whether an Integer Is a Palindrome,Coding,,Easy,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/bytedance-determine-whether-an-integer-is-a-palindrome
-Iterative Digit String Group Summation,Coding,,Medium,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/bytedance-iterative-digit-string-group-summation
-Plus One,Coding,,Easy,Senior,Software Engineer,2026-09,https://trueinterview.io/questions/bytedance-plus-one
-Time-Based Key-Value Store with Production Testing,AI coding,,Hard,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/time-based-kv-store
-Even Digit Count,Coding,,Easy,Mid,Software Engineer,2026-08,https://trueinterview.io/questions/even-digit-count
-House Segments After Deletions,Coding,CodeSignal,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/house-segments-after-deletions
-Matrix Border Sort & Clockwise Fill,Coding,CodeSignal,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/matrix-border-sort-clockwise-fill
-Equalize Server Latency,Coding,,Hard,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/bytedance-equalize-server-latency
-Find Pair with Maximum GCD,Coding,,Medium,Intern; New grad,,2026-07,https://trueinterview.io/questions/tiktok-find-pair-with-maximum-gcd--7535357e
-Longest Consecutive Login Days per User,SQL,,Medium,Mid,Data Scientist,2026-07,https://trueinterview.io/questions/bytedance-longest-consecutive-login-days-per-user
-k-Means from scratch,Coding,,Medium,New grad; Senior,Machine Learning Engineer,2026-04,https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch
-Semantic Similarity (Text Embedding + Cosine Similarity),Coding,,Easy,Mid,AI Engineer,2026-04,https://trueinterview.io/questions/bytedance-semantic-similarity-text-embedding-cosine-similarity
-Symmetric Triplets,Coding,,Easy,New grad,Software Engineer,2026-04,https://trueinterview.io/questions/symmetric-triplets
-Aligned Memory Allocator and Related Tasks,Coding,CodeSignal,Hard,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/codesignal-swe-oa-spring-2026
-Case-insensitive adjacent differences,Coding,,Easy,Intern; New grad; Mid,Data & AI,2026-03,https://trueinterview.io/questions/implement-several-oa-simulation-problems-case-insensitive-adjacent-differences
-Drone Relay to Target,Coding,,Easy,Intern; New grad,Software Engineer,2026-03,https://trueinterview.io/questions/codesignal-swe-oa-spring-2026-drone-relay-to-target
-Two-Direction Justified Newspaper Layout,Coding,,Medium,Mid,Software Engineer,2026-03,https://trueinterview.io/questions/codesignal-swe-oa-spring-2026-two-direction-justified-newspaper-layout
-Maximum Subarray,Coding,,Easy,New grad; Mid,Software Engineer,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
-Bagging from scratch,Coding,,Easy,New grad,Machine Learning Engineer,2026-01,https://trueinterview.io/questions/codesignal-ml-rs-oa-bagging-from-scratch
-Local maximum on a 1-D stream,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-01,https://trueinterview.io/questions/codesignal-ml-rs-oa-local-maximum-on-a-1-d-stream
-Majority Element,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/meta-majority-element
-Minimum Cost to Reach Last Index (1 or 2 steps),Coding,,Easy,New grad,Software Engineer,2026-01,https://trueinterview.io/questions/bytedance-minimum-cost-to-reach-last-index-1-or-2-steps
-"ML Multiple-Choice + Coding OA (Confusion Matrix, Tree Impurity, GBM vs RF)",Coding,CodeSignal,Hard,New grad,Machine Learning Engineer,2026-01,https://trueinterview.io/questions/codesignal-ml-rs-oa
-Sawtooth (Alternating Parity) Subarray Count,Coding,CodeSignal,Medium,New grad; Mid,Software Engineer,2026-01,https://trueinterview.io/questions/sawtooth-subarray-count
-Array Partition,Coding,,Easy,Mid,Software Engineer,2025-12,https://trueinterview.io/questions/bytedance-array-partition
-Remove Duplicates from Sorted Linked List,Coding,,Easy,Mid,Software Engineer,2025-02,https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list
+Convert Identifier Naming in Docstrings,Coding,,Medium,New grad,Software Engineer,2026-09-10,https://trueinterview.io/questions/bytedance-convert-identifier-naming-in-docstrings
+Count Cyclic Rotation Pairs,Coding,,Medium,Intern; New grad,Software Engineer,2026-09-10,https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs
+Iterative Digit String Group Summation,Coding,,Medium,New grad,Software Engineer,2026-09-10,https://trueinterview.io/questions/bytedance-iterative-digit-string-group-summation
+Product Minus Sum of Digits,Coding,,Easy,Intern; New grad,,2026-08-22,https://trueinterview.io/questions/tiktok-product-minus-sum-of-digits--fe613bb1
+Sort Cyclic Shift Absolute-Difference Costs,Coding,,Easy,New grad; Mid,Software Engineer,2026-08-22,https://trueinterview.io/questions/bytedance-sort-cyclic-shift-absolute-difference-costs
+Even Digit Count,Coding,,Easy,Mid,Software Engineer,2026-08-21,https://trueinterview.io/questions/even-digit-count
+House Segments After Deletions,Coding,CodeSignal,Medium,New grad,Software Engineer,2026-08-21,https://trueinterview.io/questions/house-segments-after-deletions
+Matrix Border Sort & Clockwise Fill,Coding,CodeSignal,Medium,New grad,Software Engineer,2026-08-21,https://trueinterview.io/questions/matrix-border-sort-clockwise-fill
+Count 2×2 Blocks by Number of Black Cells,Coding,,Medium,Mid,Software Engineer,2026-08-05,https://trueinterview.io/questions/square-count-2-2-blocks-by-number-of-black-cells
+Find All Local Peaks,Coding,,Easy,Intern,,2026-08-05,https://trueinterview.io/questions/tiktok-find-all-local-peaks--db5bbfb2
+Symmetric Triplets,Coding,,Easy,New grad,Software Engineer,2026-08-04,https://trueinterview.io/questions/symmetric-triplets
+Two-Direction Justified Newspaper Layout,Coding,,Medium,Mid,Software Engineer,2026-07-24,https://trueinterview.io/questions/codesignal-swe-oa-spring-2026-two-direction-justified-newspaper-layout
+Aligned Memory Allocator and Related Tasks,Coding,CodeSignal,Hard,New grad; Mid,Software Engineer,2026-03-17,https://trueinterview.io/questions/codesignal-swe-oa-spring-2026
+Contiguous Memory Allocator II,OOD / LLD,,Medium,Mid; Senior,Software Engineer,2026-03-17,https://trueinterview.io/questions/memory-allocator
+Drone Relay to Target,Coding,,Easy,Intern; New grad,Software Engineer,2026-03-17,https://trueinterview.io/questions/codesignal-swe-oa-spring-2026-drone-relay-to-target
+Sawtooth (Alternating Parity) Subarray Count,Coding,CodeSignal,Medium,New grad; Mid,Software Engineer,2026-03-17,https://trueinterview.io/questions/sawtooth-subarray-count
+Walking with Boost Stations (Greedy Simulation),Coding,,Medium,Mid,Software Engineer,2026-03-10,https://trueinterview.io/questions/bytedance-walking-with-boost-stations-greedy-simulation
+Case-insensitive adjacent differences,Coding,,Easy,Intern; New grad; Mid,Data & AI,2026-03-05,https://trueinterview.io/questions/implement-several-oa-simulation-problems-case-insensitive-adjacent-differences
+Bucket Words That Share the Same Letters,Coding,,Easy,New grad; Mid; Senior,Software Engineer,2026-02-11,https://trueinterview.io/questions/group-anagrams-2
+Nodes Visible When Viewing a Binary Tree From One Side,Coding,,Medium,New grad; Mid; Senior; Staff+,Software Engineer,2026-02-11,https://trueinterview.io/questions/binary-tree-right-side-view-2
+Bagging from scratch,Coding,,Easy,New grad,Machine Learning Engineer,2026-01-04,https://trueinterview.io/questions/codesignal-ml-rs-oa-bagging-from-scratch
+k-Means from scratch,Coding,,Medium,New grad; Senior,Machine Learning Engineer,2026-01-04,https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch
+Local maximum on a 1-D stream,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-01-04,https://trueinterview.io/questions/codesignal-ml-rs-oa-local-maximum-on-a-1-d-stream
+"ML Multiple-Choice + Coding OA (Confusion Matrix, Tree Impurity, GBM vs RF)",Coding,CodeSignal,Hard,New grad,Machine Learning Engineer,2026-01-04,https://trueinterview.io/questions/codesignal-ml-rs-oa
+Equalize Server Latency,Coding,,Hard,Mid,Software Engineer,2025-07-25,https://trueinterview.io/questions/bytedance-equalize-server-latency
+Find Pair with Maximum GCD,Coding,,Medium,Intern; New grad,,2024-08-23,https://trueinterview.io/questions/tiktok-find-pair-with-maximum-gcd--7535357e
 Count buggy vs non-buggy by employer,SQL,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/count-buggy-vs-non-buggy-by-employer
-Find All Local Peaks,Coding,,Easy,Intern,,,https://trueinterview.io/questions/tiktok-find-all-local-peaks--db5bbfb2
-Find Highest Salary In Each Department,SQL,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/bytedance-find-highest-salary-in-each-department
-Longest Increasing Price Subsequence,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
-Product Minus Sum of Digits,Coding,,Easy,Intern; New grad,,,https://trueinterview.io/questions/tiktok-product-minus-sum-of-digits--fe613bb1
-Recursively Expanded Shell Command Counts,Coding,,Medium,New grad,,,https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4
-SQL Query Session,SQL,,Easy,Intern; New grad; Mid,Data Scientist,,https://trueinterview.io/questions/bytedance-sql-query-session
-Task Scheduling,Coding,,Easy,Intern; New grad,Backend Engineer,,https://trueinterview.io/questions/bytedance-task-scheduling

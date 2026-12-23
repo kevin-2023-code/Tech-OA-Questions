@@ -4,8 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Gecko Robotics that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Gecko Robotics, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Generate Parameter Combinations](https://trueinterview.io/questions/gecko-robotics-parameter-combinations--8abaeddd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Generate Parameter Combinations](https://trueinterview.io/questions/gecko-robotics-parameter-combinations--8abaeddd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2023 | Coding | Medium | New grad | - | - |
+| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2023 | Coding | Medium | Mid, Senior | Software Engineer | [Intuit](../intuit/README.md) |

@@ -4,17 +4,18 @@
 
 [Practice Virtu Financial OA questions on TrueInterview →](https://trueinterview.io/problems/company/virtu-financial?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-10 questions reported at Virtu Financial that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+11 online assessment questions reported at Virtu Financial, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [HexSpeak](https://trueinterview.io/questions/virtu-hexspeak--870c2f7f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Easy | Intern | - |
-| [Maximum Apples That Fit in a Box](https://trueinterview.io/questions/virtu-maximum-apples-in-box--ef54e1a0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Easy | Intern | - |
-| [Minimum Steps to a Fibonacci Number](https://trueinterview.io/questions/virtu-minimum-steps-to-fibonacci--bae16975?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Medium | Intern | - |
+| [HexSpeak](https://trueinterview.io/questions/virtu-hexspeak--870c2f7f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 29, 2026 | Coding | Easy | Intern | - |
+| [Maximum Apples That Fit in a Box](https://trueinterview.io/questions/virtu-maximum-apples-in-box--ef54e1a0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 29, 2026 | Coding | Easy | Intern | - |
+| [Minimum Steps to a Fibonacci Number](https://trueinterview.io/questions/virtu-minimum-steps-to-fibonacci--bae16975?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 29, 2026 | Coding | Medium | Intern | - |
+| [Stabilize Student Test Scores](https://trueinterview.io/questions/virtu-stabilize-student-test-scores--796f97d9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 29, 2026 | Coding | Medium | New grad | - |
+| [Optimal Account Balancing](https://trueinterview.io/questions/optimal-account-balancing-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 30, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer |
 | [Heaviest Plate Subset Within a Barbell Capacity, Up to 42 Plates](https://trueinterview.io/questions/heaviest-plate-subset-within-a-barbell-capacity-up-to-42-plates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Hard | New grad, Mid | Quantitative Finance |
 | [Maximum Total Height of Mountain-Shaped Towers Under Per-Plot Height Caps](https://trueinterview.io/questions/maximum-total-height-of-mountain-shaped-towers-under-per-plot-height-caps?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Medium | Mid, Senior | Quantitative Finance |
 | [Reach a Target Pair by Repeatedly Adding One Coordinate to the Other](https://trueinterview.io/questions/reach-a-target-pair-by-repeatedly-adding-one-coordinate-to-the-other?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Medium | New grad, Mid, Senior | Quantitative Finance |
-| [FIX Message Reconciliation](https://trueinterview.io/questions/virtu-fix-message-reconciliation--af9eef7d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Easy | Intern, New grad | - |
-| [Profit Analysis](https://trueinterview.io/questions/virtu-profit-analysis--cdce3c72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Medium | Intern, New grad | - |
-| [Banking Transaction Exceptions](https://trueinterview.io/questions/virtu-banking-transaction-exceptions--758eb29c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | OOD / LLD | Easy | Intern | - |
-| [Stabilize Student Test Scores](https://trueinterview.io/questions/virtu-stabilize-student-test-scores--796f97d9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - |
+| [Banking Transaction Exceptions](https://trueinterview.io/questions/virtu-banking-transaction-exceptions--758eb29c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 5, 2026 | OOD / LLD | Easy | Intern | - |
+| [FIX Message Reconciliation](https://trueinterview.io/questions/virtu-fix-message-reconciliation--af9eef7d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 5, 2026 | Coding | Easy | Intern, New grad | - |
+| [Profit Analysis](https://trueinterview.io/questions/virtu-profit-analysis--cdce3c72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 5, 2026 | Coding | Medium | Intern, New grad | - |

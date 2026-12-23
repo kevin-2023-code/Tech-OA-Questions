@@ -4,13 +4,22 @@
 
 [Practice Databricks OA questions on TrueInterview →](https://trueinterview.io/problems/company/databricks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 questions reported at Databricks that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Databricks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Laser Grid Robot Max Safe Run](https://trueinterview.io/questions/laser-grid-robot-max-safe-run?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Medium | Intern, New grad, Mid | Software Engineer | CodeSignal | [Capital One](../capital-one/README.md), [Roblox](../roblox/README.md) |
-| [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Medium | Intern, New grad | Software Engineer | - | [ByteDance](../bytedance/README.md), [Roblox](../roblox/README.md) |
-| [IP CIDR Range Query](https://trueinterview.io/questions/databricks-ip-cidr-range-query?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Easy | - | Software | - | - |
-| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | - | [Walmart Labs](../walmart-labs/README.md), [Amazon](../amazon/README.md), [Cisco](../cisco/README.md), [DocuSign](../docusign/README.md), [Expedia](../expedia/README.md)<details><summary>+2 more</summary>[LSEG](../lseg/README.md), [Meta](../meta/README.md)</details> |
-| [SQL for Data Analysis](https://trueinterview.io/questions/databricks-sql-for-data-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Easy | Intern, New grad, Mid | Data Scientist | - | - |
-| [Top-5 Most Similar Rows Using MSE Across Multiple Features](https://trueinterview.io/questions/databricks-top-5-most-similar-rows-using-mse-across-multiple-features?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Medium | Mid, Senior | Data Scientist | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Find Optimal Commute](https://trueinterview.io/questions/find-optimal-commute?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 3, 2026 | Coding | Medium | Mid, Senior | Software Engineer |
+
+## Also asked at Databricks
+
+Asked at Databricks in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Find All Anagrams in a String](https://trueinterview.io/questions/find-all-anagrams-in-a-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 19, 2026 | - | Coding | [Intuit](../intuit/README.md) |
+| [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 14, 2026 | - | Behavioral | [Rokt](../rokt/README.md), [Uber](../uber/README.md) |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2026 | - | Coding | [Roblox](../roblox/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Vanguard](../vanguard/README.md) |
+| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2025 | Phone screen, Onsite | Coding | [Walmart Labs](../walmart-labs/README.md), [DocuSign](../docusign/README.md), [LSEG](../lseg/README.md) |
+| [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [ByteDance](../bytedance/README.md), [Roblox](../roblox/README.md) |
+| [Laser Grid Robot Max Safe Run](https://trueinterview.io/questions/laser-grid-robot-max-safe-run?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Roblox](../roblox/README.md), [Capital One](../capital-one/README.md) |
+| [Maximal Square (LeetCode 221)](https://trueinterview.io/questions/maximal-square?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [OpenAI](../openai/README.md) |

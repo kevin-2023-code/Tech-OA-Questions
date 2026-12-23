@@ -4,12 +4,24 @@
 
 [Practice xAI OA questions on TrueInterview →](https://trueinterview.io/problems/company/xai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-5 questions reported at xAI that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at xAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Fixed-Window Token Limiter](https://trueinterview.io/questions/xai-fixed-window-token-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Easy | Mid | Backend Engineer | - |
-| [In-Memory Database — Levels 1–4 (TTL + Backup/Restore)](https://trueinterview.io/questions/in-memory-database-ttl-backup?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 2026 | OOD / LLD | Hard | New grad, Mid, Senior | Backend Engineer | CodeSignal |
-| [Twitter Insight Platform](https://trueinterview.io/questions/twitter-insight-platform-take-home?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | AI coding | Hard | Mid, Senior | Backend Engineer | - |
-| [Largest Plus Sign](https://trueinterview.io/questions/xai-largest-plus-sign--2918e5b7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern, New grad | - | - |
-| [Longest Common Substring](https://trueinterview.io/questions/xai-longest-common-substring--e44610e0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior | - | - |
+| [In-Memory Database — Levels 1–4 (TTL + Backup/Restore)](https://trueinterview.io/questions/in-memory-database-ttl-backup?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 1, 2026 | OOD / LLD | Hard | New grad, Mid, Senior | Backend Engineer | CodeSignal |
+| [Process vs Thread (Verbal CS Fundamentals)](https://trueinterview.io/questions/process-vs-thread-verbal?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2026 | CS fundamentals | - | Mid | Platform Engineer | - |
+| [Most Challenging Project + Why xAI](https://trueinterview.io/questions/most-challenging-project-why-xai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2026 | Behavioral | - | Mid, Senior | Software Engineer | - |
+| [Twitter Insight Platform](https://trueinterview.io/questions/twitter-insight-platform-take-home?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 28, 2026 | AI coding | Hard | Mid, Senior | Backend Engineer | - |
+| [Largest Plus Sign](https://trueinterview.io/questions/xai-largest-plus-sign--2918e5b7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 20, 2025 | Coding | Hard | Intern, New grad | - | - |
+| [Longest Common Substring](https://trueinterview.io/questions/xai-longest-common-substring--e44610e0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 20, 2025 | Coding | Medium | New grad, Mid, Senior | - | - |
+
+## Also asked at xAI
+
+Asked at xAI in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Distributed Rate Limiter](https://trueinterview.io/questions/distributed-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 1, 2026 | Onsite | Coding | [Atlassian](../atlassian/README.md) |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 1, 2026 | - | Coding | [IBM](../ibm/README.md), [Ramp](../ramp/README.md), [General Motors](../general-motors/README.md), [Roblox](../roblox/README.md) |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 22, 2025 | Onsite | OOD / LLD | [Snowflake](../snowflake/README.md), [Arista](../arista/README.md) |
+| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2, 2025 | Onsite | OOD / LLD | [Typesafe AI](../typesafe-ai/README.md), [Microsoft](../microsoft/README.md) |

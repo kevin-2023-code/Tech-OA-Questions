@@ -4,11 +4,14 @@
 
 [Practice BlackRock OA questions on TrueInterview →](https://trueinterview.io/problems/company/blackrock?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 questions reported at BlackRock that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+7 online assessment questions reported at BlackRock, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Corporate Ladder](https://trueinterview.io/questions/blackrock-corporate-ladder--99973599?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Medium | Intern |
-| [John Venn (Analyst Program :)](https://trueinterview.io/questions/blackrock-efficient-matching--8d4433f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid |
-| [Road Trip (Analyst Program :P](https://trueinterview.io/questions/blackrock-calculate-distance--5526105f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad |
-| [Set Intersection](https://trueinterview.io/questions/blackrock-set-intersection--d1c51ccd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Corporate Ladder](https://trueinterview.io/questions/blackrock-corporate-ladder--99973599?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 30, 2026 | Coding | Medium | Intern | - | - |
+| [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 30, 2026 | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Vanguard](../vanguard/README.md), [Shopify](../shopify/README.md), [JPMorgan](../jpmorgan/README.md), [Bank of America](../bank-of-america/README.md), [Expedia](../expedia/README.md), [Indeed](../indeed/README.md) |
+| [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 20, 2026 | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Atlassian](../atlassian/README.md) |
+| [Road Trip (Analyst Program :P](https://trueinterview.io/questions/blackrock-calculate-distance--5526105f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 17, 2026 | Coding | Easy | Intern, New grad | - | - |
+| [Set Intersection](https://trueinterview.io/questions/blackrock-set-intersection--d1c51ccd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2026 | Coding | Easy | Intern | - | - |
+| [John Venn (Analyst Program :)](https://trueinterview.io/questions/blackrock-efficient-matching--8d4433f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2024 | Coding | Medium | New grad, Mid | - | - |
+| [Happy Number](https://trueinterview.io/questions/snowflake-happy-number?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2024 | Coding | Easy | Senior | Software Engineer | - |

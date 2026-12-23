@@ -4,16 +4,24 @@
 
 [Practice Waymo OA questions on TrueInterview →](https://trueinterview.io/problems/company/waymo?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-9 questions reported at Waymo that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at Waymo, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Match Dictionary Words After Collapsing Consecutive Duplicates](https://trueinterview.io/questions/waymo-match-dictionary-words-after-collapsing-consecutive-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Easy | Senior | Software Engineer |
-| [Count Frequencies in a Bounded Integer Array](https://trueinterview.io/questions/waymo-count-frequencies-in-a-bounded-integer-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Easy | Senior | Software Engineer |
-| [Format Bytes as a Hexdump with ASCII Preview](https://trueinterview.io/questions/waymo-format-bytes-as-a-hexdump-with-ascii-preview?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Easy | Senior | Software Engineer |
-| [7-Day Inactive Users](https://trueinterview.io/questions/7-day-inactive-users?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | SQL | Easy | New grad | Data Scientist |
-| [Evaluate Smart Wait Launch Impact](https://trueinterview.io/questions/evaluate-smart-wait-launch-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Statistics | - | New grad | Data Scientist |
-| [Implement Safe Average Function](https://trueinterview.io/questions/implement-safe-average-function?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Easy | New grad | Software Engineer |
-| [Low-Frequency Users By City](https://trueinterview.io/questions/low-frequency-users-by-city?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | SQL | Easy | New grad | Data Scientist |
-| [Monthly Ride Aggregation](https://trueinterview.io/questions/monthly-ride-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | SQL | Easy | New grad | Data Scientist |
-| [Retention Rating By Active Month](https://trueinterview.io/questions/retention-rating-by-active-month?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | SQL | Medium | New grad | Data Scientist |
+| [Implement Safe Average Function](https://trueinterview.io/questions/implement-safe-average-function?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 19, 2026 | Coding | Easy | New grad | Software Engineer |
+| [7-Day Inactive Users](https://trueinterview.io/questions/7-day-inactive-users?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 23, 2026 | SQL | Easy | New grad | Data Scientist |
+| [Low-Frequency Users By City](https://trueinterview.io/questions/low-frequency-users-by-city?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 23, 2026 | SQL | Easy | New grad | Data Scientist |
+| [Monthly Ride Aggregation](https://trueinterview.io/questions/monthly-ride-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 23, 2026 | SQL | Easy | New grad | Data Scientist |
+| [Retention Rating By Active Month](https://trueinterview.io/questions/retention-rating-by-active-month?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 23, 2026 | SQL | Medium | New grad | Data Scientist |
+| [Evaluate Smart Wait Launch Impact](https://trueinterview.io/questions/evaluate-smart-wait-launch-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 14, 2026 | Statistics | - | New grad | Data Scientist |
+
+## Also asked at Waymo
+
+Asked at Waymo in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2026 | Onsite | Behavioral | [Rokt](../rokt/README.md), [Uber](../uber/README.md) |
+| [Find Largest Adjacent Sorted Difference](https://trueinterview.io/questions/find-largest-adjacent-sorted-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 15, 2026 | Phone screen | Coding | [TCS](../tcs/README.md) |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 23, 2026 | Phone screen | Coding | [IBM](../ibm/README.md), [Ramp](../ramp/README.md), [General Motors](../general-motors/README.md), [Roblox](../roblox/README.md) |
+| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Abridge](../abridge/README.md) |

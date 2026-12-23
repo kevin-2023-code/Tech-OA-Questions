@@ -6,5 +6,5 @@
 
 | Company | OA question | Last reported | Level |
 | :-- | :-- | :-- | :-- |
-| [Amazon](../companies/amazon/README.md) | [Diagnose Return Eligibility Scoring Bugs](https://trueinterview.io/questions/diagnose-return-eligibility-scoring-bugs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Intern, New grad |
-| [Instacart](../companies/instacart/README.md) | [Debug Search and Stock Behavior in a Library Application](https://trueinterview.io/questions/debug-search-and-stock-behavior-in-a-library-application?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Senior |
+| [Instacart](../companies/instacart/README.md) | [Debug Search and Stock Behavior in a Library Application](https://trueinterview.io/questions/debug-search-and-stock-behavior-in-a-library-application?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 18, 2026 | Senior |
+| [Amazon](../companies/amazon/README.md) | [Diagnose Return Eligibility Scoring Bugs](https://trueinterview.io/questions/diagnose-return-eligibility-scoring-bugs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 12, 2026 | Intern, New grad |

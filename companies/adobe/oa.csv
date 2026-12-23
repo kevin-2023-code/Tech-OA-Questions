@@ -1,53 +1,43 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Squares of a Sorted Array,Coding,,Easy,Mid; Senior,Software Engineer,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
-Alternate Divisible Nodes After Reversing a Prefix,Coding,,Hard,New grad; Mid,,2026-10,https://trueinterview.io/questions/adobe-alternate-divisible-linked-list-prefix--c3225556
-Asteroid Collision (IMC Sydney 🐚),Coding,,Medium,Intern; Mid; Senior,,2026-10,https://trueinterview.io/questions/imc-asteroid-game--81c68d71
-Climbing Stairs,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/climbing-stairs
-Count Events by Category,SQL,,Easy,New grad,,2026-10,https://trueinterview.io/questions/adobe-count-events-by-category--0ba76a7d
-Longest Fruit Path,Coding,,Medium,Intern; New grad; Mid,,2026-10,https://trueinterview.io/questions/adobe-longest-fruit-path--a63df9cf
-Matrix Multiplication,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication
-Minimum Paired Height-Lowering Operations,Coding,,Hard,Mid; Senior,,2026-10,https://trueinterview.io/questions/adobe-minimum-paired-height-lowering--e21e50d6
-Minimum Travel Time With Periodic Fast Roads,Coding,,Hard,New grad; Mid; Senior,,2026-10,https://trueinterview.io/questions/adobe-minimum-travel-time-periodic-roads--29c2ba36
-Prime Number From a String,Coding,,Easy,New grad,,2026-10,https://trueinterview.io/questions/adobe-prime-number-from-string--4849449f
-Validate a Max Heap,Coding,,Medium,New grad,,2026-10,https://trueinterview.io/questions/rippling-validate-max-heap--947654ff
-Palindrome Detection,Coding,HackerRank,Easy,Mid; Senior,Quantitative Finance,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
-Unique Characters,Coding,,Easy,Mid; Senior,Software Engineer,2026-03,https://trueinterview.io/questions/meta-unique-characters
-Majority Element,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/meta-majority-element
-Invert Binary Tree,Coding,,Easy,Mid,Software Engineer,2025-12,https://trueinterview.io/questions/microsoft-invert-binary-tree
-Binge Watching,Coding,,Medium,New grad,,,https://trueinterview.io/questions/vanguard-binge-watching--b0da3edd
-Closest Point to a Line,Coding,,Medium,New grad,,,https://trueinterview.io/questions/adobe-closest-point-to-line--7d53a90a
-Count Distinct Fixed-Length Substrings,Coding,,Medium,Intern,,,https://trueinterview.io/questions/adobe-count-distinct-fixed-length-substrings--e03d85b8
-Count Pair Sums in a Range,Coding,,Medium,New grad,,,https://trueinterview.io/questions/adobe-sum-in-range--2641aa74
-Count Parent Nodes With a Target Sum,Coding,,Medium,New grad,,,https://trueinterview.io/questions/adobe-count-parent-nodes-with-target-sum--5f31b76e
-Count Phrases Formed by Anagram Replacement,Coding,,Medium,Intern,,,https://trueinterview.io/questions/wellsfargo-count-anagram-phrases--e16eb4eb
-Customer Order Fees,SQL,,Medium,Intern; New grad,,,https://trueinterview.io/questions/adobe-customer-order-fees--360e44a7
-GET Parameters and a JSON Result,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/adobe-rest-get-json-result--b12b32bc
-Group Every Third Linked-List Node,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/adobe-group-third-linked-list-nodes--a67991da
-Hall of Shifting Tiles,Coding,,Hard,New grad,,,https://trueinterview.io/questions/adobe-hall-of-shifting-tiles--9d28513b
-How Many Sentences? 🌿,Coding,,Medium,Intern; Mid,,,https://trueinterview.io/questions/zscaler-count-sentences--9e699f86
-Integer Map Using a Vector,Coding,,Easy,Intern; New grad,,,https://trueinterview.io/questions/adobe-integer-map-using-vector--99a0bbb6
-K-th Ancestor Subtree Preorder Query,Coding,,Medium,New grad,,,https://trueinterview.io/questions/adobe-kth-ancestor-subtree-preorder--79537a9a
-Largest Binary Number by Concatenation,Coding,,Medium,New grad,,,https://trueinterview.io/questions/adobe-largest-binary-number-by-concatenation--817f63ba
-Lexicographically Largest String with a Repeat Limit,Coding,,Medium,Mid; Senior,,,https://trueinterview.io/questions/adobe-repeat-limited-largest-string--0a7b6be2
-Longest Equal-Value Run,Coding,,Easy,Intern,,,https://trueinterview.io/questions/amazon-longest-equal-value-run--928f52b2
-Longest Happy String with a Stable Tie Rule,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/adobe-longest-happy-string--257aacd7
-Maximum Reachable Value Within a Step Budget,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/adobe-maximum-reachable-value--4c736d3f
-Maximum Students With Limited Height Changes,Coding,,Hard,Intern; New grad; Mid,,,https://trueinterview.io/questions/adobe-maximum-students-limited-height-changes--4949c343
-Minimum First Bucket in Modified Nim,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/adobe-modified-nim--10f0f5e5
-Minimum Numeric Code Transformation,Coding,,Hard,New grad; Mid,,,https://trueinterview.io/questions/adobe-minimum-numeric-code-transformation--9b62c934
-Minimum Snapshots for a Version Tree,Coding,,Hard,New grad,,,https://trueinterview.io/questions/adobe-snapshot-budget--411484f2
-Minimum-Cost Red–Blue Ball Swaps,Coding,,Hard,New grad; Mid,,,https://trueinterview.io/questions/adobe-minimum-cost-red-blue-ball-swaps--2dcff69f
-Number-Character Bijective Mapping,Coding,,Medium,New grad,,,https://trueinterview.io/questions/adobe-number-character-bijective-mapping--899b21bf
-Rebuild the Line From Taller-in-Front Counts,Coding,,Medium,Intern,,,https://trueinterview.io/questions/nutanix-order-of-people-heights--5470b726
-Reduce a Number to One Digit,Coding,,Easy,Intern; New grad,,,https://trueinterview.io/questions/accenture-reduce-number-to-one-digit--1fa3d3aa
-Remove CSS Comments and Find Hex Colors,Coding,,Medium,New grad,,,https://trueinterview.io/questions/adobe-css-comments-and-colors--b592e18f
-Run-Length Integer Map: Get and Set,OOD / LLD,,Medium,Mid; Senior,,,https://trueinterview.io/questions/adobe-run-length-integer-map--fe900e4f
-Score Difference When Even Picks Reverse the List,Coding,,Medium,Intern,,,https://trueinterview.io/questions/microsoft-reverse-on-even-score-difference--93407f18
-Smallest String After One Fixed-Length Reversal,Coding,,Medium,New grad,,,https://trueinterview.io/questions/adobe-substring-reversal--a9ed3359
-Smash The Bricks(NG),Coding,,Hard,New grad; Mid; Senior,,,https://trueinterview.io/questions/wayfair-smash-the-bricks--825d099c
-Solve a Two-Variable Linear ODE,Coding,,Hard,New grad,,,https://trueinterview.io/questions/adobe-linear-ode-system--a6d68bc1
-Special City: Count Pairs by Distance,Coding,,Medium,New grad,,,https://trueinterview.io/questions/adobe-special-city--fc7a3713
-Top-Funded Villages and Projects,Coding,,Medium,New grad,,,https://trueinterview.io/questions/adobe-top-funded-village-and-project--f19b64ed
-Total Cost With a Discount,Coding,,Easy,New grad,,,https://trueinterview.io/questions/adobe-total-cost-with-discount--334aa92d
-Trapped Characters in a Grid,Coding,,Easy,New grad,,,https://trueinterview.io/questions/adobe-trapped-characters-in-grid--5176850e
-Which Version Is Newer,Coding,,Medium,Intern; Senior,,,https://trueinterview.io/questions/expedia-compare-version-strings--3945ecd4
+Closest Pairs in an Integer Array,Coding,,Easy,Mid,Software Engineer,2026-12-14,https://trueinterview.io/questions/min-absolute-difference-pairs
+Count Distinct Fixed-Length Substrings,Coding,,Medium,Intern,,2026-12-14,https://trueinterview.io/questions/adobe-count-distinct-fixed-length-substrings--e03d85b8
+Maximum Reachable Value Within a Step Budget,Coding,,Medium,Intern; New grad,,2026-12-14,https://trueinterview.io/questions/adobe-maximum-reachable-value--4c736d3f
+Unit Conversion II,Coding,,Medium,Mid,Software Engineer,2026-11-19,https://trueinterview.io/questions/apple-unit-conversion-ii
+Rotate Array,Coding,,Medium,Mid; Senior,Software Engineer,2026-08-23,https://trueinterview.io/questions/meta-rotate-array
+Top-Funded Villages and Projects,Coding,,Medium,New grad,,2026-08-18,https://trueinterview.io/questions/adobe-top-funded-village-and-project--f19b64ed
+Count Parent Nodes With a Target Sum,Coding,,Medium,New grad,,2026-08-10,https://trueinterview.io/questions/adobe-count-parent-nodes-with-target-sum--5f31b76e
+Largest Binary Number by Concatenation,Coding,,Medium,New grad,,2026-08-10,https://trueinterview.io/questions/adobe-largest-binary-number-by-concatenation--817f63ba
+Count Events by Category,SQL,,Easy,New grad,,2026-08-09,https://trueinterview.io/questions/adobe-count-events-by-category--0ba76a7d
+Graph Coloring Problem,Coding,,Medium,New grad,Software Engineer,2026-08-09,https://trueinterview.io/questions/weride-graph-coloring-problem
+Hall of Shifting Tiles,Coding,,Hard,New grad,,2026-08-09,https://trueinterview.io/questions/adobe-hall-of-shifting-tiles--9d28513b
+K-th Ancestor Subtree Preorder Query,Coding,,Medium,New grad,,2026-08-09,https://trueinterview.io/questions/adobe-kth-ancestor-subtree-preorder--79537a9a
+Minimum Numeric Code Transformation,Coding,,Hard,New grad; Mid,,2026-08-09,https://trueinterview.io/questions/adobe-minimum-numeric-code-transformation--9b62c934
+Number-Character Bijective Mapping,Coding,,Medium,New grad,,2026-08-09,https://trueinterview.io/questions/adobe-number-character-bijective-mapping--899b21bf
+Prime Number From a String,Coding,,Easy,New grad,,2026-08-09,https://trueinterview.io/questions/adobe-prime-number-from-string--4849449f
+Total Cost With a Discount,Coding,,Easy,New grad,,2026-08-09,https://trueinterview.io/questions/adobe-total-cost-with-discount--334aa92d
+Trapped Characters in a Grid,Coding,,Easy,New grad,,2026-08-09,https://trueinterview.io/questions/adobe-trapped-characters-in-grid--5176850e
+Minimum Snapshots for a Version Tree,Coding,,Hard,New grad,,2026-07-31,https://trueinterview.io/questions/adobe-snapshot-budget--411484f2
+Word Ladder (LC 127),Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-04-23,https://trueinterview.io/questions/word-ladder
+Alternate Divisible Nodes After Reversing a Prefix,Coding,,Hard,New grad; Mid,,2025-07-12,https://trueinterview.io/questions/adobe-alternate-divisible-linked-list-prefix--c3225556
+Longest Fruit Path,Coding,,Medium,Intern; New grad; Mid,,2025-07-12,https://trueinterview.io/questions/adobe-longest-fruit-path--a63df9cf
+Minimum Paired Height-Lowering Operations,Coding,,Hard,Mid; Senior,,2025-07-12,https://trueinterview.io/questions/adobe-minimum-paired-height-lowering--e21e50d6
+Group Every Third Linked-List Node,Coding,,Medium,Intern; New grad,,2025-07-11,https://trueinterview.io/questions/adobe-group-third-linked-list-nodes--a67991da
+Minimum Travel Time With Periodic Fast Roads,Coding,,Hard,New grad; Mid; Senior,,2025-07-11,https://trueinterview.io/questions/adobe-minimum-travel-time-periodic-roads--29c2ba36
+Minimum-Cost Red–Blue Ball Swaps,Coding,,Hard,New grad; Mid,,2025-07-11,https://trueinterview.io/questions/adobe-minimum-cost-red-blue-ball-swaps--2dcff69f
+Closest Point to a Line,Coding,,Medium,New grad,,2024-09-30,https://trueinterview.io/questions/adobe-closest-point-to-line--7d53a90a
+Remove CSS Comments and Find Hex Colors,Coding,,Medium,New grad,,2024-09-30,https://trueinterview.io/questions/adobe-css-comments-and-colors--b592e18f
+Solve a Two-Variable Linear ODE,Coding,,Hard,New grad,,2024-09-30,https://trueinterview.io/questions/adobe-linear-ode-system--a6d68bc1
+Customer Order Fees,SQL,,Medium,Intern; New grad,,2024-02-05,https://trueinterview.io/questions/adobe-customer-order-fees--360e44a7
+Score Difference When Even Picks Reverse the List,Coding,,Medium,Intern,,2022-10-25,https://trueinterview.io/questions/microsoft-reverse-on-even-score-difference--93407f18
+Special City: Count Pairs by Distance,Coding,,Medium,New grad,,2022-10-11,https://trueinterview.io/questions/adobe-special-city--fc7a3713
+Binge Watching,Coding,,Medium,New grad,,2022-09-12,https://trueinterview.io/questions/vanguard-binge-watching--b0da3edd
+Count Pair Sums in a Range,Coding,,Medium,New grad,,2022-09-12,https://trueinterview.io/questions/adobe-sum-in-range--2641aa74
+Smallest String After One Fixed-Length Reversal,Coding,,Medium,New grad,,2022-09-12,https://trueinterview.io/questions/adobe-substring-reversal--a9ed3359
+Smash The Bricks(NG),Coding,,Hard,New grad; Mid; Senior,,2022-09-12,https://trueinterview.io/questions/wayfair-smash-the-bricks--825d099c
+Maximum Students With Limited Height Changes,Coding,,Hard,Intern; New grad; Mid,,2022-07-02,https://trueinterview.io/questions/adobe-maximum-students-limited-height-changes--4949c343
+GET Parameters and a JSON Result,Coding,,Medium,New grad; Mid,,2021-06-13,https://trueinterview.io/questions/adobe-rest-get-json-result--b12b32bc
+Lexicographically Largest String with a Repeat Limit,Coding,,Medium,Mid; Senior,,2021-06-13,https://trueinterview.io/questions/adobe-repeat-limited-largest-string--0a7b6be2
+Longest Happy String with a Stable Tie Rule,Coding,,Medium,New grad; Mid,,2021-05-28,https://trueinterview.io/questions/adobe-longest-happy-string--257aacd7
+Integer Map Using a Vector,Coding,,Easy,Intern; New grad,,2021-05-12,https://trueinterview.io/questions/adobe-integer-map-using-vector--99a0bbb6
+Run-Length Integer Map: Get and Set,OOD / LLD,,Medium,Mid; Senior,,2021-05-12,https://trueinterview.io/questions/adobe-run-length-integer-map--fe900e4f
+Minimum First Bucket in Modified Nim,Coding,,Hard,Mid; Senior,,2016-08-05,https://trueinterview.io/questions/adobe-modified-nim--10f0f5e5

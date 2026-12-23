@@ -4,10 +4,13 @@
 
 [Practice TCS OA questions on TrueInterview →](https://trueinterview.io/problems/company/tcs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-3 questions reported at TCS that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at TCS, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Gym Fees Calculator](https://trueinterview.io/questions/tcs-gym-fees-calculator--f7fd7ba8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2026 | Coding | Easy | Intern, New grad |
-| [Count Smaller Prior Elements](https://trueinterview.io/questions/tcs-count-smaller-prior-elements--37bf4f9c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad |
-| [EV Charging Cost Optimization](https://trueinterview.io/questions/tata-consultancy-services-ev-charging-cost-optimization--804e64e8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [EV Charging Cost Optimization](https://trueinterview.io/questions/tata-consultancy-services-ev-charging-cost-optimization--804e64e8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 18, 2026 | Coding | Hard | New grad | - | - |
+| [Find Largest Adjacent Sorted Difference](https://trueinterview.io/questions/find-largest-adjacent-sorted-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 18, 2026 | Coding | Hard | New grad, Mid | Software Engineer | - |
+| [Count inversions in a permutation](https://trueinterview.io/questions/count-inversions-in-a-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 9, 2026 | Coding | Medium | New grad | Quantitative Finance | [Expedia](../expedia/README.md), [Nutanix](../nutanix/README.md) |
+| [Count Smaller Prior Elements](https://trueinterview.io/questions/tcs-count-smaller-prior-elements--37bf4f9c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 9, 2026 | Coding | Medium | New grad | - | - |
+| [Rank Transform an Array](https://trueinterview.io/questions/agoda-array-rank-transform--2649419c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 7, 2026 | Coding | Medium | New grad, Senior, Staff+ | - | - |
+| [Gym Fees Calculator](https://trueinterview.io/questions/tcs-gym-fees-calculator--f7fd7ba8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 20, 2026 | Coding | Easy | Intern, New grad | - | - |

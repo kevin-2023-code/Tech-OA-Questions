@@ -1,41 +1,32 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Squares of a Sorted Array,Coding,,Easy,Mid; Senior,Software Engineer,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
-Find k-th recipient in command propagation order,Coding,,Medium,Intern; New grad,Quantitative Finance,2026-10,https://trueinterview.io/questions/find-k-th-recipient-in-command-propagation-order
-Meeting Rooms,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
-Purchase Optimization,Coding,,Easy,Intern,Software Engineer,2026-10,https://trueinterview.io/questions/purchase-optimization
-Kth Greater Element Indexes,Coding,,Hard,New grad,,2026-09,https://trueinterview.io/questions/uber-kth-greater-element-indexes--8d061306
-Time-Based Key-Value Store with Production Testing,AI coding,,Hard,Mid,Software Engineer,2026-09,https://trueinterview.io/questions/time-based-kv-store
-Count Paths That Can Form a Palindrome in a Tree,Coding,HackerRank,Hard,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree
-Jump Game Prime,Coding,,Medium,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/jump-game-prime
-Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-08,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
-Minimum Root Edges Reversal,Coding,,Hard,New grad; Mid,Software Engineer,2026-08,https://trueinterview.io/questions/uber-minimum-root-edges-reversal
-Kth Largest Subarray Bitwise OR,Coding,,Hard,New grad,,2026-07,https://trueinterview.io/questions/uber-kth-largest-subarray-bitwise-or--ceab4469
-Making a Large Island,Coding,,Medium,Intern; Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/making-a-large-island
-Minimum Knight Moves,Coding,,Medium,Mid; Senior,Software Engineer,2026-07,https://trueinterview.io/questions/minimum-knight-moves
-Sort Clothing Sizes,Coding,,Easy,New grad,Software Engineer,2026-07,https://trueinterview.io/questions/uber-sort-clothing-sizes
-Construct Quad Tree,Coding,,Medium,Mid; Senior,Software Engineer,2026-06,https://trueinterview.io/questions/construct-quad-tree
-Maximize Pipeline Throughput,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/oa-pipeline-throughput
-Maximum Throughput,Coding,,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/maximum-throughput
-Minimum Triggers to Absorb All Balls,Coding,,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/minimum-triggers-to-absorb-all-balls
-Maximize Portfolio Floor Value,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-05,https://trueinterview.io/questions/maximize-portfolio-floor-value
-Final Prices With a Special Discount in a Shop,Coding,,Easy,New grad,Software Engineer,2026-04,https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop
-Zero Array Transformation,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-04,https://trueinterview.io/questions/zero-array-transformation
-Check Prefix Permutation,Coding,,Easy,New grad; Mid,Software Engineer,2026-03,https://trueinterview.io/questions/oa-permutation-prefix-balanced
-Check if each prefix forms 1..k permutation,Coding,,Medium,New grad,Software Engineer,2026-02,https://trueinterview.io/questions/check-if-each-prefix-forms-1-k-permutation
-Optimize Transition from Elevator to Stairs,Coding,,Medium,New grad,Software Engineer,2026-02,https://trueinterview.io/questions/oa-stairs-elevator-energy-tradeoff
-Majority Element,Coding,,Easy,Mid,Software Engineer,2026-01,https://trueinterview.io/questions/meta-majority-element
-Max Levels from Each Index,Coding,,Medium,New grad,Software Engineer,2026-01,https://trueinterview.io/questions/uber-max-levels-from-each-index
-Total Cost to Convert All Substrings into Palindromes,Coding,,Medium,New grad,Software Engineer,2025-12,https://trueinterview.io/questions/dna-substring-palindrome-cost-sum
-Round-Trip Mission Schedule,Coding,CodeSignal,Medium,New grad,Software Engineer,2025-07,https://trueinterview.io/questions/oa-codesignal-multi-mission-routing
-Find Index of Max Rate to Price Ratio,Coding,,Easy,Mid,Software Engineer,2025-03,https://trueinterview.io/questions/uber-find-index-of-max-rate-to-price-ratio
-Meeting Rooms Allocation with Delay,Coding,,Easy,Senior,Software Engineer,2025-03,https://trueinterview.io/questions/uber-meeting-rooms-allocation-with-delay
-Find Combinations After Flip,Coding,,Easy,New grad,Software Engineer,2025-02,https://trueinterview.io/questions/uber-find-combinations-after-flip
-Find Target with Rotation,Coding,,Easy,New grad,Software Engineer,2025-02,https://trueinterview.io/questions/uber-find-target-with-rotation
-Paint Line and Count Adjacent Same Colors,Coding,,Easy,New grad,Software Engineer,2025-02,https://trueinterview.io/questions/uber-paint-line-and-count-adjacent-same-colors
-Graph Palindrome Queries,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/uber-graph-palindrome-queries--5ab999b4
-Jump Game with Prime-3 Steps,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/agoda-jump-game-prime-3-steps--9aab6cd7
-Minimum Euclidean Plate Collection Time,Coding,,Medium,Mid,,,https://trueinterview.io/questions/uber-minimum-euclidean-plate-collection-time--23c45e24
-Minimum Plate Collection Time,Coding,,Medium,Mid,,,https://trueinterview.io/questions/uber-minimum-plate-collection-time--bd00ea6b
-Minimum Spanning Tree Weight in a Complete Binary Graph,Coding,,Medium,New grad,,,https://trueinterview.io/questions/uber-minimum-spanning-tree-weight-in-complete-binary-graph--5e6ca762
-Shopkeeper Final Price,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/uber-shopkeeper-final-price--36dc5582
-Team Ranking Based on Scores and Goal Difference,Coding,,Medium,Mid,Software Engineer,,https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference
+Count Paths That Can Form a Palindrome in a Tree,Coding,HackerRank,Hard,New grad,Software Engineer,2026-08-30,https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree
+Jump Game Prime,Coding,,Medium,New grad; Mid,Software Engineer,2026-08-30,https://trueinterview.io/questions/jump-game-prime
+Last Truck to Leave a Lane,Coding,,Hard,New grad,Software Engineer,2026-07-16,https://trueinterview.io/questions/uber-last-truck-to-leave-a-lane
+Find k-th recipient in command propagation order,Coding,,Medium,Intern; New grad,Quantitative Finance,2026-07-14,https://trueinterview.io/questions/find-k-th-recipient-in-command-propagation-order
+Construct Quad Tree,Coding,,Medium,Mid; Senior,Software Engineer,2026-06-06,https://trueinterview.io/questions/construct-quad-tree
+Maximize Pipeline Throughput,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-06-04,https://trueinterview.io/questions/oa-pipeline-throughput
+Minimum Triggers to Absorb All Balls,Coding,,Medium,New grad; Mid,Software Engineer,2026-06-04,https://trueinterview.io/questions/minimum-triggers-to-absorb-all-balls
+Minimum Root Edges Reversal,Coding,,Hard,New grad; Mid,Software Engineer,2026-05-31,https://trueinterview.io/questions/uber-minimum-root-edges-reversal
+Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-05-20,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
+Check Prefix Permutation,Coding,,Easy,New grad; Mid,Software Engineer,2026-05-15,https://trueinterview.io/questions/oa-permutation-prefix-balanced
+Optimize Transition from Elevator to Stairs,Coding,,Medium,New grad,Software Engineer,2026-05-13,https://trueinterview.io/questions/oa-stairs-elevator-energy-tradeoff
+Max Levels from Each Index,Coding,,Medium,New grad,Software Engineer,2026-05-07,https://trueinterview.io/questions/uber-max-levels-from-each-index
+Maximize Portfolio Floor Value,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-05-01,https://trueinterview.io/questions/maximize-portfolio-floor-value
+Purchase Optimization,Coding,,Easy,Intern,Software Engineer,2026-04-28,https://trueinterview.io/questions/purchase-optimization
+Graph Palindrome Queries,Coding,,Hard,Mid; Senior,,2026-04-09,https://trueinterview.io/questions/uber-graph-palindrome-queries--5ab999b4
+Largest Rider Group Where Every Rider's Companion-Count Limits Hold,Coding,,Medium,Mid; Senior,Software Engineer,2026-04-09,https://trueinterview.io/questions/largest-rider-group-where-every-riders-companion-count-limits-hold
+Final Prices With a Special Discount in a Shop,Coding,,Easy,New grad,Software Engineer,2026-04-01,https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop
+Minimum Operations to Transform an Integer Using ±2^i Steps,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-04-01,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
+Minimum Knight Moves,Coding,,Medium,Mid; Senior,Software Engineer,2026-03-28,https://trueinterview.io/questions/minimum-knight-moves
+Minimum Plate Collection Time,Coding,,Medium,Mid,,2026-03-25,https://trueinterview.io/questions/uber-minimum-plate-collection-time--bd00ea6b
+Zero Array Transformation,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2026-03-08,https://trueinterview.io/questions/zero-array-transformation
+Kth Greater Element Indexes,Coding,,Hard,New grad,,2026-02-24,https://trueinterview.io/questions/uber-kth-greater-element-indexes--8d061306
+Kth Largest Subarray Bitwise OR,Coding,,Hard,New grad,,2026-02-24,https://trueinterview.io/questions/uber-kth-largest-subarray-bitwise-or--ceab4469
+Minimum Spanning Tree Weight in a Complete Binary Graph,Coding,,Medium,New grad,,2026-02-24,https://trueinterview.io/questions/uber-minimum-spanning-tree-weight-in-complete-binary-graph--5e6ca762
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral,,,Senior; Staff+,Product Manager,2026-02-20,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+Check if each prefix forms 1..k permutation,Coding,,Medium,New grad,Software Engineer,2026-02-19,https://trueinterview.io/questions/check-if-each-prefix-forms-1-k-permutation
+Minimum Euclidean Plate Collection Time,Coding,,Medium,Mid,,2026-02-19,https://trueinterview.io/questions/uber-minimum-euclidean-plate-collection-time--23c45e24
+Maximum Throughput,Coding,,Medium,New grad; Mid,Software Engineer,2026-02-12,https://trueinterview.io/questions/maximum-throughput
+Making a Large Island,Coding,,Medium,Intern; Mid; Senior,Software Engineer,2026-01-07,https://trueinterview.io/questions/making-a-large-island
+Shopkeeper Final Price,Coding,,Medium,Intern; New grad,,2025-10-12,https://trueinterview.io/questions/uber-shopkeeper-final-price--36dc5582
+Round-Trip Mission Schedule,Coding,CodeSignal,Medium,New grad,Software Engineer,2025-07-10,https://trueinterview.io/questions/oa-codesignal-multi-mission-routing

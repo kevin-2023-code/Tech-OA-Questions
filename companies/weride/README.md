@@ -4,12 +4,22 @@
 
 [Practice WeRide OA questions on TrueInterview →](https://trueinterview.io/problems/company/weride?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-5 questions reported at WeRide that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at WeRide, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Easy | Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Adobe](../adobe/README.md), [eBay](../ebay/README.md), [GEICO](../geico/README.md), [Modular](../modular/README.md) |
-| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Easy | Mid | Software Engineer | [Pinterest](../pinterest/README.md), [Capillary Technologies](../capillary-technologies/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Nutanix](../nutanix/README.md), [Xilinx](../xilinx/README.md) |
-| [Preprocess Dates](https://trueinterview.io/questions/goldman-sachs-preprocess-dates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2025 | Coding | Easy | Intern | Software Engineer | [Goldman Sachs](../goldman-sachs/README.md) |
-| [Graph Traversal Problem](https://trueinterview.io/questions/weride-graph-traversal-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2025 | Coding | Easy | New grad | Software Engineer | - |
-| [Drawing Edge](https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | - | [IBM](../ibm/README.md), [Snowflake](../snowflake/README.md) |
+| [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 15, 2026 | Coding | Hard | Mid, Senior | Software Engineer | - |
+| [Drawing Edge](https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Coding | Medium | Intern | - | [IBM](../ibm/README.md), [Snowflake](../snowflake/README.md) |
+| [Minimize Cost to Make Blocks Unique](https://trueinterview.io/questions/weride-minimize-cost-to-make-blocks-unique?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Coding | Hard | Intern | Software Engineer | - |
+| [Preprocess Dates](https://trueinterview.io/questions/goldman-sachs-preprocess-dates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 8, 2025 | Coding | Easy | Intern | Software Engineer | [Goldman Sachs](../goldman-sachs/README.md) |
+| [Meetup Schedule](https://trueinterview.io/questions/weride-meetup-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 24, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
+
+## Also asked at WeRide
+
+Asked at WeRide in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Valid Parentheses](https://trueinterview.io/questions/valid-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 27, 2026 | - | Coding | [NVIDIA](../nvidia/README.md) |
+| [Graph Coloring Problem](https://trueinterview.io/questions/weride-graph-coloring-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 10, 2025 | - | Coding | [Adobe](../adobe/README.md) |
+| [In-Flight Movie Pair (Two Sum Variant)](https://trueinterview.io/questions/in-flight-movie-pair-two-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 10, 2025 | - | Coding | [Amazon](../amazon/README.md) |

@@ -1,20 +1,18 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Wiki Hopper: Crawl All Reachable Pages,Coding,,Easy,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/snowflake-wiki-hopper-crawl-all-reachable-pages
-Maximize Pipeline Throughput,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/oa-pipeline-throughput
-Maximum Throughput,Coding,,Medium,New grad; Mid,Software Engineer,2026-06,https://trueinterview.io/questions/maximum-throughput
-Minimum Distance Between People and Cakes,Coding,,Easy,Mid,Software Engineer,2026-05,https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes
-Root Equals Average of All Subtrees,Coding,,Easy,Senior,Software Engineer,2026-05,https://trueinterview.io/questions/snowflake-root-equals-average-of-all-subtrees
-Unequal Elements,Coding,,Medium,New grad,Software Engineer,2025-07,https://trueinterview.io/questions/unequal-elements
-Vowels Substring,Coding,,Medium,New grad,Software Engineer,2025-07,https://trueinterview.io/questions/vowels-substring
-Calculate Fibonacci Number,Coding,,Easy,Mid,Software Engineer,2025-04,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number
-Simple TypeScript Program,Coding,,Easy,Mid,Software Engineer,2025-04,https://trueinterview.io/questions/snowflake-simple-typescript-program
-Check Validity of Input String,Coding,,Easy,Mid,Software Engineer,2025-03,https://trueinterview.io/questions/snowflake-check-validity-of-input-string
-Determine Employees to Promote,Coding,,Easy,Intern; New grad,Software Engineer,,https://trueinterview.io/questions/snowflake-determine-employees-to-promote
-Drawing Edge,Coding,,Medium,Intern,,,https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d
-Max Element Indexes After Rotations,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f
-Minimum Height,Coding,,Hard,Intern,Software,,https://trueinterview.io/questions/snowflake-minimum-height--9e5a1b1f
-Minimum Node Deletions to Limit N-ary Tree Height,Coding,,Hard,Intern; Mid,Software Engineer,,https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height
-Optimal Transfer,Coding,,Hard,Intern,,,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
-Safest Shortest Path Through a Grid,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5
-Vowel Substring,Coding,,Easy,Intern,Software Engineer,,https://trueinterview.io/questions/snowflake-vowel-substring
-Work Schedule,Coding,,Medium,Intern; Mid,Software Engineer,,https://trueinterview.io/questions/work-schedule
+Safest Shortest Path Through a Grid,Coding,,Hard,Mid; Senior,,2026-11-09,https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5
+LFU Cache (LC 460),OOD / LLD,,Hard,New grad; Mid; Senior; Staff+,Software Engineer,2026-11-05,https://trueinterview.io/questions/lfu-cache-3
+Minimum Distance Between People and Cakes,Coding,,Easy,Mid,Software Engineer,2026-11-05,https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes
+Minimum Node Deletions to Limit N-ary Tree Height,Coding,,Hard,Intern; Mid,Software Engineer,2026-11-05,https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height
+Optimal Transfer,Coding,,Hard,Intern,,2026-10-12,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
+Wiki Page Shortest-Click Path,Coding,,Medium,New grad; Mid,Software Engineer,2026-09-04,https://trueinterview.io/questions/wiki-page-shortest-path
+Minimum Height,Coding,,Hard,Intern,Software,2026-07-01,https://trueinterview.io/questions/snowflake-minimum-height--9e5a1b1f
+Vowel Substring,Coding,,Easy,Intern,Software Engineer,2026-06-29,https://trueinterview.io/questions/snowflake-vowel-substring
+Drawing Edge,Coding,,Medium,Intern,,2026-06-11,https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d
+Max Element Indexes After Rotations,Coding,,Medium,Intern; New grad,,2026-04-01,https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f
+Unequal Elements,Coding,,Medium,New grad,Software Engineer,2025-07-20,https://trueinterview.io/questions/unequal-elements
+Vowels Substring,Coding,,Medium,New grad,Software Engineer,2025-07-20,https://trueinterview.io/questions/vowels-substring
+Work Schedule,Coding,,Medium,Intern; Mid,Software Engineer,2025-07-20,https://trueinterview.io/questions/work-schedule
+Minimum Value Weight,Coding,,Medium,New grad,Software Engineer,2025-03-11,https://trueinterview.io/questions/snowflake-minimum-value-weight
+Get Perfect Pairs Count,Coding,,Medium,Mid; Senior,Software Engineer,2024-01-12,https://trueinterview.io/questions/salesforce-get-perfect-pairs-count
+Maximum Order Volume,Coding,,Medium,New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/snowflake-maximum-order-volume
+Maximum Throughput,Coding,,Medium,New grad; Mid,Software Engineer,,https://trueinterview.io/questions/maximum-throughput

@@ -4,11 +4,19 @@
 
 [Practice SoFi OA questions on TrueInterview →](https://trueinterview.io/problems/company/sofi?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 questions reported at SoFi that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at SoFi, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Easy | New grad, Mid | Software Engineer | [Squarepoint](../squarepoint/README.md), [Vanguard](../vanguard/README.md) |
-| [Second Most Frequent Tag from Flattened Triples](https://trueinterview.io/questions/sofi-second-most-frequent-tag-from-flattened-triples?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2026 | Coding | Easy | Mid, Senior | Software Engineer | - |
-| [Count Same-Bit Numbers](https://trueinterview.io/questions/count-same-bit-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | Coding | Medium | New grad | Software Engineer | - |
-| [Maximum Positive Prefixes](https://trueinterview.io/questions/maximum-positive-prefixes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | Coding | Medium | New grad | Software Engineer | - |
+| OA question | Last reported | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Same-Bit Numbers](https://trueinterview.io/questions/count-same-bit-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 13, 2026 | Coding | Medium | New grad | Software Engineer |
+| [Maximum Positive Prefixes](https://trueinterview.io/questions/maximum-positive-prefixes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 13, 2026 | Coding | Medium | New grad | Software Engineer |
+
+## Also asked at SoFi
+
+Asked at SoFi in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 13, 2026 | - | Coding | [Vanguard](../vanguard/README.md) |
+| [Anagram Sentence Substitutions](https://trueinterview.io/questions/anagram-sentence-substitutions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2025 | Phone screen | Coding | [Squarepoint](../squarepoint/README.md) |
+| [Swap Parity](https://trueinterview.io/questions/palantir-swap-parity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 9, 2025 | - | Coding | [Palantir](../palantir/README.md) |

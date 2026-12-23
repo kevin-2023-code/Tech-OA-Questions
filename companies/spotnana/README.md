@@ -4,8 +4,12 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Spotnana that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+No question has been reported from the Spotnana online assessment yet. Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Optimal First-Player Card Score](https://trueinterview.io/questions/openai-optimal-first-player-card-score--882257bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad, Mid | [OpenAI](../openai/README.md) |
+## Also asked at Spotnana
+
+Asked at Spotnana in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Optimal First-Player Card Score](https://trueinterview.io/questions/openai-optimal-first-player-card-score--882257bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 27, 2026 | Onsite | Coding | [OpenAI](../openai/README.md) |

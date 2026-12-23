@@ -4,9 +4,17 @@
 
 [Practice Affirm OA questions on TrueInterview →](https://trueinterview.io/problems/company/affirm?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at Affirm that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Affirm, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Count Reversing Triples](https://trueinterview.io/questions/count-reversing-triples?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad, Mid | Software Engineer |
 | [Prefix to Postfix](https://trueinterview.io/questions/prefix-to-postfix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad, Mid | Software Engineer |
+
+## Also asked at Affirm
+
+Asked at Affirm in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 24, 2026 | Phone screen | Behavioral | [Rokt](../rokt/README.md), [Uber](../uber/README.md) |

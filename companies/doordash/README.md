@@ -4,14 +4,23 @@
 
 [Practice DoorDash OA questions on TrueInterview →](https://trueinterview.io/problems/company/doordash?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-7 questions reported at DoorDash that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at DoorDash, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Calculate Dasher Pay](https://trueinterview.io/questions/doordash-calculate-dasher-pay?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Easy | Mid, Senior | Software Engineer |
-| [Design an API for pay computation with retries](https://trueinterview.io/questions/design-an-api-for-pay-computation-with-retries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2026 | System design | Medium | Senior | Backend Engineer |
-| [Max Sum Sliding Window and Return Start Days (1-based)](https://trueinterview.io/questions/doordash-max-sum-sliding-window-and-return-start-days-1-based?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2026 | Coding | Easy | New grad, Mid, Senior | Software Engineer |
-| [Count and Say](https://trueinterview.io/questions/doordash-count-and-say?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | Coding | Easy | Staff+ | Software Engineer |
+| [Find Closest Dashmart](https://trueinterview.io/questions/find-closest-dashmart?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 28, 2026 | Coding | Medium | Mid | Software Engineer |
+| [Design an API for pay computation with retries](https://trueinterview.io/questions/design-an-api-for-pay-computation-with-retries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 14, 2026 | System design | Medium | Senior | Backend Engineer |
+| [Discuss proudest project and conflict handling](https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 14, 2026 | Behavioral | - | Mid | Software Engineer |
 | [Design a multi-channel notification system](https://trueinterview.io/questions/design-a-multi-channel-notification-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | System design | Medium | Senior | Backend Engineer |
-| [Basic SQL Queries for Orders](https://trueinterview.io/questions/doordash-basic-sql-queries-for-orders?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Easy | Intern, New grad | Data Scientist |
-| [Restaurant query (classic)](https://trueinterview.io/questions/doordash-restaurant-query-classic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Easy | New grad, Mid, Senior | Data Scientist |
+| [Adjust Prices](https://trueinterview.io/questions/doordash-adjust-prices?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 30, 2024 | Coding | Hard | Mid, Senior | Software Engineer |
+
+## Also asked at DoorDash
+
+Asked at DoorDash in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 1, 2026 | - | System design | [Roblox](../roblox/README.md) |
+| [Minimum Meeting Rooms](https://trueinterview.io/questions/ramp-minimum-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2026 | Phone screen | Coding | [JPMorgan](../jpmorgan/README.md), [Wise](../wise/README.md), [Disney](../disney/README.md) |
+| [Course Schedule](https://trueinterview.io/questions/course-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 1, 2025 | - | Coding | [JPMorgan](../jpmorgan/README.md), [Intuit](../intuit/README.md) |
+| [Number of Islands (LC 200)](https://trueinterview.io/questions/number-of-islands-4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 11, 2021 | Phone screen | Coding | [Visa](../visa/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Amazon](../amazon/README.md) |

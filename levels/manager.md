@@ -6,5 +6,5 @@
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
-| [Anthropic](../companies/anthropic/README.md) | [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | OOD / LLD | Medium |
+| [Anthropic](../companies/anthropic/README.md) | [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 10, 2026 | OOD / LLD | Medium |
 | [Amazon](../companies/amazon/README.md) | [Drive stakeholder alignment under trade-offs](https://trueinterview.io/questions/drive-stakeholder-alignment-under-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Product case | - |

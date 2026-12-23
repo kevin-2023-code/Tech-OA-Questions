@@ -4,11 +4,11 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 questions reported at Juspay that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+4 online assessment questions reported at Juspay, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Converging Maze: Largest Sum Cycle](https://trueinterview.io/questions/juspay-converging-maze-largest-sum-cycle--a5f95e94?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Medium | New grad |
-| [Converging Maze: Nearest meeting cell](https://trueinterview.io/questions/juspay-nearest-meeting-cell--57c7e5e5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad |
-| [Minimum of Fixed-Window Maxima](https://trueinterview.io/questions/juspay-minimum-of-window-maxima--a7bc2e8e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad |
-| [Sum Dynamic Weighted Tree Distances](https://trueinterview.io/questions/juspay-dynamic-weighted-tree-distance-sum--f9d27a48?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad |
+| [Sum Dynamic Weighted Tree Distances](https://trueinterview.io/questions/juspay-dynamic-weighted-tree-distance-sum--f9d27a48?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2026 | Coding | Hard | New grad |
+| [Minimum of Fixed-Window Maxima](https://trueinterview.io/questions/juspay-minimum-of-window-maxima--a7bc2e8e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2026 | Coding | Easy | New grad |
+| [Converging Maze: Largest Sum Cycle](https://trueinterview.io/questions/juspay-converging-maze-largest-sum-cycle--a5f95e94?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 27, 2024 | Coding | Medium | New grad |
+| [Converging Maze: Nearest meeting cell](https://trueinterview.io/questions/juspay-nearest-meeting-cell--57c7e5e5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 27, 2024 | Coding | Medium | New grad |

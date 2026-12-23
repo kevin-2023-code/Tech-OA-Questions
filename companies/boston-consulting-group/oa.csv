@@ -1,16 +1,16 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Build Taxi Driver Performance Features,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/boston-consulting-group-build-taxi-driver-features--4345ed2a
-Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer),Coding,,Hard,New grad; Mid,,2026-11,https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5
-Robot Stops Left or Right (Forward Deployed Engineer),Coding,,Easy,New grad; Mid,,2026-11,https://trueinterview.io/questions/boston-consulting-group-robot-stops-left-or-right--ae36b5ff
-Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer),Coding,,Hard,New grad; Mid,,2026-11,https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e
-Summarize Taxi Drivers and Rides,Coding,,Medium,Intern,,2026-11,https://trueinterview.io/questions/boston-consulting-group-driver-and-ride-summary--7b3f2c13
-Even-Position Monotonicity,Coding,,Easy,Intern; New grad,,2026-07,https://trueinterview.io/questions/boston-consulting-group-even-position-monotonicity--bc998e92
-Palindrome String Check (Handle Empty and Null),Coding,,Easy,Mid,Software Engineer,2026-03,https://trueinterview.io/questions/arista-palindrome-string-check-handle-empty-and-null
-Build and evaluate imbalanced binary classifier,Machine learning,,,Mid; Senior; Staff+,Data Scientist,2025-11,https://trueinterview.io/questions/build-and-evaluate-imbalanced-binary-classifier
+Build Taxi Driver Performance Features,Coding,,Medium,Intern,,2026-12-14,https://trueinterview.io/questions/boston-consulting-group-build-taxi-driver-features--4345ed2a
+Predict Driver Class,Coding,,Medium,New grad; Mid; Senior,Machine Learning Engineer,2026-12-14,https://trueinterview.io/questions/capital-one-predict-driver-class
+Prepare Taxi Driver Classification Data,Coding,,Medium,Intern,,2026-12-14,https://trueinterview.io/questions/boston-consulting-group-prepare-driver-classification-data--2db9b903
+Robot Stops Left or Right (Forward Deployed Engineer),Coding,,Easy,New grad; Mid,,2026-12-14,https://trueinterview.io/questions/boston-consulting-group-robot-stops-left-or-right--ae36b5ff
+Summarize Taxi Drivers and Rides,Coding,,Medium,Intern,,2026-12-14,https://trueinterview.io/questions/boston-consulting-group-driver-and-ride-summary--7b3f2c13
+Team Ranking Based on Scores and Goal Difference,Coding,,Medium,Mid,Software Engineer,2026-12-14,https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference
+Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer),Coding,,Hard,New grad; Mid,,2026-11-09,https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5
+Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer),Coding,,Hard,New grad; Mid,,2026-11-09,https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e
+Even-Position Monotonicity,Coding,,Easy,Intern; New grad,,2026-07-28,https://trueinterview.io/questions/boston-consulting-group-even-position-monotonicity--bc998e92
 Achieve 0.95 precision via thresholding,Coding,,Medium,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/achieve-0-95-precision-via-thresholding
+Build and evaluate imbalanced binary classifier,Machine learning,,,Mid; Senior; Staff+,Data Scientist,,https://trueinterview.io/questions/build-and-evaluate-imbalanced-binary-classifier
 Compute averages and binomial/Poisson probabilities,Probability,,,Intern; New grad; Mid,Data Scientist,,https://trueinterview.io/questions/compute-averages-and-binomial-poisson-probabilities
 Compute posterior and predictive coin probabilities,Probability,,,Intern; New grad; Mid,Data Scientist,,https://trueinterview.io/questions/compute-posterior-and-predictive-coin-probabilities
 "Explain AUC, activations, ensembles, and imbalance",Machine learning,,,New grad; Mid; Senior,Data Scientist,,https://trueinterview.io/questions/explain-auc-activations-ensembles-and-imbalance
-Prepare Taxi Driver Classification Data,Coding,,Medium,Intern,,,https://trueinterview.io/questions/boston-consulting-group-prepare-driver-classification-data--2db9b903
-Team Ranking Based on Scores and Goal Difference,Coding,,Medium,Mid,Software Engineer,,https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference
 Transform and aggregate messy event data,Coding,,Hard,Intern; New grad; Mid,Data Scientist,,https://trueinterview.io/questions/transform-and-aggregate-messy-event-data

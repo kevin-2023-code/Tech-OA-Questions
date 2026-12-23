@@ -1,47 +1,48 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Climbing Stairs,Coding,,Easy,Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/climbing-stairs
-Minimum Knight Moves,Coding,,Medium,Intern; New grad,,2026-10,https://trueinterview.io/questions/mckinsey-minimum-knight-moves--58439f94
-Process Scheduler II,Coding,,Medium,Intern; New grad,Software Engineer,2026-10,https://trueinterview.io/questions/minimum-cpu-cores
-Second Largest Distinct Value,Coding,,Easy,New grad; Mid; Senior,Quantitative Finance,2026-10,https://trueinterview.io/questions/citadel-second-largest-distinct-value
 Minimum Machines for Task Scheduling,Coding,,Medium,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling
-Card Packets with Identical Distribution,Coding,,Medium,Intern; New grad,Software Engineer,2026-05,https://trueinterview.io/questions/card-packets-with-identical-distribution
-Range Negate Data Updates,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-05,https://trueinterview.io/questions/range-negate-data-updates
-Unique Characters,Coding,,Easy,Mid; Senior,Software Engineer,2026-03,https://trueinterview.io/questions/meta-unique-characters
-Longest Subsequence of X That Is a Substring of Y,Coding,HackerRank,Medium,Mid; Senior,Software Engineer,2026-01,https://trueinterview.io/questions/longest-subsequence-substring
-Rank Songs by Popularity,Coding,,Medium,New grad; Mid,Software Engineer,2025-11,https://trueinterview.io/questions/expedia-rank-songs-by-popularity
-Paint House,Coding,CoderPad,Medium,Intern; New grad,Software Engineer,2025-08,https://trueinterview.io/questions/swe-intern-coding-oa
-Calculate Fibonacci Number,Coding,,Easy,Mid,Software Engineer,2025-04,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number
-Alternating Jumps to the Last Index,Coding,,Hard,Intern,,,https://trueinterview.io/questions/expedia-odd-even-jump--0793bea0
-Average Marks per Class,SQL,,Easy,Intern,,,https://trueinterview.io/questions/expedia-average-marks-per-class--d008ede0
-Best Total Talent from Student Teams,Coding,,Hard,Intern,,,https://trueinterview.io/questions/expedia-team-talent-dp--fdbef10b
-Calculate Triangle Area from Three Coordinate Points,Coding,,Easy,Intern; New grad; Mid,Software Engineer,,https://trueinterview.io/questions/expedia-calculate-triangle-area-from-three-coordinate-points
-Can This Be a Binary Search Tree's Preorder?,Coding,,Medium,Intern,,,https://trueinterview.io/questions/expedia-preorder-is-bst--49766daa
-Complete Rows of a Coin Staircase,Coding,,Easy,Intern,,,https://trueinterview.io/questions/expedia-arranging-coins--08670cbe
-Count Good Binary Strings by Run Length,Coding,,Hard,Intern,,,https://trueinterview.io/questions/expedia-good-binary-strings--5401a0b6
-Count Routes in a Divisor Graph,Coding,,Medium,Intern,,,https://trueinterview.io/questions/expedia-divisor-dag-routes--64c710bd
-Customers Who Bought at Most One Product,SQL,,Easy,Intern,,,https://trueinterview.io/questions/expedia-customers-at-most-one-product--b5c0de0a
-Delete a Key from a Circular List,Coding,,Medium,New grad,,,https://trueinterview.io/questions/expedia-delete-circular-list-key--10dcc387
-Fewest Steps to Build an Array from Zeros,Coding,,Medium,Intern,,,https://trueinterview.io/questions/expedia-minimum-operations-to-build-array--c9c5e751
-Find the Lowest Set Bit Position,Coding,,Easy,Intern,,,https://trueinterview.io/questions/expedia-rightmost-set-bit--85320e4c
-How Many Primes Up to N,Coding,,Medium,Intern,,,https://trueinterview.io/questions/expedia-count-primes--06e4ba67
-K Smallest Substring,Coding,,Medium,Intern,Quantitative Finance,,https://trueinterview.io/questions/akuna-capital-k-smallest-substring
-Knight Survival Probability,Coding,,Medium,New grad,,,https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b
-Longest Increasing Price Subsequence,Coding,,Medium,New grad; Mid,,,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
-Longest Stretch of Road Without Cars,Coding,,Medium,Intern,,,https://trueinterview.io/questions/expedia-longest-car-free-road-gap--75a1b2fd
-LRU Page Faults,Coding,,Medium,New grad,,,https://trueinterview.io/questions/expedia-lru-page-faults--61e7f89a
-Maximum Coin Tower Height,Coding,,Hard,New grad,,,https://trueinterview.io/questions/expedia-maximum-coin-tower-height--e7de56fb
-Maximum Sum of Non-Adjacent Values in a Row,Coding,,Easy,Intern; New grad; Mid; Senior,Software Engineer,,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row
-Minimum Health to Hold Rank K,Coding,,Hard,Intern,,,https://trueinterview.io/questions/expedia-minimum-health-for-rank--95df0be7
-Minimum Labels after Removing Boxes,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/expedia-minimum-distinct-labels--5c5bbffd
-Minimum Replacements for Adjacent Duplicate Characters,Coding,,Medium,Mid,Software Engineer,,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
-Minimum Steps to Reorder Layers,Coding,,Hard,Intern,Software Engineer,,https://trueinterview.io/questions/expedia-minimum-steps-to-reorder-layers
-Order Numbers by How Often They Appear,Coding,,Medium,Intern,,,https://trueinterview.io/questions/expedia-sort-by-frequency--3c917c29
-Palindrome-Rearrangeable Pairs,Coding,,Medium,Intern,,,https://trueinterview.io/questions/expedia-count-palindrome-rearrangeable-pairs--eac5bcef
-Per-Domain Request Limiter,Coding,,Medium,Intern,,,https://trueinterview.io/questions/expedia-domain-request-limiter--07ab1281
-Reformat an Ordinal Date,Coding,,Easy,Intern; New grad,,,https://trueinterview.io/questions/expedia-ordinal-date-to-iso--19decd2a
-Split a Number into Non-Decreasing Groups,Coding,,Medium,Intern,,,https://trueinterview.io/questions/expedia-incremental-partitioning--a06445bb
-Spread Cows Across Stalls,Coding,,Medium,Intern; New grad; Mid,,,https://trueinterview.io/questions/expedia-aggressive-cows--7dcaee80
-Stars Between Bars in Ranges,Coding,,Medium,Intern,,,https://trueinterview.io/questions/expedia-stars-and-bars--4d8eef83
-Vowel Substring,Coding,,Easy,Intern,Software Engineer,,https://trueinterview.io/questions/snowflake-vowel-substring
-Well-Paid Employees with Under 10 Months,SQL,,Easy,Intern,,,https://trueinterview.io/questions/expedia-employees-salary-tenure-filter--f7a179f9
-Which Version Is Newer,Coding,,Medium,Intern; Senior,,,https://trueinterview.io/questions/expedia-compare-version-strings--3945ecd4
+Card Packets with Identical Distribution,Coding,,Medium,Intern; New grad,Software Engineer,2026-05-30,https://trueinterview.io/questions/card-packets-with-identical-distribution
+Longest Subsequence of X That Is a Substring of Y,Coding,HackerRank,Medium,Mid; Senior,Software Engineer,2026-05-30,https://trueinterview.io/questions/longest-subsequence-substring
+Minimum Steps to Reorder Layers,Coding,,Hard,Intern,Software Engineer,2026-05-30,https://trueinterview.io/questions/expedia-minimum-steps-to-reorder-layers
+Process Scheduler II,Coding,,Medium,Intern; New grad,Software Engineer,2026-05-30,https://trueinterview.io/questions/minimum-cpu-cores
+Range Negate Data Updates,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-05-30,https://trueinterview.io/questions/range-negate-data-updates
+Rank Songs by Popularity,Coding,,Medium,New grad; Mid,Software Engineer,2026-05-30,https://trueinterview.io/questions/expedia-rank-songs-by-popularity
+Per-Domain Request Limiter,Coding,,Medium,Intern,,2025-10-01,https://trueinterview.io/questions/expedia-domain-request-limiter--07ab1281
+Counting Subsequence with Same Character Frequency,Coding,,Hard,New grad,Software Engineer,2025-03-18,https://trueinterview.io/questions/expedia-counting-subsequence-with-same-character-frequency
+Get Maximum Efficiency,Coding,,Hard,Mid; Senior,Software Engineer,2024-10-03,https://trueinterview.io/questions/expedia-get-maximum-efficiency
+Count inversions in a permutation,Coding,,Medium,New grad,Quantitative Finance,2024-08-23,https://trueinterview.io/questions/count-inversions-in-a-permutation
+Palindrome Partitioning,Coding,,Medium,New grad,,2024-08-23,https://trueinterview.io/questions/london-stock-exchange-palindrome-partitioning--ee510ed8
+Average Marks per Class,SQL,,Easy,Intern,,2023-03-08,https://trueinterview.io/questions/expedia-average-marks-per-class--d008ede0
+Customers Who Bought at Most One Product,SQL,,Easy,Intern,,2023-03-08,https://trueinterview.io/questions/expedia-customers-at-most-one-product--b5c0de0a
+Palindrome-Rearrangeable Pairs,Coding,,Medium,Intern,,2022-11-28,https://trueinterview.io/questions/expedia-count-palindrome-rearrangeable-pairs--eac5bcef
+Count Routes in a Divisor Graph,Coding,,Medium,Intern,,2022-10-27,https://trueinterview.io/questions/expedia-divisor-dag-routes--64c710bd
+Minimum Health to Hold Rank K,Coding,,Hard,Intern,,2022-10-27,https://trueinterview.io/questions/expedia-minimum-health-for-rank--95df0be7
+Count Good Binary Strings by Run Length,Coding,,Hard,Intern,,2022-10-26,https://trueinterview.io/questions/expedia-good-binary-strings--5401a0b6
+Best Total Talent from Student Teams,Coding,,Hard,Intern,,2022-10-01,https://trueinterview.io/questions/expedia-team-talent-dp--fdbef10b
+Longest Substring Without Repeating Characters II,Coding,,Easy,Intern; New grad; Mid; Senior,Software Engineer,2022-10-01,https://trueinterview.io/questions/longest-substring-without-repeating-characters
+Knight Survival Probability,Coding,,Medium,New grad,,2022-06-10,https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b
+Stars Between Bars in Ranges,Coding,,Medium,Intern,,2022-01-01,https://trueinterview.io/questions/expedia-stars-and-bars--4d8eef83
+Minimum Knight Moves,Coding,,Medium,Intern; New grad,,2021-10-21,https://trueinterview.io/questions/mckinsey-minimum-knight-moves--58439f94
+Find the Lowest Set Bit Position,Coding,,Easy,Intern,,2021-09-02,https://trueinterview.io/questions/expedia-rightmost-set-bit--85320e4c
+Valid Parentheses with a Follow-Up,Coding,,Medium,Intern; New grad; Mid; Senior,Software Engineer,2021-08-30,https://trueinterview.io/questions/valid-parentheses-with-follow-up
+Order Numbers by How Often They Appear,Coding,,Medium,Intern,,2021-07-11,https://trueinterview.io/questions/expedia-sort-by-frequency--3c917c29
+Enumerate All Balanced Bracket Strings for N Pairs,Coding,,Medium,Mid; Senior,Software Engineer,2021-05-19,https://trueinterview.io/questions/generate-parentheses
+Maximum Coin Tower Height,Coding,,Hard,New grad,,2021-05-19,https://trueinterview.io/questions/expedia-maximum-coin-tower-height--e7de56fb
+Minimum Labels after Removing Boxes,Coding,,Medium,Intern; New grad,,2021-05-18,https://trueinterview.io/questions/expedia-minimum-distinct-labels--5c5bbffd
+Minimum Window Substring,Coding,,Medium,Intern; Mid; Senior; Staff+,Software Engineer,2021-05-18,https://trueinterview.io/questions/minimum-window-substring
+Run-Length Encode Consecutive Letter Runs,Coding,,Easy,New grad; Mid; Senior,,2021-05-18,https://trueinterview.io/questions/morgan-stanley-run-length-encoding--0667baa4
+Best Time to Buy and Sell Stock,Coding,,Easy,New grad; Mid; Senior; Staff+,Software Engineer,2021-05-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3
+Longest Palindromic Substring,Coding,,Medium,Intern; New grad; Mid; Senior,Software Engineer,2021-03-09,https://trueinterview.io/questions/longest-palindromic-substring
+Reformat an Ordinal Date,Coding,,Easy,Intern; New grad,,2021-02-03,https://trueinterview.io/questions/expedia-ordinal-date-to-iso--19decd2a
+Split a Number into Non-Decreasing Groups,Coding,,Medium,Intern,,2020-12-28,https://trueinterview.io/questions/expedia-incremental-partitioning--a06445bb
+Alternating Jumps to the Last Index,Coding,,Hard,Intern,,2020-12-16,https://trueinterview.io/questions/expedia-odd-even-jump--0793bea0
+Which Version Is Newer,Coding,,Medium,Intern; Senior,,2020-12-16,https://trueinterview.io/questions/expedia-compare-version-strings--3945ecd4
+Well-Paid Employees with Under 10 Months,SQL,,Easy,Intern,,2020-11-13,https://trueinterview.io/questions/expedia-employees-salary-tenure-filter--f7a179f9
+Fewest Steps to Build an Array from Zeros,Coding,,Medium,Intern,,2020-11-06,https://trueinterview.io/questions/expedia-minimum-operations-to-build-array--c9c5e751
+Search in Rotated Sorted Array,Coding,,Medium,Intern; New grad; Mid; Senior,Software Engineer,2020-11-06,https://trueinterview.io/questions/search-in-rotated-sorted-array
+Spread Cows Across Stalls,Coding,,Medium,Intern; New grad; Mid,,2020-07-20,https://trueinterview.io/questions/expedia-aggressive-cows--7dcaee80
+How Many Primes Up to N,Coding,,Medium,Intern,,2019-11-20,https://trueinterview.io/questions/expedia-count-primes--06e4ba67
+Complete Rows of a Coin Staircase,Coding,,Easy,Intern,,2018-09-08,https://trueinterview.io/questions/expedia-arranging-coins--08670cbe
+Longest Stretch of Road Without Cars,Coding,,Medium,Intern,,2018-09-08,https://trueinterview.io/questions/expedia-longest-car-free-road-gap--75a1b2fd
+Can This Be a Binary Search Tree's Preorder?,Coding,,Medium,Intern,,2016-09-16,https://trueinterview.io/questions/expedia-preorder-is-bst--49766daa
+Delete a Key from a Circular List,Coding,,Medium,New grad,,2015-05-23,https://trueinterview.io/questions/expedia-delete-circular-list-key--10dcc387
+LRU Page Faults,Coding,,Medium,New grad,,2015-05-23,https://trueinterview.io/questions/expedia-lru-page-faults--61e7f89a

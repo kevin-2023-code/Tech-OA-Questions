@@ -4,19 +4,40 @@
 
 [Practice Indeed OA questions on TrueInterview →](https://trueinterview.io/problems/company/indeed?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-12 questions reported at Indeed that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+14 online assessment questions reported at Indeed, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Bleeding Ink](https://trueinterview.io/questions/indeed-bleeding-ink--91d635a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad | - | - |
-| [Calculating Quantiles](https://trueinterview.io/questions/indeed-calculating-quantiles--16384d7b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, New grad | - | - |
-| [Cheapest Visiting Order with Prerequisites](https://trueinterview.io/questions/indeed-ordered-visit-min-cost--7e04d892?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | - | - |
-| [Company Score with Manager Caps](https://trueinterview.io/questions/indeed-manager-capped-company-score--97bd1bd6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - | - |
-| [Count Integers Covered by Merged Intervals](https://trueinterview.io/questions/indeed-covered-integer-count-after-merging--fbd6a69b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad | - | - |
-| [Fewest Pointer Changes to Make Every Node Good](https://trueinterview.io/questions/indeed-good-node-pointer-changes--69b01269?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - | - |
-| [Maximum Consecutive Sum Within a Threshold](https://trueinterview.io/questions/indeed-maximum-consecutive-sum-within-threshold--2490b95e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - | - |
-| [Modify Array](https://trueinterview.io/questions/paypal-modify-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | Software Engineer | [PayPal](../paypal/README.md), [Atlassian](../atlassian/README.md) |
-| [Most Books Within a Budget](https://trueinterview.io/questions/indeed-budget-shopping-most-books--89aa8c4b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - | - |
-| [Most Money from One Stock Trade](https://trueinterview.io/questions/indeed-stock-trade-whole-shares--54c0edef?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - | - |
-| [Odd or Even Card Game Winner](https://trueinterview.io/questions/indeed-odd-even-card-winner--251cd8d8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad, Mid | - | - |
-| [Possible Timer Intervals with One Wrong Reading](https://trueinterview.io/questions/indeed-timer-intervals-one-wrong-reading--a03fd7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | - | - |
+| [Subarray Sum Equals K](https://trueinterview.io/questions/subarray-sum-equals-k?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 8, 2022 | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | - |
+| [Possible Timer Intervals with One Wrong Reading](https://trueinterview.io/questions/indeed-timer-intervals-one-wrong-reading--a03fd7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 8, 2019 | Coding | Hard | New grad | - | - |
+| [Bleeding Ink](https://trueinterview.io/questions/indeed-bleeding-ink--91d635a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 27, 2019 | Coding | Medium | Intern, New grad | - | - |
+| [Cheapest Visiting Order with Prerequisites](https://trueinterview.io/questions/indeed-ordered-visit-min-cost--7e04d892?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 23, 2019 | Coding | Hard | Mid, Senior | - | - |
+| [Most Books Within a Budget](https://trueinterview.io/questions/indeed-budget-shopping-most-books--89aa8c4b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 16, 2018 | Coding | Medium | New grad | - | - |
+| [Odd or Even Card Game Winner](https://trueinterview.io/questions/indeed-odd-even-card-winner--251cd8d8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 16, 2018 | Coding | Easy | New grad, Mid | - | - |
+| [Modify Array](https://trueinterview.io/questions/paypal-modify-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2018 | Coding | Hard | Mid, Senior | Software Engineer | [PayPal](../paypal/README.md), [Atlassian](../atlassian/README.md) |
+| [Company Score with Manager Caps](https://trueinterview.io/questions/indeed-manager-capped-company-score--97bd1bd6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2017 | Coding | Hard | New grad | - | - |
+| [Maximum Consecutive Sum Within a Threshold](https://trueinterview.io/questions/indeed-maximum-consecutive-sum-within-threshold--2490b95e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 22, 2016 | Coding | Medium | New grad | - | - |
+| [Count Integers Covered by Merged Intervals](https://trueinterview.io/questions/indeed-covered-integer-count-after-merging--fbd6a69b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2016 | Coding | Easy | New grad | - | - |
+| [Calculating Quantiles](https://trueinterview.io/questions/indeed-calculating-quantiles--16384d7b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2, 2016 | Coding | Medium | Intern, New grad | - | - |
+| [Fewest Pointer Changes to Make Every Node Good](https://trueinterview.io/questions/indeed-good-node-pointer-changes--69b01269?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 10, 2015 | Coding | Hard | New grad | - | - |
+| [Most Money from One Stock Trade](https://trueinterview.io/questions/indeed-stock-trade-whole-shares--54c0edef?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2015 | Coding | Medium | New grad | - | - |
+| [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 19, 2014 | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [BlackRock](../blackrock/README.md), [Vanguard](../vanguard/README.md), [Shopify](../shopify/README.md), [JPMorgan](../jpmorgan/README.md), [Bank of America](../bank-of-america/README.md), [Expedia](../expedia/README.md) |
+
+## Also asked at Indeed
+
+Asked at Indeed in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Rotting Oranges](https://trueinterview.io/questions/rotting-oranges?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 13, 2025 | Phone screen | Coding | [Lyft](../lyft/README.md) |
+| [Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection](https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 13, 2025 | Phone screen | Coding | [Chainalysis](../chainalysis/README.md), [Nutanix](../nutanix/README.md) |
+| [Count Disappearing Connected Tiles](https://trueinterview.io/questions/indeed-disappearing-tile-component-count--3e766e2e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 13, 2022 | Phone screen | Coding | [Intuit](../intuit/README.md) |
+| [Word Path Moving Only Right or Down](https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 13, 2022 | Phone screen | Coding | [Intuit](../intuit/README.md) |
+| [Longest Common Subsequence](https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 18, 2021 | Phone screen | Coding | [Morgan Stanley](../morgan-stanley/README.md) |
+| [Word Search in 2D Grid](https://trueinterview.io/questions/word-search-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 29, 2021 | Phone screen | Coding | [Bloomberg](../bloomberg/README.md), [Intuit](../intuit/README.md) |
+| [Earliest One-Hour Badge Alert Times](https://trueinterview.io/questions/atlassian-earliest-one-hour-badge-times--d53c1a03?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2021 | Phone screen | Coding | [Intuit](../intuit/README.md) |
+| [Reflow Text with Unpadded Singletons](https://trueinterview.io/questions/indeed-reflow-fully-justified-text--a1cc9ea9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 9, 2021 | Phone screen | Coding | [Intuit](../intuit/README.md) |
+| [Shared Ancestor of Two People](https://trueinterview.io/questions/indeed-shared-ancestor--879c9098?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 21, 2021 | Phone screen | Coding | [Compass](../compass/README.md), [Intuit](../intuit/README.md) |
+| [Number of Islands (LC 200)](https://trueinterview.io/questions/number-of-islands-4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2020 | Phone screen | Coding | [Visa](../visa/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Amazon](../amazon/README.md) |
+| [Longest Palindromic Substring](https://trueinterview.io/questions/longest-palindromic-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 28, 2019 | Phone screen | Coding | [Cisco](../cisco/README.md), [Expedia](../expedia/README.md) |
+| [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 26, 2015 | Phone screen | Coding | [Vanguard](../vanguard/README.md), [Capital One](../capital-one/README.md) |

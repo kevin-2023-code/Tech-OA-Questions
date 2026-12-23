@@ -4,19 +4,28 @@
 
 [Practice Confluent OA questions on TrueInterview →](https://trueinterview.io/problems/company/confluent?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-12 questions reported at Confluent that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+12 online assessment questions reported at Confluent, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Last Object to Fall Off the Table](https://trueinterview.io/questions/confluent-last-object-off-table--5112bfd2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2026 | Coding | Hard | New grad, Mid | - | - | - |
-| [Count Ways to Reach a Total with Parts 1..k](https://trueinterview.io/questions/oa-count-ways-to-total?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Medium | New grad | Software Engineer | - | - |
-| [Sum of i mod j + j mod i over All Pairs](https://trueinterview.io/questions/oa-sum-of-mutual-mods?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Hard | New grad | Software Engineer | - | - |
-| [Array Left / Right Duplicate Check (Binary Strings)](https://trueinterview.io/questions/array-left-right-duplicate-check?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 2026 | Coding | Easy | New grad, Senior | Software Engineer | - | [Salesforce](../salesforce/README.md) |
-| [Implement n-tail (return last n elements)](https://trueinterview.io/questions/confluent-implement-n-tail-return-last-n-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 2026 | Coding | Easy | Mid, Senior | Software Engineer | - | - |
-| [Pod Load Events with Global Increment](https://trueinterview.io/questions/oa-pod-load-global-increment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | Coding | Medium | Mid | Software Engineer | HackerRank | - |
-| [Duplicate Message Filter](https://trueinterview.io/questions/oa-duplicate-message-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2025 | Coding | Easy | New grad | Software Engineer | - | - |
-| [Minimum Value to Get Positive Step by Step Sum](https://trueinterview.io/questions/confluent-minimum-value-to-get-positive-step-by-step-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2025 | Coding | Easy | New grad | Software Engineer | - | - |
-| [Rank Songs by Popularity](https://trueinterview.io/questions/expedia-rank-songs-by-popularity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2025 | Coding | Medium | New grad, Mid | Software Engineer | - | [Expedia](../expedia/README.md) |
+| [Last Object to Fall Off the Table](https://trueinterview.io/questions/confluent-last-object-off-table--5112bfd2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 23, 2026 | Coding | Hard | New grad, Mid | - | - | - |
+| [Sum of i mod j + j mod i over All Pairs](https://trueinterview.io/questions/oa-sum-of-mutual-mods?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 23, 2026 | Coding | Hard | New grad | Software Engineer | - | - |
+| [Count Ways to Reach a Total with Parts 1..k](https://trueinterview.io/questions/oa-count-ways-to-total?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
+| [Reach Target Balance](https://trueinterview.io/questions/confluent-reach-target-balance--8a3a06fb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 19, 2026 | Coding | Medium | Senior | - | - | - |
+| [Tail N Lines](https://trueinterview.io/questions/confluent-tail-n-lines?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 19, 2026 | Coding | Medium | Mid, Senior | Software Engineer | - | - |
+| [Pod Load Events with Global Increment](https://trueinterview.io/questions/oa-pod-load-global-increment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 29, 2026 | Coding | Medium | Mid | Software Engineer | HackerRank | - |
+| [Rank Songs by Popularity](https://trueinterview.io/questions/expedia-rank-songs-by-popularity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 30, 2025 | Coding | Medium | New grad, Mid | Software Engineer | - | [Expedia](../expedia/README.md) |
+| [Duplicate Message Filter](https://trueinterview.io/questions/oa-duplicate-message-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2025 | Coding | Easy | New grad | Software Engineer | - | - |
+| [Minimum Value to Get Positive Step by Step Sum](https://trueinterview.io/questions/confluent-minimum-value-to-get-positive-step-by-step-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2025 | Coding | Easy | New grad | Software Engineer | - | - |
+| [Array Left / Right Duplicate Check (Binary Strings)](https://trueinterview.io/questions/array-left-right-duplicate-check?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2025 | Coding | Easy | New grad, Senior | Software Engineer | - | [Salesforce](../salesforce/README.md) |
 | [Office Chair Purchases from Staff Events](https://trueinterview.io/questions/office-chairs-minimum-purchase?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad | Software Engineer | - | - |
-| [Reach Target Balance](https://trueinterview.io/questions/confluent-reach-target-balance--8a3a06fb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Senior | - | - | [Dream11](../dream11/README.md), [Goldman Sachs](../goldman-sachs/README.md) |
 | [Starting Health to Survive a Rank-Based Gauntlet](https://trueinterview.io/questions/min-health-kth-strongest-opponent?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Software Engineer | - | - |
+
+## Also asked at Confluent
+
+Asked at Confluent in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 18, 2025 | Onsite | OOD / LLD | [Typesafe AI](../typesafe-ai/README.md), [Microsoft](../microsoft/README.md) |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 17, 2024 | Onsite | OOD / LLD | [Snowflake](../snowflake/README.md), [Arista](../arista/README.md) |

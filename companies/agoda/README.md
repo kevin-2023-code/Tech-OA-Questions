@@ -4,20 +4,31 @@
 
 [Practice Agoda OA questions on TrueInterview →](https://trueinterview.io/problems/company/agoda?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-13 questions reported at Agoda that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+11 online assessment questions reported at Agoda, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count One Groups by Size](https://trueinterview.io/questions/agoda-count-one-groups-by-size--6b0d1978?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2025 | Coding | Medium | New grad, Mid, Senior | - | - |
-| [Lexicographically Smallest Task Queue](https://trueinterview.io/questions/agoda-lexicographically-smallest-task-queue--846ba459?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2025 | Coding | Hard | New grad, Mid | - | - |
-| [Convert a Purchase at Its Historical Exchange Rate](https://trueinterview.io/questions/agoda-historical-purchase-exchange-rate--ee74b6e5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Medium | New grad, Mid | - | - |
-| [Count Numbers Without Repeating Digits Data & Analytics](https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | - | [JPMorgan](../jpmorgan/README.md) |
-| [Highest-Ranked University by Country](https://trueinterview.io/questions/agoda-highest-ranked-university-by-country--915caa4c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | - | - |
-| [Jump Game with Prime-3 Steps](https://trueinterview.io/questions/agoda-jump-game-prime-3-steps--9aab6cd7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | - | [Uber](../uber/README.md) |
-| [Minimum Absolute Difference Pairs](https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, Staff+ | - | [Akuna Capital](../akuna-capital/README.md) |
-| [Process Airline Seat Requests](https://trueinterview.io/questions/agoda-airline-seat-requests--4b59ead8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Medium | New grad, Mid | - | - |
-| [Summarize Customer Records](https://trueinterview.io/questions/agoda-customer-csv-summary--98aa5810?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Medium | Intern, New grad | - | - |
-| [Team Formation](https://trueinterview.io/questions/agoda-team-formation--6b692335?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern | - | - |
-| [TV Series in a Production Window](https://trueinterview.io/questions/agoda-tv-series-production-window--045783a5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Medium | Intern, New grad | - | - |
-| [Two-Core Process Assignment](https://trueinterview.io/questions/agoda-two-core-process-assignment--94efb167?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | - | - |
-| [Work Schedule](https://trueinterview.io/questions/work-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, Mid | Software Engineer | [Snowflake](../snowflake/README.md), [Nutanix](../nutanix/README.md), [Walmart Labs](../walmart-labs/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [TV Series in a Production Window](https://trueinterview.io/questions/agoda-tv-series-production-window--045783a5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 29, 2025 | SQL | Medium | Intern, New grad | - |
+| [Count One Groups by Size](https://trueinterview.io/questions/agoda-count-one-groups-by-size--6b0d1978?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2025 | Coding | Medium | New grad, Mid, Senior | - |
+| [Lexicographically Smallest Task Queue](https://trueinterview.io/questions/agoda-lexicographically-smallest-task-queue--846ba459?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2025 | Coding | Hard | New grad, Mid | - |
+| [Highest-Ranked University by Country](https://trueinterview.io/questions/agoda-highest-ranked-university-by-country--915caa4c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 17, 2025 | Coding | Medium | New grad, Mid | - |
+| [Jump Game with Prime-3 Steps](https://trueinterview.io/questions/agoda-jump-game-prime-3-steps--9aab6cd7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 17, 2025 | Coding | Hard | Mid, Senior | - |
+| [Count Numbers Without Repeating Digits Data & Analytics](https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2025 | Coding | Medium | Intern | [JPMorgan](../jpmorgan/README.md) |
+| [Team Formation](https://trueinterview.io/questions/agoda-team-formation--6b692335?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2025 | Coding | Hard | Intern | - |
+| [Two-Core Process Assignment](https://trueinterview.io/questions/agoda-two-core-process-assignment--94efb167?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2025 | Coding | Medium | Intern | - |
+| [Convert a Purchase at Its Historical Exchange Rate](https://trueinterview.io/questions/agoda-historical-purchase-exchange-rate--ee74b6e5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2023 | SQL | Medium | New grad, Mid | - |
+| [Process Airline Seat Requests](https://trueinterview.io/questions/agoda-airline-seat-requests--4b59ead8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2023 | SQL | Medium | New grad, Mid | - |
+| [Summarize Customer Records](https://trueinterview.io/questions/agoda-customer-csv-summary--98aa5810?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2023 | SQL | Medium | Intern, New grad | - |
+
+## Also asked at Agoda
+
+Asked at Agoda in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 12, 2026 | Onsite | Coding | [AT&T](../at-and-t/README.md) |
+| [Maximum of Minimums of Every Window](https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2026 | Phone screen | Coding | [JPMorgan](../jpmorgan/README.md), [Roblox](../roblox/README.md) |
+| [Work Schedule](https://trueinterview.io/questions/work-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 23, 2026 | Phone screen | Coding | [Snowflake](../snowflake/README.md), [Nutanix](../nutanix/README.md) |
+| [Rank Transform an Array](https://trueinterview.io/questions/agoda-array-rank-transform--2649419c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 13, 2026 | Onsite | Coding | [TCS](../tcs/README.md) |
+| [Closest Pairs in an Integer Array](https://trueinterview.io/questions/min-absolute-difference-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 8, 2026 | Onsite | Coding | [Adobe](../adobe/README.md) |
+| [Minimum Absolute Difference Pairs](https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 8, 2026 | - | Coding | [Akuna Capital](../akuna-capital/README.md) |

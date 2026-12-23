@@ -4,9 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 questions reported at FactSet that are asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at FactSet, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Largest Square of 1's](https://trueinterview.io/questions/factset-largest-square-of-1s--69fa7e8b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior |
-| [Last Stone Weight](https://trueinterview.io/questions/factset-last-stone-weight--13e62cb9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior |
+| [Largest Square of 1's](https://trueinterview.io/questions/factset-largest-square-of-1s--69fa7e8b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 14, 2024 | Coding | Medium | New grad, Mid, Senior |
+| [Last Stone Weight](https://trueinterview.io/questions/factset-last-stone-weight--13e62cb9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 14, 2024 | Coding | Medium | New grad, Mid, Senior |

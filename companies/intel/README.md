@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Intel that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Intel, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Smallest Value for a Linear Expression Modulo](https://trueinterview.io/questions/intel-linear-expression-modulo--7455e40a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Intern, New grad |
+| [Smallest Value for a Linear Expression Modulo](https://trueinterview.io/questions/intel-linear-expression-modulo--7455e40a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2022 | Coding | Hard | Intern, New grad |

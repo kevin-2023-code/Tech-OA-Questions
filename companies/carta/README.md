@@ -4,8 +4,8 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 question reported at Carta that is asked in online assessments, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Carta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Aggregate Investment Ownership from CSV](https://trueinterview.io/questions/carta-investment-ownership-aggregation--e83e1acd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid |
+| [Aggregate Investment Ownership from CSV](https://trueinterview.io/questions/carta-investment-ownership-aggregation--e83e1acd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2019 | Coding | Medium | New grad, Mid |

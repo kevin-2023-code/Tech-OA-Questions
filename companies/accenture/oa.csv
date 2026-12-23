@@ -1,8 +1,10 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Closest Rhyming Word,Coding,,Medium,Intern,,,https://trueinterview.io/questions/accenture-closest-rhyming-word--e1fcb241
-Customers Who Never Ordered,SQL,,Easy,Intern,,,https://trueinterview.io/questions/accenture-customers-who-never-ordered--889f253b
-Economical Trip,Coding,,Medium,Intern; New grad,,,https://trueinterview.io/questions/accenture-economical-trip--98ef484c
-Minimum Password Increments,Coding,,Medium,Intern,,,https://trueinterview.io/questions/accenture-minimum-password-increments--50074274
-Nearest Composite Number,Coding,,Medium,New grad,,,https://trueinterview.io/questions/accenture-nearest-composite-number--737a2563
-Reduce a Number to One Digit,Coding,,Easy,Intern; New grad,,,https://trueinterview.io/questions/accenture-reduce-number-to-one-digit--1fa3d3aa
-Validate Email Address,Coding,,Medium,New grad,,,https://trueinterview.io/questions/accenture-validate-email-address--7c16e984
+Nearest Composite Number,Coding,,Medium,New grad,,2026-09-26,https://trueinterview.io/questions/accenture-nearest-composite-number--737a2563
+Minimum Password Increments,Coding,,Medium,Intern,,2026-09-23,https://trueinterview.io/questions/accenture-minimum-password-increments--50074274
+Reduce a Number to One Digit,Coding,,Easy,Intern; New grad,,2026-09-22,https://trueinterview.io/questions/accenture-reduce-number-to-one-digit--1fa3d3aa
+Customers Who Never Ordered,SQL,,Easy,Intern,,2026-09-18,https://trueinterview.io/questions/accenture-customers-who-never-ordered--889f253b
+Economical Trip,Coding,,Medium,Intern; New grad,,2026-09-17,https://trueinterview.io/questions/accenture-economical-trip--98ef484c
+Coin Change (LC 322),Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-09-16,https://trueinterview.io/questions/coin-change
+Validate Email Address,Coding,,Medium,New grad,,2026-09-03,https://trueinterview.io/questions/accenture-validate-email-address--7c16e984
+Closest Rhyming Word,Coding,,Medium,Intern,,2026-08-31,https://trueinterview.io/questions/accenture-closest-rhyming-word--e1fcb241
+Elements Bigger Than All to Their Right,Coding,,Medium,Intern; New grad,,2025-11-28,https://trueinterview.io/questions/expedia-leaders-in-array--910dac6d
