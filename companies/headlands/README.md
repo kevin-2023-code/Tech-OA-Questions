@@ -6,14 +6,16 @@
 
 6 online assessment questions reported at Headlands, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2026 | Coding | Medium | Mid | Software Engineer | [IBM](../ibm/README.md), [Palantir](../palantir/README.md), [Salesforce](../salesforce/README.md), [Akuna Capital](../akuna-capital/README.md) |
-| [Sliding-Window Means with IEEE Special Values](https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2026 | Coding | Medium | Mid, Senior | - | - |
-| [Disaster Recovery](https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 22, 2026 | Coding | Hard | Mid, Senior | - | - |
-| [Range Sum Queries With Prefix Sums](https://trueinterview.io/questions/adobe-range-sum-queries--bccd2c24?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Easy | Intern, Mid | - | [Intuit](../intuit/README.md) |
-| [Job Runner Chain Reports](https://trueinterview.io/questions/headlands-job-runner--c7cf40ff?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2026 | Coding | Medium | New grad | - | - |
-| [As-Of Join](https://trueinterview.io/questions/headlands-asof-join--0c77253d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 13, 2026 | Coding | Medium | Mid, Senior | - | - |
+🆕 last 45 days: 3
+
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | Mid | Software Engineer | HackerRank | [IBM](../ibm/README.md), [Palantir](../palantir/README.md), [Salesforce](../salesforce/README.md), [Akuna Capital](../akuna-capital/README.md) |
+| [Sliding-Window Means with IEEE Special Values](https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | Mid, Senior | - | - | - |
+| [Disaster Recovery](https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 22, 2026 | Coding | Hard | Mid, Senior | - | HackerRank | - |
+| [Range Sum Queries With Prefix Sums](https://trueinterview.io/questions/adobe-range-sum-queries--bccd2c24?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Easy | Intern, Mid | - | - | [Intuit](../intuit/README.md) |
+| [Job Runner Chain Reports](https://trueinterview.io/questions/headlands-job-runner--c7cf40ff?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2026 | Coding | Medium | New grad | - | HackerRank | - |
+| [As-Of Join](https://trueinterview.io/questions/headlands-asof-join--0c77253d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 13, 2026 | Coding | Medium | Mid, Senior | - | - | - |
 
 ## Also asked at Headlands
 

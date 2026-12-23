@@ -6,11 +6,11 @@
 
 6 online assessment questions reported at Duolingo, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Bouncing Square Reaches a Screen Corner](https://trueinterview.io/questions/duolingo-bouncing-square-screen-corner--6ba3dd79?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 5, 2024 | Coding | Medium | Intern, New grad |
-| [Most-Read Page Across Every Valid Storyline](https://trueinterview.io/questions/duolingo-most-read-story-page--ac533061?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2022 | Coding | Hard | Intern, New grad |
-| [Shortest Route Through a Traced Maze](https://trueinterview.io/questions/duolingo-shortest-traced-maze-route--e89759b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 24, 2022 | Coding | Medium | Intern, New grad |
-| [Rank Common Translation Mistakes](https://trueinterview.io/questions/duolingo-counting-mistakes--efde9689?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 19, 2022 | Coding | Medium | New grad |
-| [Count Distinct Word Meanings](https://trueinterview.io/questions/duolingo-count-distinct-word-meanings--2609d790?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2021 | Coding | Medium | Intern |
-| [Count Legal Outfit Combinations](https://trueinterview.io/questions/duolingo-count-legal-outfit-combinations--f5bf61d6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2021 | Coding | Hard | Intern |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Bouncing Square Reaches a Screen Corner](https://trueinterview.io/questions/duolingo-bouncing-square-screen-corner--6ba3dd79?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 5, 2024 | Coding | Medium | Intern, New grad | Karat |
+| [Most-Read Page Across Every Valid Storyline](https://trueinterview.io/questions/duolingo-most-read-story-page--ac533061?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2022 | Coding | Hard | Intern, New grad | Karat |
+| [Shortest Route Through a Traced Maze](https://trueinterview.io/questions/duolingo-shortest-traced-maze-route--e89759b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 24, 2022 | Coding | Medium | Intern, New grad | HackerRank |
+| [Rank Common Translation Mistakes](https://trueinterview.io/questions/duolingo-counting-mistakes--efde9689?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 19, 2022 | Coding | Medium | New grad | HackerRank |
+| [Count Distinct Word Meanings](https://trueinterview.io/questions/duolingo-count-distinct-word-meanings--2609d790?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2021 | Coding | Medium | Intern | HackerRank |
+| [Count Legal Outfit Combinations](https://trueinterview.io/questions/duolingo-count-legal-outfit-combinations--f5bf61d6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2021 | Coding | Hard | Intern | HackerRank |

@@ -6,9 +6,9 @@
 
 1 online assessment question reported at Patreon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 18, 2024 | Coding | Medium | Intern | [D. E. Shaw](../d-e-shaw/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 18, 2024 | Coding | Medium | Intern | HackerRank | [D. E. Shaw](../d-e-shaw/README.md) |
 
 ## Also asked at Patreon
 

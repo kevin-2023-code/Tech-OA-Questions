@@ -6,11 +6,11 @@
 
 6 online assessment questions reported at Pure Storage, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Bakery Quality Control](https://trueinterview.io/questions/oa-bakery-quality-control?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 1, 2026 | Coding | Easy | New grad | Software Engineer | - |
-| [Racing Results Points Table](https://trueinterview.io/questions/oa-racing-results?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 1, 2026 | Coding | Easy | New grad | Software Engineer | - |
-| [Count Palindromic Substrings](https://trueinterview.io/questions/palindromic-substrings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2025 | Coding | Medium | Intern, New grad, Mid | Software Engineer | [Goldman Sachs](../goldman-sachs/README.md), [Amazon](../amazon/README.md), [Airbnb](../airbnb/README.md) |
-| [Early-Career OA: Systems Multiple-Choice Set](https://trueinterview.io/questions/oa-systems-multiple-choice?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2025 | CS fundamentals | - | Intern, New grad | Platform Engineer | - |
-| [Find Doubles](https://trueinterview.io/questions/purestorage-find-doubles--1bc7c642?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 21, 2024 | Coding | Medium | Intern | - | - |
-| [Find Repetitions](https://trueinterview.io/questions/purestorage-find-repetitions--86be0031?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 20, 2023 | Coding | Medium | Intern | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Bakery Quality Control](https://trueinterview.io/questions/oa-bakery-quality-control?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 1, 2026 | Coding | Easy | New grad | Software Engineer | - | - |
+| [Racing Results Points Table](https://trueinterview.io/questions/oa-racing-results?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 1, 2026 | Coding | Easy | New grad | Software Engineer | - | - |
+| [Count Palindromic Substrings](https://trueinterview.io/questions/palindromic-substrings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2025 | Coding | Medium | Intern, New grad, Mid | Software Engineer | - | [Goldman Sachs](../goldman-sachs/README.md), [Amazon](../amazon/README.md), [Airbnb](../airbnb/README.md) |
+| [Early-Career OA: Systems Multiple-Choice Set](https://trueinterview.io/questions/oa-systems-multiple-choice?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2025 | CS fundamentals | - | Intern, New grad | Platform Engineer | - | - |
+| [Find Doubles](https://trueinterview.io/questions/purestorage-find-doubles--1bc7c642?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 21, 2024 | Coding | Medium | Intern | - | HackerRank | - |
+| [Find Repetitions](https://trueinterview.io/questions/purestorage-find-repetitions--86be0031?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 20, 2023 | Coding | Medium | Intern | - | HackerRank | - |

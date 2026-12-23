@@ -7,7 +7,6 @@
 | Company | OA question | Last reported | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
 | [Amazon](../companies/amazon/README.md) | [Design a Food Order and Delivery Tracking System](https://trueinterview.io/questions/design-a-food-order-and-delivery-tracking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | Medium | Mid, Senior |
-| [Stripe](../companies/stripe/README.md) | [Specify Proximity-Based Request Routing](https://trueinterview.io/questions/specify-proximity-based-request-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Medium | New grad, Mid |
 | [Roblox](../companies/roblox/README.md) | [Design Real-time Like Interation System](https://trueinterview.io/questions/design-like-unlike-favorite-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2026 | Medium | Senior, Staff+ |
 | [Roblox](../companies/roblox/README.md) | [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 2026 | Medium | Mid, Senior |
 | [JPMorgan](../companies/jpmorgan/README.md) | [Shopping Cart Latency and Inventory](https://trueinterview.io/questions/shopping-cart-latency-and-inventory?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 9, 2026 | Hard | Senior |
@@ -18,3 +17,4 @@
 | [Apple](../companies/apple/README.md) | [Design a Concurrent Image Upload System](https://trueinterview.io/questions/design-a-concurrent-image-upload-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 30, 2025 | Medium | Mid, Senior |
 | [Stripe](../companies/stripe/README.md) | [Design a model for subscription adoption prediction](https://trueinterview.io/questions/design-a-model-for-subscription-adoption-prediction?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Medium | Senior, Staff+ |
 | [Roblox](../companies/roblox/README.md) | [Design leakage-free predictive maintenance pipeline](https://trueinterview.io/questions/design-leakage-free-predictive-maintenance-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Hard | Senior, Staff+ |
+| [Stripe](../companies/stripe/README.md) | [Specify Proximity-Based Request Routing](https://trueinterview.io/questions/specify-proximity-based-request-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Medium | New grad, Mid |

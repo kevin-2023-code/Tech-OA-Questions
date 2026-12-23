@@ -6,9 +6,9 @@
 
 4 online assessment questions reported at McKinsey, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimize Adjacent Squared-Difference Cost with One Insertion](https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 21, 2026 | Coding | Hard | Intern | [Microsoft](../microsoft/README.md), [Scale AI](../scale-ai/README.md) |
-| [Weekend Appointments for Consular Services Rescheduling](https://trueinterview.io/questions/mckinsey-weekend-appointments--d45d4d4a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | SQL | Easy | New grad, Mid | - |
-| [Count Repeated Request IDs (Data Science OA)](https://trueinterview.io/questions/mckinsey-count-repeated-request-ids--fe259605?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Medium | New grad | - |
-| [Minimum Knight Moves](https://trueinterview.io/questions/mckinsey-minimum-knight-moves--58439f94?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Medium | Intern, New grad | [Expedia](../expedia/README.md), [IMC](../imc/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Minimize Adjacent Squared-Difference Cost with One Insertion](https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 21, 2026 | Coding | Hard | Intern | HackerRank | [Microsoft](../microsoft/README.md), [Scale AI](../scale-ai/README.md) |
+| [Weekend Appointments for Consular Services Rescheduling](https://trueinterview.io/questions/mckinsey-weekend-appointments--d45d4d4a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | SQL | Easy | New grad, Mid | HackerRank | - |
+| [Count Repeated Request IDs (Data Science OA)](https://trueinterview.io/questions/mckinsey-count-repeated-request-ids--fe259605?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Medium | New grad | - | - |
+| [Minimum Knight Moves](https://trueinterview.io/questions/mckinsey-minimum-knight-moves--58439f94?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Medium | Intern, New grad | - | [Expedia](../expedia/README.md), [IMC](../imc/README.md) |

@@ -6,17 +6,17 @@
 
 9 online assessment questions reported at LSEG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Times Using at Most Two Digits](https://trueinterview.io/questions/lseg-special-two-digit-times--378df343?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Medium | New grad, Mid, Senior | - | - |
-| [Maximum Sum of Exactly Three Non-Adjacent Elements](https://trueinterview.io/questions/lseg-maximum-sum-three-non-adjacent-elements--dab61b4a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Medium | Intern, New grad | - | - |
-| [Maximum Word Count in a Sentence](https://trueinterview.io/questions/lseg-maximum-sentence-word-count--ce282744?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Easy | Intern, New grad | - | - |
-| [Delete One '5' From a Digit String to Get the Largest Number](https://trueinterview.io/questions/delete-one-5-from-a-digit-string-to-get-the-largest-number?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 22, 2025 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
-| [Three-Part Partition with Minimum Largest Range](https://trueinterview.io/questions/lseg-three-part-minimax-range--4c756810?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 22, 2025 | Coding | Hard | Intern, New grad | - | - |
-| [Transform a String with at Most One Operation](https://trueinterview.io/questions/lseg-one-operation-string-transformation--8cf23d7a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 22, 2025 | Coding | Medium | New grad, Mid | - | - |
-| [Price Equity Options and Forwards](https://trueinterview.io/questions/lseg-equity-derivative-pricing--1f9ec99b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 12, 2024 | Coding | Medium | Intern | - | - |
-| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 23, 2024 | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Walmart Labs](../walmart-labs/README.md), [DocuSign](../docusign/README.md) |
-| [Return the Sentence with the Most Words](https://trueinterview.io/questions/lseg-sentence-with-most-words--edf7f17e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 23, 2024 | Coding | Easy | Intern, New grad | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Times Using at Most Two Digits](https://trueinterview.io/questions/lseg-special-two-digit-times--378df343?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Medium | New grad, Mid, Senior | - | - | - |
+| [Maximum Sum of Exactly Three Non-Adjacent Elements](https://trueinterview.io/questions/lseg-maximum-sum-three-non-adjacent-elements--dab61b4a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Medium | Intern, New grad | - | - | - |
+| [Maximum Word Count in a Sentence](https://trueinterview.io/questions/lseg-maximum-sentence-word-count--ce282744?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Easy | Intern, New grad | - | - | - |
+| [Delete One '5' From a Digit String to Get the Largest Number](https://trueinterview.io/questions/delete-one-5-from-a-digit-string-to-get-the-largest-number?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 22, 2025 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
+| [Three-Part Partition with Minimum Largest Range](https://trueinterview.io/questions/lseg-three-part-minimax-range--4c756810?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 22, 2025 | Coding | Hard | Intern, New grad | - | Codility | - |
+| [Transform a String with at Most One Operation](https://trueinterview.io/questions/lseg-one-operation-string-transformation--8cf23d7a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 22, 2025 | Coding | Medium | New grad, Mid | - | Codility | - |
+| [Price Equity Options and Forwards](https://trueinterview.io/questions/lseg-equity-derivative-pricing--1f9ec99b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 12, 2024 | Coding | Medium | Intern | - | - | - |
+| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 23, 2024 | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | - | [Walmart Labs](../walmart-labs/README.md), [DocuSign](../docusign/README.md) |
+| [Return the Sentence with the Most Words](https://trueinterview.io/questions/lseg-sentence-with-most-words--edf7f17e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 23, 2024 | Coding | Easy | Intern, New grad | - | - | - |
 
 ## Also asked at LSEG
 

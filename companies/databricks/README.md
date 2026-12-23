@@ -6,9 +6,11 @@
 
 1 online assessment question reported at Databricks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
+🆕 last 45 days: 1
+
 | OA question | Last reported | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Optimal Commute](https://trueinterview.io/questions/find-optimal-commute?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 3, 2026 | Coding | Medium | Mid, Senior | Software Engineer |
+| [Find Optimal Commute](https://trueinterview.io/questions/find-optimal-commute?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 3, 2026 | Coding | Medium | Mid, Senior | Software Engineer |
 
 ## Also asked at Databricks
 

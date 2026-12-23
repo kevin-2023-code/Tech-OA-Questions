@@ -6,7 +6,7 @@
 
 2 online assessment questions reported at Figma, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Layer History with Batch Undo and Redo](https://trueinterview.io/questions/figma-layer-history--a8070ff4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 20, 2026 | Coding | Hard | Intern |
-| [Find the First Matching Ordered Entry](https://trueinterview.io/questions/figma-ordered-entry-search--c5fb8237?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 7, 2022 | Coding | Easy | Intern |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Layer History with Batch Undo and Redo](https://trueinterview.io/questions/figma-layer-history--a8070ff4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 20, 2026 | Coding | Hard | Intern | CoderPad |
+| [Find the First Matching Ordered Entry](https://trueinterview.io/questions/figma-ordered-entry-search--c5fb8237?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 7, 2022 | Coding | Easy | Intern | Byteboard |

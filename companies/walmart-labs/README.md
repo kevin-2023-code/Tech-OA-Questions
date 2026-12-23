@@ -6,18 +6,20 @@
 
 10 online assessment questions reported at Walmart Labs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Delete and Earn (LC 740)](https://trueinterview.io/questions/delete-and-earn?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 5, 2026 | Coding | Medium | Intern, New grad, Mid | Software Engineer | [Microsoft](../microsoft/README.md), [IBM](../ibm/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
-| [AI-Assisted Full-Stack Project Debugging](https://trueinterview.io/questions/ai-assisted-fullstack-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 21, 2026 | AI coding | Hard | Mid, Senior | Software Engineer | - |
-| [Most Employees Working at Once](https://trueinterview.io/questions/citadel-max-employees-working-at-once--e7ec93bd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | New grad | - | [Citadel](../citadel/README.md) |
-| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2026 | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [DocuSign](../docusign/README.md), [LSEG](../lseg/README.md) |
-| [Weighted Best Meeting Point](https://trueinterview.io/questions/walmart-labs-weighted-best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 3, 2026 | Coding | Medium | New grad, Mid | Software Engineer | [Concentric AI](../concentric-ai/README.md) |
-| [Minimum Cost to Make Array Equal](https://trueinterview.io/questions/walmart-minimum-cost-to-make-array-equal--aab1aead?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2026 | Coding | Medium | Mid | - | - |
-| [Minimum Total Manhattan Travel to a Shared Meeting Cell](https://trueinterview.io/questions/best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
-| [Longest Even-Length Word](https://trueinterview.io/questions/longest-even-length-word?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 5, 2026 | Coding | Easy | New grad | Software Engineer | - |
-| [Minimum Talent-Complete Team from Every Start](https://trueinterview.io/questions/minimum-talent-complete-team-from-each-start?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 7, 2026 | Coding | Medium | Mid | Software Engineer | - |
-| [Permutation Maximizing Σ B\[i\] where B\[i\] > A\[i\]](https://trueinterview.io/questions/permutation-max-greater-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 7, 2026 | Coding | Easy | New grad | Software Engineer | - |
+🆕 last 45 days: 2
+
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Delete and Earn (LC 740)](https://trueinterview.io/questions/delete-and-earn?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 5, 2026 | Coding | Medium | Intern, New grad, Mid | Software Engineer | HackerRank | [Microsoft](../microsoft/README.md), [IBM](../ibm/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
+| [AI-Assisted Full-Stack Project Debugging](https://trueinterview.io/questions/ai-assisted-fullstack-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 21, 2026 | AI coding | Hard | Mid, Senior | Software Engineer | - | - |
+| [Most Employees Working at Once](https://trueinterview.io/questions/citadel-max-employees-working-at-once--e7ec93bd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | New grad | - | - | [Citadel](../citadel/README.md) |
+| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2026 | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | - | [DocuSign](../docusign/README.md), [LSEG](../lseg/README.md) |
+| [Weighted Best Meeting Point](https://trueinterview.io/questions/walmart-labs-weighted-best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 3, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | [Concentric AI](../concentric-ai/README.md) |
+| [Minimum Cost to Make Array Equal](https://trueinterview.io/questions/walmart-minimum-cost-to-make-array-equal--aab1aead?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2026 | Coding | Medium | Mid | - | - | - |
+| [Minimum Total Manhattan Travel to a Shared Meeting Cell](https://trueinterview.io/questions/best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
+| [Longest Even-Length Word](https://trueinterview.io/questions/longest-even-length-word?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 5, 2026 | Coding | Easy | New grad | Software Engineer | - | - |
+| [Minimum Talent-Complete Team from Every Start](https://trueinterview.io/questions/minimum-talent-complete-team-from-each-start?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 7, 2026 | Coding | Medium | Mid | Software Engineer | - | - |
+| [Permutation Maximizing Σ B\[i\] where B\[i\] > A\[i\]](https://trueinterview.io/questions/permutation-max-greater-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 7, 2026 | Coding | Easy | New grad | Software Engineer | - | - |
 
 ## Also asked at Walmart Labs
 

@@ -6,6 +6,6 @@
 
 1 online assessment question reported at HackerRank, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Longest Equal Binary Subarray After One Flip](https://trueinterview.io/questions/hackerrank-longest-equal-binary-subarray-after-one-flip--b0cf5e3c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 17, 2025 | Coding | Medium | New grad, Mid, Senior |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Longest Equal Binary Subarray After One Flip](https://trueinterview.io/questions/hackerrank-longest-equal-binary-subarray-after-one-flip--b0cf5e3c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 17, 2025 | Coding | Medium | New grad, Mid, Senior | HackerRank |

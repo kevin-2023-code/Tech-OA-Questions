@@ -9,7 +9,7 @@
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [IPO Share Allocation](https://trueinterview.io/questions/swe-oa-ipo-share-allocation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 18, 2026 | Coding | Hard | New grad, Mid | Quantitative Finance | - | - |
-| [Split Drainage Tree](https://trueinterview.io/questions/swe-oa-sewer-tree-partition?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 18, 2026 | Coding | Medium | New grad, Mid | Quantitative Finance | - | - |
+| [Split Drainage Tree](https://trueinterview.io/questions/swe-oa-sewer-tree-partition?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 18, 2026 | Coding | Medium | New grad, Mid | Quantitative Finance | HackerRank | - |
 | [Linear Interpolator](https://trueinterview.io/questions/two-sigma-linear-interpolator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 14, 2026 | Coding | Easy | New grad | Quantitative Finance | - | - |
 | [No-intercept linear regression](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-no-intercept-linear-regression?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 14, 2026 | Coding | Medium | New grad, Mid, Senior | Data & AI | - | - |
 | [Linear Interpolation](https://trueinterview.io/questions/qr-oa-linear-interpolator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 9, 2026 | Coding | Medium | New grad, Mid, Senior | Data Scientist | HackerRank | - |
@@ -23,7 +23,7 @@
 | [Volatility analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-volatility-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 21, 2026 | Coding | Medium | New grad | Data & AI | - | - |
 | [Minimum Operations to Reduce to Zero](https://trueinterview.io/questions/minimum-operations-to-reduce-to-zero?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 21, 2026 | Coding | Hard | New grad, Mid, Senior | Quantitative Finance | - | - |
 | [Evaluate piecewise linear function at x](https://trueinterview.io/questions/evaluate-piecewise-linear-function-at-x?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 1, 2026 | Coding | Medium | New grad | Quantitative Finance | - | - |
-| [Calculate y/x using Patch](https://trueinterview.io/questions/two-sigma-calculate-y-x-using-patch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2025 | Coding | Easy | Senior | Quantitative Finance | - | - |
+| [Calculate y/x using Patch](https://trueinterview.io/questions/two-sigma-calculate-y-x-using-patch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2025 | Coding | Easy | Senior | Quantitative Finance | HackerRank | - |
 | [Analyze NYC taxi trips efficiently over last 7 days](https://trueinterview.io/questions/analyze-nyc-taxi-trips-efficiently-over-last-7-days?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Medium | Mid, Senior | Quantitative Finance | - | - |
 | [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Software Engineer | - | [Uber](../uber/README.md), [Citadel](../citadel/README.md), [Snowflake](../snowflake/README.md) |
 

@@ -4,10 +4,12 @@
 
 20 Behavioral questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
+🆕 last 45 days: 2
+
 | Company | OA question | Last reported | Level |
 | :-- | :-- | :-- | :-- |
-| [Amazon](../companies/amazon/README.md) | [Work Simulation & Work Style Assessment](https://trueinterview.io/questions/work-style-simulation-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 26, 2026 | Intern, New grad |
-| [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Intern, New grad, Mid, Senior, Staff+ |
+| [Amazon](../companies/amazon/README.md) | [Work Simulation & Work Style Assessment](https://trueinterview.io/questions/work-style-simulation-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 26, 2026 | Intern, New grad |
+| [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Intern, New grad, Mid, Senior, Staff+ |
 | [MathWorks](../companies/mathworks/README.md) | [Describe How You Assessed Code Quality and Added Tests](https://trueinterview.io/questions/describe-how-you-assessed-code-quality-and-added-tests?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 30, 2026 | New grad, Mid |
 | [MathWorks](../companies/mathworks/README.md) | [Why Does Software Development in Test Interest You?](https://trueinterview.io/questions/why-does-software-development-in-test-interest-you?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 30, 2026 | New grad, Mid |
 | [Google](../companies/google/README.md) | [Work-style and ethics judgment: customer gifts, harassment, coworker growth](https://trueinterview.io/questions/work-style-and-ethics-judgment-customer-gifts-harassment-coworker-growth?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 28, 2026 | Intern, New grad |

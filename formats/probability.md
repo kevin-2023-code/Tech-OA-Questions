@@ -4,12 +4,14 @@
 
 27 Probability questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
+🆕 last 45 days: 4
+
 | Company | OA question | Last reported | Level |
 | :-- | :-- | :-- | :-- |
-| [SIG](../companies/sig/README.md) | [Calculate Expected Payoff from Two Dice](https://trueinterview.io/questions/calculate-expected-payoff-from-two-dice?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2026 | Intern, New grad, Mid |
-| [SIG](../companies/sig/README.md) | [Count Cookie Flavor Combinations](https://trueinterview.io/questions/count-cookie-flavor-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2026 | Intern, New grad, Mid |
-| [SIG](../companies/sig/README.md) | [Find the Expected Number of Consecutive Chosen Pairs](https://trueinterview.io/questions/find-the-expected-number-of-consecutive-chosen-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2026 | Intern, New grad, Mid |
-| [SIG](../companies/sig/README.md) | [Probability of Reaching a Chip Target Under Bold Betting](https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2026 | New grad, Mid |
+| [SIG](../companies/sig/README.md) | [Calculate Expected Payoff from Two Dice](https://trueinterview.io/questions/calculate-expected-payoff-from-two-dice?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Intern, New grad, Mid |
+| [SIG](../companies/sig/README.md) | [Count Cookie Flavor Combinations](https://trueinterview.io/questions/count-cookie-flavor-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Intern, New grad, Mid |
+| [SIG](../companies/sig/README.md) | [Find the Expected Number of Consecutive Chosen Pairs](https://trueinterview.io/questions/find-the-expected-number-of-consecutive-chosen-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Intern, New grad, Mid |
+| [SIG](../companies/sig/README.md) | [Probability of Reaching a Chip Target Under Bold Betting](https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | New grad, Mid |
 | [SIG](../companies/sig/README.md) | [Expected Spins of an Unequal Spinner to Land in K Distinct Regions](https://trueinterview.io/questions/expected-spins-of-an-unequal-spinner-to-land-in-k-distinct-regions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 19, 2026 | Mid, Senior |
 | [SIG](../companies/sig/README.md) | [Probability Limited Stock Covers Every Customer in a Queue](https://trueinterview.io/questions/probability-limited-stock-covers-every-customer-in-a-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 19, 2026 | New grad, Mid |
 | [SIG](../companies/sig/README.md) | [Probability Two Randomly Started Flower Bloom Periods Overlap](https://trueinterview.io/questions/probability-two-randomly-started-flower-bloom-periods-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 19, 2026 | Intern, New grad |

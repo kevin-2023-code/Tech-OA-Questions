@@ -6,6 +6,6 @@
 
 1 online assessment question reported at Honda R&D, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Photo Album Insert Order](https://trueinterview.io/questions/c3-ai-photo-album-insert-order--d4dbcb31?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 17, 2026 | Coding | Medium | New grad | [C3 AI](../c3-ai/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Photo Album Insert Order](https://trueinterview.io/questions/c3-ai-photo-album-insert-order--d4dbcb31?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 17, 2026 | Coding | Medium | New grad | HackerRank | [C3 AI](../c3-ai/README.md) |

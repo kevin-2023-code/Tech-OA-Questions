@@ -6,9 +6,11 @@
 
 7 online assessment questions reported at Pinterest, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
+🆕 last 45 days: 1
+
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Naive Bayes Implementation](https://trueinterview.io/questions/pinterest-naive-bayes-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 13, 2026 | AI coding | Medium | New grad | Machine Learning Engineer | - |
+| [Naive Bayes Implementation](https://trueinterview.io/questions/pinterest-naive-bayes-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | AI coding | Medium | New grad | Machine Learning Engineer | - |
 | [Compute Recall and FPR from Confusion Matrices to Select Classifiers](https://trueinterview.io/questions/compute-recall-and-fpr-from-confusion-matrices-to-select-classifiers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 14, 2026 | Coding | Easy | Intern, New grad | Machine Learning Engineer | - |
 | [Ensemble Learning Trade-offs and Why Bagging Reduces Overfitting](https://trueinterview.io/questions/ensemble-learning-trade-offs-and-why-bagging-reduces-overfitting?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 14, 2026 | Machine learning | - | New grad, Mid | Machine Learning Engineer | - |
 | [Longest Run of Identical Characters](https://trueinterview.io/questions/netflix-longest-run-of-identical-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 14, 2026 | Coding | Easy | New grad, Mid | Software Engineer | - |

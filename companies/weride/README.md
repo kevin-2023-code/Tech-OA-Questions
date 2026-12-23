@@ -6,13 +6,15 @@
 
 5 online assessment questions reported at WeRide, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 15, 2026 | Coding | Hard | Mid, Senior | Software Engineer | - |
-| [Drawing Edge](https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Coding | Medium | Intern | - | [IBM](../ibm/README.md), [Snowflake](../snowflake/README.md) |
-| [Minimize Cost to Make Blocks Unique](https://trueinterview.io/questions/weride-minimize-cost-to-make-blocks-unique?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Coding | Hard | Intern | Software Engineer | - |
-| [Preprocess Dates](https://trueinterview.io/questions/goldman-sachs-preprocess-dates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 8, 2025 | Coding | Easy | Intern | Software Engineer | [Goldman Sachs](../goldman-sachs/README.md) |
-| [Meetup Schedule](https://trueinterview.io/questions/weride-meetup-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 24, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
+🔥 last 14 days: 1
+
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |
+| [Drawing Edge](https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Coding | Medium | Intern | - | - | [IBM](../ibm/README.md), [Snowflake](../snowflake/README.md) |
+| [Minimize Cost to Make Blocks Unique](https://trueinterview.io/questions/weride-minimize-cost-to-make-blocks-unique?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Coding | Hard | Intern | Software Engineer | HackerRank | - |
+| [Preprocess Dates](https://trueinterview.io/questions/goldman-sachs-preprocess-dates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 8, 2025 | Coding | Easy | Intern | Software Engineer | HackerRank | [Goldman Sachs](../goldman-sachs/README.md) |
+| [Meetup Schedule](https://trueinterview.io/questions/weride-meetup-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 24, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | - |
 
 ## Also asked at WeRide
 

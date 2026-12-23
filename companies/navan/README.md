@@ -13,4 +13,4 @@ Asked at Navan in another round, or in a round the report does not name, and in 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
 | [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 22, 2025 | Onsite | OOD / LLD | [Perplexity](../perplexity/README.md), [Coalition](../coalition/README.md), [Atlassian](../atlassian/README.md) |
-| [House Robber II (Circular)](https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 6, 2024 | Phone screen | Coding | [Apple](../apple/README.md) |
+| [House Robber II (Circular)](https://trueinterview.io/questions/d-e-shaw-house-robber-ii-circular?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 6, 2024 | Phone screen | Coding | [Apple](../apple/README.md) |

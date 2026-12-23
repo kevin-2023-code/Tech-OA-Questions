@@ -6,9 +6,9 @@
 
 1 online assessment question reported at Fivetran, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Reschedule Meetings for Maximum Free Time](https://trueinterview.io/questions/fivetran-reschedule-meetings-for-maximum-free-time--83477459?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | Hard | New grad, Mid |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Reschedule Meetings for Maximum Free Time](https://trueinterview.io/questions/fivetran-reschedule-meetings-for-maximum-free-time--83477459?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | Hard | New grad, Mid | HackerRank |
 
 ## Also asked at Fivetran
 

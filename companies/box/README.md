@@ -6,8 +6,8 @@
 
 3 online assessment questions reported at Box, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Box Fro~yo](https://trueinterview.io/questions/box-flavor-changer--0b3b11de?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2025 | Coding | Easy | New grad, Mid |
-| [Counterfeit Currency](https://trueinterview.io/questions/box-count-counterfeit--def72711?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2025 | Coding | Medium | Intern, New grad |
-| [Retention Policy Collision](https://trueinterview.io/questions/box-find-remaining-policies--262ed977?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2025 | Coding | Medium | Mid, Senior |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Box Fro~yo](https://trueinterview.io/questions/box-flavor-changer--0b3b11de?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2025 | Coding | Easy | New grad, Mid | HackerRank |
+| [Counterfeit Currency](https://trueinterview.io/questions/box-count-counterfeit--def72711?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2025 | Coding | Medium | Intern, New grad | HackerRank |
+| [Retention Policy Collision](https://trueinterview.io/questions/box-find-remaining-policies--262ed977?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2025 | Coding | Medium | Mid, Senior | HackerRank |

@@ -6,13 +6,13 @@
 
 5 online assessment questions reported at DoorDash, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Closest Dashmart](https://trueinterview.io/questions/find-closest-dashmart?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 28, 2026 | Coding | Medium | Mid | Software Engineer |
-| [Design an API for pay computation with retries](https://trueinterview.io/questions/design-an-api-for-pay-computation-with-retries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 14, 2026 | System design | Medium | Senior | Backend Engineer |
-| [Discuss proudest project and conflict handling](https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 14, 2026 | Behavioral | - | Mid | Software Engineer |
-| [Design a multi-channel notification system](https://trueinterview.io/questions/design-a-multi-channel-notification-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | System design | Medium | Senior | Backend Engineer |
-| [Adjust Prices](https://trueinterview.io/questions/doordash-adjust-prices?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 30, 2024 | Coding | Hard | Mid, Senior | Software Engineer |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Find Closest Dashmart](https://trueinterview.io/questions/find-closest-dashmart?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 28, 2026 | Coding | Medium | Mid | Software Engineer | - |
+| [Design an API for pay computation with retries](https://trueinterview.io/questions/design-an-api-for-pay-computation-with-retries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 14, 2026 | System design | Medium | Senior | Backend Engineer | - |
+| [Discuss proudest project and conflict handling](https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 14, 2026 | Behavioral | - | Mid | Software Engineer | - |
+| [Design a multi-channel notification system](https://trueinterview.io/questions/design-a-multi-channel-notification-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2026 | System design | Medium | Senior | Backend Engineer | - |
+| [Adjust Prices](https://trueinterview.io/questions/doordash-adjust-prices?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 30, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank |
 
 ## Also asked at DoorDash
 

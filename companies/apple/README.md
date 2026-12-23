@@ -6,17 +6,19 @@
 
 9 online assessment questions reported at Apple, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge Intervals](https://trueinterview.io/questions/merge-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 23, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
-| [Merge Two Strings by Maximum Edge Overlap](https://trueinterview.io/questions/apple-merge-two-strings-by-maximum-edge-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 15, 2026 | Coding | Easy | Mid | Software Engineer | - |
-| [Trade In Payouts](https://trueinterview.io/questions/trade-in-payouts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 13, 2026 | SQL | Easy | Intern, New grad, Mid | Data Scientist | - |
-| [Design a Concurrent Image Upload System](https://trueinterview.io/questions/design-a-concurrent-image-upload-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 30, 2025 | System design | Medium | Mid, Senior | Backend Engineer | - |
-| [Collect Letters Along a Unique Grid Path](https://trueinterview.io/questions/apple-collect-letters-along-grid-path--5279e12a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 14, 2025 | Coding | Medium | Senior | - | - |
-| [Maximum Weight in Two Bags](https://trueinterview.io/questions/apple-two-bag-knapsack--5269feae?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 14, 2025 | Coding | Hard | Mid, Senior | - | - |
-| [House Robber II (Circular)](https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Medium | Intern, New grad, Mid, Senior | Quantitative Finance | - |
-| [Clone an Undirected Graph State](https://trueinterview.io/questions/apple-clone-undirected-graph-state--7db047cb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 10, 2021 | Coding | Medium | New grad | - | - |
-| [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 1, 2021 | Coding | Medium | New grad, Mid | - | [OpenAI](../openai/README.md), [Shopify](../shopify/README.md), [Atlassian](../atlassian/README.md) |
+🆕 last 45 days: 1
+
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Merge Intervals](https://trueinterview.io/questions/merge-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 23, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
+| [Merge Two Strings by Maximum Edge Overlap](https://trueinterview.io/questions/apple-merge-two-strings-by-maximum-edge-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 15, 2026 | Coding | Easy | Mid | Software Engineer | - | - |
+| [Trade In Payouts](https://trueinterview.io/questions/trade-in-payouts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 13, 2026 | SQL | Easy | Intern, New grad, Mid | Data Scientist | - | - |
+| [Design a Concurrent Image Upload System](https://trueinterview.io/questions/design-a-concurrent-image-upload-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 30, 2025 | System design | Medium | Mid, Senior | Backend Engineer | - | - |
+| [Collect Letters Along a Unique Grid Path](https://trueinterview.io/questions/apple-collect-letters-along-grid-path--5279e12a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 14, 2025 | Coding | Medium | Senior | - | - | - |
+| [Maximum Weight in Two Bags](https://trueinterview.io/questions/apple-two-bag-knapsack--5269feae?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 14, 2025 | Coding | Hard | Mid, Senior | - | - | - |
+| [House Robber II (Circular)](https://trueinterview.io/questions/d-e-shaw-house-robber-ii-circular?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Medium | Intern, New grad, Mid, Senior | Quantitative Finance | - | - |
+| [Clone an Undirected Graph State](https://trueinterview.io/questions/apple-clone-undirected-graph-state--7db047cb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 10, 2021 | Coding | Medium | New grad | - | - | - |
+| [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 1, 2021 | Coding | Medium | New grad, Mid | - | CoderPad | [OpenAI](../openai/README.md), [Shopify](../shopify/README.md), [Atlassian](../atlassian/README.md) |
 
 ## Also asked at Apple
 

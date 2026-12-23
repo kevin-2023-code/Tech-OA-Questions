@@ -6,7 +6,7 @@
 
 2 online assessment questions reported at UKG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Flips to Match Expected Binary Values in a Tree](https://trueinterview.io/questions/ukg-minimum-flips-to-match-expected-binary-values-in-a-tree--80a9457f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 1, 2025 | Coding | Hard | Mid, Senior | - |
-| [Number of Duplicates](https://trueinterview.io/questions/amazon-num-duplicates--4eae21a2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 1, 2025 | Coding | Easy | Intern, New grad, Mid | [Amazon](../amazon/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Minimum Flips to Match Expected Binary Values in a Tree](https://trueinterview.io/questions/ukg-minimum-flips-to-match-expected-binary-values-in-a-tree--80a9457f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 1, 2025 | Coding | Hard | Mid, Senior | HackerRank | - |
+| [Number of Duplicates](https://trueinterview.io/questions/amazon-num-duplicates--4eae21a2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 1, 2025 | Coding | Easy | Intern, New grad, Mid | HackerRank | [Amazon](../amazon/README.md) |

@@ -6,9 +6,11 @@
 
 4 online assessment questions reported at Barclays, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Find a String Within One Mismatch of All](https://trueinterview.io/questions/barclays-string-within-one-mismatch-of-all--a6942b33?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 18, 2026 | Coding | Medium | Intern |
-| [Allocate Workers for a Production Ratio](https://trueinterview.io/questions/barclays-production-ratio-worker-allocation--829e0716?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 22, 2026 | Coding | Easy | New grad, Mid |
-| [Minimum Steps Required](https://trueinterview.io/questions/barclay-minimum-steps-required--589efae2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 8, 2024 | Coding | Hard | Mid, Senior |
-| [Find Maximum Possible GCD 🥭](https://trueinterview.io/questions/barclay-find-maximum-possible-gcd--6c1a898b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2, 2024 | Coding | Hard | Mid, Senior |
+🔥 last 14 days: 1
+
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Find a String Within One Mismatch of All](https://trueinterview.io/questions/barclays-string-within-one-mismatch-of-all--a6942b33?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Coding | Medium | Intern | Codility |
+| [Allocate Workers for a Production Ratio](https://trueinterview.io/questions/barclays-production-ratio-worker-allocation--829e0716?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 22, 2026 | Coding | Easy | New grad, Mid | - |
+| [Minimum Steps Required](https://trueinterview.io/questions/barclay-minimum-steps-required--589efae2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 8, 2024 | Coding | Hard | Mid, Senior | - |
+| [Find Maximum Possible GCD 🥭](https://trueinterview.io/questions/barclay-find-maximum-possible-gcd--6c1a898b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2, 2024 | Coding | Hard | Mid, Senior | - |

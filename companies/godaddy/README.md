@@ -16,4 +16,4 @@ Asked at GoDaddy in another round, or in a round the report does not name, and i
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Task Scheduling](https://trueinterview.io/questions/7490b28f-239f-57ec-81c9-8fd7253a2a9f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2, 2026 | - | Coding | [Amazon](../amazon/README.md) |
+| [Task Scheduling](https://trueinterview.io/questions/scale-ai-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2, 2026 | - | Coding | [Amazon](../amazon/README.md) |

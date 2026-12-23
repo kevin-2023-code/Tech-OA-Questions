@@ -6,10 +6,10 @@
 
 2 online assessment questions reported at Sentry, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Word Wrap with Even Justification](https://trueinterview.io/questions/sentry-word-wrap-justification--b7ba8afc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 17, 2025 | Coding | Medium | Intern, New grad |
-| [Wildcard Bad-Word Filter](https://trueinterview.io/questions/sentry-wildcard-bad-word-filter--814a9622?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 27, 2022 | Coding | Medium | Intern, New grad |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Word Wrap with Even Justification](https://trueinterview.io/questions/sentry-word-wrap-justification--b7ba8afc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 17, 2025 | Coding | Medium | Intern, New grad | HackerRank |
+| [Wildcard Bad-Word Filter](https://trueinterview.io/questions/sentry-wildcard-bad-word-filter--814a9622?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 27, 2022 | Coding | Medium | Intern, New grad | - |
 
 ## Also asked at Sentry
 

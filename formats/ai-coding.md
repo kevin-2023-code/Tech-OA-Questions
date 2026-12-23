@@ -2,14 +2,17 @@
 
 # AI coding OA Questions (2026)
 
-18 AI coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
+19 AI coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
+
+🆕 last 45 days: 3
 
 | Company | OA question | Last reported | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Amazon](../companies/amazon/README.md) | [AI Assistant Repo Bug-Fix](https://trueinterview.io/questions/ai-assistant-repo-bug-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 26, 2026 | Medium | Intern, New grad, Mid |
-| [Walmart Labs](../companies/walmart-labs/README.md) | [AI-Assisted Full-Stack Project Debugging](https://trueinterview.io/questions/ai-assisted-fullstack-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 21, 2026 | Hard | Mid, Senior |
-| [Pinterest](../companies/pinterest/README.md) | [Naive Bayes Implementation](https://trueinterview.io/questions/pinterest-naive-bayes-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 13, 2026 | Medium | New grad |
+| [Amazon](../companies/amazon/README.md) | [AI Assistant Repo Bug-Fix](https://trueinterview.io/questions/ai-assistant-repo-bug-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 26, 2026 | Medium | Intern, New grad, Mid |
+| [Walmart Labs](../companies/walmart-labs/README.md) | [AI-Assisted Full-Stack Project Debugging](https://trueinterview.io/questions/ai-assisted-fullstack-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 21, 2026 | Hard | Mid, Senior |
+| [Pinterest](../companies/pinterest/README.md) | [Naive Bayes Implementation](https://trueinterview.io/questions/pinterest-naive-bayes-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Medium | New grad |
 | [Instacart](../companies/instacart/README.md) | [Full-Stack AI-Pairing Assessment](https://trueinterview.io/questions/full-stack-ai-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2026 | Hard | New grad, Mid, Senior |
+| [Amazon](../companies/amazon/README.md) | [Fix a Buggy Spring Boot Movie Search Against Five Search Rules](https://trueinterview.io/questions/fix-a-buggy-spring-boot-movie-search-against-five-search-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 30, 2026 | Medium | New grad, Mid |
 | [Amazon](../companies/amazon/README.md) | [Debug Failing Tests in a Django Movie Search and Filter API](https://trueinterview.io/questions/debug-failing-tests-in-a-django-movie-search-and-filter-api?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 9, 2026 | Medium | Mid |
 | [The Trade Desk](../companies/the-trade-desk/README.md) | [Fetch and Cache Daily Stock Prices Across a Date Range](https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 31, 2026 | Hard | Mid |
 | [Amazon](../companies/amazon/README.md) | [Fix Django Post Creation API](https://trueinterview.io/questions/amazon-fix-django-post-creation-api?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 28, 2026 | Medium | New grad, Mid |

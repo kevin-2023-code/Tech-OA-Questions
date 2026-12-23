@@ -2,22 +2,22 @@ Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Count Prime Values in Subtrees,Coding,,Medium,New grad; Mid,,2026-11-14,https://trueinterview.io/questions/visa-count-prime-values-in-subtrees--a34a2556
 Lock Code,Coding,,Hard,New grad; Mid,,2026-11-14,https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5
 Minimum-Sum Tree Fill with Unit Steps,Coding,,Hard,New grad; Mid; Senior,,2026-11-14,https://trueinterview.io/questions/visa-minimum-sum-unit-step-tree-fill--f4dd416a
-Longest Non-Decreasing Substring After Pair Swaps,Coding,,Hard,Intern,,2026-10-30,https://trueinterview.io/questions/visa-longest-nondecreasing-substring-after-pair-swaps--aeceb4f5
+Longest Non-Decreasing Substring After Pair Swaps,Coding,HackerRank,Hard,Intern,,2026-10-30,https://trueinterview.io/questions/visa-longest-nondecreasing-substring-after-pair-swaps--aeceb4f5
 Count Attack Vectors by Divisor Range,Coding,,Hard,Intern; New grad,,2026-10-09,https://trueinterview.io/questions/visa-count-attack-vectors-by-divisor-range--89478bc4
 Minimum Operations to Reduce a Transaction Ledger,Coding,,Hard,Intern; New grad,,2026-10-09,https://trueinterview.io/questions/visa-minimum-remaining-transaction-ledger--d47692d2
 Count Space-Separated Words Made Only of Letters and Basic Punctuation,Coding,,Easy,New grad,Software Engineer,2026-10-07,https://trueinterview.io/questions/count-space-separated-words-made-only-of-letters-and-basic-punctuation
 Count Valid Space-Delimited Words,Coding,,Medium,Intern; New grad; Mid,,2026-10-07,https://trueinterview.io/questions/visa-count-valid-space-delimited-words--e40fa88d
 Earliest K-Minute Meeting Start from Text Schedules with Inclusive Busy Times,Coding,,Medium,New grad,Software Engineer,2026-10-07,https://trueinterview.io/questions/earliest-k-minute-meeting-start-from-text-schedules-with-inclusive-busy-times
-Maximum Equalized Substrings After One Adjacent Swap,Coding,,Medium,Intern,,2026-09-30,https://trueinterview.io/questions/visa-maximum-equalized-substrings-after-one-adjacent-swap--f11f6fbe
-Total Server Downtime,Coding,,Medium,Intern; New grad,,2026-09-27,https://trueinterview.io/questions/visa-total-server-downtime--c18ae6c9
-Distinct Chapters Missed During a Cyclic Absence,Coding,,Medium,Intern; New grad,,2026-09-25,https://trueinterview.io/questions/visa-distinct-chapters-missed-during-cyclic-absence--8f166c64
-Maximum Non-Decreasing Array Length,Coding,,Hard,New grad,,2026-09-25,https://trueinterview.io/questions/visa-maximum-nondecreasing-array-length--9d8f64cf
+Maximum Equalized Substrings After One Adjacent Swap,Coding,HackerRank,Medium,Intern,,2026-09-30,https://trueinterview.io/questions/visa-maximum-equalized-substrings-after-one-adjacent-swap--f11f6fbe
+Total Server Downtime,Coding,HackerRank,Medium,Intern; New grad,,2026-09-27,https://trueinterview.io/questions/visa-total-server-downtime--c18ae6c9
+Distinct Chapters Missed During a Cyclic Absence,Coding,HackerRank,Medium,Intern; New grad,,2026-09-25,https://trueinterview.io/questions/visa-distinct-chapters-missed-during-cyclic-absence--8f166c64
+Maximum Non-Decreasing Array Length,Coding,HackerRank,Hard,New grad,,2026-09-25,https://trueinterview.io/questions/visa-maximum-nondecreasing-array-length--9d8f64cf
 Friend Recommendation System,Coding,,Medium,Intern; Mid; Senior,Software Engineer,2026-09-24,https://trueinterview.io/questions/meta-friend-recommendation-system
-Minimum Power-of-Two Removal Operations,Coding,,Hard,Mid; Senior,,2026-09-24,https://trueinterview.io/questions/ibm-minimum-power-of-two-removal-operations--cfe6d815
-Optimal Transfer,Coding,,Hard,Intern,,2026-09-24,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
-Get Node To Remove,Coding,,Hard,Mid; Senior,Software Engineer,2026-09-23,https://trueinterview.io/questions/salesforce-get-node-to-remove
+Minimum Power-of-Two Removal Operations,Coding,HackerRank,Hard,Mid; Senior,,2026-09-24,https://trueinterview.io/questions/ibm-minimum-power-of-two-removal-operations--cfe6d815
+Optimal Transfer,Coding,HackerRank,Hard,Intern,,2026-09-24,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
+Get Node To Remove,Coding,HackerRank,Hard,Mid; Senior,Software Engineer,2026-09-23,https://trueinterview.io/questions/salesforce-get-node-to-remove
 Minimum Unreachable Warehouses,Coding,,Hard,Intern,,2026-09-21,https://trueinterview.io/questions/visa-minimum-unreachable-warehouses--5c517f11
-Sum of Index-Ordered Pair Differences,Coding,,Medium,Intern; New grad,,2026-09-21,https://trueinterview.io/questions/visa-sum-of-index-pair-differences--18e67812
+Sum of Index-Ordered Pair Differences,Coding,HackerRank,Medium,Intern; New grad,,2026-09-21,https://trueinterview.io/questions/visa-sum-of-index-pair-differences--18e67812
 Minimum Anagram Period,Coding,,Medium,New grad,,2026-09-08,https://trueinterview.io/questions/visa-minimum-anagram-period--061fd99f
 Collect Branches for a Bird Nest,Coding,,Medium,New grad,,2026-08-31,https://trueinterview.io/questions/visa-collect-branches-for-nest--3f4a4234
 Count Cross-Array Target-Sum Pairs,Coding,,Medium,New grad,,2026-08-24,https://trueinterview.io/questions/visa-count-cross-array-target-sum-pairs--35180476
@@ -25,13 +25,13 @@ Number of Islands (LC 200),Coding,,Medium,Intern; New grad; Mid; Senior,Software
 Rotate Any m×n 2D Matrix,Coding,,Medium,New grad; Mid,Software Engineer,2026-08-24,https://trueinterview.io/questions/rotate-matrix-rectangle
 Shortest Paths in a Nonnegative Directed Graph,Coding,,Medium,New grad; Mid; Senior,,2026-08-24,https://trueinterview.io/questions/nation-with-namo-single-source-shortest-paths--7ed94bec
 Substring Pattern Matches,Coding,,Easy,New grad,Software Engineer,2026-08-24,https://trueinterview.io/questions/substring-pattern-matches
-Binary Sorting Rounds After Flips,Coding,,Medium,Intern,,2026-08-11,https://trueinterview.io/questions/visa-binary-sorting-rounds-after-flips--83238aea
+Binary Sorting Rounds After Flips,Coding,HackerRank,Medium,Intern,,2026-08-11,https://trueinterview.io/questions/visa-binary-sorting-rounds-after-flips--83238aea
 Connected Groups,Coding,,Easy,Staff+,Software Engineer,2026-07-30,https://trueinterview.io/questions/visa-connected-groups
 Perfect Substring,Coding,,Medium,Staff+,Software Engineer,2026-07-30,https://trueinterview.io/questions/visa-perfect-substring
 Minimum Cost to Attend Required Courses,Coding,,Medium,Staff+,,2026-07-20,https://trueinterview.io/questions/visa-minimum-course-pass-cost--c574ab2b
 Path Score Between Two Cities (Graph Variant),Coding,,Medium,New grad,Software Engineer,2026-07-20,https://trueinterview.io/questions/oa-min-score-path
-Count Distinct Movement Subsequences on a Number Line,Coding,,Hard,Staff+,Software Engineer,2026-07-02,https://trueinterview.io/questions/visa-count-distinct-movement-subsequences-on-a-number-line
-Minimize Maximum of Array,Coding,,Hard,Staff+,Software Engineer,2026-07-02,https://trueinterview.io/questions/visa-minimize-maximum-of-array
+Count Distinct Movement Subsequences on a Number Line,Coding,HackerRank,Hard,Staff+,Software Engineer,2026-07-02,https://trueinterview.io/questions/visa-count-distinct-movement-subsequences-on-a-number-line
+Minimize Maximum of Array,Coding,HackerRank,Hard,Staff+,Software Engineer,2026-07-02,https://trueinterview.io/questions/visa-minimize-maximum-of-array
 Transform Binary Matrix,Coding,,Easy,New grad; Mid; Senior,,2026-06-17,https://trueinterview.io/questions/visa-transform-binary-matrix--53273a60
 Three Non-Overlapping Subarrays (Variant),Coding,,Hard,Mid; Senior,Software Engineer,2026-05-14,https://trueinterview.io/questions/oa-three-nonoverlapping-subarrays-distinct-k
 Minimum-Cost Team Selection Covering Two Skills,Coding,HackerRank,Hard,Mid,Software Engineer,2026-05-05,https://trueinterview.io/questions/oa-smallest-sufficient-team-two-skills

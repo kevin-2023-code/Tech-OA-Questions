@@ -6,6 +6,6 @@
 
 1 online assessment question reported at Airtable, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Get Most Hydrated Team](https://trueinterview.io/questions/airtable-get-most-hydrated-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 15, 2025 | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Get Most Hydrated Team](https://trueinterview.io/questions/airtable-get-most-hydrated-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 15, 2025 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank |

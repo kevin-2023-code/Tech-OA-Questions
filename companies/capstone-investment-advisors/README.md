@@ -6,7 +6,9 @@
 
 2 online assessment questions reported at Capstone Investment Advisors, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Capping Portfolio Weights](https://trueinterview.io/questions/capstone-capping-portfolio-weights--4e48ba1a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 13, 2026 | Coding | Hard | New grad, Mid |
-| [Students Scoring Above Average](https://trueinterview.io/questions/capstone-students-scoring-above-average--0b9780e2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 13, 2026 | SQL | Easy | New grad, Mid |
+🆕 last 45 days: 2
+
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Capping Portfolio Weights](https://trueinterview.io/questions/capstone-capping-portfolio-weights--4e48ba1a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Coding | Hard | New grad, Mid | HackerRank |
+| [Students Scoring Above Average](https://trueinterview.io/questions/capstone-students-scoring-above-average--0b9780e2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | SQL | Easy | New grad, Mid | HackerRank |

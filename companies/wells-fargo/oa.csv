@@ -1,10 +1,10 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Server Upgrade Planning,Coding,,Medium,Intern; New grad,,2026-11-14,https://trueinterview.io/questions/rippling-server-upgrade-planning--76f7bce8
-Student and Course Enrollment,OOD / LLD,,Easy,Intern,,2026-11-01,https://trueinterview.io/questions/wellsfargo-student-course-enrollment--a450b3b8
-Bond Interest Summary Above 3%,SQL,,Medium,Intern,,2026-10-31,https://trueinterview.io/questions/wellsfargo-bond-interest-summary--2da38b9d
-Count Phrases Formed by Anagram Replacement,Coding,,Medium,Intern,,2026-10-31,https://trueinterview.io/questions/wellsfargo-count-anagram-phrases--e16eb4eb
-Event Statistics Aggregator,Coding,,Medium,Intern,,2026-09-07,https://trueinterview.io/questions/wellsfargo-event-statistics-aggregator--c61437ce
-Ordered Deployment Configuration Validator,Coding,,Easy,Intern,,2026-09-07,https://trueinterview.io/questions/wellsfargo-ordered-deployment-configuration-validator--c1d276d7
+Student and Course Enrollment,OOD / LLD,HackerRank,Easy,Intern,,2026-11-01,https://trueinterview.io/questions/wellsfargo-student-course-enrollment--a450b3b8
+Bond Interest Summary Above 3%,SQL,HackerRank,Medium,Intern,,2026-10-31,https://trueinterview.io/questions/wellsfargo-bond-interest-summary--2da38b9d
+Count Phrases Formed by Anagram Replacement,Coding,HackerRank,Medium,Intern,,2026-10-31,https://trueinterview.io/questions/wellsfargo-count-anagram-phrases--e16eb4eb
+Event Statistics Aggregator,Coding,HackerRank,Medium,Intern,,2026-09-07,https://trueinterview.io/questions/wellsfargo-event-statistics-aggregator--c61437ce
+Ordered Deployment Configuration Validator,Coding,HackerRank,Easy,Intern,,2026-09-07,https://trueinterview.io/questions/wellsfargo-ordered-deployment-configuration-validator--c1d276d7
 Overloaded Game Account Inventories,SQL,,Medium,New grad; Mid,,2026-07-28,https://trueinterview.io/questions/wellsfargo-overloaded-game-account-inventories--b7b3394a
 High Resource Usage Customers,SQL,,Medium,New grad,,2025-11-01,https://trueinterview.io/questions/wellsfargo-high-resource-usage-customers--8b2c468e
 Maximum Taxi Earnings,Coding,,Hard,New grad,,2025-11-01,https://trueinterview.io/questions/wellsfargo-maximum-taxi-earnings--d091e2bd
@@ -12,15 +12,15 @@ Minimum Anagram Period,Coding,,Medium,New grad,,2025-11-01,https://trueinterview
 Canonical Euler Trail,Coding,,Hard,Intern,,2025-05-26,https://trueinterview.io/questions/wellsfargo-canonical-euler-trail--a874e077
 Floor Square Roots for an Array,Coding,,Easy,Intern,,2025-05-26,https://trueinterview.io/questions/wellsfargo-floor-square-roots--7d484b3b
 Longest Common Prefix,Coding,,Easy,Intern; Mid,,2025-05-26,https://trueinterview.io/questions/wellsfargo-longest-common-prefix--68bdb137
-Compressing Array,Coding,,Hard,Mid; Senior,,2024-12-03,https://trueinterview.io/questions/wellsfargo-get-min-length--445ac9db
+Compressing Array,Coding,HackerRank,Hard,Mid; Senior,,2024-12-03,https://trueinterview.io/questions/wellsfargo-get-min-length--445ac9db
 Product Record Search,Coding,,Medium,Intern; New grad; Mid,,2024-12-03,https://trueinterview.io/questions/wellsfargo-product-record-search--61273921
-Sum of Compressed Number for All Subarrays,Coding,,Hard,Intern; New grad,,2024-05-15,https://trueinterview.io/questions/wellsfargo-sum-of-compressed-number-for-all-subarrays--00d76502
-Allocate Wells for Fair Distribution,Coding,,Hard,Mid; Senior,,2023-10-10,https://trueinterview.io/questions/wellsfargo-fair-distribution--cf9637dc
-Count Operations,Coding,,Medium,Mid; Senior,,2023-08-07,https://trueinterview.io/questions/wellsfargo-count-operations--a69f063f
+Sum of Compressed Number for All Subarrays,Coding,HackerRank,Hard,Intern; New grad,,2024-05-15,https://trueinterview.io/questions/wellsfargo-sum-of-compressed-number-for-all-subarrays--00d76502
+Allocate Wells for Fair Distribution,Coding,HackerRank,Hard,Mid; Senior,,2023-10-10,https://trueinterview.io/questions/wellsfargo-fair-distribution--cf9637dc
+Count Operations,Coding,HackerRank,Medium,Mid; Senior,,2023-08-07,https://trueinterview.io/questions/wellsfargo-count-operations--a69f063f
 K Smallest Substring,Coding,,Medium,Intern,Quantitative Finance,2023-08-07,https://trueinterview.io/questions/akuna-capital-k-smallest-substring
 Maximum Crayon Removal Score,Coding,,Hard,Mid; Senior,,2022-10-12,https://trueinterview.io/questions/wellsfargo-maximum-crayon-removal-score--d0694206
 Lexicographically Smallest School Assembly,Coding,,Hard,Mid; Senior,,2022-08-26,https://trueinterview.io/questions/wellsfargo-lexicographically-smallest-school-assembly--60232c59
-Find Last Affected System,Coding,,Medium,New grad; Mid; Senior,,2022-05-07,https://trueinterview.io/questions/wellsfargo-shot-on-mi-a3-ai-triple-camera--29a86d71
+Find Last Affected System,Coding,HackerRank,Medium,New grad; Mid; Senior,,2022-05-07,https://trueinterview.io/questions/wellsfargo-shot-on-mi-a3-ai-triple-camera--29a86d71
 Maximum Reservoir Power,Coding,,Medium,Mid; Senior,,2021-10-18,https://trueinterview.io/questions/wellsfargo-maximum-reservoir-power--bcdf6111
 Minimum Bonus Projects,Coding,,Hard,Intern; New grad,,2020-10-11,https://trueinterview.io/questions/wellsfargo-minimum-bonus-projects--f008b948
 TV Tower Expansion,Coding,,Medium,New grad; Mid; Senior,,2020-10-11,https://trueinterview.io/questions/wellsfargo-tv-tower-expansion--74014542
@@ -29,4 +29,4 @@ Pipe Removal Turns,Coding,,Medium,New grad; Mid; Senior,,2020-09-20,https://true
 Longest Balanced Bitonic Subsequence,Coding,,Hard,Intern,,2020-09-15,https://trueinterview.io/questions/wellsfargo-longest-balanced-bitonic-subsequence--b7fc5b80
 Minimum Rotations for the Longest Common Prefix,Coding,,Medium,New grad; Mid; Senior,,2020-09-13,https://trueinterview.io/questions/wellsfargo-minimum-rotations-longest-prefix--1cd1904a
 Most Negative Number in Each Window,Coding,,Medium,Intern,,2020-09-08,https://trueinterview.io/questions/wellsfargo-most-negative-number-in-each-window--83774055
-Avoiding the Obstacles (IMC Sydney 🦪),Coding,,Hard,Intern; New grad,,,https://trueinterview.io/questions/imc-find-best-path--42fd80a3
+Avoiding the Obstacles (IMC Sydney 🦪),Coding,HackerRank,Hard,Intern; New grad,,,https://trueinterview.io/questions/imc-find-best-path--42fd80a3

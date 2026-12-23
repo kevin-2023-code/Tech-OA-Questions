@@ -6,9 +6,11 @@
 
 17 online assessment questions reported at Citadel, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
+🆕 last 45 days: 1
+
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard | New grad, Mid, Senior | - | - | - |
+| [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard | New grad, Mid, Senior | - | - | - |
 | [Memory Blocks — Reachable MEX After One Increment](https://trueinterview.io/questions/oa-memory-block-mex-one-increment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2, 2026 | Coding | Medium | New grad | Quantitative Finance | - | - |
 | [SDE OA Fundamentals Quiz](https://trueinterview.io/questions/sde-oa-fundamentals-quiz?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2026 | CS fundamentals | - | New grad | Quantitative Finance | - | - |
 | [Busy Intersection](https://trueinterview.io/questions/citadel-busy-intersection--77322857?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 16, 2026 | Coding | Medium | Mid | - | - | [IMC](../imc/README.md) |

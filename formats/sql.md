@@ -4,9 +4,11 @@
 
 80 SQL questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
+🆕 last 45 days: 1
+
 | Company | OA question | Last reported | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Capstone Investment Advisors](../companies/capstone-investment-advisors/README.md) | [Students Scoring Above Average](https://trueinterview.io/questions/capstone-students-scoring-above-average--0b9780e2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 13, 2026 | Easy | New grad, Mid |
+| [Capstone Investment Advisors](../companies/capstone-investment-advisors/README.md) | [Students Scoring Above Average](https://trueinterview.io/questions/capstone-students-scoring-above-average--0b9780e2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Easy | New grad, Mid |
 | [Wells Fargo](../companies/wells-fargo/README.md) | [Bond Interest Summary Above 3%](https://trueinterview.io/questions/wellsfargo-bond-interest-summary--2da38b9d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 31, 2026 | Medium | Intern |
 | [Intuit](../companies/intuit/README.md) | [Employee Promotion Opportunities](https://trueinterview.io/questions/intuit-employee-promotion-opportunities--038d61ea?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 28, 2026 | Medium | New grad, Mid |
 | [Birla Pivot](../companies/birla-pivot/README.md) | [Bond Holders Above the Cash Flow Threshold](https://trueinterview.io/questions/birla-pivot-bond-holder-total-cash-flow--92c4984b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Medium | New grad |

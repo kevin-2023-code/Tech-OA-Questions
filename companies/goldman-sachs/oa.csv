@@ -1,9 +1,9 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Implement a HashMap Without Built-in Libraries,OOD / LLD,,Medium,Senior,Software Engineer,2026-11-30,https://trueinterview.io/questions/amazon-implement-a-hashmap-without-built-in-libraries
-Maximum Ones After K Operations,Coding,,Hard,Intern; New grad,,2026-11-11,https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3
+Maximum Ones After K Operations,Coding,HackerRank,Hard,Intern; New grad,,2026-11-11,https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3
 Longest Palindromic Subsequence,Coding,,Medium,Intern,,2026-10-17,https://trueinterview.io/questions/amazon-longest-palindromic-subsequence--eb6e28d4
 Count Redundant File Backups,Coding,,Medium,Intern,,2026-10-14,https://trueinterview.io/questions/goldman-sachs-count-redundant-file-backups--a34b5831
-Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes,Coding,,Medium,Intern; New grad,Software Engineer,2026-10-14,https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes
+Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes,Coding,HackerRank,Medium,Intern; New grad,Software Engineer,2026-10-14,https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes
 Count Palindromic Substrings,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-10,https://trueinterview.io/questions/palindromic-substrings
 Bound the Rank of BA Given Rank of AB,CS fundamentals,,,Mid,Data Scientist,2026-09-02,https://trueinterview.io/questions/bound-the-rank-of-ba-given-rank-of-ab
 Compute the Arc Length of a Curve,Probability,,,Mid,Quantitative Finance,2026-09-02,https://trueinterview.io/questions/compute-the-arc-length-of-a-curve
@@ -11,11 +11,11 @@ Expected Number of Runs in Coin Tosses,Probability,,,New grad; Mid,Quantitative 
 Infer BA When AB Is the Identity,Machine learning,,,New grad; Mid; Senior,Data Scientist,2026-09-02,https://trueinterview.io/questions/infer-ba-when-ab-is-the-identity
 Integrate a Two-Sided Exponential Density,Probability,,,Mid,Data Scientist,2026-09-02,https://trueinterview.io/questions/integrate-a-two-sided-exponential-density
 Math and Probability Multiple Choice Bank,Probability,,,Intern; New grad,Quantitative Finance,2026-08-29,https://trueinterview.io/questions/quant-oa-math-probability-bank
-Compliance Alert / Trailing-Average Sliding Window,Coding,,Easy,Intern; New grad,Software Engineer,2026-07-13,https://trueinterview.io/questions/compliance-alert-sliding-window
+Compliance Alert / Trailing-Average Sliding Window,Coding,HackerRank,Easy,Intern; New grad,Software Engineer,2026-07-13,https://trueinterview.io/questions/compliance-alert-sliding-window
 Highest Average Score Per Person,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-07-06,https://trueinterview.io/questions/max-average-score-per-person
 Alternating Parity Permutations,Coding,,Medium,Intern,,2026-07,https://trueinterview.io/questions/goldman-sachs-alternating-parity-permutations--82b05b07
 Data Reorganization,Coding,,Hard,Mid; Senior,,2026-07,https://trueinterview.io/questions/goldman-get-minimum-value--7f13a57d
-Find the Winner of an Array Game,Coding,,Medium,Mid,,2026-06-21,https://trueinterview.io/questions/goldman-sachs-find-the-winner-of-an-array-game--409fb437
+Find the Winner of an Array Game,Coding,HackerRank,Medium,Mid,,2026-06-21,https://trueinterview.io/questions/goldman-sachs-find-the-winner-of-an-array-game--409fb437
 Number of Islands (LC 200),Coding,,Medium,Intern; New grad; Mid; Senior,Software Engineer,2026-05-02,https://trueinterview.io/questions/number-of-islands-4
 Efficient Tasks / Three-Server Difficulty Split,Coding,,Medium,New grad; Mid,Software Engineer,2025-12-07,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty
 Transaction Segments / Increasing Subarrays of Length K,Coding,,Easy,Mid,Software Engineer,2025-12-07,https://trueinterview.io/questions/transaction-segments-increasing-subarrays
@@ -24,15 +24,15 @@ Ethernet Cable Square Count,Coding,,Easy,Intern; New grad,Software Engineer,2025
 Process Starvation Time,Coding,,Medium,New grad; Mid,Software Engineer,2025-09-22,https://trueinterview.io/questions/process-starvation-time
 Equalize Letter Frequencies With Add / Remove,Coding,,Medium,New grad,Software Engineer,2025-09-10,https://trueinterview.io/questions/equalize-letter-frequencies
 Encyclopedia Removal Grid,Coding,,Medium,New grad,Software Engineer,2025-09-08,https://trueinterview.io/questions/encyclopedia-removal-grid
-Decode Ways / Alphanumeric Combination,Coding,,Medium,New grad,Software Engineer,2025-07-11,https://trueinterview.io/questions/decode-ways
+Decode Ways / Alphanumeric Combination,Coding,HackerRank,Medium,New grad,Software Engineer,2025-07-11,https://trueinterview.io/questions/decode-ways
 Process Scheduler II,Coding,,Medium,Intern; New grad,Software Engineer,2025-02-04,https://trueinterview.io/questions/minimum-cpu-cores
-Valid Triangle + Point Inclusion,Coding,,Medium,New grad; Mid,Quantitative Finance,2024-11-29,https://trueinterview.io/questions/valid-triangle-point-inclusion
-Anagram Queries on Word List,Coding,,Easy,Intern; New grad; Mid,Software Engineer,2024-10-26,https://trueinterview.io/questions/anagram-queries
-Chairs / Restaurant Order Simulation,Coding,,Easy,Intern; New grad,Software Engineer,2024-10-26,https://trueinterview.io/questions/chairs-restaurant-simulation
+Valid Triangle + Point Inclusion,Coding,HackerRank,Medium,New grad; Mid,Quantitative Finance,2024-11-29,https://trueinterview.io/questions/valid-triangle-point-inclusion
+Anagram Queries on Word List,Coding,HackerRank,Easy,Intern; New grad; Mid,Software Engineer,2024-10-26,https://trueinterview.io/questions/anagram-queries
+Chairs / Restaurant Order Simulation,Coding,HackerRank,Easy,Intern; New grad,Software Engineer,2024-10-26,https://trueinterview.io/questions/chairs-restaurant-simulation
 Count Unique Pairs With Difference K,Coding,,Easy,Intern; New grad,Software Engineer,2024-10-26,https://trueinterview.io/questions/unique-pairs-difference-k
-Longest Subarray With Sum ≤ K,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2024-10-26,https://trueinterview.io/questions/longest-subarray-sum-at-most-k
-Min × Max Product After Push / Pop,Coding,,Hard,New grad,Software Engineer,2024-10-26,https://trueinterview.io/questions/min-max-product-stream
+Longest Subarray With Sum ≤ K,Coding,HackerRank,Medium,Intern; New grad; Mid,Software Engineer,2024-10-26,https://trueinterview.io/questions/longest-subarray-sum-at-most-k
+Min × Max Product After Push / Pop,Coding,HackerRank,Hard,New grad,Software Engineer,2024-10-26,https://trueinterview.io/questions/min-max-product-stream
 Plus-Multiply Even / Odd Parity,Coding,,Medium,New grad,Software Engineer,2024-10-26,https://trueinterview.io/questions/plus-multiply-even-odd-parity
-Preprocess Dates,Coding,,Easy,Intern,Software Engineer,2024-01-09,https://trueinterview.io/questions/goldman-sachs-preprocess-dates
+Preprocess Dates,Coding,HackerRank,Easy,Intern,Software Engineer,2024-01-09,https://trueinterview.io/questions/goldman-sachs-preprocess-dates
 Lock Code,Coding,,Hard,New grad; Mid,,,https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5
 Valid Binary Prefix,Coding,,Hard,Mid; Senior,,,https://trueinterview.io/questions/goldman-valid-binary-prefix--5c080352

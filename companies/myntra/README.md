@@ -6,6 +6,6 @@
 
 1 online assessment question reported at Myntra, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Maximum Capped Histogram Area After One Removal](https://trueinterview.io/questions/myntra-max-capped-histogram-after-removal--00380654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 15, 2026 | Coding | Hard | Intern |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Maximum Capped Histogram Area After One Removal](https://trueinterview.io/questions/myntra-max-capped-histogram-after-removal--00380654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 15, 2026 | Coding | Hard | Intern | HackerRank |

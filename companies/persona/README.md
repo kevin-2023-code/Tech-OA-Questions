@@ -6,10 +6,10 @@
 
 5 online assessment questions reported at Persona, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2026 | Coding | Medium | Mid | Software Engineer | [Boston Consulting Group](../boston-consulting-group/README.md), [Capital One](../capital-one/README.md), [Autodesk](../autodesk/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
-| [Escape the Haunted Castle](https://trueinterview.io/questions/persona-escape-haunted-castle--2dd43918?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2024 | Coding | Medium | New grad | - | - |
-| [Escape the Haunted Castle with Treasures](https://trueinterview.io/questions/persona-escape-haunted-castle-treasures--eae2294e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2024 | Coding | Medium | New grad | - | - |
-| [File Download Coverage Percentage](https://trueinterview.io/questions/persona-download-coverage-percent--a08cc0ef?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 20, 2023 | Coding | Medium | Intern | - | - |
-| [Treasure Hunter](https://trueinterview.io/questions/persona-treasure-hunter--c40c79b2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 21, 2022 | Coding | Hard | Intern | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2026 | Coding | Medium | Mid | Software Engineer | - | [Boston Consulting Group](../boston-consulting-group/README.md), [Capital One](../capital-one/README.md), [Autodesk](../autodesk/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
+| [Escape the Haunted Castle](https://trueinterview.io/questions/persona-escape-haunted-castle--2dd43918?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2024 | Coding | Medium | New grad | - | HackerRank | - |
+| [Escape the Haunted Castle with Treasures](https://trueinterview.io/questions/persona-escape-haunted-castle-treasures--eae2294e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2024 | Coding | Medium | New grad | - | HackerRank | - |
+| [File Download Coverage Percentage](https://trueinterview.io/questions/persona-download-coverage-percent--a08cc0ef?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 20, 2023 | Coding | Medium | Intern | - | - | - |
+| [Treasure Hunter](https://trueinterview.io/questions/persona-treasure-hunter--c40c79b2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 21, 2022 | Coding | Hard | Intern | - | - | - |

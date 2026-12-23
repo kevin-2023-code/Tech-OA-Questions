@@ -2,24 +2,24 @@ Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Max Chunks to Make Sorted,Coding,,Medium,New grad,,2026-11-06,https://trueinterview.io/questions/bloomberg-max-chunks-to-make-sorted--74a9137c
 Palindromic Paths to the Root,Coding,,Hard,New grad,,2026-11-06,https://trueinterview.io/questions/rippling-palindromic-paths-to-the-root--dbd43a24
 Expense System,OOD / LLD,,Medium,Mid; Senior,Software; Data & AI,2026-10-29,https://trueinterview.io/questions/expense-rules-engine
-Token Validation,Coding,,Easy,New grad; Mid,,2026-09-30,https://trueinterview.io/questions/rippling-token-validation--7c908da7
-Costliest Chocolate,Coding,,Medium,Intern; New grad; Mid,,2026-09-26,https://trueinterview.io/questions/rippling-costliest-chocolate--d3e057b1
+Token Validation,Coding,HackerRank,Easy,New grad; Mid,,2026-09-30,https://trueinterview.io/questions/rippling-token-validation--7c908da7
+Costliest Chocolate,Coding,HackerRank,Medium,Intern; New grad; Mid,,2026-09-26,https://trueinterview.io/questions/rippling-costliest-chocolate--d3e057b1
 Server Management,Coding,,Medium,Intern; New grad,,2026-09,https://trueinterview.io/questions/rippling-server-management--18b4a949
-Cyber Beacon Detection,Coding,,Medium,Mid; Senior,,2026-08-02,https://trueinterview.io/questions/rippling-cyber-beacon-detection--4578be8f
-IPv4 Address Classification,Coding,,Easy,New grad; Mid; Senior,,2026-08-02,https://trueinterview.io/questions/rippling-ipv4-address-classification--ad16a034
-TV Shows Produced During a Period,Coding,,Medium,New grad; Mid; Senior,,2026-08-02,https://trueinterview.io/questions/rippling-tv-shows-produced-during-period--26a7957a
+Cyber Beacon Detection,Coding,HackerRank,Medium,Mid; Senior,,2026-08-02,https://trueinterview.io/questions/rippling-cyber-beacon-detection--4578be8f
+IPv4 Address Classification,Coding,HackerRank,Easy,New grad; Mid; Senior,,2026-08-02,https://trueinterview.io/questions/rippling-ipv4-address-classification--ad16a034
+TV Shows Produced During a Period,Coding,HackerRank,Medium,New grad; Mid; Senior,,2026-08-02,https://trueinterview.io/questions/rippling-tv-shows-produced-during-period--26a7957a
 Maximize Amount After Two Days of Conversions,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-02-13,https://trueinterview.io/questions/maximize-amount-after-two-days-of-conversions
 Median of Two Sorted Arrays,Coding,,Hard,Intern; New grad; Mid; Senior,Software Engineer,2026-02-01,https://trueinterview.io/questions/median-of-two-sorted-arrays-3
-Steps to the Next Higher Value in a Circle,Coding,,Medium,New grad; Mid; Senior,,2026-01-14,https://trueinterview.io/questions/rippling-circular-steps-to-next-higher--a2185518
+Steps to the Next Higher Value in a Circle,Coding,HackerRank,Medium,New grad; Mid; Senior,,2026-01-14,https://trueinterview.io/questions/rippling-circular-steps-to-next-higher--a2185518
 DSA Multiple Choice and Costliest Chocolate,CS fundamentals,,,Mid,Software Engineer,2025-11-16,https://trueinterview.io/questions/intern-oa-fixed-set
 Validate a DFS Traversal Order,Coding,,Medium,New grad,,2025-11-16,https://trueinterview.io/questions/rippling-valid-dfs-order--d90fd99c
 Validate a Max Heap,Coding,,Medium,New grad,,2025-11-16,https://trueinterview.io/questions/rippling-validate-max-heap--947654ff
-Distributed System Recovery,Coding,,Medium,Intern; New grad,,2025-08-03,https://trueinterview.io/questions/rippling-distributed-system-recovery--3308c0c4
-Count Numbers with a Prime Digit Sum,Coding,,Hard,Intern,,2025-07-23,https://trueinterview.io/questions/rippling-prime-digit-sum-range--3c5e0be0
-Optimal Score Difference in an Endpoint Game,Coding,,Medium,Intern,,2025-07-23,https://trueinterview.io/questions/rippling-optimal-endpoint-score-difference--18ebc23c
+Distributed System Recovery,Coding,HackerRank,Medium,Intern; New grad,,2025-08-03,https://trueinterview.io/questions/rippling-distributed-system-recovery--3308c0c4
+Count Numbers with a Prime Digit Sum,Coding,HackerEarth,Hard,Intern,,2025-07-23,https://trueinterview.io/questions/rippling-prime-digit-sum-range--3c5e0be0
+Optimal Score Difference in an Endpoint Game,Coding,HackerEarth,Medium,Intern,,2025-07-23,https://trueinterview.io/questions/rippling-optimal-endpoint-score-difference--18ebc23c
 Hash-Based Network Load,Coding,,Easy,New grad,,2025-07-19,https://trueinterview.io/questions/rippling-hash-based-network-load--43d5f97f
 Shortest Substring Deletion for Distinct Remaining Characters,Coding,,Medium,New grad,Software Engineer,2025-07-19,https://trueinterview.io/questions/shortest-substring-deletion-for-distinct-remaining-characters
-Find Minimum Time,Coding,,Hard,New grad; Mid; Senior,Software Engineer,2025-03-23,https://trueinterview.io/questions/rippling-find-minimum-time
+Find Minimum Time,Coding,HackerRank,Hard,New grad; Mid; Senior,Software Engineer,2025-03-23,https://trueinterview.io/questions/rippling-find-minimum-time
 Lexicographically Minimum Stack Encryption,Coding,,Hard,New grad; Mid; Senior,,2025-01-26,https://trueinterview.io/questions/rippling-lexicographically-minimum-encryption--ed32a8f1
 Sort Integers With Heapsort or Quicksort,Coding,,Medium,Intern,,2024-06-25,https://trueinterview.io/questions/expedia-heap-and-quick-sort--177ed03d
 Centered K-by-K Submatrix Sums,Coding,,Medium,Intern,,2023-04-02,https://trueinterview.io/questions/citadel-centered-k-by-k-submatrix-sums--ad6790ff

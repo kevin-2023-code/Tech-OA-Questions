@@ -6,20 +6,20 @@
 
 12 online assessment questions reported at Bank of America, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Return Exact Cash Register Change](https://trueinterview.io/questions/bank-of-america-cash-register--f9f5d8b5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 18, 2026 | Coding | Medium | New grad, Mid, Senior | - | - |
-| [Sum Skipping Multiples of 7](https://trueinterview.io/questions/bank-of-america-sum-skipping-multiples-of-seven--b54aaabf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 7, 2025 | Coding | Easy | New grad | - | - |
-| [Wildcard Substring Match](https://trueinterview.io/questions/bank-of-america-wildcard-substring-match--f21a6922?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 7, 2025 | Coding | Hard | New grad | - | - |
-| [Maximum String Beauty](https://trueinterview.io/questions/bank-of-america-maximum-string-beauty--1fbc869b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2024 | Coding | Medium | Intern, New grad | - | - |
-| [Pairs with Target Sum in a Sorted Array](https://trueinterview.io/questions/bank-of-america-pairs-with-target-sum-in-sorted-array--51a855be?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2023 | Coding | Medium | Intern, New grad | - | - |
-| [Count Level-Order Traversals of a Tree](https://trueinterview.io/questions/bank-of-america-count-level-order-traversals--166ba094?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 26, 2023 | Coding | Hard | New grad | - | - |
-| [Count Set Bits](https://trueinterview.io/questions/bank-of-america-count-set-bits--b6417a2a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 26, 2023 | Coding | Easy | New grad | - | - |
-| [Count Pairs with Sum K](https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2023 | Coding | Easy | New grad | - | [Morgan Stanley](../morgan-stanley/README.md) |
-| [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 19, 2022 | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [BlackRock](../blackrock/README.md), [Vanguard](../vanguard/README.md), [Shopify](../shopify/README.md), [JPMorgan](../jpmorgan/README.md), [Expedia](../expedia/README.md), [Indeed](../indeed/README.md) |
-| [Alternating Letter Case](https://trueinterview.io/questions/bank-of-america-alternating-letter-case--5a642be8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad | - | - |
-| [Letter Pattern Sum](https://trueinterview.io/questions/bank-of-america-letter-pattern-sum--156bf31a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - | - |
-| [Ways to Decode](https://trueinterview.io/questions/nutanix-ways-to-decode--23655571?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, Mid, Senior | - | [JPMorgan](../jpmorgan/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Return Exact Cash Register Change](https://trueinterview.io/questions/bank-of-america-cash-register--f9f5d8b5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 18, 2026 | Coding | Medium | New grad, Mid, Senior | - | - | - |
+| [Sum Skipping Multiples of 7](https://trueinterview.io/questions/bank-of-america-sum-skipping-multiples-of-seven--b54aaabf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 7, 2025 | Coding | Easy | New grad | - | HireVue | - |
+| [Wildcard Substring Match](https://trueinterview.io/questions/bank-of-america-wildcard-substring-match--f21a6922?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 7, 2025 | Coding | Hard | New grad | - | HireVue | - |
+| [Maximum String Beauty](https://trueinterview.io/questions/bank-of-america-maximum-string-beauty--1fbc869b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2024 | Coding | Medium | Intern, New grad | - | - | - |
+| [Pairs with Target Sum in a Sorted Array](https://trueinterview.io/questions/bank-of-america-pairs-with-target-sum-in-sorted-array--51a855be?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2023 | Coding | Medium | Intern, New grad | - | HireVue | - |
+| [Count Level-Order Traversals of a Tree](https://trueinterview.io/questions/bank-of-america-count-level-order-traversals--166ba094?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 26, 2023 | Coding | Hard | New grad | - | - | - |
+| [Count Set Bits](https://trueinterview.io/questions/bank-of-america-count-set-bits--b6417a2a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 26, 2023 | Coding | Easy | New grad | - | - | - |
+| [Count Pairs with Sum K](https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2023 | Coding | Easy | New grad | - | - | [Morgan Stanley](../morgan-stanley/README.md) |
+| [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 19, 2022 | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | - | [BlackRock](../blackrock/README.md), [Vanguard](../vanguard/README.md), [Shopify](../shopify/README.md), [JPMorgan](../jpmorgan/README.md), [Expedia](../expedia/README.md), [Indeed](../indeed/README.md) |
+| [Alternating Letter Case](https://trueinterview.io/questions/bank-of-america-alternating-letter-case--5a642be8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad | - | - | - |
+| [Letter Pattern Sum](https://trueinterview.io/questions/bank-of-america-letter-pattern-sum--156bf31a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad | - | - | - |
+| [Ways to Decode](https://trueinterview.io/questions/nutanix-ways-to-decode--23655571?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern, Mid, Senior | - | - | [JPMorgan](../jpmorgan/README.md) |
 
 ## Also asked at Bank of America
 

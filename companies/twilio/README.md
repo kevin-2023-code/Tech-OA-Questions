@@ -6,6 +6,6 @@
 
 1 online assessment question reported at Twilio, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Permute an Array to Beat Itself at the Most Positions](https://trueinterview.io/questions/maximum-greatness-rearrangement?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 6, 2024 | Coding | Medium | Intern | Software Engineer |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Permute an Array to Beat Itself at the Most Positions](https://trueinterview.io/questions/maximum-greatness-rearrangement?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 6, 2024 | Coding | Medium | Intern | Software Engineer | HackerRank |

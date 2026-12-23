@@ -4,9 +4,11 @@
 
 51 online assessment questions reported on CodeSignal, newest first. Back to [all questions](../README.md).
 
+🆕 last 45 days: 1
+
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Ramp](../companies/ramp/README.md) | [Count Mentions in Chat Messages](https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2026 | Coding | New grad |
+| [Ramp](../companies/ramp/README.md) | [Count Mentions in Chat Messages](https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | New grad |
 | [Coinbase](../companies/coinbase/README.md) | [Flappy Bird Jump Strategy](https://trueinterview.io/questions/flappy-bird-jump-strategy?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | Coding | New grad, Mid |
 | [Airbnb](../companies/airbnb/README.md) | [Parcel Tracking System](https://trueinterview.io/questions/oa-parcel-tracking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2026 | OOD / LLD | Mid, Senior |
 | [Instacart](../companies/instacart/README.md) | [Full-Stack AI-Pairing Assessment](https://trueinterview.io/questions/full-stack-ai-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2026 | AI coding | New grad, Mid, Senior |

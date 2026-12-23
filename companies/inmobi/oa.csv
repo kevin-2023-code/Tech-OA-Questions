@@ -5,9 +5,9 @@ Range Maximum Subarray Sum Queries,Coding,,Hard,New grad,,2026-10-10,https://tru
 Connected Components with Divisor Threshold,Coding,,Hard,Mid; Senior,,2026-08-10,https://trueinterview.io/questions/inmobi-divisor-threshold-components--7c16ba6c
 Maximize Impression Value,Coding,,Medium,New grad; Mid; Senior,,2026-08-05,https://trueinterview.io/questions/inmobi-maximize-impression-value--63482d67
 Supply Path Optimization,Coding,,Medium,Mid; Senior,,2026-08-05,https://trueinterview.io/questions/inmobi-supply-path-optimization--44b17d1e
-Delivery Service,Coding,,Hard,Mid; Senior,,2026-06-14,https://trueinterview.io/questions/inmobi-delivery-service--653a2462
-Shared Interest,Coding,,Hard,New grad; Mid,,2026-06-14,https://trueinterview.io/questions/inmobi-shared-interest--ce684831
-Temporal Anomalies,Coding,,Hard,Mid; Senior,,2026-06-14,https://trueinterview.io/questions/inmobi-temporal-anomalies--6fc0bb6e
+Delivery Service,Coding,HackerRank,Hard,Mid; Senior,,2026-06-14,https://trueinterview.io/questions/inmobi-delivery-service--653a2462
+Shared Interest,Coding,HackerRank,Hard,New grad; Mid,,2026-06-14,https://trueinterview.io/questions/inmobi-shared-interest--ce684831
+Temporal Anomalies,Coding,HackerRank,Hard,Mid; Senior,,2026-06-14,https://trueinterview.io/questions/inmobi-temporal-anomalies--6fc0bb6e
 Connect N Ropes With Minimum Cost,Coding,,Medium,Mid,,2021-12-28,https://trueinterview.io/questions/amazon-connect-ropes-minimum-cost--5cd14810
 Employee Subordinates,Coding,,Easy,New grad,,2021-12-28,https://trueinterview.io/questions/inmobi-employee-subordinates--f95a6a70
 Check Bipartite Graph,Coding,,Medium,New grad,,2021-08-15,https://trueinterview.io/questions/inmobi-check-bipartite-graph--547fa2a4
@@ -16,4 +16,4 @@ Count Subarrays with Sum Divisible by K,Coding,,Medium,Mid; Senior,,2020-07-22,h
 Enumerate All Balanced Bracket Strings for N Pairs,Coding,,Medium,Mid; Senior,Software Engineer,2020-07-22,https://trueinterview.io/questions/generate-parentheses
 Minimum Edge Moves to Connect a Graph,Coding,,Medium,New grad; Senior,Platform Engineer,2020-07-22,https://trueinterview.io/questions/amazon-minimum-edge-moves-to-connect-a-graph
 Choose One from Each Set to Minimize the Range,Coding,,Hard,New grad; Mid,,2015-04-26,https://trueinterview.io/questions/inmobi-minimum-range-selection--a21d186d
-Classify a Number Series and Return the Next Term,Coding,,Easy,New grad; Mid,,2014-08-16,https://trueinterview.io/questions/inmobi-classify-number-series--a51aa2a6
+Classify a Number Series and Return the Next Term,Coding,HackerRank,Easy,New grad; Mid,,2014-08-16,https://trueinterview.io/questions/inmobi-classify-number-series--a51aa2a6

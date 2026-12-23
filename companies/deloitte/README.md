@@ -6,18 +6,18 @@
 
 13 online assessment questions reported at Deloitte, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Seventh Nearest Palindrome](https://trueinterview.io/questions/deloitte-seventh-nearest-palindrome--54240519?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 12, 2026 | Coding | Hard | Intern, New grad | - |
-| [Minimum Deletions for a Non-Palindrome](https://trueinterview.io/questions/deloitte-minimum-deletions-for-non-palindrome--b7750faf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Easy | New grad | - |
-| [Minimum-Cost Solar Rooftop Allocation](https://trueinterview.io/questions/deloitte-minimum-cost-solar-rooftops--1e8f8bba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Medium | New grad | - |
-| [Pair Elements with Even Sums](https://trueinterview.io/questions/deloitte-pair-elements-with-even-sums--c70e6ccf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Easy | New grad | - |
-| [Install Carbon Filters](https://trueinterview.io/questions/deloitte-install-carbon-filters--5ccf1080?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 21, 2023 | Coding | Medium | New grad | - |
-| [Longest Substring with Even Occurrences](https://trueinterview.io/questions/deloitte-lonest-substring-with-even-occurrences--e087f28e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 21, 2023 | Coding | Medium | New grad | - |
-| [Maximum Sum Rectangle](https://trueinterview.io/questions/deloitte-maximum-sum-rectangle--952a9ec8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 5, 2022 | Coding | Medium | New grad | - |
-| [Annual Bank Balance with Monthly Card Fees](https://trueinterview.io/questions/deloitte-annual-bank-balance--55e2e54e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 28, 2022 | Coding | Easy | Intern, New grad | [DRW](../drw/README.md) |
-| [Count Battleships by Size](https://trueinterview.io/questions/deloitte-count-battleship-types--59ba4012?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 28, 2022 | Coding | Medium | New grad, Mid | - |
-| [Equal-Length Character Blocks](https://trueinterview.io/questions/deloitte-equal-length-blocks--e9434dd0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 28, 2022 | Coding | Medium | New grad, Mid | - |
-| [Parameterized Divisibility Labels](https://trueinterview.io/questions/deloitte-parameterized-divisibility-labels--be72a821?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2019 | Coding | Easy | New grad | - |
-| [Sorted Character Frequencies](https://trueinterview.io/questions/deloitte-sorted-character-frequencies--61cbd2bd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2019 | Coding | Easy | New grad | - |
-| [Top N Longest Sentences](https://trueinterview.io/questions/deloitte-top-n-longest-sentences--99e27172?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2019 | Coding | Easy | New grad | - |
+| OA question | Last reported | Format | Difficulty | Level | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Seventh Nearest Palindrome](https://trueinterview.io/questions/deloitte-seventh-nearest-palindrome--54240519?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 12, 2026 | Coding | Hard | Intern, New grad | - | - |
+| [Minimum Deletions for a Non-Palindrome](https://trueinterview.io/questions/deloitte-minimum-deletions-for-non-palindrome--b7750faf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Easy | New grad | Codility | - |
+| [Minimum-Cost Solar Rooftop Allocation](https://trueinterview.io/questions/deloitte-minimum-cost-solar-rooftops--1e8f8bba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Medium | New grad | Codility | - |
+| [Pair Elements with Even Sums](https://trueinterview.io/questions/deloitte-pair-elements-with-even-sums--c70e6ccf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Easy | New grad | Codility | - |
+| [Install Carbon Filters](https://trueinterview.io/questions/deloitte-install-carbon-filters--5ccf1080?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 21, 2023 | Coding | Medium | New grad | Codility | - |
+| [Longest Substring with Even Occurrences](https://trueinterview.io/questions/deloitte-lonest-substring-with-even-occurrences--e087f28e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 21, 2023 | Coding | Medium | New grad | Codility | - |
+| [Maximum Sum Rectangle](https://trueinterview.io/questions/deloitte-maximum-sum-rectangle--952a9ec8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 5, 2022 | Coding | Medium | New grad | - | - |
+| [Annual Bank Balance with Monthly Card Fees](https://trueinterview.io/questions/deloitte-annual-bank-balance--55e2e54e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 28, 2022 | Coding | Easy | Intern, New grad | - | [DRW](../drw/README.md) |
+| [Count Battleships by Size](https://trueinterview.io/questions/deloitte-count-battleship-types--59ba4012?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 28, 2022 | Coding | Medium | New grad, Mid | - | - |
+| [Equal-Length Character Blocks](https://trueinterview.io/questions/deloitte-equal-length-blocks--e9434dd0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 28, 2022 | Coding | Medium | New grad, Mid | Codility | - |
+| [Parameterized Divisibility Labels](https://trueinterview.io/questions/deloitte-parameterized-divisibility-labels--be72a821?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2019 | Coding | Easy | New grad | - | - |
+| [Sorted Character Frequencies](https://trueinterview.io/questions/deloitte-sorted-character-frequencies--61cbd2bd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2019 | Coding | Easy | New grad | - | - |
+| [Top N Longest Sentences](https://trueinterview.io/questions/deloitte-top-n-longest-sentences--99e27172?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2019 | Coding | Easy | New grad | - | - |

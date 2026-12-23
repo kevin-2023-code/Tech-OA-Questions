@@ -6,21 +6,21 @@
 
 13 online assessment questions reported at Squarepoint, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Evaluating Circuit Expressions](https://trueinterview.io/questions/squarepoint-evaluating-circuit-expressions--72c69d7e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2026 | Coding | Medium | New grad, Mid | - | - |
-| [Auction Lots with Highest Bids](https://trueinterview.io/questions/auction-lots-with-highest-bids?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 23, 2026 | SQL | Medium | New grad, Mid, Senior | Data Scientist | - |
-| [Counting Words in a Text](https://trueinterview.io/questions/squarepoint-counting-words-in-a-text?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2026 | Coding | Easy | New grad | Software Engineer | - |
-| [Maximize revenue by selling items with diminishing price](https://trueinterview.io/questions/squarepoint-maximize-revenue-by-selling-items-with-diminishing-price?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2026 | Coding | Medium | New grad | Quantitative Finance | - |
-| [Anagram Sentence Substitutions](https://trueinterview.io/questions/anagram-sentence-substitutions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2026 | Coding | Medium | Mid | Software Engineer | - |
-| [Generate Unique Usernames](https://trueinterview.io/questions/squarepoint-generate-unique-usernames?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2026 | Coding | Medium | New grad | Software Engineer | - |
-| [Minimum Idleness After K Flips](https://trueinterview.io/questions/minimum-idleness-after-k-flips?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2026 | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Salesforce](../salesforce/README.md) |
-| [Solve two coding assessment tasks](https://trueinterview.io/questions/solve-two-coding-assessment-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 23, 2026 | Coding | Medium | Intern, New grad, Mid | Quantitative Finance | - |
-| [Parse payroll file and answer queries](https://trueinterview.io/questions/parse-payroll-file-and-answer-queries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 8, 2025 | Coding | Hard | New grad, Mid, Senior | Quantitative Finance | - |
-| [Match an XOR-Adjusted Sum](https://trueinterview.io/questions/squarepoint-match-xor-adjusted-sum--f595c2f2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2025 | Coding | Medium | New grad | - | - |
-| [Maximum Number of Palindromic Strings](https://trueinterview.io/questions/maximum-palindromic-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2025 | Coding | Medium | New grad, Mid | Software Engineer | [Salesforce](../salesforce/README.md), [IBM](../ibm/README.md), [NVIDIA](../nvidia/README.md) |
-| [Longest Increasing Subsequence from Two Arrays](https://trueinterview.io/questions/squarepoint-longest-subsequence-from-two-arrays--48e914a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 4, 2025 | Coding | Hard | New grad | - | - |
-| [Resolve Overlapping Price Ranges](https://trueinterview.io/questions/squarepoint-resolve-overlapping-price-ranges--a64031f2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 12, 2024 | Coding | Medium | New grad | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Evaluating Circuit Expressions](https://trueinterview.io/questions/squarepoint-evaluating-circuit-expressions--72c69d7e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2026 | Coding | Medium | New grad, Mid | - | - | - |
+| [Auction Lots with Highest Bids](https://trueinterview.io/questions/auction-lots-with-highest-bids?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 23, 2026 | SQL | Medium | New grad, Mid, Senior | Data Scientist | - | - |
+| [Counting Words in a Text](https://trueinterview.io/questions/squarepoint-counting-words-in-a-text?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2026 | Coding | Easy | New grad | Software Engineer | - | - |
+| [Maximize revenue by selling items with diminishing price](https://trueinterview.io/questions/squarepoint-maximize-revenue-by-selling-items-with-diminishing-price?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2026 | Coding | Medium | New grad | Quantitative Finance | - | - |
+| [Anagram Sentence Substitutions](https://trueinterview.io/questions/anagram-sentence-substitutions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2026 | Coding | Medium | Mid | Software Engineer | - | - |
+| [Generate Unique Usernames](https://trueinterview.io/questions/squarepoint-generate-unique-usernames?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
+| [Minimum Idleness After K Flips](https://trueinterview.io/questions/minimum-idleness-after-k-flips?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2026 | Coding | Hard | New grad, Mid, Senior | Software Engineer | - | [Salesforce](../salesforce/README.md) |
+| [Solve two coding assessment tasks](https://trueinterview.io/questions/solve-two-coding-assessment-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 23, 2026 | Coding | Medium | Intern, New grad, Mid | Quantitative Finance | - | - |
+| [Parse payroll file and answer queries](https://trueinterview.io/questions/parse-payroll-file-and-answer-queries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 8, 2025 | Coding | Hard | New grad, Mid, Senior | Quantitative Finance | - | - |
+| [Match an XOR-Adjusted Sum](https://trueinterview.io/questions/squarepoint-match-xor-adjusted-sum--f595c2f2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2025 | Coding | Medium | New grad | - | - | - |
+| [Maximum Number of Palindromic Strings](https://trueinterview.io/questions/maximum-palindromic-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2025 | Coding | Medium | New grad, Mid | Software Engineer | HackerRank | [Salesforce](../salesforce/README.md), [IBM](../ibm/README.md), [NVIDIA](../nvidia/README.md) |
+| [Longest Increasing Subsequence from Two Arrays](https://trueinterview.io/questions/squarepoint-longest-subsequence-from-two-arrays--48e914a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 4, 2025 | Coding | Hard | New grad | - | HackerRank | - |
+| [Resolve Overlapping Price Ranges](https://trueinterview.io/questions/squarepoint-resolve-overlapping-price-ranges--a64031f2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 12, 2024 | Coding | Medium | New grad | - | - | - |
 
 ## Also asked at Squarepoint
 

@@ -6,15 +6,16 @@
 
 25 online assessment questions reported at Upstart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
+🔥 last 14 days: 2
+
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 9, 2026 | Coding | Easy | Intern, New grad, Mid | - | - |
-| [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 9, 2026 | Coding | Easy | New grad, Mid, Senior | Software | - |
+| [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Easy | Intern, New grad, Mid | - | - |
+| [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Easy | New grad, Mid, Senior | Software | - |
 | [Check Whether Two Words Are Case-Insensitive Anagrams](https://trueinterview.io/questions/check-whether-two-words-are-case-insensitive-anagrams?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 16, 2026 | Coding | Easy | New grad | Software Engineer | - |
 | [Compute buffet revenue with capacity and waiting](https://trueinterview.io/questions/compute-buffet-revenue-with-capacity-and-waiting?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 16, 2026 | Coding | Hard | New grad, Mid | Software Engineer | - |
 | [Filter Duplicates While Preserving Order](https://trueinterview.io/questions/upstart-filter-duplicates-while-preserving-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 16, 2026 | Coding | Easy | New grad | Software Engineer | - |
 | [Scale Ingredient Quantities](https://trueinterview.io/questions/upstart-scale-ingredient-quantities?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 16, 2026 | Coding | Easy | New grad | Software Engineer | - |
-| [Ordered Deduplication](https://trueinterview.io/questions/ordered-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Easy | New grad | Software Engineer | - |
 | [Compute File Size on Disk](https://trueinterview.io/questions/upstart-compute-file-size-on-disk?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 11, 2026 | Coding | Easy | Mid | Software Engineer | - |
 | [Decrypt a Double-Substitution Cipher](https://trueinterview.io/questions/upstart-decrypt-a-double-substitution-cipher?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 11, 2026 | Coding | Medium | Mid | Software Engineer | - |
 | [Possible ABO Parent Genotypes](https://trueinterview.io/questions/upstart-possible-abo-parent-genotypes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 11, 2026 | Coding | Medium | Mid | Software Engineer | [Abridge](../abridge/README.md) |
@@ -33,6 +34,7 @@
 | [Solve Reported Coding Problems](https://trueinterview.io/questions/solve-reported-oa-coding-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 5, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
 | [Decode an anagram sentence using vocabulary constraints](https://trueinterview.io/questions/decode-an-anagram-sentence-using-vocabulary-constraints?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 7, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
 | [Solve Remembered Coding Tasks](https://trueinterview.io/questions/solve-remembered-oa-coding-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 20, 2026 | Coding | Medium | Intern, New grad, Mid | Software Engineer | - |
+| [Ordered Deduplication](https://trueinterview.io/questions/ordered-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | New grad | Software Engineer | - |
 
 ## Also asked at Upstart
 

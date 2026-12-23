@@ -6,6 +6,6 @@
 
 1 online assessment question reported at Alchemy, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Equal-Sum Digit Partitions](https://trueinterview.io/questions/alchemy-equal-sum-digit-partitions--ef5e96ca?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 18, 2022 | Coding | Medium | New grad, Mid |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Equal-Sum Digit Partitions](https://trueinterview.io/questions/alchemy-equal-sum-digit-partitions--ef5e96ca?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 18, 2022 | Coding | Medium | New grad, Mid | HackerRank |

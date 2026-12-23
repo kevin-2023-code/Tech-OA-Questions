@@ -6,9 +6,11 @@
 
 2 online assessment questions reported at SpaceX, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
+🆕 last 45 days: 1
+
 | OA question | Last reported | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Coding | Hard | New grad |
+| [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Coding | Hard | New grad |
 | [DNA Sequence Match](https://trueinterview.io/questions/spacex-dna-sequence-match--60a4d719?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 5, 2025 | Coding | Easy | New grad, Mid, Senior |
 
 ## Also asked at SpaceX

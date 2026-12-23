@@ -6,20 +6,20 @@
 
 12 online assessment questions reported at Scale AI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Least-Privileged Key Unlocking Every Requested Device in a Device Tree](https://trueinterview.io/questions/least-privileged-key-unlocking-every-requested-device-in-a-device-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | Mid | Software | - |
-| [Part 1: The Narrowest Key](https://trueinterview.io/questions/scale-ai-lowest-common-ancestor-general-tree--1dee7a27?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | Intern, New grad | - | - |
-| [Build Sessions from Unordered Events (Part 1)](https://trueinterview.io/questions/scale-ai-build-sessions-from-events--45ed1955?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Medium | Intern, New grad | - | - |
-| [Match Billing Charges to User Sessions (Part 2)](https://trueinterview.io/questions/scale-ai-reconcile-session-billing-ledger--30059245?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Medium | Intern, New grad | - | - |
-| [Design and Simulate a Four-Player Card Game](https://trueinterview.io/questions/design-and-simulate-a-four-player-card-game?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 31, 2026 | OOD / LLD | Medium | New grad, Mid, Senior | Software | - |
-| [Free Windows Between Busy Intervals](https://trueinterview.io/questions/scale-ai-free-windows-between-busy-intervals--dea9a3f8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2026 | Coding | Medium | New grad | - | - |
-| [Distinct Wall Crossing on Number Line](https://trueinterview.io/questions/distinct-wall-crossing-on-number-line?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 6, 2026 | Coding | Hard | Mid, Senior | Software Engineer | - |
-| [Compare Labeling Worker Annotations](https://trueinterview.io/questions/scale-ai-compare-labeling-worker-annotations--df6294f1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 23, 2025 | Coding | Medium | Intern, New grad | - | - |
-| [Relative Score Graph Components](https://trueinterview.io/questions/scale-ai-relative-score-graph-components--26086048?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 18, 2023 | Coding | Medium | New grad, Mid | - | - |
-| [Minimize Adjacent Squared-Difference Cost with One Insertion](https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2, 2023 | Coding | Hard | Intern | - | [McKinsey](../mckinsey/README.md), [Microsoft](../microsoft/README.md) |
-| [Minimum Falling Path Sum](https://trueinterview.io/questions/scale-ai-minimum-falling-path-sum--4b4ceac5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2, 2023 | Coding | Medium | New grad | - | - |
-| [Platform Referral Rewards](https://trueinterview.io/questions/scale-ai-platform-referral-rewards--93df954d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 1, 2022 | Coding | Medium | Intern, New grad | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Least-Privileged Key Unlocking Every Requested Device in a Device Tree](https://trueinterview.io/questions/least-privileged-key-unlocking-every-requested-device-in-a-device-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | Mid | Software | - | - |
+| [Part 1: The Narrowest Key](https://trueinterview.io/questions/scale-ai-lowest-common-ancestor-general-tree--1dee7a27?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | - |
+| [Build Sessions from Unordered Events (Part 1)](https://trueinterview.io/questions/scale-ai-build-sessions-from-events--45ed1955?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | - |
+| [Match Billing Charges to User Sessions (Part 2)](https://trueinterview.io/questions/scale-ai-reconcile-session-billing-ledger--30059245?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | - |
+| [Design and Simulate a Four-Player Card Game](https://trueinterview.io/questions/design-and-simulate-a-four-player-card-game?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 31, 2026 | OOD / LLD | Medium | New grad, Mid, Senior | Software | - | - |
+| [Free Windows Between Busy Intervals](https://trueinterview.io/questions/scale-ai-free-windows-between-busy-intervals--dea9a3f8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2026 | Coding | Medium | New grad | - | HackerRank | - |
+| [Distinct Wall Crossing on Number Line](https://trueinterview.io/questions/distinct-wall-crossing-on-number-line?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 6, 2026 | Coding | Hard | Mid, Senior | Software Engineer | - | - |
+| [Compare Labeling Worker Annotations](https://trueinterview.io/questions/scale-ai-compare-labeling-worker-annotations--df6294f1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 23, 2025 | Coding | Medium | Intern, New grad | - | - | - |
+| [Relative Score Graph Components](https://trueinterview.io/questions/scale-ai-relative-score-graph-components--26086048?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 18, 2023 | Coding | Medium | New grad, Mid | - | - | - |
+| [Minimize Adjacent Squared-Difference Cost with One Insertion](https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2, 2023 | Coding | Hard | Intern | - | HackerRank | [McKinsey](../mckinsey/README.md), [Microsoft](../microsoft/README.md) |
+| [Minimum Falling Path Sum](https://trueinterview.io/questions/scale-ai-minimum-falling-path-sum--4b4ceac5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2, 2023 | Coding | Medium | New grad | - | - | - |
+| [Platform Referral Rewards](https://trueinterview.io/questions/scale-ai-platform-referral-rewards--93df954d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 1, 2022 | Coding | Medium | Intern, New grad | - | - | - |
 
 ## Also asked at Scale AI
 
@@ -27,7 +27,7 @@ Asked at Scale AI in another round, or in a round the report does not name, and 
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Task Scheduling](https://trueinterview.io/questions/7490b28f-239f-57ec-81c9-8fd7253a2a9f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 14, 2026 | - | Coding | [Amazon](../amazon/README.md) |
+| [Task Scheduling](https://trueinterview.io/questions/scale-ai-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 14, 2026 | - | Coding | [Amazon](../amazon/README.md) |
 | [Rotate Array](https://trueinterview.io/questions/meta-rotate-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 31, 2024 | Onsite | Coding | [Adobe](../adobe/README.md) |
 | [Shortest Path in Unweighted Graph](https://trueinterview.io/questions/shortest-path-in-unweighted-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 17, 2024 | Onsite | Coding | [Citadel](../citadel/README.md), [BitGo](../bitgo/README.md), [Intuit](../intuit/README.md) |
 | [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2022 | Phone screen | Coding | [Ramp](../ramp/README.md) |

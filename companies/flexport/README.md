@@ -6,15 +6,15 @@
 
 7 online assessment questions reported at Flexport, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Hotspot Connections](https://trueinterview.io/questions/flexport-get-maximum-edges--4bdfd597?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 24, 2024 | Coding | Hard | Mid, Senior | - | - |
-| [Throw The Ball](https://trueinterview.io/questions/flexport-throw-the-ball--faf466d9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 24, 2024 | Coding | Medium | Intern, New grad, Mid | - | - |
-| [Count Good Subsequences](https://trueinterview.io/questions/flexport-count-good-subsequences--8e68fd4c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2024 | Coding | Hard | New grad, Mid | - | - |
-| [Collect Points](https://trueinterview.io/questions/flexport-get-minimum-time--ca77db4b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2024 | Coding | Hard | Intern, New grad, Mid | - | - |
-| [Matrix Traversal](https://trueinterview.io/questions/flexport-max-energy--65dff992?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2024 | Coding | Easy | Intern, New grad, Mid | - | - |
-| [Sum of All Values](https://trueinterview.io/questions/flexport-get-expression-sums--7190ed20?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2024 | Coding | Hard | Intern, New grad, Mid | - | - |
-| [Get Node To Remove](https://trueinterview.io/questions/salesforce-get-node-to-remove?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2024 | Coding | Hard | Mid, Senior | Software Engineer | [Visa](../visa/README.md), [Akuna Capital](../akuna-capital/README.md), [Salesforce](../salesforce/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Hotspot Connections](https://trueinterview.io/questions/flexport-get-maximum-edges--4bdfd597?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 24, 2024 | Coding | Hard | Mid, Senior | - | HackerRank | - |
+| [Throw The Ball](https://trueinterview.io/questions/flexport-throw-the-ball--faf466d9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 24, 2024 | Coding | Medium | Intern, New grad, Mid | - | HackerRank | - |
+| [Count Good Subsequences](https://trueinterview.io/questions/flexport-count-good-subsequences--8e68fd4c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2024 | Coding | Hard | New grad, Mid | - | - | - |
+| [Collect Points](https://trueinterview.io/questions/flexport-get-minimum-time--ca77db4b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2024 | Coding | Hard | Intern, New grad, Mid | - | HackerRank | - |
+| [Matrix Traversal](https://trueinterview.io/questions/flexport-max-energy--65dff992?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2024 | Coding | Easy | Intern, New grad, Mid | - | HackerRank | - |
+| [Sum of All Values](https://trueinterview.io/questions/flexport-get-expression-sums--7190ed20?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2024 | Coding | Hard | Intern, New grad, Mid | - | HackerRank | - |
+| [Get Node To Remove](https://trueinterview.io/questions/salesforce-get-node-to-remove?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | [Visa](../visa/README.md), [Akuna Capital](../akuna-capital/README.md), [Salesforce](../salesforce/README.md) |
 
 ## Also asked at Flexport
 

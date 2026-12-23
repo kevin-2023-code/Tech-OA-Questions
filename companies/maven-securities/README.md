@@ -6,6 +6,6 @@
 
 1 online assessment question reported at Maven Securities, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Resource Allocation](https://trueinterview.io/questions/maven-securities-resource-allocation--bdc13f3c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 26, 2026 | Coding | Medium | Intern |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Resource Allocation](https://trueinterview.io/questions/maven-securities-resource-allocation--bdc13f3c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 26, 2026 | Coding | Medium | Intern | HackerRank |

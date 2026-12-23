@@ -6,10 +6,12 @@
 
 5 online assessment questions reported at Perplexity, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Out-of-Order Bank Ledger Balances](https://trueinterview.io/questions/perplexity-ai-out-of-order-bank-ledger--f03d02a5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium | Mid, Senior | - | - |
-| [Temporal Key-Value Store](https://trueinterview.io/questions/temporal-key-value-store-online-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Hard | New grad, Mid | Software Engineer | [Microsoft](../microsoft/README.md) |
-| [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | OOD / LLD | Medium | New grad, Mid, Senior | Software Engineer | [Coalition](../coalition/README.md), [Atlassian](../atlassian/README.md) |
-| [Byte Tokenizer](https://trueinterview.io/questions/perplexity-byte-tokenizer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 21, 2026 | Coding | Medium | New grad | AI Engineer | - |
-| [Frontend Discover Infinite Scroll](https://trueinterview.io/questions/perplexity-frontend-discover-infinite-scroll?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 12, 2026 | AI coding | Medium | New grad, Mid, Senior | Frontend Engineer | - |
+🆕 last 45 days: 3
+
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Out-of-Order Bank Ledger Balances](https://trueinterview.io/questions/perplexity-ai-out-of-order-bank-ledger--f03d02a5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Medium | Mid, Senior | - | - | - |
+| [Temporal Key-Value Store](https://trueinterview.io/questions/temporal-key-value-store-online-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Hard | New grad, Mid | Software Engineer | CoderPad | [Microsoft](../microsoft/README.md) |
+| [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | OOD / LLD | Medium | New grad, Mid, Senior | Software Engineer | - | [Coalition](../coalition/README.md), [Atlassian](../atlassian/README.md) |
+| [Byte Tokenizer](https://trueinterview.io/questions/perplexity-byte-tokenizer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 21, 2026 | Coding | Medium | New grad | AI Engineer | - | - |
+| [Frontend Discover Infinite Scroll](https://trueinterview.io/questions/perplexity-frontend-discover-infinite-scroll?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 12, 2026 | AI coding | Medium | New grad, Mid, Senior | Frontend Engineer | - | - |

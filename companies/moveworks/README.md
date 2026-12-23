@@ -6,7 +6,7 @@
 
 2 online assessment questions reported at Moveworks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2024 | Coding | Medium | Intern | Software Engineer | [Rubrik](../rubrik/README.md) |
-| [Good Strings](https://trueinterview.io/questions/2b8d59e5-ebcc-45c8-a2cd-ea0ebf869b88?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | [MathWorks](../mathworks/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2024 | Coding | Medium | Intern | Software Engineer | - | [Rubrik](../rubrik/README.md) |
+| [Good Strings](https://trueinterview.io/questions/mathworks-good-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HireVue | [MathWorks](../mathworks/README.md) |

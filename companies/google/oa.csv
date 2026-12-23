@@ -1,7 +1,7 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Email Checksum + Verification-String Lookup,Coding,HackerRank,Easy,Intern; New grad,Software Engineer,2026-12-15,https://trueinterview.io/questions/oa-email-checksum-verification-string
-Count Evenings Needed to Finish Whole Chapters in Order,Coding,,Medium,New grad; Mid,Software Engineer,2026-12-14,https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order
-"Count Failing, Passing, and Honor-Roll Scores",Coding,,Easy,Intern; New grad,Software Engineer,2026-12-14,https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores
+Count Evenings Needed to Finish Whole Chapters in Order,Coding,Codility,Medium,New grad; Mid,Software Engineer,2026-12-14,https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order
+"Count Failing, Passing, and Honor-Roll Scores",Coding,Codility,Easy,Intern; New grad,Software Engineer,2026-12-14,https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores
 Minimum Cars to Satisfy Rental Requests + Assignment Records,Coding,,Medium,Mid; Senior,Backend Engineer,2026-11-30,https://trueinterview.io/questions/google-minimum-cars-to-satisfy-rental-requests-assignment-records
 Shortest Path in Binary Matrix,Coding,,Medium,Mid; Senior,Software Engineer,2026-11-02,https://trueinterview.io/questions/shortest-path-in-binary-matrix
 "Work-style and ethics judgment: customer gifts, harassment, coworker growth",Behavioral,,,Intern; New grad,Software Engineer,2026-10-28,https://trueinterview.io/questions/work-style-and-ethics-judgment-customer-gifts-harassment-coworker-growth
@@ -10,7 +10,7 @@ Assign Locker,Coding,,Medium,Mid,Software Engineer,2026-10-18,https://trueinterv
 Consolidate On-call Rotations into Maximal Constant Segments,Coding,,Hard,Mid,Software Engineer,2026-10-10,https://trueinterview.io/questions/google-consolidate-on-call-rotations-into-maximal-constant-segments
 Maximum Concurrent Processes / Meeting Rooms,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
 Google Hiring Assessment (GHA / Work Styles),Behavioral,,,New grad; Mid,Software Engineer,2026-09-03,https://trueinterview.io/questions/google-hiring-assessment-gha
-Longest Subarray With Sum ≤ K,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-07-29,https://trueinterview.io/questions/longest-subarray-sum-at-most-k
+Longest Subarray With Sum ≤ K,Coding,HackerRank,Medium,Intern; New grad; Mid,Software Engineer,2026-07-29,https://trueinterview.io/questions/longest-subarray-sum-at-most-k
 Minimum Machines for Task Scheduling,Coding,,Medium,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling
 Minimum Tree Value After Leaf Relocations,Coding,,Hard,Intern,,2026-06-18,https://trueinterview.io/questions/google-minimum-tree-value-after-leaf-relocations--cc740c53
 Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-05-20,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct

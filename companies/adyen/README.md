@@ -6,8 +6,8 @@
 
 3 online assessment questions reported at Adyen, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2026 | Coding | Medium | Mid | Software Engineer | [Microsoft](../microsoft/README.md), [Canva](../canva/README.md), [Salesforce](../salesforce/README.md) |
-| [Get Perfect Pairs Count](https://trueinterview.io/questions/salesforce-get-perfect-pairs-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2026 | Coding | Medium | Mid, Senior | Software Engineer | [Salesforce](../salesforce/README.md), [Snowflake](../snowflake/README.md) |
-| [Best TV Show in a Genre](https://trueinterview.io/questions/adyen-best-tv-show-in-genre--4adfaf68?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 14, 2026 | Coding | Medium | Mid | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2026 | Coding | Medium | Mid | Software Engineer | HackerRank | [Microsoft](../microsoft/README.md), [Canva](../canva/README.md), [Salesforce](../salesforce/README.md) |
+| [Get Perfect Pairs Count](https://trueinterview.io/questions/salesforce-get-perfect-pairs-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2026 | Coding | Medium | Mid, Senior | Software Engineer | HackerRank | [Salesforce](../salesforce/README.md), [Snowflake](../snowflake/README.md) |
+| [Best TV Show in a Genre](https://trueinterview.io/questions/adyen-best-tv-show-in-genre--4adfaf68?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 14, 2026 | Coding | Medium | Mid | - | HackerRank | - |

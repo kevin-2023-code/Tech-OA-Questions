@@ -6,23 +6,23 @@
 
 15 online assessment questions reported at NVIDIA, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Query a Header-Encoded Matrix](https://trueinterview.io/questions/nvidia-query-header-encoded-matrix--2c9ae04f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2026 | Coding | Easy | New grad, Mid | - | - |
-| [Address on Same Page](https://trueinterview.io/questions/nvidia-address-on-same-page--0c3807fd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Coding | Easy | Intern | - | - |
-| [Maximum Score](https://trueinterview.io/questions/nvidia-maximum-score--7b03255d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Coding | Medium | Intern | - | - |
-| [Select Least Resource Tasks](https://trueinterview.io/questions/amazon-select-least-resource-tasks--e901c424?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2026 | Coding | Medium | Intern, New grad | - | [Amazon](../amazon/README.md) |
-| [Construct Distinct Integers Summing to Zero](https://trueinterview.io/questions/marshall-wace-distinct-zero-sum-array--337323e2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Easy | New grad, Mid | - | [Marshall Wace](../marshall-wace/README.md) |
-| [Generate Bit Mask](https://trueinterview.io/questions/nvidia-generate-bit-mask--05b2966c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Easy | Intern | - | - |
-| [Reconstruct an Array from Prefix XOR](https://trueinterview.io/questions/nvidia-reconstruct-array-from-prefix-xor--f86d7465?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Easy | Intern | - | - |
-| [Sum of Subarray Minimums](https://trueinterview.io/questions/nvidia-sum-of-subarray-minimums--e6d2231e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Hard | Intern | - | - |
-| [Valid Parentheses](https://trueinterview.io/questions/valid-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2026 | Coding | Easy | New grad, Mid, Senior | Software Engineer | - |
-| [Split Array: Left Sum Greater](https://trueinterview.io/questions/split-array-left-sum-greater?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2025 | Coding | Easy | New grad | Software Engineer | [JPMorgan](../jpmorgan/README.md) |
-| [Sparse Valid Conv2D From Scratch](https://trueinterview.io/questions/nvidia-sparse-valid-conv2d-from-scratch--2e42bc55?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 6, 2025 | Coding | Medium | New grad, Mid, Senior | - | - |
-| [Best Graphics Card](https://trueinterview.io/questions/nvidia-best-graphics-card--6b990701?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 4, 2025 | Coding | Medium | New grad, Mid | - | - |
-| [Decision Tree Regression from Scratch](https://trueinterview.io/questions/nvidia-decision-tree-regression--67f8b7b0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2020 | Coding | Hard | New grad | - | - |
-| [Generate Uniform rand3 from rand10](https://trueinterview.io/questions/nvidia-uniform-rand3-from-rand10--ab47aeba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2020 | Coding | Medium | New grad | - | - |
-| [Maximum Number of Palindromic Strings](https://trueinterview.io/questions/maximum-palindromic-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Software Engineer | [Salesforce](../salesforce/README.md), [IBM](../ibm/README.md), [Squarepoint](../squarepoint/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Query a Header-Encoded Matrix](https://trueinterview.io/questions/nvidia-query-header-encoded-matrix--2c9ae04f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2026 | Coding | Easy | New grad, Mid | - | - | - |
+| [Address on Same Page](https://trueinterview.io/questions/nvidia-address-on-same-page--0c3807fd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Coding | Easy | Intern | - | HackerRank | - |
+| [Maximum Score](https://trueinterview.io/questions/nvidia-maximum-score--7b03255d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Coding | Medium | Intern | - | HackerRank | - |
+| [Select Least Resource Tasks](https://trueinterview.io/questions/amazon-select-least-resource-tasks--e901c424?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2026 | Coding | Medium | Intern, New grad | - | - | [Amazon](../amazon/README.md) |
+| [Construct Distinct Integers Summing to Zero](https://trueinterview.io/questions/marshall-wace-distinct-zero-sum-array--337323e2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Easy | New grad, Mid | - | Codility | [Marshall Wace](../marshall-wace/README.md) |
+| [Generate Bit Mask](https://trueinterview.io/questions/nvidia-generate-bit-mask--05b2966c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Easy | Intern | - | HackerRank | - |
+| [Reconstruct an Array from Prefix XOR](https://trueinterview.io/questions/nvidia-reconstruct-array-from-prefix-xor--f86d7465?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Easy | Intern | - | HackerRank | - |
+| [Sum of Subarray Minimums](https://trueinterview.io/questions/nvidia-sum-of-subarray-minimums--e6d2231e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Hard | Intern | - | HackerRank | - |
+| [Valid Parentheses](https://trueinterview.io/questions/valid-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2026 | Coding | Easy | New grad, Mid, Senior | Software Engineer | - | - |
+| [Split Array: Left Sum Greater](https://trueinterview.io/questions/split-array-left-sum-greater?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2025 | Coding | Easy | New grad | Software Engineer | - | [JPMorgan](../jpmorgan/README.md) |
+| [Sparse Valid Conv2D From Scratch](https://trueinterview.io/questions/nvidia-sparse-valid-conv2d-from-scratch--2e42bc55?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 6, 2025 | Coding | Medium | New grad, Mid, Senior | - | - | - |
+| [Best Graphics Card](https://trueinterview.io/questions/nvidia-best-graphics-card--6b990701?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 4, 2025 | Coding | Medium | New grad, Mid | - | HackerRank | - |
+| [Decision Tree Regression from Scratch](https://trueinterview.io/questions/nvidia-decision-tree-regression--67f8b7b0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2020 | Coding | Hard | New grad | - | - | - |
+| [Generate Uniform rand3 from rand10](https://trueinterview.io/questions/nvidia-uniform-rand3-from-rand10--ab47aeba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2020 | Coding | Medium | New grad | - | - | - |
+| [Maximum Number of Palindromic Strings](https://trueinterview.io/questions/maximum-palindromic-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Software Engineer | HackerRank | [Salesforce](../salesforce/README.md), [IBM](../ibm/README.md), [Squarepoint](../squarepoint/README.md) |
 
 ## Also asked at NVIDIA
 

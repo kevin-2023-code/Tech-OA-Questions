@@ -6,9 +6,9 @@
 
 1 online assessment question reported at Zscaler, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [How Many Sentences? 🌿](https://trueinterview.io/questions/zscaler-count-sentences--9e699f86?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 8, 2024 | Coding | Medium | Intern, Mid | [Chubb](../chubb/README.md), [Atlassian](../atlassian/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [How Many Sentences? 🌿](https://trueinterview.io/questions/zscaler-count-sentences--9e699f86?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 8, 2024 | Coding | Medium | Intern, Mid | HackerRank | [Chubb](../chubb/README.md), [Atlassian](../atlassian/README.md) |
 
 ## Also asked at Zscaler
 
@@ -17,7 +17,7 @@ Asked at Zscaler in another round, or in a round the report does not name, and i
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
 | [Asteroid Collision (IMC Sydney 🐚)](https://trueinterview.io/questions/imc-asteroid-game--81c68d71?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Onsite | Coding | [Microsoft](../microsoft/README.md), [IMC](../imc/README.md) |
-| [Count Vowels Permutation](https://trueinterview.io/questions/43f9abfb-1063-447b-89e6-bfaf17bb3155?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Onsite | Coding | [C3 AI](../c3-ai/README.md) |
+| [Count Vowels Permutation](https://trueinterview.io/questions/mathworks-count-vowels-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Onsite | Coding | [C3 AI](../c3-ai/README.md) |
 | [Merging Palindromes](https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Phone screen | Coding | [Old Mission](../old-mission/README.md), [Atlassian](../atlassian/README.md) |
 | [Longest Common Subsequence](https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 22, 2024 | Onsite | Coding | [Morgan Stanley](../morgan-stanley/README.md) |
 | [Run-Length String Compression](https://trueinterview.io/questions/run-length-string-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 22, 2024 | Onsite | Coding | [Salesforce](../salesforce/README.md) |

@@ -6,15 +6,16 @@
 
 22 online assessment questions reported at Ramp, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
+🆕 last 45 days: 2
+
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Mentions in Chat Messages](https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2026 | Coding | Easy | New grad | Software Engineer | CodeSignal | - |
-| [Count Overlapping 2x2 Squares](https://trueinterview.io/questions/ramp-count-overlapping-2x2-squares?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2026 | Coding | Hard | New grad | Software Engineer | - | - |
+| [Count Mentions in Chat Messages](https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | Easy | New grad | Software Engineer | CodeSignal | - |
+| [Count Overlapping 2x2 Squares](https://trueinterview.io/questions/ramp-count-overlapping-2x2-squares?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | Hard | New grad | Software Engineer | - | - |
 | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 30, 2026 | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | - | [IBM](../ibm/README.md), [General Motors](../general-motors/README.md), [Roblox](../roblox/README.md) |
 | [Frontend Hidden URL and React Wordle](https://trueinterview.io/questions/frontend-challenge-dom-wordle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 27, 2026 | OOD / LLD | Medium | New grad, Mid | Frontend Engineer | CodeSignal | - |
 | [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 27, 2026 | Coding | Easy | New grad, Mid | Frontend Engineer | CodeSignal | - |
 | [Design Wordle from Scratch](https://trueinterview.io/questions/design-wordle-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2026 | Coding | Medium | New grad, Mid | Frontend Engineer | - | - |
-| [Build a Wordle Guess Checker with Green, Yellow and Red Letter Feedback](https://trueinterview.io/questions/build-a-wordle-guess-checker-with-green-yellow-and-red-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Medium | New grad, Mid | Frontend Engineer | - | - |
 | [Package Fitting Feasibility](https://trueinterview.io/questions/ramp-package-fitting-feasibility?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 3, 2026 | Coding | Medium | Mid | Quantitative Finance | - | - |
 | [Recipe Manager](https://trueinterview.io/questions/recipe-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | OOD / LLD | Medium | New grad, Mid, Senior | Software Engineer | CodeSignal | [Coinbase](../coinbase/README.md), [Anthropic](../anthropic/README.md), [HubSpot](../hubspot/README.md) |
 | [Convert Snake Case to Camel Case](https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 21, 2026 | Coding | Easy | New grad, Mid | Software Engineer | - | [eBay](../ebay/README.md) |
@@ -30,6 +31,7 @@
 | [Bank Requests with Delayed Cashback](https://trueinterview.io/questions/ramp-bank-requests-with-delayed-cashback--c2b0bbc9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 21, 2025 | Coding | Medium | Intern, New grad | - | - | - |
 | [Fetch and Display Hidden Flag with React](https://trueinterview.io/questions/ramp-fetch-and-display-hidden-flag-with-react?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2025 | AI coding | Medium | Mid, Senior | Frontend Engineer | - | - |
 | [Design In-memory Database with Backup](https://trueinterview.io/questions/design-in-memory-database-with-backup-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 17, 2025 | OOD / LLD | Easy | Intern, New grad, Mid | Backend Engineer | - | [Anthropic](../anthropic/README.md), [Coinbase](../coinbase/README.md), [HubSpot](../hubspot/README.md), [Microsoft AI](../microsoft-ai/README.md) |
+| [Build a Wordle Guess Checker with Green, Yellow and Red Letter Feedback](https://trueinterview.io/questions/build-a-wordle-guess-checker-with-green-yellow-and-red-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Frontend Engineer | - | - |
 
 ## Also asked at Ramp
 

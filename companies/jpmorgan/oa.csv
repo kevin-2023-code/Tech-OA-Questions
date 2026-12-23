@@ -1,6 +1,6 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Minimum Meeting Rooms,Coding,,Medium,Intern; New grad; Mid; Senior,,2026-12-14,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
-Find Total Cost,Coding,,Medium,Intern; New grad,,2026-10-26,https://trueinterview.io/questions/jpmorgan-find-total-cost--ed8be54a
+Find Total Cost,Coding,HackerRank,Medium,Intern; New grad,,2026-10-26,https://trueinterview.io/questions/jpmorgan-find-total-cost--ed8be54a
 Efficient Tasks / Three-Server Difficulty Split,Coding,,Medium,New grad; Mid,Software Engineer,2026-10-08,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty
 Process Scheduler II,Coding,,Medium,Intern; New grad,Software Engineer,2026-10-04,https://trueinterview.io/questions/minimum-cpu-cores
 Maximum Game Score with Fixed Forward Jumps,Coding,,Medium,New grad,,2026-09-28,https://trueinterview.io/questions/stripe-maximum-game-score-fixed-jumps--a9d6cccc
@@ -17,36 +17,36 @@ Minimum Anagram Edits,Coding,,Hard,Mid,Software Engineer,2026-03-18,https://true
 Table of Contents from Markdown Headings II,Coding,,Easy,New grad,Software Engineer,2026-03-14,https://trueinterview.io/questions/markdown-table-of-contents
 Shopping Cart Latency and Inventory,System design,,Hard,Senior,Backend Engineer,2026-02-09,https://trueinterview.io/questions/shopping-cart-latency-and-inventory
 Interval Sign Flips,Coding,,Medium,Mid,Software Engineer,2025-11-19,https://trueinterview.io/questions/interval-sign-flips
-Minimum Swaps to Sort (Cycle Decomposition),Coding,,Medium,Intern; New grad; Mid,Quantitative Finance,2025-10-29,https://trueinterview.io/questions/minimum-swaps-to-sort-cycle
+Minimum Swaps to Sort (Cycle Decomposition),Coding,HackerRank,Medium,Intern; New grad; Mid,Quantitative Finance,2025-10-29,https://trueinterview.io/questions/minimum-swaps-to-sort-cycle
 Split Array: Left Sum Greater,Coding,,Easy,New grad,Software Engineer,2025-09-05,https://trueinterview.io/questions/split-array-left-sum-greater
 Circular Active Computers Window,Coding,,Medium,Mid; Senior,Software Engineer,2025-07-29,https://trueinterview.io/questions/circular-active-computers-window
 Delete-One-Character Positions,Coding,,Easy,Mid,Software Engineer,2025-07-29,https://trueinterview.io/questions/delete-one-character-positions
 Alphanumeric Vowel / Consonant Count,Coding,HackerRank,Easy,New grad,Software Engineer,2025-06-30,https://trueinterview.io/questions/alphanumeric-vowel-consonant-count
-Calculate Net Profit,Coding,,Medium,New grad; Mid; Senior,,2025-06-17,https://trueinterview.io/questions/jpmorgan-calculate-net-profit--23e8c9dc
-Get Minimum Operations,Coding,,Medium,New grad; Mid,,2025-06-17,https://trueinterview.io/questions/jpmorgan-get-min-operations--b0b42b33
-Population Standard Deviation,Coding,,Easy,Intern,,2025-05-29,https://trueinterview.io/questions/jpmorgan-population-standard-deviation--575004bf
+Calculate Net Profit,Coding,HackerRank,Medium,New grad; Mid; Senior,,2025-06-17,https://trueinterview.io/questions/jpmorgan-calculate-net-profit--23e8c9dc
+Get Minimum Operations,Coding,HackerRank,Medium,New grad; Mid,,2025-06-17,https://trueinterview.io/questions/jpmorgan-get-min-operations--b0b42b33
+Population Standard Deviation,Coding,HireVue,Easy,Intern,,2025-05-29,https://trueinterview.io/questions/jpmorgan-population-standard-deviation--575004bf
 Ways to Decode,Coding,,Medium,Intern; Mid; Senior,,2025-05-29,https://trueinterview.io/questions/nutanix-ways-to-decode--23655571
-Tracks in Hackathon,Coding,,Medium,Intern,,2025-03-13,https://trueinterview.io/questions/jpmorgan-count-teams--65448993
+Tracks in Hackathon,Coding,HackerRank,Medium,Intern,,2025-03-13,https://trueinterview.io/questions/jpmorgan-count-teams--65448993
 Vowel Substring Game,Coding,,Hard,Intern; New grad,,2025-03-13,https://trueinterview.io/questions/akuna-vowel-substring-game--7d5e2c79
-Minimum Total Cost,Coding,,Hard,Intern; Senior,,2024-09-10,https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03
+Minimum Total Cost,Coding,HackerRank,Hard,Intern; Senior,,2024-09-10,https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03
 Slowest Key Press,Coding,,Easy,New grad,,2024-09-10,https://trueinterview.io/questions/roblox-slowest-key-press--0d1570c0
-Distinct Digit Numbers,Coding,,Hard,Intern,,2024-09-05,https://trueinterview.io/questions/jpmorgan-count-numbers--4e37e479
+Distinct Digit Numbers,Coding,HackerRank,Hard,Intern,,2024-09-05,https://trueinterview.io/questions/jpmorgan-count-numbers--4e37e479
 First Unique Element III,Coding,,Easy,Intern; New grad; Mid; Senior,Software Engineer,2024-09-05,https://trueinterview.io/questions/first-unique-character
-Count Numbers Without Repeating Digits Data & Analytics,Coding,,Medium,Intern,,2024-09-04,https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35
-Choosing a Fleet of Vehicles,Coding,,Medium,New grad; Mid,,2024-08-15,https://trueinterview.io/questions/jpmorgan-choose-fleets--34bc0a3b
-Signal Filter,Coding,,Easy,New grad; Mid; Senior,,2024-08-15,https://trueinterview.io/questions/jpmorgan-count-signals--601c589f
-Maximum Information (DA),Coding,,Medium,Intern,,2024-07-10,https://trueinterview.io/questions/jpmorgan-maximum-information--de7bf7a4
-Maximum Factor-Two Pair Count,Coding,,Medium,Intern,,2024-05-13,https://trueinterview.io/questions/jpmorgan-factor-two-pair-count--88b531a1
+Count Numbers Without Repeating Digits Data & Analytics,Coding,HackerRank,Medium,Intern,,2024-09-04,https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35
+Choosing a Fleet of Vehicles,Coding,HackerRank,Medium,New grad; Mid,,2024-08-15,https://trueinterview.io/questions/jpmorgan-choose-fleets--34bc0a3b
+Signal Filter,Coding,HackerRank,Easy,New grad; Mid; Senior,,2024-08-15,https://trueinterview.io/questions/jpmorgan-count-signals--601c589f
+Maximum Information (DA),Coding,HackerRank,Medium,Intern,,2024-07-10,https://trueinterview.io/questions/jpmorgan-maximum-information--de7bf7a4
+Maximum Factor-Two Pair Count,Coding,HackerRank,Medium,Intern,,2024-05-13,https://trueinterview.io/questions/jpmorgan-factor-two-pair-count--88b531a1
 Schedule Unit-Time Jobs for the Most Profit,Coding,,Medium,Intern; Mid,,2024-04-30,https://trueinterview.io/questions/scale-ai-unit-time-job-scheduling--aa3b4bea
 Valid Parentheses with a Follow-Up,Coding,,Medium,Intern; New grad; Mid; Senior,Software Engineer,2023-07-27,https://trueinterview.io/questions/valid-parentheses-with-follow-up
-Days to Overtake Another Coder,Coding,,Easy,Intern; New grad,,2022-09-13,https://trueinterview.io/questions/jpmorgan-days-to-overtake--1d718266
-Capitalize Each Word Initial,Coding,,Easy,Intern,,2020-10-13,https://trueinterview.io/questions/jpmorgan-capitalize-word-initials--7a0e44d1
+Days to Overtake Another Coder,Coding,HackerRank,Easy,Intern; New grad,,2022-09-13,https://trueinterview.io/questions/jpmorgan-days-to-overtake--1d718266
+Capitalize Each Word Initial,Coding,HackerRank,Easy,Intern,,2020-10-13,https://trueinterview.io/questions/jpmorgan-capitalize-word-initials--7a0e44d1
 Divisibility by Three and Five,Coding,,Easy,Intern,,2020-09-19,https://trueinterview.io/questions/jpmorgan-classify-divisibility-by-three-and-five--8ab3b100
 Reverse and Format a Sentence,Coding,,Easy,Intern,,2020-09-17,https://trueinterview.io/questions/jpmorgan-reverse-sentence-words--93b378c2
 Sudoku Solver,Coding,,Hard,Intern,,2020-09-17,https://trueinterview.io/questions/nutanix-sudoku-solver--c817f596
-Josephus Survivor with Signed Direction,Coding,,Medium,Intern,,2019-11-25,https://trueinterview.io/questions/jpmorgan-signed-josephus--09c04b9d
-Maximum k-by-k Square Sum,Coding,,Medium,Intern,,2019-11-25,https://trueinterview.io/questions/jpmorgan-maximum-k-square-sum--e3115ae9
-Election Winner,Coding,,Easy,Intern,,2019-08-07,https://trueinterview.io/questions/jpmorgan-election-winner--029525fc
-Weighted Jobs from an Encoded Test Case,Coding,,Hard,Intern,,2019-08-07,https://trueinterview.io/questions/jpmorgan-weighted-job-scheduling--ccfe81e7
-Count Training Programs in a Maximum-Value Schedule,Coding,,Medium,Intern,,2017-10-07,https://trueinterview.io/questions/jpmorgan-training-program-count--ef449799
-Count Trapped Unit Balls,Coding,,Hard,Intern,,2017-10-07,https://trueinterview.io/questions/jpmorgan-trapped-balls--2fc1c419
+Josephus Survivor with Signed Direction,Coding,HackerRank,Medium,Intern,,2019-11-25,https://trueinterview.io/questions/jpmorgan-signed-josephus--09c04b9d
+Maximum k-by-k Square Sum,Coding,HackerRank,Medium,Intern,,2019-11-25,https://trueinterview.io/questions/jpmorgan-maximum-k-square-sum--e3115ae9
+Election Winner,Coding,HackerRank,Easy,Intern,,2019-08-07,https://trueinterview.io/questions/jpmorgan-election-winner--029525fc
+Weighted Jobs from an Encoded Test Case,Coding,HackerRank,Hard,Intern,,2019-08-07,https://trueinterview.io/questions/jpmorgan-weighted-job-scheduling--ccfe81e7
+Count Training Programs in a Maximum-Value Schedule,Coding,HackerRank,Medium,Intern,,2017-10-07,https://trueinterview.io/questions/jpmorgan-training-program-count--ef449799
+Count Trapped Unit Balls,Coding,HackerRank,Hard,Intern,,2017-10-07,https://trueinterview.io/questions/jpmorgan-trapped-balls--2fc1c419

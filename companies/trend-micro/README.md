@@ -6,8 +6,8 @@
 
 3 online assessment questions reported at Trend Micro, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Change Segment Colors](https://trueinterview.io/questions/trendmicro-change-segment-colors--6ba6415c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 18, 2024 | Coding | Hard | Mid, Senior |
-| [Counting Game](https://trueinterview.io/questions/trendmicro-counting-game--3d946dd8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 18, 2024 | Coding | Medium | Intern, New grad, Mid |
-| [Find Sequences](https://trueinterview.io/questions/trendmicro-find-sequences--ff6ea409?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 18, 2024 | Coding | Medium | New grad, Mid |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Change Segment Colors](https://trueinterview.io/questions/trendmicro-change-segment-colors--6ba6415c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 18, 2024 | Coding | Hard | Mid, Senior | Codility |
+| [Counting Game](https://trueinterview.io/questions/trendmicro-counting-game--3d946dd8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 18, 2024 | Coding | Medium | Intern, New grad, Mid | Codility |
+| [Find Sequences](https://trueinterview.io/questions/trendmicro-find-sequences--ff6ea409?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 18, 2024 | Coding | Medium | New grad, Mid | Codility |

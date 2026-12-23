@@ -6,6 +6,6 @@
 
 1 online assessment question reported at QRT, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [🐘 Keep Them Apart 🦙](https://trueinterview.io/questions/qrt-keep-them-apart--3656ac25?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2, 2026 | Coding | Hard | New grad |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [🐘 Keep Them Apart 🦙](https://trueinterview.io/questions/qrt-keep-them-apart--3656ac25?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2, 2026 | Coding | Hard | New grad | HackerRank |

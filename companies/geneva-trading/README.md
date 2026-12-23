@@ -6,6 +6,6 @@
 
 1 online assessment question reported at Geneva Trading, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Operations](https://trueinterview.io/questions/wellsfargo-count-operations--a69f063f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 16, 2024 | Coding | Medium | Mid, Senior | [Wolverine Trading](../wolverine-trading/README.md), [Wells Fargo](../wells-fargo/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Operations](https://trueinterview.io/questions/wellsfargo-count-operations--a69f063f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 16, 2024 | Coding | Medium | Mid, Senior | HackerRank | [Wolverine Trading](../wolverine-trading/README.md), [Wells Fargo](../wells-fargo/README.md) |

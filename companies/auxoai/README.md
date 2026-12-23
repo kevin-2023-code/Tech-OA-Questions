@@ -6,9 +6,11 @@
 
 4 online assessment questions reported at AuxoAI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
+🆕 last 45 days: 4
+
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Medium | New grad, Mid, Senior | - | - |
-| [Largest Consistent Visiting Group](https://trueinterview.io/questions/auxoai-largest-consistent-visiting-group--901d361d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Hard | Mid, Senior | - | - |
-| [Sliding Window Median](https://trueinterview.io/questions/auxoai-sliding-window-median--9dc1b4bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Hard | Mid, Senior | - | - |
-| [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Medium | Senior | Software | [Infosys](../infosys/README.md), [LinkedIn](../linkedin/README.md) |
+| [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Medium | New grad, Mid, Senior | - | - |
+| [Largest Consistent Visiting Group](https://trueinterview.io/questions/auxoai-largest-consistent-visiting-group--901d361d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Hard | Mid, Senior | - | - |
+| [Sliding Window Median](https://trueinterview.io/questions/auxoai-sliding-window-median--9dc1b4bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Hard | Mid, Senior | - | - |
+| [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Medium | Senior | Software | [Infosys](../infosys/README.md), [LinkedIn](../linkedin/README.md) |

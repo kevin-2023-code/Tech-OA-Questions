@@ -6,9 +6,11 @@
 
 12 online assessment questions reported at Meta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
+🆕 last 45 days: 1
+
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Bank Accounts with Balance History](https://trueinterview.io/questions/meta-bank-accounts-with-balance-history--4420a445?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 19, 2026 | OOD / LLD | Medium | Mid, Senior | - | - | - |
+| [Bank Accounts with Balance History](https://trueinterview.io/questions/meta-bank-accounts-with-balance-history--4420a445?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | OOD / LLD | Medium | Mid, Senior | - | - | - |
 | [Progressive Banking System](https://trueinterview.io/questions/oa-banking-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2026 | OOD / LLD | Medium | New grad, Mid | Software Engineer | - | [Airbnb](../airbnb/README.md) |
 | [In-Memory Database with Historical Field Lookup](https://trueinterview.io/questions/meta-in-memory-database-historical-fields--3cbc698b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 7, 2026 | OOD / LLD | Hard | Mid, Senior | - | - | [Anthropic](../anthropic/README.md) |
 | [Timed Cache / Expiring Key-Value Cache](https://trueinterview.io/questions/meta-timed-cache-expiring-key-value-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 1, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | [Autodesk](../autodesk/README.md) |
@@ -19,7 +21,7 @@
 | [Design an in-memory cloud file system](https://trueinterview.io/questions/design-an-in-memory-cloud-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 11, 2026 | OOD / LLD | Medium | New grad, Senior | Software | - | - |
 | [Extend cloud file system with copy and compression](https://trueinterview.io/questions/extend-cloud-file-system-with-copy-and-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 11, 2026 | OOD / LLD | Hard | New grad | Software Engineer | - | - |
 | [Implement a versioned in-memory DB with CAS and history](https://trueinterview.io/questions/implement-a-versioned-in-memory-db-with-cas-and-history?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 11, 2026 | OOD / LLD | Hard | New grad, Mid, Senior | Backend Engineer | - | - |
-| [Minimal Board Length for Holes](https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 24, 2025 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | [Microsoft](../microsoft/README.md) |
+| [Minimal Board Length for Holes](https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 24, 2025 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | [Microsoft](../microsoft/README.md) |
 
 ## Also asked at Meta
 

@@ -6,10 +6,10 @@
 
 5 online assessment questions reported at Postman, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Large Responses](https://trueinterview.io/questions/postman-large-responses--92a61ee4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 23, 2020 | Coding | Easy | New grad, Mid | - | - |
-| [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 27, 2020 | Coding | Medium | Intern, New grad, Mid | Quantitative Finance | [Akuna Capital](../akuna-capital/README.md), [JPMorgan](../jpmorgan/README.md) |
-| [Validate IP Address](https://trueinterview.io/questions/motive-validate-ip-address--8290b844?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 27, 2020 | Coding | Medium | New grad, Mid, Senior | - | [Visa](../visa/README.md) |
-| [Without Whitespaces](https://trueinterview.io/questions/postman-without-whitespaces--5cc3bc96?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 26, 2019 | Coding | Hard | Intern | - | - |
-| [Maximum Laptop Rating in a Price Range](https://trueinterview.io/questions/postman-maximum-laptop-rating--dffe182a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 30, 2019 | Coding | Medium | Intern | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Large Responses](https://trueinterview.io/questions/postman-large-responses--92a61ee4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 23, 2020 | Coding | Easy | New grad, Mid | - | HackerRank | - |
+| [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 27, 2020 | Coding | Medium | Intern, New grad, Mid | Quantitative Finance | HackerRank | [Akuna Capital](../akuna-capital/README.md), [JPMorgan](../jpmorgan/README.md) |
+| [Validate IP Address](https://trueinterview.io/questions/motive-validate-ip-address--8290b844?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 27, 2020 | Coding | Medium | New grad, Mid, Senior | - | - | [Visa](../visa/README.md) |
+| [Without Whitespaces](https://trueinterview.io/questions/postman-without-whitespaces--5cc3bc96?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 26, 2019 | Coding | Hard | Intern | - | - | - |
+| [Maximum Laptop Rating in a Price Range](https://trueinterview.io/questions/postman-maximum-laptop-rating--dffe182a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 30, 2019 | Coding | Medium | Intern | - | HackerEarth | - |

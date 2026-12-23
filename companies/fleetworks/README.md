@@ -6,6 +6,6 @@
 
 1 online assessment question reported at FleetWorks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Top Articles by Comment Count](https://trueinterview.io/questions/fleetworks-top-articles-by-comment-count--9c9cb41b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 27, 2026 | Coding | Medium | Intern, New grad, Mid |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Top Articles by Comment Count](https://trueinterview.io/questions/fleetworks-top-articles-by-comment-count--9c9cb41b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 27, 2026 | Coding | Medium | Intern, New grad, Mid | HackerRank |

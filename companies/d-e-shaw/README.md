@@ -6,21 +6,21 @@
 
 13 online assessment questions reported at D. E. Shaw, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Lucky Tickets](https://trueinterview.io/questions/de-shaw-count-lucky-tickets--947d09a1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | Intern, New grad | - |
-| [Count Palindrome Addition Choices](https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | New grad, Mid | [Hudson River Trading](../hudson-river-trading/README.md) |
-| [Minimum Frames for Equal Chunks](https://trueinterview.io/questions/deshaw-minimum-frames-for-equal-chunks--93e0a13b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 3, 2026 | Coding | Easy | Intern | - |
-| [Non-Alternating Binary Partitions](https://trueinterview.io/questions/deshaw-non-alternating-binary-partitions--70e7d74e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 3, 2026 | Coding | Medium | Intern | - |
-| [Get Minimum Cost](https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 12, 2025 | Coding | Hard | New grad, Mid | - |
-| [Tree Points](https://trueinterview.io/questions/deshaw-tree-points--f942c23f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 12, 2025 | Coding | Hard | Mid, Senior | - |
-| [Count the Number of Incremovable Subarrays II](https://trueinterview.io/questions/deshaw-count-the-number-of-incremovable-subarrays-ii--b510a07a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2024 | Coding | Hard | Intern, New grad | - |
-| [Find Number of Interesting Pairs](https://trueinterview.io/questions/deshaw-find-number-of-interesting-pairs--4f902b50?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 10, 2024 | Coding | Medium | New grad, Mid | - |
-| [Maximum Size Subarray Sum](https://trueinterview.io/questions/deshaw-maximum-size-subarray-sum--dde65624?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 24, 2024 | Coding | Medium | Intern, New grad | - |
-| [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 20, 2024 | Coding | Medium | Intern | [Patreon](../patreon/README.md) |
-| [Array Break](https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 19, 2024 | Coding | Hard | Mid, Senior | [Atlassian](../atlassian/README.md) |
-| [Police Station 🚓](https://trueinterview.io/questions/deshaw-min-acquire-cost--d52bc467?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 6, 2024 | Coding | Hard | New grad, Mid, Senior | - |
-| [Minimum Operations to Make Array Equal 🍋](https://trueinterview.io/questions/deshaw-minimum-operations-to-make-array-equal--ab26da60?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2, 2024 | Coding | Hard | New grad | - |
+| OA question | Last reported | Format | Difficulty | Level | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Lucky Tickets](https://trueinterview.io/questions/de-shaw-count-lucky-tickets--947d09a1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | Intern, New grad | - | - |
+| [Count Palindrome Addition Choices](https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | New grad, Mid | - | [Hudson River Trading](../hudson-river-trading/README.md) |
+| [Minimum Frames for Equal Chunks](https://trueinterview.io/questions/deshaw-minimum-frames-for-equal-chunks--93e0a13b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 3, 2026 | Coding | Easy | Intern | HackerRank | - |
+| [Non-Alternating Binary Partitions](https://trueinterview.io/questions/deshaw-non-alternating-binary-partitions--70e7d74e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 3, 2026 | Coding | Medium | Intern | HackerRank | - |
+| [Get Minimum Cost](https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 12, 2025 | Coding | Hard | New grad, Mid | - | - |
+| [Tree Points](https://trueinterview.io/questions/deshaw-tree-points--f942c23f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 12, 2025 | Coding | Hard | Mid, Senior | - | - |
+| [Count the Number of Incremovable Subarrays II](https://trueinterview.io/questions/deshaw-count-the-number-of-incremovable-subarrays-ii--b510a07a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2024 | Coding | Hard | Intern, New grad | - | - |
+| [Find Number of Interesting Pairs](https://trueinterview.io/questions/deshaw-find-number-of-interesting-pairs--4f902b50?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 10, 2024 | Coding | Medium | New grad, Mid | - | - |
+| [Maximum Size Subarray Sum](https://trueinterview.io/questions/deshaw-maximum-size-subarray-sum--dde65624?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 24, 2024 | Coding | Medium | Intern, New grad | HackerRank | - |
+| [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 20, 2024 | Coding | Medium | Intern | HackerRank | [Patreon](../patreon/README.md) |
+| [Array Break](https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 19, 2024 | Coding | Hard | Mid, Senior | - | [Atlassian](../atlassian/README.md) |
+| [Police Station 🚓](https://trueinterview.io/questions/deshaw-min-acquire-cost--d52bc467?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 6, 2024 | Coding | Hard | New grad, Mid, Senior | - | - |
+| [Minimum Operations to Make Array Equal 🍋](https://trueinterview.io/questions/deshaw-minimum-operations-to-make-array-equal--ab26da60?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2, 2024 | Coding | Hard | New grad | - | - |
 
 ## Also asked at D. E. Shaw
 
@@ -28,6 +28,6 @@ Asked at D. E. Shaw in another round, or in a round the report does not name, an
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [House Robber II (Circular)](https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 24, 2026 | - | Coding | [Apple](../apple/README.md) |
+| [House Robber II (Circular)](https://trueinterview.io/questions/d-e-shaw-house-robber-ii-circular?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 24, 2026 | - | Coding | [Apple](../apple/README.md) |
 | [Smallest Number After Removing k Digits](https://trueinterview.io/questions/adobe-remove-k-digits--bbd59c55?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2026 | Onsite | Coding | [Nutanix](../nutanix/README.md) |
 | [Ways to Decode](https://trueinterview.io/questions/nutanix-ways-to-decode--23655571?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2026 | Phone screen | Coding | [JPMorgan](../jpmorgan/README.md), [Bank of America](../bank-of-america/README.md) |

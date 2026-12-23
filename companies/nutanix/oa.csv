@@ -1,12 +1,12 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Digit Changes for a Multiple of 9,Coding,,Medium,Intern,,2025-08-16,https://trueinterview.io/questions/nutanix-digit-replacement-to-make-number-divisible--2523786e
-Work Schedule,Coding,,Medium,Intern; Mid,Software Engineer,2024-10-03,https://trueinterview.io/questions/work-schedule
+Work Schedule,Coding,HackerRank,Medium,Intern; Mid,Software Engineer,2024-10-03,https://trueinterview.io/questions/work-schedule
 Minimum Operations to Sort with Rotations Then Swaps,Coding,,Hard,New grad,,2024-04-27,https://trueinterview.io/questions/bnymellon-min-operations-rotate-then-swap--6341d207
-No Adjacent Characters,Coding,,Medium,Intern; New grad,,2024-04-27,https://trueinterview.io/questions/nutanix-no-adjacent-characters--8a354d11
-Delete Even-Valued Nodes From a Linked List,Coding,,Easy,Intern,,2022-11-02,https://trueinterview.io/questions/nutanix-delete-even-valued-nodes--b0dac85f
-Maximum Value of the Last Robot,Coding,,Hard,Intern,,2021-08-24,https://trueinterview.io/questions/nutanix-robots-eliminating-nearest-neighbours--f4b3ee7c
-Minimum Time to Publish Comic Books,Coding,,Hard,Intern,,2021-08-24,https://trueinterview.io/questions/nutanix-comic-books-minimum-publishing-time--bf31dcf7
-"Flip Rows and Columns, Count Zeros",Coding,,Medium,Intern,,2021-01-15,https://trueinterview.io/questions/nutanix-binary-matrix-flip-and-count-zeros--281bad9e
+No Adjacent Characters,Coding,HackerRank,Medium,Intern; New grad,,2024-04-27,https://trueinterview.io/questions/nutanix-no-adjacent-characters--8a354d11
+Delete Even-Valued Nodes From a Linked List,Coding,HackerRank,Easy,Intern,,2022-11-02,https://trueinterview.io/questions/nutanix-delete-even-valued-nodes--b0dac85f
+Maximum Value of the Last Robot,Coding,HackerRank,Hard,Intern,,2021-08-24,https://trueinterview.io/questions/nutanix-robots-eliminating-nearest-neighbours--f4b3ee7c
+Minimum Time to Publish Comic Books,Coding,HackerRank,Hard,Intern,,2021-08-24,https://trueinterview.io/questions/nutanix-comic-books-minimum-publishing-time--bf31dcf7
+"Flip Rows and Columns, Count Zeros",Coding,HackerRank,Medium,Intern,,2021-01-15,https://trueinterview.io/questions/nutanix-binary-matrix-flip-and-count-zeros--281bad9e
 Team Tournament,Coding,,Hard,Intern,,2020-08-26,https://trueinterview.io/questions/nutanix-team-tournament--71e94f80
 Maximum Combined Distance Across Five Arrays,Coding,,Hard,Intern,,2020-08-18,https://trueinterview.io/questions/nutanix-five-array-max-distance--98fb5d9f
 Broken Calculator,Coding,,Medium,Intern,,2020-03-19,https://trueinterview.io/questions/nutanix-broken-calculator--38bba124
@@ -23,7 +23,7 @@ Every Loop in a Circular Jump Array,Coding,,Hard,Intern,,2018-11-19,https://true
 Smallest Number After Removing k Digits,Coding,,Medium,Intern; New grad; Mid,,2018-11-19,https://trueinterview.io/questions/adobe-remove-k-digits--bbd59c55
 Maximum Weight of a Binary String,Coding,,Hard,Intern,,2018-11-08,https://trueinterview.io/questions/nutanix-maximum-binary-string-weight--52f523b7
 "Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection",Coding,,Medium,New grad; Mid; Senior,Software Engineer,2018-10-15,https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection
-Office to Home Walk,Coding,,Hard,Intern,,2018-09-26,https://trueinterview.io/questions/nutanix-office-to-home-walk--c7a9ab0f
+Office to Home Walk,Coding,HackerRank,Hard,Intern,,2018-09-26,https://trueinterview.io/questions/nutanix-office-to-home-walk--c7a9ab0f
 Count inversions in a permutation,Coding,,Medium,New grad,Quantitative Finance,2018-08-17,https://trueinterview.io/questions/count-inversions-in-a-permutation
 Count Undominated Points,Coding,,Medium,Intern,,2017-09-17,https://trueinterview.io/questions/nutanix-count-undominated-points--694a1459
 Minimum Starting Points to Cross a Grid,Coding,,Hard,Intern,,2017-09-17,https://trueinterview.io/questions/nutanix-minimum-positive-points-to-reach-destination--5d0b513d

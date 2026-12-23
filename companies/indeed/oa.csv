@@ -1,15 +1,15 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Subarray Sum Equals K,Coding,,Medium,Intern; New grad; Mid; Senior; Staff+,Software Engineer,2022-03-08,https://trueinterview.io/questions/subarray-sum-equals-k
-Possible Timer Intervals with One Wrong Reading,Coding,,Hard,New grad,,2019-06-08,https://trueinterview.io/questions/indeed-timer-intervals-one-wrong-reading--a03fd7b4
-Bleeding Ink,Coding,,Medium,Intern; New grad,,2019-03-27,https://trueinterview.io/questions/indeed-bleeding-ink--91d635a8
-Cheapest Visiting Order with Prerequisites,Coding,,Hard,Mid; Senior,,2019-03-23,https://trueinterview.io/questions/indeed-ordered-visit-min-cost--7e04d892
-Most Books Within a Budget,Coding,,Medium,New grad,,2018-10-16,https://trueinterview.io/questions/indeed-budget-shopping-most-books--89aa8c4b
-Odd or Even Card Game Winner,Coding,,Easy,New grad; Mid,,2018-10-16,https://trueinterview.io/questions/indeed-odd-even-card-winner--251cd8d8
-Modify Array,Coding,,Hard,Mid; Senior,Software Engineer,2018-08-29,https://trueinterview.io/questions/paypal-modify-array
-Company Score with Manager Caps,Coding,,Hard,New grad,,2017-10-03,https://trueinterview.io/questions/indeed-manager-capped-company-score--97bd1bd6
-Maximum Consecutive Sum Within a Threshold,Coding,,Medium,New grad,,2016-11-22,https://trueinterview.io/questions/indeed-maximum-consecutive-sum-within-threshold--2490b95e
-Count Integers Covered by Merged Intervals,Coding,,Easy,New grad,,2016-10-24,https://trueinterview.io/questions/indeed-covered-integer-count-after-merging--fbd6a69b
-Calculating Quantiles,Coding,,Medium,Intern; New grad,,2016-10-02,https://trueinterview.io/questions/indeed-calculating-quantiles--16384d7b
-Fewest Pointer Changes to Make Every Node Good,Coding,,Hard,New grad,,2015-11-10,https://trueinterview.io/questions/indeed-good-node-pointer-changes--69b01269
-Most Money from One Stock Trade,Coding,,Medium,New grad,,2015-10-22,https://trueinterview.io/questions/indeed-stock-trade-whole-shares--54c0edef
+Possible Timer Intervals with One Wrong Reading,Coding,Karat,Hard,New grad,,2019-06-08,https://trueinterview.io/questions/indeed-timer-intervals-one-wrong-reading--a03fd7b4
+Bleeding Ink,Coding,Karat,Medium,Intern; New grad,,2019-03-27,https://trueinterview.io/questions/indeed-bleeding-ink--91d635a8
+Cheapest Visiting Order with Prerequisites,Coding,Karat,Hard,Mid; Senior,,2019-03-23,https://trueinterview.io/questions/indeed-ordered-visit-min-cost--7e04d892
+Most Books Within a Budget,Coding,Karat,Medium,New grad,,2018-10-16,https://trueinterview.io/questions/indeed-budget-shopping-most-books--89aa8c4b
+Odd or Even Card Game Winner,Coding,Karat,Easy,New grad; Mid,,2018-10-16,https://trueinterview.io/questions/indeed-odd-even-card-winner--251cd8d8
+Modify Array,Coding,HackerRank,Hard,Mid; Senior,Software Engineer,2018-08-29,https://trueinterview.io/questions/paypal-modify-array
+Company Score with Manager Caps,Coding,Karat,Hard,New grad,,2017-10-03,https://trueinterview.io/questions/indeed-manager-capped-company-score--97bd1bd6
+Maximum Consecutive Sum Within a Threshold,Coding,Karat,Medium,New grad,,2016-11-22,https://trueinterview.io/questions/indeed-maximum-consecutive-sum-within-threshold--2490b95e
+Count Integers Covered by Merged Intervals,Coding,Karat,Easy,New grad,,2016-10-24,https://trueinterview.io/questions/indeed-covered-integer-count-after-merging--fbd6a69b
+Calculating Quantiles,Coding,Karat,Medium,Intern; New grad,,2016-10-02,https://trueinterview.io/questions/indeed-calculating-quantiles--16384d7b
+Fewest Pointer Changes to Make Every Node Good,Coding,Karat,Hard,New grad,,2015-11-10,https://trueinterview.io/questions/indeed-good-node-pointer-changes--69b01269
+Most Money from One Stock Trade,Coding,Karat,Medium,New grad,,2015-10-22,https://trueinterview.io/questions/indeed-stock-trade-whole-shares--54c0edef
 Valid Parentheses with a Follow-Up,Coding,,Medium,Intern; New grad; Mid; Senior,Software Engineer,2014-09-19,https://trueinterview.io/questions/valid-parentheses-with-follow-up

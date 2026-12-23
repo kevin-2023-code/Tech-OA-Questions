@@ -6,6 +6,6 @@
 
 1 online assessment question reported at Canva, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2025 | Coding | Medium | Mid | Software Engineer | [Adyen](../adyen/README.md), [Microsoft](../microsoft/README.md), [Salesforce](../salesforce/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2025 | Coding | Medium | Mid | Software Engineer | HackerRank | [Adyen](../adyen/README.md), [Microsoft](../microsoft/README.md), [Salesforce](../salesforce/README.md) |

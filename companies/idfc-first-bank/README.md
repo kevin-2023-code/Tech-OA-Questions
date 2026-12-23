@@ -6,13 +6,13 @@
 
 5 online assessment questions reported at IDFC First Bank, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Minimum Cake Cuts](https://trueinterview.io/questions/idfc-minimum-cake-cuts--5641a59d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 18, 2026 | Coding | Medium | New grad |
-| [Smallest Adjacent Concatenation](https://trueinterview.io/questions/idfc-smallest-adjacent-concatenation--6ccce090?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 18, 2026 | Coding | Easy | New grad |
-| [Special Binary String](https://trueinterview.io/questions/idfc-special-binary-string--38e71349?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 1, 2026 | Coding | Hard | New grad, Mid, Senior |
-| [Find Consecutive Integer Sequences](https://trueinterview.io/questions/idfc-find-consecutive-integer-sequences--5eff5d65?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2025 | Coding | Medium | New grad, Mid |
-| [Maximum Profit from Ticket Bundles](https://trueinterview.io/questions/idfc-maximum-profit-from-ticket-bundles--bc82613f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2025 | Coding | Medium | New grad, Mid, Senior |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Minimum Cake Cuts](https://trueinterview.io/questions/idfc-minimum-cake-cuts--5641a59d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 18, 2026 | Coding | Medium | New grad | - |
+| [Smallest Adjacent Concatenation](https://trueinterview.io/questions/idfc-smallest-adjacent-concatenation--6ccce090?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 18, 2026 | Coding | Easy | New grad | - |
+| [Special Binary String](https://trueinterview.io/questions/idfc-special-binary-string--38e71349?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 1, 2026 | Coding | Hard | New grad, Mid, Senior | HackerRank |
+| [Find Consecutive Integer Sequences](https://trueinterview.io/questions/idfc-find-consecutive-integer-sequences--5eff5d65?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2025 | Coding | Medium | New grad, Mid | - |
+| [Maximum Profit from Ticket Bundles](https://trueinterview.io/questions/idfc-maximum-profit-from-ticket-bundles--bc82613f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2025 | Coding | Medium | New grad, Mid, Senior | - |
 
 ## Also asked at IDFC First Bank
 

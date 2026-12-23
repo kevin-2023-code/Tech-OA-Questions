@@ -6,17 +6,17 @@
 
 9 online assessment questions reported at Chubb, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Pairs with K Divisible Values in the Interval](https://trueinterview.io/questions/chubb-count-valid-divisible-interval-pairs--08793a5b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 19, 2026 | Coding | Hard | New grad | - | - |
-| [Max Element Indexes After Rotations](https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 19, 2026 | Coding | Medium | Intern, New grad | - | [Snowflake](../snowflake/README.md) |
-| [Minimize the Maximum Array Element](https://trueinterview.io/questions/chubb-minimize-maximum-array-element--f377d816?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 19, 2026 | Coding | Hard | New grad | - | - |
-| [Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes](https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 19, 2026 | Coding | Medium | Intern, New grad | Software Engineer | [Goldman Sachs](../goldman-sachs/README.md) |
-| [Flat JSON Value Differences](https://trueinterview.io/questions/chubb-flat-json-value-differences--b2dbffd3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Easy | New grad | - | - |
-| [Maximum Student-Teacher Distance](https://trueinterview.io/questions/chubb-maximum-student-teacher-distance--aecc1e2e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Easy | New grad | - | - |
-| [Minimum Last-Element Relocations](https://trueinterview.io/questions/chubb-minimum-last-element-relocations--c08a4086?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Medium | New grad | - | - |
-| [Modified Knapsack Problem](https://trueinterview.io/questions/snowflake-modified-knapsack-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Medium | New grad | Software Engineer | - |
-| [How Many Sentences? 🌿](https://trueinterview.io/questions/zscaler-count-sentences--9e699f86?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2026 | Coding | Medium | Intern, Mid | - | [Zscaler](../zscaler/README.md), [Atlassian](../atlassian/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Pairs with K Divisible Values in the Interval](https://trueinterview.io/questions/chubb-count-valid-divisible-interval-pairs--08793a5b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 19, 2026 | Coding | Hard | New grad | - | - | - |
+| [Max Element Indexes After Rotations](https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 19, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | [Snowflake](../snowflake/README.md) |
+| [Minimize the Maximum Array Element](https://trueinterview.io/questions/chubb-minimize-maximum-array-element--f377d816?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 19, 2026 | Coding | Hard | New grad | - | - | - |
+| [Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes](https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 19, 2026 | Coding | Medium | Intern, New grad | Software Engineer | HackerRank | [Goldman Sachs](../goldman-sachs/README.md) |
+| [Flat JSON Value Differences](https://trueinterview.io/questions/chubb-flat-json-value-differences--b2dbffd3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Easy | New grad | - | - | - |
+| [Maximum Student-Teacher Distance](https://trueinterview.io/questions/chubb-maximum-student-teacher-distance--aecc1e2e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Easy | New grad | - | - | - |
+| [Minimum Last-Element Relocations](https://trueinterview.io/questions/chubb-minimum-last-element-relocations--c08a4086?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Medium | New grad | - | - | - |
+| [Modified Knapsack Problem](https://trueinterview.io/questions/snowflake-modified-knapsack-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
+| [How Many Sentences? 🌿](https://trueinterview.io/questions/zscaler-count-sentences--9e699f86?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2026 | Coding | Medium | Intern, Mid | - | HackerRank | [Zscaler](../zscaler/README.md), [Atlassian](../atlassian/README.md) |
 
 ## Also asked at Chubb
 

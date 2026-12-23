@@ -6,25 +6,27 @@
 
 17 online assessment questions reported at Snowflake, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Safest Shortest Path Through a Grid](https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard | Mid, Senior | - | - |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | OOD / LLD | Hard | New grad, Mid, Senior, Staff+ | Software Engineer | [Arista](../arista/README.md) |
-| [Minimum Distance Between People and Cakes](https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Easy | Mid | Software Engineer | - |
-| [Minimum Node Deletions to Limit N-ary Tree Height](https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Hard | Intern, Mid | Software Engineer | - |
-| [Optimal Transfer](https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 12, 2026 | Coding | Hard | Intern | - | [Microsoft](../microsoft/README.md), [Visa](../visa/README.md), [Superhuman](../superhuman/README.md) |
-| [Wiki Page Shortest-Click Path](https://trueinterview.io/questions/wiki-page-shortest-path?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 4, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - |
-| [Minimum Height](https://trueinterview.io/questions/snowflake-minimum-height--9e5a1b1f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 1, 2026 | Coding | Hard | Intern | Software | - |
-| [Vowel Substring](https://trueinterview.io/questions/snowflake-vowel-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 29, 2026 | Coding | Easy | Intern | Software Engineer | - |
-| [Drawing Edge](https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 11, 2026 | Coding | Medium | Intern | - | [WeRide](../weride/README.md), [IBM](../ibm/README.md) |
-| [Max Element Indexes After Rotations](https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 1, 2026 | Coding | Medium | Intern, New grad | - | [Chubb](../chubb/README.md) |
-| [Unequal Elements](https://trueinterview.io/questions/unequal-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2025 | Coding | Medium | New grad | Software Engineer | - |
-| [Vowels Substring](https://trueinterview.io/questions/vowels-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2025 | Coding | Medium | New grad | Software Engineer | - |
-| [Work Schedule](https://trueinterview.io/questions/work-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2025 | Coding | Medium | Intern, Mid | Software Engineer | [Nutanix](../nutanix/README.md) |
-| [Minimum Value Weight](https://trueinterview.io/questions/snowflake-minimum-value-weight?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 11, 2025 | Coding | Medium | New grad | Software Engineer | - |
-| [Get Perfect Pairs Count](https://trueinterview.io/questions/salesforce-get-perfect-pairs-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 12, 2024 | Coding | Medium | Mid, Senior | Software Engineer | [Adyen](../adyen/README.md), [Salesforce](../salesforce/README.md) |
-| [Maximum Order Volume](https://trueinterview.io/questions/snowflake-maximum-order-volume?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
-| [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Software Engineer | [Uber](../uber/README.md), [Citadel](../citadel/README.md), [Two Sigma](../two-sigma/README.md) |
+🆕 last 45 days: 1
+
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Safest Shortest Path Through a Grid](https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard | Mid, Senior | - | - | - |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | OOD / LLD | Hard | New grad, Mid, Senior, Staff+ | Software Engineer | - | [Arista](../arista/README.md) |
+| [Minimum Distance Between People and Cakes](https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Easy | Mid | Software Engineer | - | - |
+| [Minimum Node Deletions to Limit N-ary Tree Height](https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Hard | Intern, Mid | Software Engineer | - | - |
+| [Optimal Transfer](https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 12, 2026 | Coding | Hard | Intern | - | HackerRank | [Microsoft](../microsoft/README.md), [Visa](../visa/README.md), [Superhuman](../superhuman/README.md) |
+| [Wiki Page Shortest-Click Path](https://trueinterview.io/questions/wiki-page-shortest-path?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 4, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
+| [Minimum Height](https://trueinterview.io/questions/snowflake-minimum-height--9e5a1b1f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 1, 2026 | Coding | Hard | Intern | Software | - | - |
+| [Vowel Substring](https://trueinterview.io/questions/snowflake-vowel-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 29, 2026 | Coding | Easy | Intern | Software Engineer | HackerRank | - |
+| [Drawing Edge](https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 11, 2026 | Coding | Medium | Intern | - | - | [WeRide](../weride/README.md), [IBM](../ibm/README.md) |
+| [Max Element Indexes After Rotations](https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 1, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | [Chubb](../chubb/README.md) |
+| [Unequal Elements](https://trueinterview.io/questions/unequal-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2025 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
+| [Vowels Substring](https://trueinterview.io/questions/vowels-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2025 | Coding | Medium | New grad | Software Engineer | - | - |
+| [Work Schedule](https://trueinterview.io/questions/work-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2025 | Coding | Medium | Intern, Mid | Software Engineer | HackerRank | [Nutanix](../nutanix/README.md) |
+| [Minimum Value Weight](https://trueinterview.io/questions/snowflake-minimum-value-weight?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 11, 2025 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
+| [Get Perfect Pairs Count](https://trueinterview.io/questions/salesforce-get-perfect-pairs-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 12, 2024 | Coding | Medium | Mid, Senior | Software Engineer | HackerRank | [Adyen](../adyen/README.md), [Salesforce](../salesforce/README.md) |
+| [Maximum Order Volume](https://trueinterview.io/questions/snowflake-maximum-order-volume?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
+| [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Software Engineer | - | [Uber](../uber/README.md), [Citadel](../citadel/README.md), [Two Sigma](../two-sigma/README.md) |
 
 ## Also asked at Snowflake
 

@@ -6,8 +6,8 @@
 
 3 online assessment questions reported at Belvedere Trading, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- |
-| [Daily Settlement for Long and Short Positions](https://trueinterview.io/questions/belvedere-trading-daily-settlement-long-and-short--1a47c104?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Medium | New grad, Mid |
-| [Minimum Amount](https://trueinterview.io/questions/belvedere-trading-minimum-amount--1eb9b84e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Medium | New grad, Mid |
-| [Realized PnL with Oldest Inventory First](https://trueinterview.io/questions/belvedere-trading-realized-pnl-oldest-inventory-first--9605dc36?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Medium | Mid, Senior |
+| OA question | Last reported | Format | Difficulty | Level | Platform |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Daily Settlement for Long and Short Positions](https://trueinterview.io/questions/belvedere-trading-daily-settlement-long-and-short--1a47c104?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Medium | New grad, Mid | HackerRank |
+| [Minimum Amount](https://trueinterview.io/questions/belvedere-trading-minimum-amount--1eb9b84e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Medium | New grad, Mid | HackerRank |
+| [Realized PnL with Oldest Inventory First](https://trueinterview.io/questions/belvedere-trading-realized-pnl-oldest-inventory-first--9605dc36?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Medium | Mid, Senior | HackerRank |

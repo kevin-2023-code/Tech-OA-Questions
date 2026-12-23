@@ -6,22 +6,24 @@
 
 17 online assessment questions reported at Rubrik, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Delete and Freeze Game](https://trueinterview.io/questions/rubrik-delete-and-freeze-game--d75ccd7a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Hard | Intern | - | - |
-| [Delete K Subsets for Maximum Score](https://trueinterview.io/questions/rubrik-delete-k-subsets-maximum-score--6a73ab42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Hard | Intern | - | - |
-| [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium | Intern | Software Engineer | [Moveworks](../moveworks/README.md) |
-| [Maximum Group Size by Overlapping Work Intervals (Connectivity via Overlap Paths)](https://trueinterview.io/questions/rubrik-maximum-group-size-by-overlapping-work-intervals-connectivity-via?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2026 | Coding | Medium | New grad | Software Engineer | - |
-| [Validate BFS Order on a Tree Built from Two Parent Vectors](https://trueinterview.io/questions/rubrik-validate-bfs-order-on-a-tree-built-from-two-parent-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2026 | Coding | Hard | New grad | Software Engineer | - |
-| [Get Minimum Operations](https://trueinterview.io/questions/rubrik-get-minimum-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - |
-| [Energy Crisis](https://trueinterview.io/questions/rubrik-energy-crisis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - |
-| [Mike and Gems](https://trueinterview.io/questions/rubrik-mike-and-gems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
-| [Salvage Humankind](https://trueinterview.io/questions/rubrik-salvage-humankind?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Hard | Senior, Staff+ | Software Engineer | - |
-| [Redistribute Megaseeds](https://trueinterview.io/questions/rubrik-redistribute-megaseeds?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - |
-| [Save the Universe](https://trueinterview.io/questions/rubrik-save-the-universe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - |
-| [Bitonic Partitioning](https://trueinterview.io/questions/rubrik-bitonic-partitioning?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - |
-| [Chain Merge](https://trueinterview.io/questions/rubrik-chain-merge?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - |
-| [Unaligned Dedupe](https://trueinterview.io/questions/rubrik-unaligned-dedupe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2024 | Coding | Hard | New grad, Mid, Senior | Software Engineer | - |
-| [Doing Smart Work](https://trueinterview.io/questions/rubrik-doing-smart-work?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 20, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
-| [Friendship String](https://trueinterview.io/questions/rubrik-friendship-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 20, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - |
-| [Maximize Happiness](https://trueinterview.io/questions/rubrik-maximize-happiness?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 20, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - |
+🆕 last 45 days: 3
+
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Delete and Freeze Game](https://trueinterview.io/questions/rubrik-delete-and-freeze-game--d75ccd7a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Hard | Intern | - | HackerRank | - |
+| [Delete K Subsets for Maximum Score](https://trueinterview.io/questions/rubrik-delete-k-subsets-maximum-score--6a73ab42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Hard | Intern | - | HackerRank | - |
+| [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Medium | Intern | Software Engineer | - | [Moveworks](../moveworks/README.md) |
+| [Maximum Group Size by Overlapping Work Intervals (Connectivity via Overlap Paths)](https://trueinterview.io/questions/rubrik-maximum-group-size-by-overlapping-work-intervals-connectivity-via?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
+| [Validate BFS Order on a Tree Built from Two Parent Vectors](https://trueinterview.io/questions/rubrik-validate-bfs-order-on-a-tree-built-from-two-parent-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2026 | Coding | Hard | New grad | Software Engineer | - | - |
+| [Get Minimum Operations](https://trueinterview.io/questions/rubrik-get-minimum-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |
+| [Energy Crisis](https://trueinterview.io/questions/rubrik-energy-crisis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |
+| [Mike and Gems](https://trueinterview.io/questions/rubrik-mike-and-gems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | - |
+| [Salvage Humankind](https://trueinterview.io/questions/rubrik-salvage-humankind?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Hard | Senior, Staff+ | Software Engineer | HackerRank | - |
+| [Redistribute Megaseeds](https://trueinterview.io/questions/rubrik-redistribute-megaseeds?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |
+| [Save the Universe](https://trueinterview.io/questions/rubrik-save-the-universe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |
+| [Bitonic Partitioning](https://trueinterview.io/questions/rubrik-bitonic-partitioning?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |
+| [Chain Merge](https://trueinterview.io/questions/rubrik-chain-merge?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |
+| [Unaligned Dedupe](https://trueinterview.io/questions/rubrik-unaligned-dedupe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2024 | Coding | Hard | New grad, Mid, Senior | Software Engineer | HackerRank | - |
+| [Doing Smart Work](https://trueinterview.io/questions/rubrik-doing-smart-work?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 20, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | - |
+| [Friendship String](https://trueinterview.io/questions/rubrik-friendship-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 20, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |
+| [Maximize Happiness](https://trueinterview.io/questions/rubrik-maximize-happiness?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 20, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |

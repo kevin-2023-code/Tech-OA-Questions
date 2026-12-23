@@ -24,11 +24,11 @@
 | [Order Latency Summary Statistics](https://trueinterview.io/questions/hrt-order-latency-summary-statistics--a29a625f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 10, 2022 | SQL | Medium | Intern | - | - | - |
 | [Fewest Increments to Make Every Value Unique](https://trueinterview.io/questions/hrt-fewest-increments-to-unique-values--c6342bfb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 25, 2022 | Coding | Medium | New grad, Mid, Senior | - | - | - |
 | [Most Value from At Most Two Projects](https://trueinterview.io/questions/hrt-most-value-from-two-projects--20bfed84?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 25, 2022 | Coding | Hard | Mid, Senior | - | - | - |
-| [Fewest Flips to Split a Binary String into Blocks](https://trueinterview.io/questions/hrt-fewest-flips-binary-string-blocks--d31167c5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 1, 2022 | Coding | Medium | Intern, New grad | - | - | - |
-| [Maximum Sum of a k-Node Downward Path](https://trueinterview.io/questions/hrt-max-sum-k-node-downward-path--1ffd1147?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2021 | Coding | Hard | New grad, Mid, Senior | - | - | - |
+| [Fewest Flips to Split a Binary String into Blocks](https://trueinterview.io/questions/hrt-fewest-flips-binary-string-blocks--d31167c5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 1, 2022 | Coding | Medium | Intern, New grad | - | HackerRank | - |
+| [Maximum Sum of a k-Node Downward Path](https://trueinterview.io/questions/hrt-max-sum-k-node-downward-path--1ffd1147?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2021 | Coding | Hard | New grad, Mid, Senior | - | Codility | - |
 | [Remove All Adjacent Duplicates in String Repeatedly](https://trueinterview.io/questions/meta-remove-all-adjacent-duplicates-in-string-repeatedly?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2021 | Coding | Medium | Mid, Senior | - | - | - |
 | [Longest Alternating a/b Path in a Tree](https://trueinterview.io/questions/hrt-longest-alternating-ab-tree-path--0601dac5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Hard | New grad | - | - | - |
-| [Remove AB and CD Pairs](https://trueinterview.io/questions/hrt-remove-ab-and-cd-pairs--9f921ddf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Medium | New grad | - | - | - |
+| [Remove AB and CD Pairs](https://trueinterview.io/questions/hrt-remove-ab-and-cd-pairs--9f921ddf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Medium | New grad | - | HackerEarth | - |
 
 ## Also asked at Hudson River Trading
 

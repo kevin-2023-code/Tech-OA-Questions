@@ -6,6 +6,6 @@
 
 1 online assessment question reported at Old Mission, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merging Palindromes](https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 14, 2024 | Coding | Medium | Intern | [Atlassian](../atlassian/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Merging Palindromes](https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 14, 2024 | Coding | Medium | Intern | HackerRank | [Atlassian](../atlassian/README.md) |

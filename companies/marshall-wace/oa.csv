@@ -4,17 +4,17 @@ Shortest Subarray Covering an Integer Range,Coding,,Medium,New grad,,2025-10-01,
 Maximum Events in a 60-Second Window,Coding,,Easy,New grad; Mid; Senior,,2025-08-13,https://trueinterview.io/questions/marshall-wace-sixty-second-event-window--4f6e4b61
 Successful Logins from Multiple Countries,SQL,,Easy,New grad; Mid; Senior,,2025-08-13,https://trueinterview.io/questions/marshall-wace-successful-logins-multiple-countries--88c9c5d0
 Shortest String After Erasing Equal Pairs,Coding,,Hard,New grad,,2024-11-10,https://trueinterview.io/questions/marshall-wace-smallest-pair-erasure-string--d64ac495
-Count Distinct Tags in a Fixed-Radius Circle (Practice Reconstruction),Coding,,Easy,New grad; Mid; Senior,,2024-04-23,https://trueinterview.io/questions/marshall-wace-fixed-radius-distinct-tags--4ea8f7e3
-Generate Unique Company Email Addresses,Coding,,Easy,Intern; New grad,,2024-04-23,https://trueinterview.io/questions/marshall-wace-company-email-addresses--d416809b
-Reconstruct a Two-Row Binary Matrix,Coding,,Medium,New grad; Mid; Senior,,2024-04-23,https://trueinterview.io/questions/marshall-wace-two-row-binary-matrix--8144ce13
+Count Distinct Tags in a Fixed-Radius Circle (Practice Reconstruction),Coding,Codility,Easy,New grad; Mid; Senior,,2024-04-23,https://trueinterview.io/questions/marshall-wace-fixed-radius-distinct-tags--4ea8f7e3
+Generate Unique Company Email Addresses,Coding,Codility,Easy,Intern; New grad,,2024-04-23,https://trueinterview.io/questions/marshall-wace-company-email-addresses--d416809b
+Reconstruct a Two-Row Binary Matrix,Coding,Codility,Medium,New grad; Mid; Senior,,2024-04-23,https://trueinterview.io/questions/marshall-wace-two-row-binary-matrix--8144ce13
 Largest Palindromic Number from Available Digits,Coding,,Medium,Intern; New grad,,2024-01-14,https://trueinterview.io/questions/marshall-wace-largest-palindromic-number--75d8ee60
-Count Soldiers with a Next-Rank Superior,Coding,,Easy,Intern; New grad,,2023-02-19,https://trueinterview.io/questions/marshall-wace-soldiers-next-rank--1748897f
-Maximum Unique-Tagged Points in an Origin-Centred Circle,Coding,,Medium,Intern; New grad,,2023-02-19,https://trueinterview.io/questions/marshall-wace-unique-tags-circle--41b71cd6
+Count Soldiers with a Next-Rank Superior,Coding,Codility,Easy,Intern; New grad,,2023-02-19,https://trueinterview.io/questions/marshall-wace-soldiers-next-rank--1748897f
+Maximum Unique-Tagged Points in an Origin-Centred Circle,Coding,Codility,Medium,Intern; New grad,,2023-02-19,https://trueinterview.io/questions/marshall-wace-unique-tags-circle--41b71cd6
 Minimum Initial Balances for Ordered Bank Transfers,Coding,,Medium,New grad,,2022-09-07,https://trueinterview.io/questions/marshall-wace-minimum-initial-bank-balances--ef3b4c22
 Move a Package through Overlapping Crane Reaches,Coding,,Medium,New grad,,2022-09-07,https://trueinterview.io/questions/marshall-wace-crane-reachability--670501ae
 Seconds Until Graph Vertices Stop Disappearing,Coding,,Medium,New grad,,2022-09-07,https://trueinterview.io/questions/marshall-wace-graph-pruning-seconds--c79423fe
-Construct Distinct Integers Summing to Zero,Coding,,Easy,New grad; Mid,,2021-02-09,https://trueinterview.io/questions/marshall-wace-distinct-zero-sum-array--337323e2
-Count Sunk and Damaged Battleships (Practice Reconstruction),Coding,,Medium,New grad; Mid,,2021-02-09,https://trueinterview.io/questions/marshall-wace-battleship-reconstruction--34eeccfa
-Minimum Deletions to Make Every Letter Count Even,Coding,,Easy,Intern; New grad,,2021-02-09,https://trueinterview.io/questions/marshall-wace-even-letter-deletions--f80b2999
-Maximum Apples from Two Disjoint Fixed-Length Segments,Coding,,Medium,New grad,,2019-10-17,https://trueinterview.io/questions/marshall-wace-two-apple-segments--442b937e
-Minimum Winning Rounds with Limited All-In Bets,Coding,,Hard,New grad,,2019-10-17,https://trueinterview.io/questions/marshall-wace-limited-all-in-rounds--ca302ec8
+Construct Distinct Integers Summing to Zero,Coding,Codility,Easy,New grad; Mid,,2021-02-09,https://trueinterview.io/questions/marshall-wace-distinct-zero-sum-array--337323e2
+Count Sunk and Damaged Battleships (Practice Reconstruction),Coding,Codility,Medium,New grad; Mid,,2021-02-09,https://trueinterview.io/questions/marshall-wace-battleship-reconstruction--34eeccfa
+Minimum Deletions to Make Every Letter Count Even,Coding,Codility,Easy,Intern; New grad,,2021-02-09,https://trueinterview.io/questions/marshall-wace-even-letter-deletions--f80b2999
+Maximum Apples from Two Disjoint Fixed-Length Segments,Coding,Codility,Medium,New grad,,2019-10-17,https://trueinterview.io/questions/marshall-wace-two-apple-segments--442b937e
+Minimum Winning Rounds with Limited All-In Bets,Coding,Codility,Hard,New grad,,2019-10-17,https://trueinterview.io/questions/marshall-wace-limited-all-in-rounds--ca302ec8

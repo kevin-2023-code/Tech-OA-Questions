@@ -6,14 +6,16 @@
 
 8 online assessment questions reported at PayPal, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
+🆕 last 45 days: 2
+
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Per-Domain Request Limiter](https://trueinterview.io/questions/expedia-domain-request-limiter--07ab1281?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 20, 2026 | Coding | Medium | Intern | - | - | [Expedia](../expedia/README.md) |
-| [Total Cost Against the Lowest Earlier Price](https://trueinterview.io/questions/paypal-prefix-minimum-cost-sum--b94e1c15?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 20, 2026 | Coding | Easy | Intern | - | - | - |
-| [Items Purchase (For Java Backend Engineer)](https://trueinterview.io/questions/paypal-items-purchase-for-java-backend-engineer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
-| [Modify Array](https://trueinterview.io/questions/paypal-modify-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 17, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - | [Atlassian](../atlassian/README.md), [Indeed](../indeed/README.md) |
-| [Count User Logins (Singapore)](https://trueinterview.io/questions/paypal-count-user-logins-singapore?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 26, 2024 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
-| [Similar Password (Singapore)](https://trueinterview.io/questions/paypal-similar-password-singapore?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 26, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
+| [Per-Domain Request Limiter](https://trueinterview.io/questions/expedia-domain-request-limiter--07ab1281?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | Coding | Medium | Intern | - | HackerRank | [Expedia](../expedia/README.md) |
+| [Total Cost Against the Lowest Earlier Price](https://trueinterview.io/questions/paypal-prefix-minimum-cost-sum--b94e1c15?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | Coding | Easy | Intern | - | - | - |
+| [Items Purchase (For Java Backend Engineer)](https://trueinterview.io/questions/paypal-items-purchase-for-java-backend-engineer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | - |
+| [Modify Array](https://trueinterview.io/questions/paypal-modify-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 17, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | [Atlassian](../atlassian/README.md), [Indeed](../indeed/README.md) |
+| [Count User Logins (Singapore)](https://trueinterview.io/questions/paypal-count-user-logins-singapore?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 26, 2024 | Coding | Medium | New grad, Mid | Software Engineer | HackerRank | - |
+| [Similar Password (Singapore)](https://trueinterview.io/questions/paypal-similar-password-singapore?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 26, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | - |
 | [Floor Progress Tracking with School and Hospital Classes](https://trueinterview.io/questions/building-interface-school-hospital?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | OOD / LLD | Medium | New grad, Mid | Software Engineer | - | - |
 | [Interactive Shopping Cart Component with Totals](https://trueinterview.io/questions/react-shopping-cart?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad | Frontend Engineer | HackerRank | - |
 

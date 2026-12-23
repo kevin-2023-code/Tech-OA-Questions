@@ -6,7 +6,9 @@
 
 2 online assessment questions reported at Typesafe AI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
+🆕 last 45 days: 2
+
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Basic Calculator I / II](https://trueinterview.io/questions/basic-calculator-i-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 23, 2026 | Coding | Medium | Mid, Senior, Staff+ | Software Engineer | - |
-| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 23, 2026 | OOD / LLD | Medium | New grad, Mid, Senior, Staff+ | - | [Microsoft](../microsoft/README.md) |
+| [Basic Calculator I / II](https://trueinterview.io/questions/basic-calculator-i-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 23, 2026 | Coding | Medium | Mid, Senior, Staff+ | Software Engineer | - |
+| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 23, 2026 | OOD / LLD | Medium | New grad, Mid, Senior, Staff+ | - | [Microsoft](../microsoft/README.md) |

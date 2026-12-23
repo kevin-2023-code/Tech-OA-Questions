@@ -5,7 +5,6 @@ Check Whether Two Words Are Case-Insensitive Anagrams,Coding,,Easy,New grad,Soft
 Compute buffet revenue with capacity and waiting,Coding,,Hard,New grad; Mid,Software Engineer,2026-09-16,https://trueinterview.io/questions/compute-buffet-revenue-with-capacity-and-waiting
 Filter Duplicates While Preserving Order,Coding,,Easy,New grad,Software Engineer,2026-09-16,https://trueinterview.io/questions/upstart-filter-duplicates-while-preserving-order
 Scale Ingredient Quantities,Coding,,Easy,New grad,Software Engineer,2026-09-16,https://trueinterview.io/questions/upstart-scale-ingredient-quantities
-Ordered Deduplication,Coding,,Easy,New grad,Software Engineer,2026-09,https://trueinterview.io/questions/ordered-deduplication
 Compute File Size on Disk,Coding,,Easy,Mid,Software Engineer,2026-08-11,https://trueinterview.io/questions/upstart-compute-file-size-on-disk
 Decrypt a Double-Substitution Cipher,Coding,,Medium,Mid,Software Engineer,2026-08-11,https://trueinterview.io/questions/upstart-decrypt-a-double-substitution-cipher
 Possible ABO Parent Genotypes,Coding,,Medium,Mid,Software Engineer,2026-08-11,https://trueinterview.io/questions/upstart-possible-abo-parent-genotypes
@@ -24,3 +23,4 @@ Extract disallowed URLs for bot user agents,Coding,,Medium,Intern; New grad; Mid
 Solve Reported Coding Problems,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-04-05,https://trueinterview.io/questions/solve-reported-oa-coding-problems
 Decode an anagram sentence using vocabulary constraints,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-03-07,https://trueinterview.io/questions/decode-an-anagram-sentence-using-vocabulary-constraints
 Solve Remembered Coding Tasks,Coding,,Medium,Intern; New grad; Mid,Software Engineer,2026-01-20,https://trueinterview.io/questions/solve-remembered-oa-coding-tasks
+Ordered Deduplication,Coding,,Easy,New grad,Software Engineer,,https://trueinterview.io/questions/ordered-deduplication

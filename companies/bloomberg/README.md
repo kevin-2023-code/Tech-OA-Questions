@@ -6,9 +6,11 @@
 
 7 online assessment questions reported at Bloomberg, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
+🆕 last 45 days: 1
+
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Word Search in 2D Grid](https://trueinterview.io/questions/word-search-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 24, 2026 | Coding | Medium | Intern, New grad, Mid | Software Engineer | [Intuit](../intuit/README.md) |
+| [Word Search in 2D Grid](https://trueinterview.io/questions/word-search-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 24, 2026 | Coding | Medium | Intern, New grad, Mid | Software Engineer | [Intuit](../intuit/README.md) |
 | [Longest Distance in a Frequency-Limited Network](https://trueinterview.io/questions/bloomberg-frequency-network-max-distance--3a43ac3f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 9, 2026 | Coding | Hard | New grad | - | - |
 | [Maximum Redundancy After One Segment Flip](https://trueinterview.io/questions/bloomberg-max-redundancy-after-segment-flip--8dc3ef3f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 9, 2026 | Coding | Hard | New grad | - | - |
 | [Sum of Pipeline Response Times](https://trueinterview.io/questions/bloomberg-pipeline-response-time-sum--93a9837d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 9, 2026 | Coding | Medium | New grad | - | - |

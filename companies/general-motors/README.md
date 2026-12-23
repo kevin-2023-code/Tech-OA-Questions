@@ -6,7 +6,7 @@
 
 2 online assessment questions reported at General Motors, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 21, 2026 | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | [IBM](../ibm/README.md), [Ramp](../ramp/README.md), [Roblox](../roblox/README.md) |
-| [Come Looking for the Smallest Num Which Must Be > Than a Specific Num. 🔎](https://trueinterview.io/questions/gms-find-the-tinest-greater-than-a-specifc-num--76fec7a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 17, 2024 | Coding | Medium | Intern, New grad, Mid | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 21, 2026 | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | - | [IBM](../ibm/README.md), [Ramp](../ramp/README.md), [Roblox](../roblox/README.md) |
+| [Come Looking for the Smallest Num Which Must Be > Than a Specific Num. 🔎](https://trueinterview.io/questions/gms-find-the-tinest-greater-than-a-specifc-num--76fec7a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 17, 2024 | Coding | Medium | Intern, New grad, Mid | - | Codility | - |

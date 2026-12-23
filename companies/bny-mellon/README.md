@@ -6,8 +6,10 @@
 
 3 online assessment questions reported at BNY Mellon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
+🆕 last 45 days: 1
+
 | OA question | Last reported | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Operations to Sort with Rotations Then Swaps](https://trueinterview.io/questions/bnymellon-min-operations-rotate-then-swap--6341d207?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 18, 2026 | Coding | Hard | New grad | [Nutanix](../nutanix/README.md) |
+| [Minimum Operations to Sort with Rotations Then Swaps](https://trueinterview.io/questions/bnymellon-min-operations-rotate-then-swap--6341d207?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 18, 2026 | Coding | Hard | New grad | [Nutanix](../nutanix/README.md) |
 | [Count Subsequences](https://trueinterview.io/questions/bnymellon-count-subsequences--00d13514?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 6, 2024 | Coding | Hard | Intern | - |
 | [Digit Sum](https://trueinterview.io/questions/bnymellon-ways-to-choose-sum--cd6e3d0c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 6, 2024 | Coding | Medium | Intern | - |

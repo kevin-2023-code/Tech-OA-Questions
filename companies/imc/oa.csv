@@ -1,11 +1,11 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
-Earliest Meeting Start on a 24-Hour Clock,Coding,,Hard,New grad,,2026-11-03,https://trueinterview.io/questions/imc-earliest-meeting-start-24-hour-clock--a4385eba
-Grid Paths with Override Passes,Coding,,Medium,Intern; New grad,,2026-10-22,https://trueinterview.io/questions/imc-grid-paths-with-override-passes--18468c35
-Rock Jumping,Coding,,Hard,New grad,,2026-08-13,https://trueinterview.io/questions/imc-rock-jumping--c2067b0b
-Stack Batch Removal,Coding,,Medium,New grad,,2026-08-13,https://trueinterview.io/questions/imc-stack-batch-removal--f5b01d45
+Earliest Meeting Start on a 24-Hour Clock,Coding,HackerRank,Hard,New grad,,2026-11-03,https://trueinterview.io/questions/imc-earliest-meeting-start-24-hour-clock--a4385eba
+Grid Paths with Override Passes,Coding,HackerRank,Medium,Intern; New grad,,2026-10-22,https://trueinterview.io/questions/imc-grid-paths-with-override-passes--18468c35
+Rock Jumping,Coding,HackerRank,Hard,New grad,,2026-08-13,https://trueinterview.io/questions/imc-rock-jumping--c2067b0b
+Stack Batch Removal,Coding,HackerRank,Medium,New grad,,2026-08-13,https://trueinterview.io/questions/imc-stack-batch-removal--f5b01d45
 Choose container set to minimize waste,Coding,,Medium,New grad; Mid; Senior,Quantitative Finance,2026-08-04,https://trueinterview.io/questions/choose-container-set-to-minimize-waste
 Find k-th recipient in command propagation order,Coding,,Medium,Intern; New grad,Quantitative Finance,2026-08-04,https://trueinterview.io/questions/find-k-th-recipient-in-command-propagation-order
-Largest Sub-Grid,Coding,HireVue,Medium,Mid; Senior,Software Engineer,2026-07-10,https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646
+Largest Sub-Grid,Coding,HireVue,Medium,Mid; Senior,Software Engineer,2026-07-10,https://trueinterview.io/questions/mathworks-largest-sub-grid
 Minimum Space Wasted From Packaging,Coding,,Hard,Mid; Senior,,2025-09-13,https://trueinterview.io/questions/imc-minimum-space-wasted-from-packaging--6c2db6d6
 Continue a Geometric Sequence,Coding,,Easy,New grad,,2024-11-28,https://trueinterview.io/questions/imc-geometric-sequence-continuation--d1195b0f
 Exactly K Preferred Role Assignments,Coding,,Medium,New grad,,2024-11-28,https://trueinterview.io/questions/imc-exact-preferred-role-assignments--d92abc44
@@ -13,22 +13,22 @@ Tree Toggles with Periodic Permanent Locks,Coding,,Hard,New grad,,2024-11-28,htt
 Ordered Book Displays with a Featured Book,Coding,,Medium,New grad,,2024-09-27,https://trueinterview.io/questions/imc-ordered-featured-book-displays--61092efd
 One-Mismatch Consensus String,Coding,,Hard,New grad; Mid; Senior,,2024-09-08,https://trueinterview.io/questions/imc-one-mismatch-consensus-string--b0c5c07a
 Grid Exploration,Coding,,Medium,New grad,,2024-09-01,https://trueinterview.io/questions/imc-grid-exploration--16d2ffc5
-Adding Stack 2.0,Coding,,Medium,Intern; New grad,,2024-06-16,https://trueinterview.io/questions/imc-adding-stack-2-0--be30cf52
-Asteroid Collision (IMC Sydney 🐚),Coding,,Medium,Intern; Mid; Senior,,2024-03-12,https://trueinterview.io/questions/imc-asteroid-game--81c68d71
-Avoiding the Obstacles (IMC Sydney 🦪),Coding,,Hard,Intern; New grad,,2024-03-11,https://trueinterview.io/questions/imc-find-best-path--42fd80a3
+Adding Stack 2.0,Coding,HackerRank,Medium,Intern; New grad,,2024-06-16,https://trueinterview.io/questions/imc-adding-stack-2-0--be30cf52
+Asteroid Collision (IMC Sydney 🐚),Coding,HackerRank,Medium,Intern; Mid; Senior,,2024-03-12,https://trueinterview.io/questions/imc-asteroid-game--81c68d71
+Avoiding the Obstacles (IMC Sydney 🦪),Coding,HackerRank,Hard,Intern; New grad,,2024-03-11,https://trueinterview.io/questions/imc-find-best-path--42fd80a3
 Bus Station Seat Allotment,Coding,,Medium,New grad; Mid; Senior,,2024-01-29,https://trueinterview.io/questions/inmobi-bus-station-seat-allotment--673b37b3
 House Valuation,Coding,,Hard,New grad,,2023-11-07,https://trueinterview.io/questions/imc-house-valuation--46340d3c
 Triangular Range Increments,Coding,,Medium,New grad; Mid; Senior,,2023-10-19,https://trueinterview.io/questions/imc-triangular-range-increments--8b940f28
 Busy Intersection,Coding,,Medium,Mid,,2023-10-10,https://trueinterview.io/questions/citadel-busy-intersection--77322857
 Orthogonal Neighbor Grid Total,Coding,,Easy,New grad,,2023-09-30,https://trueinterview.io/questions/imc-orthogonal-neighbor-grid-total--a3d77aec
-Maximum MEX by Decreasing Values,Coding,,Medium,New grad,,2023-02-23,https://trueinterview.io/questions/imc-maximum-mex-by-decreasing-values--43b64f84
-Two-Type Ring Buffer,OOD / LLD,,Medium,New grad,,2023-02-23,https://trueinterview.io/questions/imc-two-type-ring-buffer--d05704ee
+Maximum MEX by Decreasing Values,Coding,HackerRank,Medium,New grad,,2023-02-23,https://trueinterview.io/questions/imc-maximum-mex-by-decreasing-values--43b64f84
+Two-Type Ring Buffer,OOD / LLD,HackerRank,Medium,New grad,,2023-02-23,https://trueinterview.io/questions/imc-two-type-ring-buffer--d05704ee
 Minimum Nonreciprocal Bandits,Coding,,Hard,New grad,,2022-12-07,https://trueinterview.io/questions/imc-minimum-nonreciprocal-bandits--52258ac6
 Minimum Vector Read and Rotate Uses,Coding,,Medium,New grad,,2022-12-07,https://trueinterview.io/questions/imc-minimum-vector-read-rotate-uses--4531765f
 Train Rotation Reachability Probability,Coding,,Hard,New grad,,2022-12-07,https://trueinterview.io/questions/imc-train-rotation-reachability-probability--7fbfef74
 Two Colors in Replacement Draws,Coding,,Medium,New grad,,2022-12-07,https://trueinterview.io/questions/imc-two-colors-in-replacement-draws--c880a0bc
-Reaching Points with Perfect-Square Obstacles,Coding,,Hard,Intern; New grad,,2022-10-04,https://trueinterview.io/questions/imc-perfect-square-forbidden-reaching-points--1bc37e7c
-Knight Minimum Moves with a Capturable Bishop,Coding,,Hard,Intern; New grad,,2022-02-25,https://trueinterview.io/questions/imc-knight-minimum-moves-fixed-bishop--822ac060
+Reaching Points with Perfect-Square Obstacles,Coding,HackerRank,Hard,Intern; New grad,,2022-10-04,https://trueinterview.io/questions/imc-perfect-square-forbidden-reaching-points--1bc37e7c
+Knight Minimum Moves with a Capturable Bishop,Coding,HackerRank,Hard,Intern; New grad,,2022-02-25,https://trueinterview.io/questions/imc-knight-minimum-moves-fixed-bishop--822ac060
 Sum the Next Two Prime-Product Terms,Coding,,Medium,New grad,,2021-11-16,https://trueinterview.io/questions/imc-sum-next-primorial-pair--a61ee03d
 Minimum Universal Derivative Order,Coding,,Medium,New grad,,2021-10-24,https://trueinterview.io/questions/imc-minimum-universal-derivative-order--36c3df48
 Hidden Artifacts,Coding,,Medium,New grad,,2020-11-24,https://trueinterview.io/questions/imc-hidden-artifacts--4b42437e
