@@ -4,7 +4,7 @@
 
 [Practice Roblox OA questions on TrueInterview →](https://trueinterview.io/problems/company/roblox?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-36 online assessment questions reported at Roblox, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+37 online assessment questions reported at Roblox, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -29,6 +29,7 @@
 | [Maximum Units on a Truck](https://trueinterview.io/questions/roblox-maximum-units-on-truck--fe641b09?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 9, 2021 | Coding | Medium | New grad | - | - | - |
 | [Sort Ancestral Names](https://trueinterview.io/questions/roblox-sort-ancestral-names--46eab135?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 9, 2021 | Coding | Easy | New grad | - | - | - |
 | [Slowest Key Press](https://trueinterview.io/questions/roblox-slowest-key-press--0d1570c0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 17, 2021 | Coding | Easy | New grad | - | - | [JPMorgan](../jpmorgan/README.md) |
+| [Count Plank Length Pairs Within an Area Limit](https://trueinterview.io/questions/snowflake-count-plank-length-pairs-within-an-area-limit?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 6, 2021 | Coding | Medium | Intern | Software Engineer | - | [WeRide](../weride/README.md), [Snowflake](../snowflake/README.md) |
 | [Generate all permutations of a list](https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 19, 2021 | Coding | Easy | Senior | Software Engineer | - | [Atlassian](../atlassian/README.md) |
 | [Minimum Cost with Adjacent Choices Different](https://trueinterview.io/questions/roblox-minimum-cost-adjacent-choices--c3a5320d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 19, 2021 | Coding | Medium | New grad | - | - | - |
 | [Leveling Piles Down to the Shortest Height](https://trueinterview.io/questions/piles-of-boxes-equalize?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 23, 2020 | Coding | Medium | Mid | Software Engineer | - | [American Express](../american-express/README.md), [BNP Paribas](../bnp-paribas/README.md) |

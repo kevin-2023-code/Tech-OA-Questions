@@ -4,7 +4,7 @@
 
 [Practice Amazon OA questions on TrueInterview →](https://trueinterview.io/problems/company/amazon?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-93 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+98 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🔥 last 14 days: 4 · 🆕 last 45 days: 14
 
@@ -90,14 +90,19 @@
 | [Count Picked Items Less Than Queries](https://trueinterview.io/questions/amazon-count-picked-items-less-than-queries--18683d42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 10, 2025 | Coding | Medium | Mid, Senior | - | - | - |
 | [Largest Number With Digit Sum](https://trueinterview.io/questions/amazon-largest-number-with-digit-sum--18b0a59c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 3, 2025 | Coding | Medium | New grad | - | - | - |
 | [Minimize Binary Subsequence Cost](https://trueinterview.io/questions/amazon-minimize-binary-subsequence-cost--264ea731?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 3, 2025 | Coding | Hard | New grad, Mid | - | - | - |
+| [Minimize Variation](https://trueinterview.io/questions/amazon-minimize-variation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 22, 2025 | Coding | Medium | New grad | Software Engineer | - | - |
+| [Minimum Cost to Make Array Distinct](https://trueinterview.io/questions/amazon-minimum-cost-to-make-array-distinct?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 7, 2025 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
 | [Minimize Array Sum Difference](https://trueinterview.io/questions/amazon-minimize-array-sum-difference--26aebb45?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 29, 2025 | Coding | Medium | Intern, New grad | - | HackerRank | - |
 | [Use Minimum Tokens](https://trueinterview.io/questions/amazon-use-minimum-tokens?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 12, 2025 | Coding | Hard | New grad | - | HackerRank | - |
 | [Find Maximum Number of Balanced Combinations](https://trueinterview.io/questions/amazon-find-maximum-number-of-balanced-combinations--490d38a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 18, 2025 | Coding | Hard | New grad, Mid | - | HackerRank | - |
 | [Count Palindromic Substrings](https://trueinterview.io/questions/palindromic-substrings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 19, 2025 | Coding | Medium | Intern, New grad, Mid | Software Engineer | - | [Goldman Sachs](../goldman-sachs/README.md), [Pure Storage](../pure-storage/README.md), [Airbnb](../airbnb/README.md) |
+| [Minimum Swaps to Make Palindrome](https://trueinterview.io/questions/amazon-minimum-swaps-to-make-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 20, 2024 | Coding | Hard | New grad | Software Engineer | - | [AT&T](../at-and-t/README.md), [Rubrik](../rubrik/README.md) |
 | [Get Minimum Changes](https://trueinterview.io/questions/amazon-get-minimum-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 11, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | - |
 | [Minimum Memory for Hard Drives](https://trueinterview.io/questions/amazon-distribute-games-to-children--71a0165c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2024 | Coding | Medium | New grad | - | HackerRank | - |
+| [Find Minimum Time to Create Beautiful Canvas](https://trueinterview.io/questions/amazon-find-minimum-time-to-create-beautiful-canvas?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2024 | Coding | Hard | New grad | Software Engineer | - | - |
 | [Minimum Value Calculation by Replacing '!' in a Binary String](https://trueinterview.io/questions/amazon-minimum-value-calculation-by-replacing--15b92280?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2024 | Coding | Medium | Intern, New grad | - | HackerRank | - |
 | [Maximum Charge After Removal](https://trueinterview.io/questions/amazon-maximum-charge-after-removal--2564ff3a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 8, 2024 | Coding | Hard | Intern, New grad, Mid | - | HackerRank | - |
+| [Find Days S2 Subsequence of S1](https://trueinterview.io/questions/amazon-find-days-s2-subsequence-of-s1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2024 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
 | [Number of Duplicates](https://trueinterview.io/questions/amazon-num-duplicates--4eae21a2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 6, 2024 | Coding | Easy | Intern, New grad, Mid | - | HackerRank | [UKG](../ukg/README.md) |
 | [Drive stakeholder alignment under trade-offs](https://trueinterview.io/questions/drive-stakeholder-alignment-under-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Product case | - | Senior, Staff+, Manager | Data Scientist | - | - |
 | [Find Minimum Operations](https://trueinterview.io/questions/amazon-find-minimum-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | Software Engineer | - | - |

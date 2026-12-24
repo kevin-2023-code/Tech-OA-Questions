@@ -2,12 +2,22 @@
 
 # New grad OA Questions (2026)
 
-1,366 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
+1,376 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
 [← Newer](new-grad.md) · Page 2 of 2
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
+| [Indeed](../companies/indeed/README.md) | [Company Score with Manager Caps](https://trueinterview.io/questions/indeed-manager-capped-company-score--97bd1bd6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2017 | Coding | Hard |
+| [Intuit](../companies/intuit/README.md) | [Count Each Person's Direct Parents](https://trueinterview.io/questions/intuit-direct-parent-counts--573101aa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2017 | Coding | Easy |
+| [Indeed](../companies/indeed/README.md) | [Maximum Consecutive Sum Within a Threshold](https://trueinterview.io/questions/indeed-maximum-consecutive-sum-within-threshold--2490b95e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 22, 2016 | Coding | Medium |
+| [Indeed](../companies/indeed/README.md) | [Count Integers Covered by Merged Intervals](https://trueinterview.io/questions/indeed-covered-integer-count-after-merging--fbd6a69b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2016 | Coding | Easy |
+| [Indeed](../companies/indeed/README.md) | [Calculating Quantiles](https://trueinterview.io/questions/indeed-calculating-quantiles--16384d7b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2, 2016 | Coding | Medium |
+| [Intuit](../companies/intuit/README.md) | [Complement the Significant Binary Digits](https://trueinterview.io/questions/intuit-integer-complement--135add1d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 8, 2016 | Coding | Easy |
+| [Intuit](../companies/intuit/README.md) | [Count Pasture Animal Arrangements](https://trueinterview.io/questions/intuit-pasture-animal-arrangements--ffecd907?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 8, 2016 | Coding | Medium |
+| [Intuit](../companies/intuit/README.md) | [Minimum Insertion Steps to Make a String Palindrome](https://trueinterview.io/questions/infosys-minimum-insertion-steps-to-make-palindrome--d67f0783?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 8, 2016 | Coding | Medium |
+| [Indeed](../companies/indeed/README.md) | [Fewest Pointer Changes to Make Every Node Good](https://trueinterview.io/questions/indeed-good-node-pointer-changes--69b01269?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 10, 2015 | Coding | Hard |
+| [Indeed](../companies/indeed/README.md) | [Most Money from One Stock Trade](https://trueinterview.io/questions/indeed-stock-trade-whole-shares--54c0edef?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2015 | Coding | Medium |
 | [Morgan Stanley](../companies/morgan-stanley/README.md) | [Maximum Meetings from Start Times and Durations](https://trueinterview.io/questions/morgan-stanley-maximum-meetings--3dff2a63?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2015 | Coding | Medium |
 | [Morgan Stanley](../companies/morgan-stanley/README.md) | [Numbers Without Consecutive Binary Ones](https://trueinterview.io/questions/morgan-stanley-numbers-without-consecutive-ones--5dcf1775?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2015 | Coding | Medium |
 | [Intuit](../companies/intuit/README.md) | [Chemical Reaction Prefix Maxima](https://trueinterview.io/questions/intuit-chemical-reaction-prefix-maxima--4351e759?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 3, 2015 | Coding | Easy |

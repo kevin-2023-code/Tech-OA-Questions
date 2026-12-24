@@ -4,11 +4,12 @@
 
 [Practice AT&T OA questions on TrueInterview →](https://trueinterview.io/problems/company/at-and-t?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 online assessment questions reported at AT&T, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at AT&T, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Companies with Average Salary Above 40000](https://trueinterview.io/questions/att-companies-with-average-salary-above-40000--a218f491?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | SQL | Easy | New grad, Mid | - | - | [Verisk](../verisk/README.md) |
 | [Count Proper Prefix Matches](https://trueinterview.io/questions/att-count-proper-prefix-matches--d0ba962f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Medium | New grad, Mid, Senior | - | - | - |
+| [Minimum Swaps to Make Palindrome](https://trueinterview.io/questions/amazon-minimum-swaps-to-make-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Hard | New grad | Software Engineer | - | [Rubrik](../rubrik/README.md), [Amazon](../amazon/README.md) |
 | [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 7, 2025 | Coding | Medium | Mid, Senior | Software Engineer | - | - |
 | [Advertising System Failures Report](https://trueinterview.io/questions/att-advertising-system-failures-report--235e11ca?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 8, 2024 | SQL | Easy | New grad | - | HackerRank | - |

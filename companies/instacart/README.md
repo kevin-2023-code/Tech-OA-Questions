@@ -4,7 +4,7 @@
 
 [Practice Instacart OA questions on TrueInterview →](https://trueinterview.io/problems/company/instacart?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-9 online assessment questions reported at Instacart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+10 online assessment questions reported at Instacart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -17,6 +17,7 @@
 | [Implement Search and Filter UI for a Library Management Table](https://trueinterview.io/questions/instacart-implement-search-and-filter-ui-for-a-library-management-table?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 7, 2026 | OOD / LLD | Medium | Mid, Senior | Frontend Engineer | - | - |
 | [Debug the Library Dashboard Metrics (FastAPI)](https://trueinterview.io/questions/instacart-debug-the-library-dashboard-metrics-fastapi?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 2, 2026 | AI coding | Medium | New grad, Mid | Software Engineer | - | - |
 | [In-Memory Key-Value Store](https://trueinterview.io/questions/oa-in-memory-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 23, 2026 | OOD / LLD | Medium | Mid, Senior | Backend Engineer | CodeSignal | - |
+| [Balloon Color Pairs](https://trueinterview.io/questions/instacart-balloon-color-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 20, 2025 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
 
 ## Also asked at Instacart
 

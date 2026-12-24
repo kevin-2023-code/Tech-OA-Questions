@@ -2,7 +2,7 @@
 
 # Mid OA Questions (2026)
 
-959 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
+963 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 11 · 🆕 last 45 days: 75
 
@@ -657,6 +657,7 @@
 | [Box](../companies/box/README.md) | [Box Fro~yo](https://trueinterview.io/questions/box-flavor-changer--0b3b11de?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2025 | Coding | Easy |
 | [Box](../companies/box/README.md) | [Retention Policy Collision](https://trueinterview.io/questions/box-find-remaining-policies--262ed977?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2025 | Coding | Medium |
 | [Salesforce](../companies/salesforce/README.md) | [Min Elements to Remove to Make Almost Sorted Array](https://trueinterview.io/questions/salesforce-min-elements-to-remove-to-make-almost-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 11, 2025 | Coding | Hard |
+| [Amazon](../companies/amazon/README.md) | [Minimum Cost to Make Array Distinct](https://trueinterview.io/questions/amazon-minimum-cost-to-make-array-distinct?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 7, 2025 | Coding | Medium |
 | [Fortinet](../companies/fortinet/README.md) | [Checksum Aggregator](https://trueinterview.io/questions/fortinet-compute-checksum-aggregation--c6435a36?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2025 | Coding | Hard |
 | [JPMorgan](../companies/jpmorgan/README.md), [Bank of America](../companies/bank-of-america/README.md) | [Ways to Decode](https://trueinterview.io/questions/nutanix-ways-to-decode--23655571?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 29, 2025 | Coding | Medium |
 | [Wells Fargo](../companies/wells-fargo/README.md) | [Longest Common Prefix](https://trueinterview.io/questions/wellsfargo-longest-common-prefix--68bdb137?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 26, 2025 | Coding | Easy |
@@ -670,6 +671,7 @@
 | [SpaceX](../companies/spacex/README.md) | [DNA Sequence Match](https://trueinterview.io/questions/spacex-dna-sequence-match--60a4d719?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 5, 2025 | Coding | Easy |
 | [HSBC](../companies/hsbc/README.md) | [Arrange Flower Sticks](https://trueinterview.io/questions/hsbc-arrange-flower-sticks--07991adf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 27, 2025 | Coding | Easy |
 | [Rippling](../companies/rippling/README.md) | [Find Minimum Time](https://trueinterview.io/questions/rippling-find-minimum-time?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 23, 2025 | Coding | Hard |
+| [Instacart](../companies/instacart/README.md) | [Balloon Color Pairs](https://trueinterview.io/questions/instacart-balloon-color-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 20, 2025 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Find Maximum Number of Balanced Combinations](https://trueinterview.io/questions/amazon-find-maximum-number-of-balanced-combinations--490d38a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 18, 2025 | Coding | Hard |
 | [Publicis Sapient](../companies/publicis-sapient/README.md) | [Get Minimum Time](https://trueinterview.io/questions/publicis-sapients-get-minimum-time--04554f7f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 16, 2025 | Coding | Medium |
 | [Salesforce](../companies/salesforce/README.md) | [Split Array into K Parts with Minimum Sum of Maxima](https://trueinterview.io/questions/salesforce-split-array-into-k-parts-with-minimum-sum-of-maxima?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 15, 2025 | Coding | Medium |
@@ -707,6 +709,7 @@
 | [Rubrik](../companies/rubrik/README.md) | [Energy Crisis](https://trueinterview.io/questions/rubrik-energy-crisis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Hard |
 | [Deutsche Bank](../companies/deutsche-bank/README.md) | [Generate Lexicographically Smallest String](https://trueinterview.io/questions/deutsche-bank-generate-lexicographically-smallest-string--c64b6598?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Hard |
 | [Rubrik](../companies/rubrik/README.md) | [Mike and Gems](https://trueinterview.io/questions/rubrik-mike-and-gems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Medium |
+| [Amazon](../companies/amazon/README.md) | [Find Days S2 Subsequence of S1](https://trueinterview.io/questions/amazon-find-days-s2-subsequence-of-s1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2024 | Coding | Medium |
 | [Palantir](../companies/palantir/README.md), [Salesforce](../companies/salesforce/README.md) | [Minimize Path Value](https://trueinterview.io/questions/palantir-minimize-path-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2024 | Coding | Hard |
 | [Salesforce](../companies/salesforce/README.md) | [Closest Subsequence Sum](https://trueinterview.io/questions/salesforce-closest-subsequence-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 22, 2024 | Coding | Hard |
 | [Cisco](../companies/cisco/README.md) | [Find Out Prime or Composite](https://trueinterview.io/questions/cisco-find-out-prime-or-composite?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 20, 2024 | Coding | Easy |
@@ -798,6 +801,7 @@
 | [Morgan Stanley](../companies/morgan-stanley/README.md), [Atlassian](../companies/atlassian/README.md) | [Binary Tree Level Order Traversal](https://trueinterview.io/questions/microsoft-binary-tree-level-order-traversal--e72be29b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 15, 2024 | Coding | Easy |
 | [Pinecone](../companies/pinecone/README.md) | [Set Matrix Zeroes (Zero out rows and columns containing a 0)](https://trueinterview.io/questions/meta-set-matrix-zeroes-zero-out-rows-and-columns-containing-a-0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2024 | Coding | Medium |
 | [Pinecone](../companies/pinecone/README.md) | [Tic-Tac-Toe Board Status](https://trueinterview.io/questions/pinecone-tic-tac-toe-status--9c564cf6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2024 | Coding | Easy |
+| [Akuna Capital](../companies/akuna-capital/README.md) | [Minimum Cost to Move Within a Grid](https://trueinterview.io/questions/akuna-capital-minimum-cost-to-move-within-a-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2, 2024 | Coding | Medium |
 | [IMC](../companies/imc/README.md) | [Bus Station Seat Allotment](https://trueinterview.io/questions/inmobi-bus-station-seat-allotment--673b37b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 29, 2024 | Coding | Medium |
 | [Atlassian](../companies/atlassian/README.md) | [Binary Search Tree Iterator](https://trueinterview.io/questions/binary-search-tree-iterator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | OOD / LLD | Medium |
 | [Atlassian](../companies/atlassian/README.md) | [Evaluate Reverse Polish Notation](https://trueinterview.io/questions/stripe-evaluate-reverse-polish-notation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Medium |

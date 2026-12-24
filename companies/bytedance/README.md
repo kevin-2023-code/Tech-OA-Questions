@@ -4,7 +4,7 @@
 
 [Practice ByteDance OA questions on TrueInterview →](https://trueinterview.io/problems/company/bytedance?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-32 online assessment questions reported at ByteDance, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+33 online assessment questions reported at ByteDance, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🔥 last 14 days: 1 · 🆕 last 45 days: 3
 
@@ -41,6 +41,7 @@
 | [ML Multiple-Choice + Coding OA (Confusion Matrix, Tree Impurity, GBM vs RF)](https://trueinterview.io/questions/codesignal-ml-rs-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Coding | Hard | New grad | Machine Learning Engineer | CodeSignal | - |
 | [Equalize Server Latency](https://trueinterview.io/questions/bytedance-equalize-server-latency?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 25, 2025 | Coding | Hard | Mid | Software Engineer | - | - |
 | [Find Pair with Maximum GCD](https://trueinterview.io/questions/tiktok-find-pair-with-maximum-gcd--7535357e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 23, 2024 | Coding | Medium | Intern, New grad | - | - | - |
+| [Minimum Inversions](https://trueinterview.io/questions/bytedance-minimum-inversions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2024 | Coding | Hard | New grad | Software Engineer | - | - |
 | [Count buggy vs non-buggy by employer](https://trueinterview.io/questions/count-buggy-vs-non-buggy-by-employer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Medium | New grad, Mid, Senior | Data Scientist | - | - |
 
 ## Also asked at ByteDance

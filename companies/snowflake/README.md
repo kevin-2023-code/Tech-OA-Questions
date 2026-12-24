@@ -4,7 +4,7 @@
 
 [Practice Snowflake OA questions on TrueInterview →](https://trueinterview.io/problems/company/snowflake?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-17 online assessment questions reported at Snowflake, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+19 online assessment questions reported at Snowflake, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 1
 
@@ -23,7 +23,9 @@
 | [Unequal Elements](https://trueinterview.io/questions/unequal-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2025 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
 | [Vowels Substring](https://trueinterview.io/questions/vowels-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2025 | Coding | Medium | New grad | Software Engineer | - | - |
 | [Work Schedule](https://trueinterview.io/questions/work-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2025 | Coding | Medium | Intern, Mid | Software Engineer | HackerRank | [Nutanix](../nutanix/README.md) |
+| [Count Plank Length Pairs Within an Area Limit](https://trueinterview.io/questions/snowflake-count-plank-length-pairs-within-an-area-limit?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 11, 2025 | Coding | Medium | Intern | Software Engineer | - | [WeRide](../weride/README.md), [Roblox](../roblox/README.md) |
 | [Minimum Value Weight](https://trueinterview.io/questions/snowflake-minimum-value-weight?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 11, 2025 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
+| [Smallest Set Covering Intervals](https://trueinterview.io/questions/snowflake-smallest-set-covering-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 13, 2024 | Coding | Hard | Intern | Software Engineer | - | - |
 | [Get Perfect Pairs Count](https://trueinterview.io/questions/salesforce-get-perfect-pairs-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 12, 2024 | Coding | Medium | Mid, Senior | Software Engineer | HackerRank | [Adyen](../adyen/README.md), [Salesforce](../salesforce/README.md) |
 | [Maximum Order Volume](https://trueinterview.io/questions/snowflake-maximum-order-volume?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
 | [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Software Engineer | - | [Uber](../uber/README.md), [Citadel](../citadel/README.md), [Two Sigma](../two-sigma/README.md) |

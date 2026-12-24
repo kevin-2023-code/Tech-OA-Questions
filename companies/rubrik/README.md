@@ -4,7 +4,7 @@
 
 [Practice Rubrik OA questions on TrueInterview →](https://trueinterview.io/problems/company/rubrik?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-17 online assessment questions reported at Rubrik, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+18 online assessment questions reported at Rubrik, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 3
 
@@ -13,6 +13,7 @@
 | [Delete and Freeze Game](https://trueinterview.io/questions/rubrik-delete-and-freeze-game--d75ccd7a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Hard | Intern | - | HackerRank | - |
 | [Delete K Subsets for Maximum Score](https://trueinterview.io/questions/rubrik-delete-k-subsets-maximum-score--6a73ab42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Hard | Intern | - | HackerRank | - |
 | [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Medium | Intern | Software Engineer | - | [Moveworks](../moveworks/README.md) |
+| [Minimum Swaps to Make Palindrome](https://trueinterview.io/questions/amazon-minimum-swaps-to-make-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 4, 2026 | Coding | Hard | New grad | Software Engineer | - | [AT&T](../at-and-t/README.md), [Amazon](../amazon/README.md) |
 | [Maximum Group Size by Overlapping Work Intervals (Connectivity via Overlap Paths)](https://trueinterview.io/questions/rubrik-maximum-group-size-by-overlapping-work-intervals-connectivity-via?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
 | [Validate BFS Order on a Tree Built from Two Parent Vectors](https://trueinterview.io/questions/rubrik-validate-bfs-order-on-a-tree-built-from-two-parent-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2026 | Coding | Hard | New grad | Software Engineer | - | - |
 | [Get Minimum Operations](https://trueinterview.io/questions/rubrik-get-minimum-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |

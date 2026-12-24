@@ -2,7 +2,7 @@
 
 # Intern OA Questions (2026)
 
-683 online assessment questions reported at Intern level, newest first. Back to [all questions](../README.md).
+686 online assessment questions reported at Intern level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 12 · 🆕 last 45 days: 57
 
@@ -205,6 +205,7 @@
 | [Matroid](../companies/matroid/README.md) | [Count Good Tuples](https://trueinterview.io/questions/matroid-count-good-tuples--9457d742?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 30, 2026 | Coding | Easy |
 | [Wolverine Trading](../companies/wolverine-trading/README.md) | [Hedges Outperforming Their Trades](https://trueinterview.io/questions/wolverine-trading-hedges-outperforming-trades--718a60b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 30, 2026 | SQL | Medium |
 | [Wolverine Trading](../companies/wolverine-trading/README.md) | [Market Share Ticker with Imbalance](https://trueinterview.io/questions/wolverine-trading-market-share-and-imbalance--4952b9b1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 30, 2026 | SQL | Medium |
+| [WeRide](../companies/weride/README.md), [Snowflake](../companies/snowflake/README.md), [Roblox](../companies/roblox/README.md) | [Count Plank Length Pairs Within an Area Limit](https://trueinterview.io/questions/snowflake-count-plank-length-pairs-within-an-area-limit?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Coding | Medium |
 | [WeRide](../companies/weride/README.md), [IBM](../companies/ibm/README.md), [Snowflake](../companies/snowflake/README.md) | [Drawing Edge](https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Coding | Medium |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Math and Probability Multiple Choice Bank](https://trueinterview.io/questions/quant-oa-math-probability-bank?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Probability | - |
 | [WeRide](../companies/weride/README.md) | [Minimize Cost to Make Blocks Unique](https://trueinterview.io/questions/weride-minimize-cost-to-make-blocks-unique?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Coding | Hard |
@@ -500,11 +501,13 @@
 | [Flexport](../companies/flexport/README.md) | [Collect Points](https://trueinterview.io/questions/flexport-get-minimum-time--ca77db4b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2024 | Coding | Hard |
 | [Flexport](../companies/flexport/README.md) | [Matrix Traversal](https://trueinterview.io/questions/flexport-max-energy--65dff992?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2024 | Coding | Easy |
 | [Flexport](../companies/flexport/README.md) | [Sum of All Values](https://trueinterview.io/questions/flexport-get-expression-sums--7190ed20?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2024 | Coding | Hard |
+| [Google](../companies/google/README.md) | [Most Booked Hotel Room](https://trueinterview.io/questions/google-most-booked-hotel-room?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 16, 2024 | Coding | Medium |
 | [Morgan Stanley](../companies/morgan-stanley/README.md), [Atlassian](../companies/atlassian/README.md) | [Binary Tree Level Order Traversal](https://trueinterview.io/questions/microsoft-binary-tree-level-order-traversal--e72be29b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 15, 2024 | Coding | Easy |
 | [Pinecone](../companies/pinecone/README.md) | [Minimum Binary String Length After Pair Removals](https://trueinterview.io/questions/pinecone-minimum-binary-string-after-removals--71b765a6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2024 | Coding | Medium |
 | [Twilio](../companies/twilio/README.md) | [Permute an Array to Beat Itself at the Most Positions](https://trueinterview.io/questions/maximum-greatness-rearrangement?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 6, 2024 | Coding | Medium |
 | [Adobe](../companies/adobe/README.md) | [Customer Order Fees](https://trueinterview.io/questions/adobe-customer-order-fees--360e44a7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 5, 2024 | SQL | Medium |
 | [Marshall Wace](../companies/marshall-wace/README.md) | [Largest Palindromic Number from Available Digits](https://trueinterview.io/questions/marshall-wace-largest-palindromic-number--75d8ee60?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 14, 2024 | Coding | Medium |
+| [Snowflake](../companies/snowflake/README.md) | [Smallest Set Covering Intervals](https://trueinterview.io/questions/snowflake-smallest-set-covering-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 13, 2024 | Coding | Hard |
 | [Capital One](../companies/capital-one/README.md) | [Count Grid Words with One Turn](https://trueinterview.io/questions/capital-one-count-grid-words-with-one-turn--ca90431c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 14, 2023 | Coding | Hard |
 | [Atlassian](../companies/atlassian/README.md) | [Leaf-Similar Trees](https://trueinterview.io/questions/atlassian-leaf-similar-trees--59d06b57?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Medium |
 | [Atlassian](../companies/atlassian/README.md) | [Merge Two Sorted Arrays In-Place](https://trueinterview.io/questions/merge-sorted-arrays-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Medium |

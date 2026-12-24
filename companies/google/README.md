@@ -4,7 +4,7 @@
 
 [Practice Google OA questions on TrueInterview →](https://trueinterview.io/problems/company/google?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-38 online assessment questions reported at Google, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+39 online assessment questions reported at Google, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🔥 last 14 days: 3 · 🆕 last 45 days: 4
 
@@ -46,6 +46,7 @@
 | [Minimum Swaps to Sort a Ternary Array After Updates](https://trueinterview.io/questions/google-minimum-swaps-to-sort-ternary-array-after-updates--5111ef8e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 5, 2025 | Coding | Hard | Intern | - | - | - |
 | [Maximum Good Triplet Distance](https://trueinterview.io/questions/google-maximum-good-triplet-distance--e217f2bd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2024 | Coding | Hard | Intern | - | - | - |
 | [Max Subarray Filled With Zeros](https://trueinterview.io/questions/google-max-subarray-filled-with-zeros?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 17, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - | - |
+| [Most Booked Hotel Room](https://trueinterview.io/questions/google-most-booked-hotel-room?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 16, 2024 | Coding | Medium | Intern, New grad | Software Engineer | - | - |
 | [Analyze video flags and reviews with SQL](https://trueinterview.io/questions/analyze-video-flags-and-reviews-with-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Medium | New grad, Mid, Senior | Data Scientist | - | - |
 | [Segregate Binary String (Move Ones to End)](https://trueinterview.io/questions/segregate-binary-string-move-ones?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Mid | Quantitative Finance | - | [Akuna Capital](../akuna-capital/README.md) |
 
