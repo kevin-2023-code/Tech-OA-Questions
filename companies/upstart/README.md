@@ -6,12 +6,12 @@
 
 25 online assessment questions reported at Upstart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 2
+🆕 last 45 days: 2
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Easy | Intern, New grad, Mid | - | - |
-| [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Easy | New grad, Mid, Senior | Software | - |
+| [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Easy | Intern, New grad, Mid | - | - |
+| [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Easy | New grad, Mid, Senior | Software | - |
 | [Check Whether Two Words Are Case-Insensitive Anagrams](https://trueinterview.io/questions/check-whether-two-words-are-case-insensitive-anagrams?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 16, 2026 | Coding | Easy | New grad | Software Engineer | - |
 | [Compute buffet revenue with capacity and waiting](https://trueinterview.io/questions/compute-buffet-revenue-with-capacity-and-waiting?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 16, 2026 | Coding | Hard | New grad, Mid | Software Engineer | - |
 | [Filter Duplicates While Preserving Order](https://trueinterview.io/questions/upstart-filter-duplicates-while-preserving-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 16, 2026 | Coding | Easy | New grad | Software Engineer | - |

@@ -6,13 +6,13 @@
 
 41 online assessment questions reported at Stripe, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 3 · 🆕 last 45 days: 8
+🔥 last 14 days: 1 · 🆕 last 45 days: 8
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | - |
-| [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
-| [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Hard | Mid | Backend Engineer | - | - |
+| [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
+| [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Hard | Mid | Backend Engineer | - | - |
 | [Asynchronous Event Processing](https://trueinterview.io/questions/stripe-asynchronous-payment-event-processing--889702f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 6, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | - |
 | [Deployment Window Scheduler II](https://trueinterview.io/questions/deployment-window-scheduler-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 6, 2026 | Coding | Hard | Intern, New grad | Software Engineer | HackerRank | - |
 | [Request Routing System](https://trueinterview.io/questions/request-routing-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 30, 2026 | Coding | Medium | New grad, Mid | Software Engineer | HackerRank | - |

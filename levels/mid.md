@@ -4,7 +4,7 @@
 
 959 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 14 · 🆕 last 45 days: 75
+🔥 last 14 days: 11 · 🆕 last 45 days: 75
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
@@ -19,9 +19,9 @@
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Predict Driver Class](https://trueinterview.io/questions/capital-one-predict-driver-class?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium |
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Robot Stops Left or Right (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-robot-stops-left-or-right--ae36b5ff?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Easy |
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md), [Capital One](../companies/capital-one/README.md), [Persona](../companies/persona/README.md), [Autodesk](../companies/autodesk/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium |
-| [Upstart](../companies/upstart/README.md) | [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Easy |
-| [Upstart](../companies/upstart/README.md) | [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Easy |
-| [Stripe](../companies/stripe/README.md) | [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Hard |
+| [Upstart](../companies/upstart/README.md) | [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Easy |
+| [Upstart](../companies/upstart/README.md) | [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Easy |
+| [Stripe](../companies/stripe/README.md) | [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Hard |
 | [Amazon](../companies/amazon/README.md) | [Minimum Conflicts in Merging Two Branches](https://trueinterview.io/questions/amazon-minimum-conflicts-in-merging-two-branches?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 7, 2026 | Coding | Hard |
 | [IBM](../companies/ibm/README.md) | [Count Strictly Increasing Contiguous Windows](https://trueinterview.io/questions/ibm-count-increasing-contiguous-windows--8201006f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 5, 2026 | Coding | Easy |
 | [Walmart Labs](../companies/walmart-labs/README.md), [Microsoft](../companies/microsoft/README.md), [IBM](../companies/ibm/README.md), [Morgan Stanley](../companies/morgan-stanley/README.md) | [Delete and Earn (LC 740)](https://trueinterview.io/questions/delete-and-earn?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 5, 2026 | Coding | Medium |

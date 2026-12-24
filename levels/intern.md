@@ -4,7 +4,7 @@
 
 683 online assessment questions reported at Intern level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 14 · 🆕 last 45 days: 57
+🔥 last 14 days: 12 · 🆕 last 45 days: 57
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
@@ -20,8 +20,8 @@
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Summarize Taxi Drivers and Rides](https://trueinterview.io/questions/boston-consulting-group-driver-and-ride-summary--7b3f2c13?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Maximum Equal-Bit Pairs in a Subsequence](https://trueinterview.io/questions/amazon-maximum-equal-bit-pairs--090d6454?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Medium |
 | [Stripe](../companies/stripe/README.md) | [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Medium |
-| [Upstart](../companies/upstart/README.md) | [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Easy |
-| [SIG](../companies/sig/README.md) | [Finite Weighted Outcome Expectation](https://trueinterview.io/questions/susquehanna-finite-weighted-outcome-expectation--b27aad12?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Easy |
+| [Upstart](../companies/upstart/README.md) | [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Easy |
+| [SIG](../companies/sig/README.md) | [Finite Weighted Outcome Expectation](https://trueinterview.io/questions/susquehanna-finite-weighted-outcome-expectation--b27aad12?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Easy |
 | [Amazon](../companies/amazon/README.md) | [Minimum Conflicts in Merging Two Branches](https://trueinterview.io/questions/amazon-minimum-conflicts-in-merging-two-branches?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 7, 2026 | Coding | Hard |
 | [Stripe](../companies/stripe/README.md) | [Asynchronous Event Processing](https://trueinterview.io/questions/stripe-asynchronous-payment-event-processing--889702f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 6, 2026 | Coding | Medium |
 | [Stripe](../companies/stripe/README.md) | [Deployment Window Scheduler II](https://trueinterview.io/questions/deployment-window-scheduler-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 6, 2026 | Coding | Hard |

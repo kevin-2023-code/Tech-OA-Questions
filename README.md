@@ -4,11 +4,11 @@
 
 Online assessment (OA) questions reported at tech companies, with the date each was last reported. One row per question, with every company that asked it.
 
-**2,088 OA questions from 257 companies. Updated Dec 23, 2026.**
+**2,088 OA questions from 257 companies. Updated Dec 24, 2026.**
 
 **Company:** [Amazon](companies/amazon/README.md) 93 · [ZipRecruiter](companies/ziprecruiter/README.md) 90 · [Intuit](companies/intuit/README.md) 87 · [Capital One](companies/capital-one/README.md) 71 · [Visa](companies/visa/README.md) 62 · [IBM](companies/ibm/README.md) 56 · [Microsoft](companies/microsoft/README.md) 56 · [JPMorgan](companies/jpmorgan/README.md) 51 · [Salesforce](companies/salesforce/README.md) 49 · [Expedia](companies/expedia/README.md) 47 · [Atlassian](companies/atlassian/README.md) 44 · [Adobe](companies/adobe/README.md) 42 · [Stripe](companies/stripe/README.md) 41 · [Google](companies/google/README.md) 38 · [Goldman Sachs](companies/goldman-sachs/README.md) 37
 
-**🔥 Last 14 days:** [Boston Consulting Group](companies/boston-consulting-group/README.md) 6 · [Amazon](companies/amazon/README.md) 4 · [Adobe](companies/adobe/README.md) 3 · [Google](companies/google/README.md) 3 · [Stripe](companies/stripe/README.md) 3 · [Upstart](companies/upstart/README.md) 2 · [Atlassian](companies/atlassian/README.md) 1 · [Barclays](companies/barclays/README.md) 1 · [ByteDance](companies/bytedance/README.md) 1 · [Capital One](companies/capital-one/README.md) 1 · [IBM](companies/ibm/README.md) 1 · [Infosys](companies/infosys/README.md) 1 · [JPMorgan](companies/jpmorgan/README.md) 1 · [Microsoft](companies/microsoft/README.md) 1 · [SIG](companies/sig/README.md) 1
+**🔥 Last 14 days:** [Boston Consulting Group](companies/boston-consulting-group/README.md) 6 · [Amazon](companies/amazon/README.md) 4 · [Adobe](companies/adobe/README.md) 3 · [Google](companies/google/README.md) 3 · [Atlassian](companies/atlassian/README.md) 1 · [Barclays](companies/barclays/README.md) 1 · [ByteDance](companies/bytedance/README.md) 1 · [Capital One](companies/capital-one/README.md) 1 · [IBM](companies/ibm/README.md) 1 · [Infosys](companies/infosys/README.md) 1 · [JPMorgan](companies/jpmorgan/README.md) 1 · [Microsoft](companies/microsoft/README.md) 1 · [Stripe](companies/stripe/README.md) 1 · [WeRide](companies/weride/README.md) 1
 
 **Format:** [Coding](formats/coding.md) 1,794 · [SQL](formats/sql.md) 80 · [OOD / LLD](formats/ood-lld.md) 97 · [AI coding](formats/ai-coding.md) 19 · [System design](formats/system-design.md) 12 · [Debugging](formats/debugging.md) 2 · [Probability](formats/probability.md) 26 · [Statistics](formats/statistics.md) 7 · [Machine learning](formats/machine-learning.md) 9 · [CS fundamentals](formats/cs-fundamentals.md) 20 · [Product case](formats/product-case.md) 2 · [Behavioral](formats/behavioral.md) 20
 
@@ -29,7 +29,7 @@ Phone screen, onsite and take-home questions are in [Tech-Interview-Questions](h
 
 A date without a day means only the month is known. `-` means no date is known.
 
-🔥 last 14 days: 30 · 🆕 last 45 days: 145
+🔥 last 14 days: 25 · 🆕 last 45 days: 144
 
 Page 1 of 2 · [Older →](questions/page-2.md)
 
@@ -60,11 +60,11 @@ Page 1 of 2 · [Older →](questions/page-2.md)
 | [Amazon](companies/amazon/README.md) | [Maximize Shipment Order](https://trueinterview.io/questions/amazon-maximize-shipment-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | New grad |
 | [Amazon](companies/amazon/README.md) | [Maximum Equal-Bit Pairs in a Subsequence](https://trueinterview.io/questions/amazon-maximum-equal-bit-pairs--090d6454?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Intern |
 | [Stripe](companies/stripe/README.md) | [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Intern, New grad |
-| [Upstart](companies/upstart/README.md) | [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Intern, New grad, Mid |
-| [Stripe](companies/stripe/README.md) | [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | New grad |
-| [Upstart](companies/upstart/README.md) | [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | New grad, Mid, Senior |
-| [SIG](companies/sig/README.md) | [Finite Weighted Outcome Expectation](https://trueinterview.io/questions/susquehanna-finite-weighted-outcome-expectation--b27aad12?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Intern, New grad |
-| [Stripe](companies/stripe/README.md) | [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Mid |
+| [Upstart](companies/upstart/README.md) | [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Intern, New grad, Mid |
+| [Stripe](companies/stripe/README.md) | [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | New grad |
+| [Upstart](companies/upstart/README.md) | [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | New grad, Mid, Senior |
+| [SIG](companies/sig/README.md) | [Finite Weighted Outcome Expectation](https://trueinterview.io/questions/susquehanna-finite-weighted-outcome-expectation--b27aad12?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Intern, New grad |
+| [Stripe](companies/stripe/README.md) | [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Mid |
 | [Amazon](companies/amazon/README.md) | [Minimum Conflicts in Merging Two Branches](https://trueinterview.io/questions/amazon-minimum-conflicts-in-merging-two-branches?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 7, 2026 | Coding | Intern, Mid |
 | [Stripe](companies/stripe/README.md) | [Asynchronous Event Processing](https://trueinterview.io/questions/stripe-asynchronous-payment-event-processing--889702f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 6, 2026 | Coding | Intern, New grad |
 | [Stripe](companies/stripe/README.md) | [Deployment Window Scheduler II](https://trueinterview.io/questions/deployment-window-scheduler-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 6, 2026 | Coding | Intern, New grad |
@@ -179,7 +179,7 @@ Page 1 of 2 · [Older →](questions/page-2.md)
 | [Snowflake](companies/snowflake/README.md) | [Safest Shortest Path Through a Grid](https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Mid, Senior |
 | [Citadel](companies/citadel/README.md) | [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | New grad, Mid, Senior |
 | [Boston Consulting Group](companies/boston-consulting-group/README.md), [ZipRecruiter](companies/ziprecruiter/README.md) | [Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | New grad, Mid |
-| [Salesforce](companies/salesforce/README.md), [C3 AI](companies/c3-ai/README.md) | [Drop Recent Duplicate Messages](https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 8, 2026 | Coding | New grad |
+| [Salesforce](companies/salesforce/README.md), [C3 AI](companies/c3-ai/README.md) | [Drop Recent Duplicate Messages](https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 8, 2026 | Coding | New grad |
 | [TabaPay](companies/tabapay/README.md) | [Find Words That Can Be Formed by Characters](https://trueinterview.io/questions/tabapay-find-words-formed-by-characters--11ff9877?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 7, 2026 | Coding | New grad, Mid, Senior |
 | [IBM](companies/ibm/README.md) | [Count Servers With No Requests in a Time Window](https://trueinterview.io/questions/ibm-count-zero-request-servers--5e79db0a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | New grad, Mid |
 | [Rippling](companies/rippling/README.md) | [Max Chunks to Make Sorted](https://trueinterview.io/questions/bloomberg-max-chunks-to-make-sorted--74a9137c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | New grad |
@@ -1288,6 +1288,7 @@ Page 1 of 2 · [Older →](questions/page-2.md)
 | [Apple](companies/apple/README.md) | [Maximum Weight in Two Bags](https://trueinterview.io/questions/apple-two-bag-knapsack--5269feae?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 14, 2025 | Coding | Mid, Senior |
 | [Marshall Wace](companies/marshall-wace/README.md) | [Maximum Events in a 60-Second Window](https://trueinterview.io/questions/marshall-wace-sixty-second-event-window--4f6e4b61?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 13, 2025 | Coding | New grad, Mid, Senior |
 | [Marshall Wace](companies/marshall-wace/README.md) | [Successful Logins from Multiple Countries](https://trueinterview.io/questions/marshall-wace-successful-logins-multiple-countries--88c9c5d0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 13, 2025 | SQL | New grad, Mid, Senior |
+| [Amazon](companies/amazon/README.md) | [Count Picked Items Less Than Queries](https://trueinterview.io/questions/amazon-count-picked-items-less-than-queries--18683d42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 10, 2025 | Coding | Mid, Senior |
 
 Page 1 of 2 · [Older →](questions/page-2.md)
 

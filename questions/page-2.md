@@ -8,7 +8,6 @@ Back to [the first page](../README.md).
 
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Amazon](../companies/amazon/README.md) | [Count Picked Items Less Than Queries](https://trueinterview.io/questions/amazon-count-picked-items-less-than-queries--18683d42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 10, 2025 | Coding | Mid, Senior |
 | [Optiver](../companies/optiver/README.md) | [Satellite Message Propagation](https://trueinterview.io/questions/satellite-message-propagation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 5, 2025 | OOD / LLD | Intern, New grad |
 | [IDFC First Bank](../companies/idfc-first-bank/README.md) | [Find Consecutive Integer Sequences](https://trueinterview.io/questions/idfc-find-consecutive-integer-sequences--5eff5d65?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2025 | Coding | New grad, Mid |
 | [IDFC First Bank](../companies/idfc-first-bank/README.md) | [Maximum Profit from Ticket Bundles](https://trueinterview.io/questions/idfc-maximum-profit-from-ticket-bundles--bc82613f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2025 | Coding | New grad, Mid, Senior |

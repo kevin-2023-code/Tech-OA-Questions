@@ -4,7 +4,7 @@
 
 383 online assessment questions reported on HackerRank, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 11 · 🆕 last 45 days: 38
+🔥 last 14 days: 10 · 🆕 last 45 days: 37
 
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -18,7 +18,7 @@
 | [Amazon](../companies/amazon/README.md) | [Maximize Shipment Order](https://trueinterview.io/questions/amazon-maximize-shipment-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | New grad |
 | [Amazon](../companies/amazon/README.md) | [Maximum Equal-Bit Pairs in a Subsequence](https://trueinterview.io/questions/amazon-maximum-equal-bit-pairs--090d6454?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Intern |
 | [Stripe](../companies/stripe/README.md) | [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Intern, New grad |
-| [Stripe](../companies/stripe/README.md) | [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | New grad |
+| [Stripe](../companies/stripe/README.md) | [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | New grad |
 | [Amazon](../companies/amazon/README.md) | [Minimum Conflicts in Merging Two Branches](https://trueinterview.io/questions/amazon-minimum-conflicts-in-merging-two-branches?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 7, 2026 | Coding | Intern, Mid |
 | [Stripe](../companies/stripe/README.md) | [Asynchronous Event Processing](https://trueinterview.io/questions/stripe-asynchronous-payment-event-processing--889702f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 6, 2026 | Coding | Intern, New grad |
 | [Stripe](../companies/stripe/README.md) | [Deployment Window Scheduler II](https://trueinterview.io/questions/deployment-window-scheduler-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 6, 2026 | Coding | Intern, New grad |
@@ -45,7 +45,7 @@
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Coding | Intern, New grad |
 | [IBM](../companies/ibm/README.md) | [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 10, 2026 | Coding | New grad |
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Delivery Management System (QR Intern)](https://trueinterview.io/questions/akuna-capital-delivery-management-system-qr-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Mid |
-| [Salesforce](../companies/salesforce/README.md), [C3 AI](../companies/c3-ai/README.md) | [Drop Recent Duplicate Messages](https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 8, 2026 | Coding | New grad |
+| [Salesforce](../companies/salesforce/README.md), [C3 AI](../companies/c3-ai/README.md) | [Drop Recent Duplicate Messages](https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 8, 2026 | Coding | New grad |
 | [Fivetran](../companies/fivetran/README.md) | [Reschedule Meetings for Maximum Free Time](https://trueinterview.io/questions/fivetran-reschedule-meetings-for-maximum-free-time--83477459?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | New grad, Mid |
 | [IBM](../companies/ibm/README.md) | [Maximum Easy Tasks After Rearranging](https://trueinterview.io/questions/ibm-maximum-easy-tasks-after-rearranging--b3a2ac83?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Intern |
 | [IMC](../companies/imc/README.md) | [Earliest Meeting Start on a 24-Hour Clock](https://trueinterview.io/questions/imc-earliest-meeting-start-24-hour-clock--a4385eba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | New grad |

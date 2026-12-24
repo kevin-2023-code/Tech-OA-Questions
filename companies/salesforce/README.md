@@ -6,14 +6,14 @@
 
 49 online assessment questions reported at Salesforce, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 4
+🆕 last 45 days: 3
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Count Subarrays With Product Equal to K](https://trueinterview.io/questions/salesforce-count-subarrays-product-equals-k--ce4db0e6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | New grad, Mid, Senior | - | HackerRank | - |
 | [Get Minimum Time](https://trueinterview.io/questions/salesforce-get-minimum-time?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 24, 2026 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | [Microsoft](../microsoft/README.md) |
 | [Delete One Character Type, Minimize Unique-Character Segments](https://trueinterview.io/questions/delete-character-minimize-unique-segments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
-| [Drop Recent Duplicate Messages](https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 8, 2026 | Coding | Medium | New grad | - | HackerRank | [C3 AI](../c3-ai/README.md) |
+| [Drop Recent Duplicate Messages](https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 8, 2026 | Coding | Medium | New grad | - | HackerRank | [C3 AI](../c3-ai/README.md) |
 | [Minimum Operations to Transform an Integer Using ±2^i Steps](https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 23, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | [Microsoft](../microsoft/README.md), [Uber](../uber/README.md) |
 | [Run-Length String Compression](https://trueinterview.io/questions/run-length-string-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 16, 2026 | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | - | - |
 | [String Compression III](https://trueinterview.io/questions/string-compression-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 15, 2026 | Coding | Medium | New grad, Mid | Software Engineer | HackerRank | - |

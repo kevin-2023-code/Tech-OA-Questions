@@ -4,7 +4,7 @@
 
 562 online assessment questions reported at Senior level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 6 · 🆕 last 45 days: 39
+🔥 last 14 days: 5 · 🆕 last 45 days: 39
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
@@ -13,7 +13,7 @@
 | [JPMorgan](../companies/jpmorgan/README.md), [Wise](../companies/wise/README.md), [Disney](../companies/disney/README.md) | [Minimum Meeting Rooms](https://trueinterview.io/questions/ramp-minimum-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium |
 | [Microsoft](../companies/microsoft/README.md) | [Minimum Round Trip Lengths](https://trueinterview.io/questions/microsoft-minimum-round-trip-lengths--3e8f01c7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Hard |
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Predict Driver Class](https://trueinterview.io/questions/capital-one-predict-driver-class?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium |
-| [Upstart](../companies/upstart/README.md) | [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 9, 2026 | Coding | Easy |
+| [Upstart](../companies/upstart/README.md) | [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Easy |
 | [Databricks](../companies/databricks/README.md) | [Find Optimal Commute](https://trueinterview.io/questions/find-optimal-commute?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 3, 2026 | Coding | Medium |
 | [Salesforce](../companies/salesforce/README.md) | [Count Subarrays With Product Equal to K](https://trueinterview.io/questions/salesforce-count-subarrays-product-equals-k--ce4db0e6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium |
