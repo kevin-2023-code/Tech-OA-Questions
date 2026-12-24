@@ -4,7 +4,7 @@
 
 [Practice Intuit OA questions on TrueInterview →](https://trueinterview.io/problems/company/intuit?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-87 online assessment questions reported at Intuit, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+94 online assessment questions reported at Intuit, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -36,6 +36,7 @@
 | [Paint a Grid with Three Colors](https://trueinterview.io/questions/intuit-paint-grid-three-colors--9b322ed3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2025 | Coding | Medium | New grad, Mid, Senior | - | - | - |
 | [Remove Character-Class Matches](https://trueinterview.io/questions/intuit-remove-character-class-matches--d6191500?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2025 | Coding | Easy | New grad, Mid, Senior | - | - | - |
 | [Look-and-Say Sequence](https://trueinterview.io/questions/look-and-say-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2025 | Coding | Easy | Mid | Software Engineer | - | [Cisco](../cisco/README.md) |
+| [Maximum Reward](https://trueinterview.io/questions/intuit-maximum-reward?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 8, 2025 | Coding | Medium | Intern | Software Engineer | - | - |
 | [Largest Number with a Given Digit Sum](https://trueinterview.io/questions/intuit-largest-number-with-digit-sum--985acb50?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 24, 2024 | Coding | Medium | New grad, Mid | - | - | - |
 | [Transform an Array with One Copy](https://trueinterview.io/questions/intuit-transform-array-with-copy--f10f7336?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2024 | Coding | Hard | Mid | - | - | - |
 | [Count Distinct Selections](https://trueinterview.io/questions/intuit-count-distinct-selections--2db672a4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2024 | Coding | Easy | Intern | - | - | - |
@@ -43,6 +44,11 @@
 | [Check Matrix Reflection Symmetry](https://trueinterview.io/questions/intuit-matrix-reflection-symmetry--da4737b5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 18, 2024 | Coding | Easy | New grad, Mid, Senior | - | - | - |
 | [Maximum Sum with Equal-Index Switches](https://trueinterview.io/questions/intuit-maximum-switching-array-sum--64cf916b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2024 | Coding | Medium | Intern | - | - | - |
 | [Smart Gardener (Intuit India)](https://trueinterview.io/questions/intuit-smart-gardener-intuit-india?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 29, 2024 | Coding | Hard | New grad, Mid, Senior | Software Engineer | Karat | - |
+| [Longest Cipher](https://trueinterview.io/questions/intuit-longest-cipher?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 24, 2024 | Coding | Easy | Intern | Software Engineer | - | - |
+| [Spreading Fire](https://trueinterview.io/questions/intuit-spreading-fire?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 24, 2024 | Coding | Medium | Intern | Software Engineer | - | - |
+| [Ice Cream Sticks](https://trueinterview.io/questions/intuit-ice-cream-sticks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 22, 2024 | Coding | Medium | Intern | Software Engineer | - | - |
+| [Letter Candles](https://trueinterview.io/questions/intuit-letter-candles?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 22, 2024 | Coding | Medium | Intern, New grad | Software Engineer | - | - |
+| [Rearrange String](https://trueinterview.io/questions/intuit-rearrange-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 22, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - | - |
 | [Missing Jewelry Serial Numbers](https://trueinterview.io/questions/intuit-missing-jewelry-serials--1e4b8d2c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2023 | Coding | Easy | Intern | - | - | - |
 | [Word Search in a Straight Line](https://trueinterview.io/questions/phone-screen-word-search-straight-line?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2023 | Coding | Medium | Mid, Senior | Software Engineer | - | - |
 | [Lazy Chef: Group One Ingredient](https://trueinterview.io/questions/intuit-group-ingredient-adjacent-swaps--34ed8104?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 11, 2023 | Coding | Hard | Intern | - | - | - |
@@ -95,6 +101,7 @@
 | [Chemical Reaction Prefix Maxima](https://trueinterview.io/questions/intuit-chemical-reaction-prefix-maxima--4351e759?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 3, 2015 | Coding | Easy | Intern, New grad, Mid | - | - | - |
 | [Count Ancestor Pairs under a Product Bound](https://trueinterview.io/questions/intuit-ancestor-product-pairs--83544b83?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 3, 2015 | Coding | Hard | Mid, Senior | - | - | - |
 | [Does Any Pattern Part Occur?](https://trueinterview.io/questions/intuit-pattern-substring-exists--ee3d6e5f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 3, 2015 | Coding | Easy | New grad, Mid | - | - | - |
+| [DNA Sequencing](https://trueinterview.io/questions/google-dna-sequencing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad, Mid | Software Engineer | - | [Uber](../uber/README.md), [Google](../google/README.md) |
 
 ## Also asked at Intuit
 

@@ -4,11 +4,12 @@
 
 [Practice LSEG OA questions on TrueInterview →](https://trueinterview.io/problems/company/lseg?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-9 online assessment questions reported at LSEG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+10 online assessment questions reported at LSEG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Count Times Using at Most Two Digits](https://trueinterview.io/questions/lseg-special-two-digit-times--378df343?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Medium | New grad, Mid, Senior | - | - | - |
+| [Get Alphabetically Smallest String](https://trueinterview.io/questions/microsoft-get-alphabetically-smallest-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Medium | Intern, New grad | Software Engineer | Codility | [Microsoft](../microsoft/README.md) |
 | [Maximum Sum of Exactly Three Non-Adjacent Elements](https://trueinterview.io/questions/lseg-maximum-sum-three-non-adjacent-elements--dab61b4a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Medium | Intern, New grad | - | - | - |
 | [Maximum Word Count in a Sentence](https://trueinterview.io/questions/lseg-maximum-sentence-word-count--ce282744?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Easy | Intern, New grad | - | - | - |
 | [Delete One '5' From a Digit String to Get the Largest Number](https://trueinterview.io/questions/delete-one-5-from-a-digit-string-to-get-the-largest-number?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 22, 2025 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |

@@ -4,7 +4,7 @@
 
 [Practice Citadel OA questions on TrueInterview →](https://trueinterview.io/problems/company/citadel?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-17 online assessment questions reported at Citadel, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+18 online assessment questions reported at Citadel, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 1
 
@@ -21,6 +21,7 @@
 | [Employee With the Most Overlaps](https://trueinterview.io/questions/citadel-employee-with-most-overlaps--845af2b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 22, 2026 | Coding | Medium | New grad, Mid, Senior | - | - | - |
 | [Most Employees Working at Once](https://trueinterview.io/questions/citadel-max-employees-working-at-once--e7ec93bd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 22, 2026 | Coding | Medium | New grad | - | - | [Walmart Labs](../walmart-labs/README.md) |
 | [Refactor Obfuscated C++ Code (Hidden Best-Time-To-Buy-Sell)](https://trueinterview.io/questions/obfuscated-code-refactor?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 6, 2026 | Coding | Medium | Mid | Quantitative Finance | - | - |
+| [Distinct Goodness Values](https://trueinterview.io/questions/distinct-goodness-values-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 5, 2026 | Coding | Medium | New grad | Software Engineer | - | [Walmart Labs](../walmart-labs/README.md), [Scale AI](../scale-ai/README.md) |
 | [Find Earliest Available Meeting Slot](https://trueinterview.io/questions/find-earliest-available-meeting-slot?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 5, 2026 | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | - | - |
 | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 25, 2025 | Coding | Medium | New grad | Quantitative Finance | HackerRank | - |
 | [Probability and Combinatorics Quickfire Quiz](https://trueinterview.io/questions/trading-probability-quickfire?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 21, 2025 | Probability | - | Intern, New grad | Quantitative Finance | - | - |

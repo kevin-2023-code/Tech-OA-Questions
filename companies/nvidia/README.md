@@ -4,7 +4,7 @@
 
 [Practice NVIDIA OA questions on TrueInterview →](https://trueinterview.io/problems/company/nvidia?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-15 online assessment questions reported at NVIDIA, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+16 online assessment questions reported at NVIDIA, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -20,6 +20,7 @@
 | [Split Array: Left Sum Greater](https://trueinterview.io/questions/split-array-left-sum-greater?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2025 | Coding | Easy | New grad | Software Engineer | - | [JPMorgan](../jpmorgan/README.md) |
 | [Sparse Valid Conv2D From Scratch](https://trueinterview.io/questions/nvidia-sparse-valid-conv2d-from-scratch--2e42bc55?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 6, 2025 | Coding | Medium | New grad, Mid, Senior | - | - | - |
 | [Best Graphics Card](https://trueinterview.io/questions/nvidia-best-graphics-card--6b990701?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 4, 2025 | Coding | Medium | New grad, Mid | - | HackerRank | - |
+| [Break a Palindrome](https://trueinterview.io/questions/nvidia-break-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 8, 2025 | Coding | Medium | Intern, New grad | Software Engineer | - | [Roblox](../roblox/README.md), [AT&T](../at-and-t/README.md) |
 | [Decision Tree Regression from Scratch](https://trueinterview.io/questions/nvidia-decision-tree-regression--67f8b7b0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2020 | Coding | Hard | New grad | - | - | - |
 | [Generate Uniform rand3 from rand10](https://trueinterview.io/questions/nvidia-uniform-rand3-from-rand10--ab47aeba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2020 | Coding | Medium | New grad | - | - | - |
 | [Maximum Number of Palindromic Strings](https://trueinterview.io/questions/maximum-palindromic-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Software Engineer | HackerRank | [Salesforce](../salesforce/README.md), [IBM](../ibm/README.md), [Squarepoint](../squarepoint/README.md) |

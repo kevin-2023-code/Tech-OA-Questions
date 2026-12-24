@@ -4,12 +4,13 @@
 
 [Practice Rippling OA questions on TrueInterview →](https://trueinterview.io/problems/company/rippling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-31 online assessment questions reported at Rippling, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+32 online assessment questions reported at Rippling, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Max Chunks to Make Sorted](https://trueinterview.io/questions/bloomberg-max-chunks-to-make-sorted--74a9137c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | Medium | New grad | - | - | - |
 | [Palindromic Paths to the Root](https://trueinterview.io/questions/rippling-palindromic-paths-to-the-root--dbd43a24?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | Hard | New grad | - | - | - |
+| [Server Investment](https://trueinterview.io/questions/bytedance-server-investment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | [ByteDance](../bytedance/README.md), [Snowflake](../snowflake/README.md) |
 | [Expense System](https://trueinterview.io/questions/expense-rules-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 29, 2026 | OOD / LLD | Medium | Mid, Senior | Software, Data & AI | - | - |
 | [Token Validation](https://trueinterview.io/questions/rippling-token-validation--7c908da7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 30, 2026 | Coding | Easy | New grad, Mid | - | HackerRank | - |
 | [Costliest Chocolate](https://trueinterview.io/questions/rippling-costliest-chocolate--d3e057b1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 26, 2026 | Coding | Medium | Intern, New grad, Mid | - | HackerRank | - |

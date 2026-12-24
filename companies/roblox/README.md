@@ -4,7 +4,7 @@
 
 [Practice Roblox OA questions on TrueInterview →](https://trueinterview.io/problems/company/roblox?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-37 online assessment questions reported at Roblox, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+39 online assessment questions reported at Roblox, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -16,6 +16,7 @@
 | [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Easy | New grad, Mid, Senior | Software Engineer | - | [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Vanguard](../vanguard/README.md) |
 | [Design Real-time Like Interation System](https://trueinterview.io/questions/design-like-unlike-favorite-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2026 | System design | Medium | Senior, Staff+ | Software Engineer | - | - |
 | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 9, 2026 | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | - | [IBM](../ibm/README.md), [Ramp](../ramp/README.md), [General Motors](../general-motors/README.md) |
+| [Break a Palindrome](https://trueinterview.io/questions/nvidia-break-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 10, 2026 | Coding | Medium | Intern, New grad | Software Engineer | - | [AT&T](../at-and-t/README.md), [NVIDIA](../nvidia/README.md) |
 | [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 2026 | System design | Medium | Mid, Senior | Software Engineer | - | - |
 | [Most Frequent Function Call Stack](https://trueinterview.io/questions/most-frequent-function-call-stack?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 2026 | Coding | Hard | Mid, Senior | Machine Learning Engineer | - | - |
 | [Implement four DS coding tasks](https://trueinterview.io/questions/implement-four-ds-coding-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 18, 2025 | Coding | Hard | Mid, Senior | Data Scientist | - | - |
@@ -23,6 +24,7 @@
 | [Maximize Distance to Closest Person](https://trueinterview.io/questions/maximize-distance-to-closest-person?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2025 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
 | [Minimum Height Difference Between Distant Peaks](https://trueinterview.io/questions/minimum-height-difference-between-distant-peaks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2025 | Coding | Medium | Intern, New grad | Software Engineer | - | - |
 | [Phone Battery Discharge Scheduling](https://trueinterview.io/questions/phone-battery-discharge-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2025 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
+| [Largest Value of Usage in Minutes](https://trueinterview.io/questions/roblox-largest-value-of-usage-in-minutes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 21, 2024 | Coding | Easy | Intern | Software Engineer | - | - |
 | [Unexpected Demand](https://trueinterview.io/questions/roblox-unexpected-demand--c5b65bf1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 14, 2021 | Coding | Easy | New grad | - | - | - |
 | [Username Change](https://trueinterview.io/questions/roblox-username-change--0968bd2b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 11, 2021 | Coding | Medium | New grad | - | - | - |
 | [Largest Sub-Grid](https://trueinterview.io/questions/mathworks-largest-sub-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 9, 2021 | Coding | Medium | Mid, Senior | Software Engineer | HireVue | [IMC](../imc/README.md), [MathWorks](../mathworks/README.md), [C3 AI](../c3-ai/README.md), [OpenAI](../openai/README.md) |

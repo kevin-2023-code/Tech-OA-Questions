@@ -4,7 +4,7 @@
 
 [Practice Adobe OA questions on TrueInterview →](https://trueinterview.io/problems/company/adobe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-42 online assessment questions reported at Adobe, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+43 online assessment questions reported at Adobe, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🔥 last 14 days: 3 · 🆕 last 45 days: 4
 
@@ -40,6 +40,7 @@
 | [Solve a Two-Variable Linear ODE](https://trueinterview.io/questions/adobe-linear-ode-system--a6d68bc1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 30, 2024 | Coding | Hard | New grad | - | HackerRank | - |
 | [Customer Order Fees](https://trueinterview.io/questions/adobe-customer-order-fees--360e44a7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 5, 2024 | SQL | Medium | Intern, New grad | - | - | - |
 | [Score Difference When Even Picks Reverse the List](https://trueinterview.io/questions/microsoft-reverse-on-even-score-difference--93407f18?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2022 | Coding | Medium | Intern | - | - | [Microsoft](../microsoft/README.md) |
+| [Find Max Distinct Items](https://trueinterview.io/questions/ibm-find-max-distinct-items?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2022 | Coding | Easy | Intern, New grad | Software Engineer | - | [IBM](../ibm/README.md) |
 | [Special City: Count Pairs by Distance](https://trueinterview.io/questions/adobe-special-city--fc7a3713?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2022 | Coding | Medium | New grad | - | - | - |
 | [Binge Watching](https://trueinterview.io/questions/vanguard-binge-watching--b0da3edd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2022 | Coding | Medium | New grad | - | HackerRank | [Vanguard](../vanguard/README.md) |
 | [Count Pair Sums in a Range](https://trueinterview.io/questions/adobe-sum-in-range--2641aa74?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2022 | Coding | Medium | New grad | - | - | - |

@@ -4,8 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Verisk, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Verisk, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Companies with Average Salary Above 40000](https://trueinterview.io/questions/att-companies-with-average-salary-above-40000--a218f491?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 7, 2026 | SQL | Easy | New grad, Mid | [AT&T](../at-and-t/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Companies with Average Salary Above 40000](https://trueinterview.io/questions/att-companies-with-average-salary-above-40000--a218f491?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 7, 2026 | SQL | Easy | New grad, Mid | - | [AT&T](../at-and-t/README.md) |
+| [Meandering Array](https://trueinterview.io/questions/ibm-meandering-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 7, 2026 | Coding | Easy | Intern, New grad | Software Engineer | [IBM](../ibm/README.md) |

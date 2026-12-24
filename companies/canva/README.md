@@ -4,8 +4,9 @@
 
 [Practice Canva OA questions on TrueInterview →](https://trueinterview.io/problems/company/canva?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Canva, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Canva, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2025 | Coding | Medium | Mid | Software Engineer | HackerRank | [Adyen](../adyen/README.md), [Microsoft](../microsoft/README.md), [Salesforce](../salesforce/README.md) |
+| [Character Reprogramming](https://trueinterview.io/questions/canva-character-reprogramming?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2024 | Coding | Medium | Intern | Backend Engineer | - | [JPMorgan](../jpmorgan/README.md) |

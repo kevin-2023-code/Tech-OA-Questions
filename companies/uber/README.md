@@ -4,7 +4,7 @@
 
 [Practice Uber OA questions on TrueInterview →](https://trueinterview.io/problems/company/uber?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-31 online assessment questions reported at Uber, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+32 online assessment questions reported at Uber, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -15,6 +15,7 @@
 | [Construct Quad Tree](https://trueinterview.io/questions/construct-quad-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 6, 2026 | Coding | Medium | Mid, Senior | Software Engineer | - | - |
 | [Maximize Pipeline Throughput](https://trueinterview.io/questions/oa-pipeline-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 4, 2026 | Coding | Medium | New grad, Mid | Software Engineer | HackerRank | - |
 | [Minimum Triggers to Absorb All Balls](https://trueinterview.io/questions/minimum-triggers-to-absorb-all-balls?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 4, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
+| [DNA Sequencing](https://trueinterview.io/questions/google-dna-sequencing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Hard | New grad, Mid | Software Engineer | - | [Google](../google/README.md), [Intuit](../intuit/README.md) |
 | [Minimum Root Edges Reversal](https://trueinterview.io/questions/uber-minimum-root-edges-reversal?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 31, 2026 | Coding | Hard | New grad, Mid | Software Engineer | - | - |
 | [Minimum Length Subarray with K Distinct Numbers](https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 20, 2026 | Coding | Medium | New grad | Software Engineer | - | [Google](../google/README.md), [IBM](../ibm/README.md) |
 | [Check Prefix Permutation](https://trueinterview.io/questions/oa-permutation-prefix-balanced?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 15, 2026 | Coding | Easy | New grad, Mid | Software Engineer | - | [Microsoft](../microsoft/README.md) |
@@ -61,6 +62,7 @@ Asked at Uber in another round, or in a round the report does not name, and in t
 | [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 6, 2026 | Phone screen | Coding | [FlexTrade](../flextrade/README.md), [Expedia](../expedia/README.md) |
 | [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 26, 2026 | Phone screen | Coding | [Atlassian](../atlassian/README.md), [BlackRock](../blackrock/README.md) |
 | [Course Schedule](https://trueinterview.io/questions/course-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 19, 2026 | Onsite | Coding | [JPMorgan](../jpmorgan/README.md), [Intuit](../intuit/README.md) |
+| [Find Palindromes](https://trueinterview.io/questions/google-find-palindromes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Google](../google/README.md) |
 | [Jump Game with Prime-3 Steps](https://trueinterview.io/questions/agoda-jump-game-prime-3-steps--9aab6cd7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Agoda](../agoda/README.md) |
 | [Reflow Text with Unpadded Singletons](https://trueinterview.io/questions/indeed-reflow-fully-justified-text--a1cc9ea9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Intuit](../intuit/README.md) |
 | [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Boston Consulting Group](../boston-consulting-group/README.md), [Capital One](../capital-one/README.md), [Persona](../persona/README.md), [Autodesk](../autodesk/README.md), [ZipRecruiter](../ziprecruiter/README.md) |

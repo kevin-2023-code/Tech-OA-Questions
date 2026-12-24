@@ -4,7 +4,7 @@
 
 [Practice Rubrik OA questions on TrueInterview →](https://trueinterview.io/problems/company/rubrik?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-18 online assessment questions reported at Rubrik, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+20 online assessment questions reported at Rubrik, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 3
 
@@ -17,6 +17,8 @@
 | [Maximum Group Size by Overlapping Work Intervals (Connectivity via Overlap Paths)](https://trueinterview.io/questions/rubrik-maximum-group-size-by-overlapping-work-intervals-connectivity-via?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
 | [Validate BFS Order on a Tree Built from Two Parent Vectors](https://trueinterview.io/questions/rubrik-validate-bfs-order-on-a-tree-built-from-two-parent-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2026 | Coding | Hard | New grad | Software Engineer | - | - |
 | [Get Minimum Operations](https://trueinterview.io/questions/rubrik-get-minimum-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |
+| [Get Triple Count](https://trueinterview.io/questions/ibm-get-triple-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2024 | Coding | Medium | Intern, New grad | Software Engineer | - | [IBM](../ibm/README.md), [Point72](../point72/README.md), [Visa](../visa/README.md), [AT&T](../at-and-t/README.md) |
+| [Horizontal Pod Autoscaler](https://trueinterview.io/questions/snowflake-find-pod-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2024 | Coding | Medium | Intern, New grad | Platform Engineer | - | [Salesforce](../salesforce/README.md), [Snowflake](../snowflake/README.md) |
 | [Energy Crisis](https://trueinterview.io/questions/rubrik-energy-crisis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |
 | [Mike and Gems](https://trueinterview.io/questions/rubrik-mike-and-gems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | - |
 | [Salvage Humankind](https://trueinterview.io/questions/rubrik-salvage-humankind?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Hard | Senior, Staff+ | Software Engineer | HackerRank | - |

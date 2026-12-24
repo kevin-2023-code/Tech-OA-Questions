@@ -4,7 +4,7 @@
 
 [Practice Microsoft OA questions on TrueInterview →](https://trueinterview.io/problems/company/microsoft?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-56 online assessment questions reported at Microsoft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+66 online assessment questions reported at Microsoft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🔥 last 14 days: 1 · 🆕 last 45 days: 5
 
@@ -21,6 +21,7 @@
 | [Minimum Capacity of Ship to Deliver Packages](https://trueinterview.io/questions/meta-minimum-capacity-of-ship-to-deliver-packages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Coding | Medium | Senior | Software Engineer | - | - |
 | [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 17, 2026 | OOD / LLD | Medium | New grad, Mid, Senior, Staff+ | - | - | [Typesafe AI](../typesafe-ai/README.md) |
 | [Balance a Chemical Equation](https://trueinterview.io/questions/microsoft-balance-chemical-equation--2b5872a0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | Coding | Hard | Intern | - | - | - |
+| [Get Minimum Operation Count](https://trueinterview.io/questions/ibm-get-minimum-operation-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | Coding | Medium | Intern, New grad | Software Engineer | - | [IBM](../ibm/README.md) |
 | [Optimal Transfer](https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Hard | Intern | - | HackerRank | [Snowflake](../snowflake/README.md), [Visa](../visa/README.md), [Superhuman](../superhuman/README.md) |
 | [Maximum Number of Occurrences of a Substring (LC 1297)](https://trueinterview.io/questions/maximum-number-of-occurrences-of-a-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 6, 2026 | Coding | Medium | Mid | Software Engineer | HackerRank | - |
 | [Count Non-Decreasing Arrays with Target Digit Sums](https://trueinterview.io/questions/non-decreasing-digit-sum-array-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2026 | Coding | Hard | New grad | Software Engineer | - | - |
@@ -61,8 +62,17 @@
 | [Make Pixel Columns Strictly Increasing](https://trueinterview.io/questions/microsoft-strictly-increasing-pixel-columns--d5bb6058?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 28, 2025 | Coding | Medium | Intern | - | - | - |
 | [Programmer Strings](https://trueinterview.io/questions/microsoft-programmer-strings--e2e89926?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2025 | Coding | Medium | New grad, Mid, Senior | - | - | - |
 | [Find Common Free Days](https://trueinterview.io/questions/find-common-free-days-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 21, 2025 | Coding | Medium | Mid | Software Engineer | - | [Google](../google/README.md), [Verkada](../verkada/README.md) |
+| [Valid Mixed Case Letters](https://trueinterview.io/questions/microsoft-valid-mixed-case-letters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 23, 2025 | Coding | Medium | Intern, New grad | Software Engineer | - | [Marshall Wace](../marshall-wace/README.md) |
 | [Maximize Edge Sum in Graph](https://trueinterview.io/questions/microsoft-maximize-edge-sum-in-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 16, 2025 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | - |
+| [Max Square from Mixed Tiles](https://trueinterview.io/questions/max-square-from-mixed-tiles?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 8, 2025 | Coding | Medium | Intern, New grad | Software Engineer | - | - |
 | [Metro Fare With a Daily Cap](https://trueinterview.io/questions/microsoft-metro-daily-fare-cap--324057ca?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 2, 2025 | Coding | Medium | Intern | - | Codility | - |
+| [Maximum Number of Moves with Same Result](https://trueinterview.io/questions/microsoft-maximum-number-of-moves-with-same-result?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2024 | Coding | Medium | Intern, New grad | Software Engineer | - | [Google](../google/README.md) |
+| [Minimum Domino Removals](https://trueinterview.io/questions/microsoft-minimum-domino-removals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 30, 2024 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
+| [Optimal Path in a Grid](https://trueinterview.io/questions/microsoft-optimal-path-in-a-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 25, 2024 | Coding | Medium | Intern | Software Engineer | - | - |
+| [Get Alphabetically Smallest String](https://trueinterview.io/questions/microsoft-get-alphabetically-smallest-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 17, 2024 | Coding | Medium | Intern, New grad | Software Engineer | Codility | [LSEG](../lseg/README.md) |
+| [Maximum Cells](https://trueinterview.io/questions/microsoft-maximum-cells?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - | - |
+| [Count Similar Substrings](https://trueinterview.io/questions/microsoft-count-similar-substrings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 1, 2024 | Coding | Medium | Intern, New grad | Software Engineer | - | - |
+| [Find Array Uniqueness Median](https://trueinterview.io/questions/microsoft-find-array-uniqueness-median?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 1, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - | - |
 | [Maximum Strength of Each Neuron in a Tree Network](https://trueinterview.io/questions/microsoft-maximum-strength-of-each-neuron-in-a-tree-network?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad | Software Engineer | - | - |
 | [Minimum Jump Cost](https://trueinterview.io/questions/microsoft-minimum-jump-cost--d3b9f497?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior | - | - | - |
 | [Text Editor Operations](https://trueinterview.io/questions/microsoft-text-editor-operations--97d10b8a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | - | - | - |

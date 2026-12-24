@@ -4,7 +4,7 @@
 
 [Practice Oracle OA questions on TrueInterview →](https://trueinterview.io/problems/company/oracle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 online assessment questions reported at Oracle, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+6 online assessment questions reported at Oracle, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -12,6 +12,8 @@
 | [Eliminate Adjacent Duplicate Characters](https://trueinterview.io/questions/eliminate-adjacent-duplicate-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 24, 2025 | Coding | Medium | Intern, New grad, Mid | Software Engineer | - |
 | [Palindrome Check with Ignore Set](https://trueinterview.io/questions/palindrome-check-with-ignore-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 24, 2025 | Coding | Easy | Intern, New grad | Software Engineer | - |
 | [Minimum Add to Make Parentheses Valid](https://trueinterview.io/questions/meta-minimum-add-to-make-parentheses-valid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 21, 2024 | Coding | Medium | Mid, Senior | Software Engineer | [IBM](../ibm/README.md) |
+| [Minimum Difference Sum](https://trueinterview.io/questions/oracle-minimum-difference-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 21, 2024 | Coding | Medium | New grad, Mid | Software Engineer | - |
+| [Powers of 2](https://trueinterview.io/questions/oracle-powers-of-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 21, 2024 | Coding | Easy | Intern, New grad | Software Engineer | - |
 
 ## Also asked at Oracle
 

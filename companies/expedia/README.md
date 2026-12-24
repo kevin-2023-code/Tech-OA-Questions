@@ -4,7 +4,7 @@
 
 [Practice Expedia OA questions on TrueInterview →](https://trueinterview.io/problems/company/expedia?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-47 online assessment questions reported at Expedia, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+48 online assessment questions reported at Expedia, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -22,6 +22,7 @@
 | [Palindrome Partitioning](https://trueinterview.io/questions/london-stock-exchange-palindrome-partitioning--ee510ed8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 23, 2024 | Coding | Medium | New grad | - | - | - |
 | [Average Marks per Class](https://trueinterview.io/questions/expedia-average-marks-per-class--d008ede0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 8, 2023 | SQL | Easy | Intern | - | - | - |
 | [Customers Who Bought at Most One Product](https://trueinterview.io/questions/expedia-customers-at-most-one-product--b5c0de0a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 8, 2023 | SQL | Easy | Intern | - | - | - |
+| [Maximum Even Sum Subsequence](https://trueinterview.io/questions/mathworks-maximum-even-sum-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 28, 2022 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HireVue | [MathWorks](../mathworks/README.md) |
 | [Palindrome-Rearrangeable Pairs](https://trueinterview.io/questions/expedia-count-palindrome-rearrangeable-pairs--eac5bcef?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 28, 2022 | Coding | Medium | Intern | - | - | - |
 | [Count Routes in a Divisor Graph](https://trueinterview.io/questions/expedia-divisor-dag-routes--64c710bd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2022 | Coding | Medium | Intern | - | - | - |
 | [Minimum Health to Hold Rank K](https://trueinterview.io/questions/expedia-minimum-health-for-rank--95df0be7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2022 | Coding | Hard | Intern | - | - | - |

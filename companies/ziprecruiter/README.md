@@ -4,12 +4,13 @@
 
 [Practice ZipRecruiter OA questions on TrueInterview →](https://trueinterview.io/problems/company/ziprecruiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-90 online assessment questions reported at ZipRecruiter, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+91 online assessment questions reported at ZipRecruiter, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [In-Memory Bank Account System: Create, Deposit, Transfer and Merge Accounts](https://trueinterview.io/questions/in-memory-bank-account-system-create-deposit-transfer-and-merge-accounts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2025 | OOD / LLD | Medium | New grad, Mid | Software Engineer | - | - |
 | [Count Three-Digit Numbers With All-Distinct Digits in a Range](https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2024 | Coding | Easy | Intern, New grad | Software Engineer | - | [Capital One](../capital-one/README.md) |
+| [Letter Y Matrix Transformation (Minimum Cell Changes)](https://trueinterview.io/questions/letter-y-matrix-transformation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2024 | Coding | Medium | New grad | Software Engineer | - | - |
 | [Apply Binary State Operations](https://trueinterview.io/questions/ziprecruiter-apply-binary-state-operations--596b4b4b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2024 | Coding | Medium | New grad | - | - | [Visa](../visa/README.md) |
 | [Compare Odd- and Even-Index Sums](https://trueinterview.io/questions/ziprecruiter-compare-index-parity-sums--da72c924?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 24, 2024 | Coding | Easy | New grad | - | - | - |
 | [Coordinate Removals with Column Gravity](https://trueinterview.io/questions/ziprecruiter-coordinate-removals-with-gravity--fb84a096?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 24, 2024 | Coding | Medium | New grad | - | - | - |

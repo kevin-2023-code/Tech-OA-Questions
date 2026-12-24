@@ -4,7 +4,7 @@
 
 [Practice Meta OA questions on TrueInterview →](https://trueinterview.io/problems/company/meta?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-12 online assessment questions reported at Meta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+13 online assessment questions reported at Meta, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 1
 
@@ -22,6 +22,7 @@
 | [Extend cloud file system with copy and compression](https://trueinterview.io/questions/extend-cloud-file-system-with-copy-and-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 11, 2026 | OOD / LLD | Hard | New grad | Software Engineer | - | - |
 | [Implement a versioned in-memory DB with CAS and history](https://trueinterview.io/questions/implement-a-versioned-in-memory-db-with-cas-and-history?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 11, 2026 | OOD / LLD | Hard | New grad, Mid, Senior | Backend Engineer | - | - |
 | [Minimal Board Length for Holes](https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 24, 2025 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | [Microsoft](../microsoft/README.md) |
+| [Cave Adventure](https://trueinterview.io/questions/meta-cave-adventure?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 5, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - | - |
 
 ## Also asked at Meta
 

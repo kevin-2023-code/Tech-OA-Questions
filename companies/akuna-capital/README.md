@@ -4,7 +4,7 @@
 
 [Practice Akuna Capital OA questions on TrueInterview →](https://trueinterview.io/problems/company/akuna-capital?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-34 online assessment questions reported at Akuna Capital, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+36 online assessment questions reported at Akuna Capital, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 3
 
@@ -43,6 +43,8 @@
 | [Track Best Bid/Ask with Cancellations](https://trueinterview.io/questions/track-best-bid-ask-with-cancels?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 22, 2025 | OOD / LLD | Hard | New grad, Mid | Quantitative Finance | - | - |
 | [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 6, 2024 | Coding | Medium | Mid | Software Engineer | HackerRank | [Headlands](../headlands/README.md), [IBM](../ibm/README.md), [Palantir](../palantir/README.md), [Salesforce](../salesforce/README.md) |
 | [An Evening of Movies](https://trueinterview.io/questions/akuna-capital-an-evening-of-movies?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 24, 2024 | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | HackerRank | - |
+| [Difference Calculator](https://trueinterview.io/questions/akuna-capital-difference-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2, 2024 | Coding | Medium | Intern, New grad | Quantitative Finance | - | - |
+| [Minimum Chunks Required](https://trueinterview.io/questions/akuna-capital-minimum-chunks-required?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2, 2024 | Coding | Medium | New grad, Mid | Quantitative Finance | - | - |
 | [Minimum Cost to Move Within a Grid](https://trueinterview.io/questions/akuna-capital-minimum-cost-to-move-within-a-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2, 2024 | Coding | Medium | New grad, Mid | Quantitative Finance | - | - |
 
 ## Also asked at Akuna Capital

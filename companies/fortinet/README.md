@@ -4,9 +4,10 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at Fortinet, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at Fortinet, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Signal Pings](https://trueinterview.io/questions/visa-signal-pings--94a1a194?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 14, 2025 | Coding | Hard | New grad | [Visa](../visa/README.md) |
-| [Checksum Aggregator](https://trueinterview.io/questions/fortinet-compute-checksum-aggregation--c6435a36?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2025 | Coding | Hard | Intern, New grad, Mid | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Signal Pings](https://trueinterview.io/questions/visa-signal-pings--94a1a194?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 14, 2025 | Coding | Hard | New grad | - | [Visa](../visa/README.md) |
+| [Checksum Aggregator](https://trueinterview.io/questions/fortinet-compute-checksum-aggregation--c6435a36?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2025 | Coding | Hard | Intern, New grad, Mid | - | - |
+| [Maximum Substrings](https://trueinterview.io/questions/snowflake-maximum-substrings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 23, 2025 | Coding | Medium | Intern | Software Engineer | [Snowflake](../snowflake/README.md) |

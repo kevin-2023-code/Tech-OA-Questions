@@ -2,7 +2,7 @@
 
 # Codility OA Questions (2026)
 
-39 online assessment questions reported on Codility, newest first. Back to [all questions](../README.md).
+40 online assessment questions reported on Codility, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 3
 
@@ -23,6 +23,7 @@
 | [Tesla](../companies/tesla/README.md) | [Count Zero-Sum Fragments](https://trueinterview.io/questions/tesla-count-zero-sum-fragments--0f6be6c9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 4, 2026 | Coding | Intern, New grad |
 | [Tesla](../companies/tesla/README.md) | [Maximum Insertions Without Three Consecutive A](https://trueinterview.io/questions/tesla-maximum-insertions-without-three-consecutive-a--00c7e5d7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 4, 2026 | Coding | Intern, New grad, Mid |
 | [DRW](../companies/drw/README.md) | [Simplified Tetris Engine](https://trueinterview.io/questions/drw-simplified-tetris-engine--64427b69?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 23, 2026 | Coding | Mid, Senior |
+| [LSEG](../companies/lseg/README.md), [Microsoft](../companies/microsoft/README.md) | [Get Alphabetically Smallest String](https://trueinterview.io/questions/microsoft-get-alphabetically-smallest-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Intern, New grad |
 | [Deloitte](../companies/deloitte/README.md) | [Minimum Deletions for a Non-Palindrome](https://trueinterview.io/questions/deloitte-minimum-deletions-for-non-palindrome--b7750faf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | New grad |
 | [Deloitte](../companies/deloitte/README.md) | [Minimum-Cost Solar Rooftop Allocation](https://trueinterview.io/questions/deloitte-minimum-cost-solar-rooftops--1e8f8bba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | New grad |
 | [Deloitte](../companies/deloitte/README.md) | [Pair Elements with Even Sums](https://trueinterview.io/questions/deloitte-pair-elements-with-even-sums--c70e6ccf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | New grad |

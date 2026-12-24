@@ -4,7 +4,7 @@
 
 [Practice Cisco OA questions on TrueInterview →](https://trueinterview.io/problems/company/cisco?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-25 online assessment questions reported at Cisco, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+26 online assessment questions reported at Cisco, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -32,6 +32,7 @@
 | [Minimum Steps to Achieve Target State](https://trueinterview.io/questions/cisco-minimum-steps-to-achieve-target-state?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 13, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | - |
 | [Rotate a Matrix by 90 Degrees In Place](https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 1, 2024 | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | - | - |
 | [Find Out Prime or Composite](https://trueinterview.io/questions/cisco-find-out-prime-or-composite?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 20, 2024 | Coding | Easy | Mid | Software Engineer | HackerRank | - |
+| [Expand Given String](https://trueinterview.io/questions/cisco-expand-given-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 18, 2024 | Coding | Easy | Intern | Software Engineer | - | - |
 | [Process Queries to Find Critical Nodes](https://trueinterview.io/questions/cisco-process-queries-to-find-critical-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 25, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | - |
 
 ## Also asked at Cisco

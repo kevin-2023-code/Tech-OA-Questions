@@ -4,15 +4,20 @@
 
 [Practice MathWorks OA questions on TrueInterview →](https://trueinterview.io/problems/company/mathworks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 online assessment questions reported at MathWorks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+11 online assessment questions reported at MathWorks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Find Minimum Possible Diameter](https://trueinterview.io/questions/google-find-minimum-possible-diameter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Hard | Mid, Senior | Software Engineer | - | [Google](../google/README.md) |
 | [Minimum Cost to Serve Requests on a Ring](https://trueinterview.io/questions/mathworks-minimum-cost-ring-requests--8856cd46?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Hard | New grad | - | HireVue | - |
 | [Optimize Repeated Mirrored XOR Updates](https://trueinterview.io/questions/optimize-repeated-mirrored-xor-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 4, 2026 | Coding | Hard | New grad, Mid | Software Engineer | HireVue | [Salesforce](../salesforce/README.md) |
+| [Possible Predecessors on Shortest Paths](https://trueinterview.io/questions/mathworks-possible-predecessors-on-shortest-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 4, 2026 | Coding | Hard | New grad | Software Engineer | HireVue | - |
 | [Describe How You Assessed Code Quality and Added Tests](https://trueinterview.io/questions/describe-how-you-assessed-code-quality-and-added-tests?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 30, 2026 | Behavioral | - | New grad, Mid | Software Engineer | - | - |
 | [Why Does Software Development in Test Interest You?](https://trueinterview.io/questions/why-does-software-development-in-test-interest-you?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 30, 2026 | Behavioral | - | New grad, Mid | Software Engineer | - | - |
 | [Largest Sub-Grid](https://trueinterview.io/questions/mathworks-largest-sub-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2025 | Coding | Medium | Mid, Senior | Software Engineer | HireVue | [IMC](../imc/README.md), [C3 AI](../c3-ai/README.md), [OpenAI](../openai/README.md), [Roblox](../roblox/README.md) |
+| [Investable Periods](https://trueinterview.io/questions/mathworks-investable-periods?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 17, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HireVue | - |
+| [Find Minimum Possible Size](https://trueinterview.io/questions/mathworks-find-minimum-possible-size?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 4, 2024 | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | HireVue | - |
+| [Maximum Even Sum Subsequence](https://trueinterview.io/questions/mathworks-maximum-even-sum-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 4, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HireVue | [Expedia](../expedia/README.md) |
 | [Good Strings](https://trueinterview.io/questions/mathworks-good-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 6, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HireVue | [Moveworks](../moveworks/README.md) |
 
 ## Also asked at MathWorks

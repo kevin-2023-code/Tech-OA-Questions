@@ -4,7 +4,7 @@
 
 [Practice Scale AI OA questions on TrueInterview →](https://trueinterview.io/problems/company/scale-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-12 online assessment questions reported at Scale AI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+13 online assessment questions reported at Scale AI, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -15,6 +15,7 @@
 | [Design and Simulate a Four-Player Card Game](https://trueinterview.io/questions/design-and-simulate-a-four-player-card-game?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 31, 2026 | OOD / LLD | Medium | New grad, Mid, Senior | Software | - | - |
 | [Free Windows Between Busy Intervals](https://trueinterview.io/questions/scale-ai-free-windows-between-busy-intervals--dea9a3f8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2026 | Coding | Medium | New grad | - | HackerRank | - |
 | [Distinct Wall Crossing on Number Line](https://trueinterview.io/questions/distinct-wall-crossing-on-number-line?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 6, 2026 | Coding | Hard | Mid, Senior | Software Engineer | - | - |
+| [Distinct Goodness Values](https://trueinterview.io/questions/distinct-goodness-values-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 5, 2026 | Coding | Medium | New grad | Software Engineer | - | [Walmart Labs](../walmart-labs/README.md), [Citadel](../citadel/README.md) |
 | [Compare Labeling Worker Annotations](https://trueinterview.io/questions/scale-ai-compare-labeling-worker-annotations--df6294f1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 23, 2025 | Coding | Medium | Intern, New grad | - | - | - |
 | [Relative Score Graph Components](https://trueinterview.io/questions/scale-ai-relative-score-graph-components--26086048?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 18, 2023 | Coding | Medium | New grad, Mid | - | - | - |
 | [Minimize Adjacent Squared-Difference Cost with One Insertion](https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2, 2023 | Coding | Hard | Intern | - | HackerRank | [McKinsey](../mckinsey/README.md), [Microsoft](../microsoft/README.md) |

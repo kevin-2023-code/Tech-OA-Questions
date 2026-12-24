@@ -4,7 +4,7 @@
 
 [Practice JPMorgan OA questions on TrueInterview →](https://trueinterview.io/problems/company/jpmorgan?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-51 online assessment questions reported at JPMorgan, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+54 online assessment questions reported at JPMorgan, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🔥 last 14 days: 1
 
@@ -12,6 +12,7 @@
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Minimum Meeting Rooms](https://trueinterview.io/questions/ramp-minimum-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium | Intern, New grad, Mid, Senior | - | - | [Wise](../wise/README.md), [Disney](../disney/README.md) |
 | [Find Total Cost](https://trueinterview.io/questions/jpmorgan-find-total-cost--ed8be54a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | - |
+| [Choose a bit string with at most maxSet ones to maximize its XOR with x](https://trueinterview.io/questions/choose-a-bit-string-with-at-most-maxset-ones-to-maximize-its-xor-with-x?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2026 | Coding | Medium | New grad | Software Engineer | - | [IBM](../ibm/README.md) |
 | [Efficient Tasks / Three-Server Difficulty Split](https://trueinterview.io/questions/efficient-tasks-three-server-difficulty?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 8, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | [Goldman Sachs](../goldman-sachs/README.md) |
 | [Process Scheduler II](https://trueinterview.io/questions/minimum-cpu-cores?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 4, 2026 | Coding | Medium | Intern, New grad | Software Engineer | - | [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [IBM](../ibm/README.md) |
 | [Maximum Game Score with Fixed Forward Jumps](https://trueinterview.io/questions/stripe-maximum-game-score-fixed-jumps--a9d6cccc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Medium | New grad | - | - | [Stripe](../stripe/README.md) |
@@ -39,10 +40,12 @@
 | [Ways to Decode](https://trueinterview.io/questions/nutanix-ways-to-decode--23655571?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 29, 2025 | Coding | Medium | Intern, Mid, Senior | - | - | [Bank of America](../bank-of-america/README.md) |
 | [Tracks in Hackathon](https://trueinterview.io/questions/jpmorgan-count-teams--65448993?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 13, 2025 | Coding | Medium | Intern | - | HackerRank | - |
 | [Vowel Substring Game](https://trueinterview.io/questions/akuna-vowel-substring-game--7d5e2c79?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 13, 2025 | Coding | Hard | Intern, New grad | - | - | [Akuna Capital](../akuna-capital/README.md) |
+| [Character Reprogramming](https://trueinterview.io/questions/canva-character-reprogramming?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 21, 2024 | Coding | Medium | Intern | Backend Engineer | - | [Canva](../canva/README.md) |
 | [Minimum Total Cost](https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 10, 2024 | Coding | Hard | Intern, Senior | - | HackerRank | [Atlassian](../atlassian/README.md) |
 | [Slowest Key Press](https://trueinterview.io/questions/roblox-slowest-key-press--0d1570c0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 10, 2024 | Coding | Easy | New grad | - | - | [Roblox](../roblox/README.md) |
 | [Distinct Digit Numbers](https://trueinterview.io/questions/jpmorgan-count-numbers--4e37e479?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 5, 2024 | Coding | Hard | Intern | - | HackerRank | - |
 | [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 5, 2024 | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | - | [Amazon](../amazon/README.md), [Visa](../visa/README.md) |
+| [Get Final String](https://trueinterview.io/questions/ibm-get-final-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 5, 2024 | Coding | Medium | Intern | Software Engineer | HackerEarth | [IBM](../ibm/README.md) |
 | [Count Numbers Without Repeating Digits Data & Analytics](https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 4, 2024 | Coding | Medium | Intern | - | HackerRank | [Agoda](../agoda/README.md) |
 | [Choosing a Fleet of Vehicles](https://trueinterview.io/questions/jpmorgan-choose-fleets--34bc0a3b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2024 | Coding | Medium | New grad, Mid | - | HackerRank | - |
 | [Signal Filter](https://trueinterview.io/questions/jpmorgan-count-signals--601c589f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2024 | Coding | Easy | New grad, Mid, Senior | - | HackerRank | - |

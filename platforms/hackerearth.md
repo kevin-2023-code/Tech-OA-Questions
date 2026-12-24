@@ -2,12 +2,13 @@
 
 # HackerEarth OA Questions (2025)
 
-6 online assessment questions reported on HackerEarth, newest first. Back to [all questions](../README.md).
+7 online assessment questions reported on HackerEarth, newest first. Back to [all questions](../README.md).
 
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
 | [Rippling](../companies/rippling/README.md) | [Count Numbers with a Prime Digit Sum](https://trueinterview.io/questions/rippling-prime-digit-sum-range--3c5e0be0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Intern |
 | [Rippling](../companies/rippling/README.md) | [Optimal Score Difference in an Endpoint Game](https://trueinterview.io/questions/rippling-optimal-endpoint-score-difference--18ebc23c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Intern |
+| [IBM](../companies/ibm/README.md), [JPMorgan](../companies/jpmorgan/README.md) | [Get Final String](https://trueinterview.io/questions/ibm-get-final-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 30, 2024 | Coding | Intern |
 | [HackerEarth](../companies/hackerearth/README.md) | [The Prom](https://trueinterview.io/questions/hackerearth-the-prom--c634cce8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2024 | Coding | New grad, Mid, Senior |
 | [Hudson River Trading](../companies/hudson-river-trading/README.md) | [Remove AB and CD Pairs](https://trueinterview.io/questions/hrt-remove-ab-and-cd-pairs--9f921ddf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | New grad |
 | [Expedia](../companies/expedia/README.md) | [Fewest Steps to Build an Array from Zeros](https://trueinterview.io/questions/expedia-minimum-operations-to-build-array--c9c5e751?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2020 | Coding | Intern |

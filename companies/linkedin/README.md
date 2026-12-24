@@ -4,11 +4,13 @@
 
 [Practice LinkedIn OA questions on TrueInterview →](https://trueinterview.io/problems/company/linkedin?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at LinkedIn, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at LinkedIn, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 1, 2025 | Coding | Medium | Senior | Software | [Infosys](../infosys/README.md), [AuxoAI](../auxoai/README.md) |
+| [Get Process Time](https://trueinterview.io/questions/linkedin-get-process-time?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 7, 2024 | Coding | Hard | Intern | Software Engineer | [Salesforce](../salesforce/README.md), [Agoda](../agoda/README.md) |
+| [Find the Substring](https://trueinterview.io/questions/linkedin-find-the-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Coding | Medium | Intern | Software Engineer | - |
 
 ## Also asked at LinkedIn
 

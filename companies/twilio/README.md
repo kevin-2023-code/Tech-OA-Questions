@@ -2,10 +2,11 @@
 
 # Twilio OA Questions
 
-[Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+[Practice Twilio OA questions on TrueInterview →](https://trueinterview.io/problems/company/twilio?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at Twilio, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at Twilio, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Matching-Label Cable Pairs Inside Subarray Queries](https://trueinterview.io/questions/range-query-same-tag-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 6, 2024 | Coding | Hard | Intern | Software Engineer | - |
 | [Permute an Array to Beat Itself at the Most Positions](https://trueinterview.io/questions/maximum-greatness-rearrangement?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 6, 2024 | Coding | Medium | Intern | Software Engineer | HackerRank |

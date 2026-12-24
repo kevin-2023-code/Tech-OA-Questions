@@ -4,7 +4,7 @@
 
 [Practice ByteDance OA questions on TrueInterview →](https://trueinterview.io/problems/company/bytedance?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-33 online assessment questions reported at ByteDance, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+54 online assessment questions reported at ByteDance, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🔥 last 14 days: 1 · 🆕 last 45 days: 3
 
@@ -40,8 +40,29 @@
 | [Local maximum on a 1-D stream](https://trueinterview.io/questions/codesignal-ml-rs-oa-local-maximum-on-a-1-d-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Coding | Medium | Intern, New grad, Mid | Software Engineer | - | - |
 | [ML Multiple-Choice + Coding OA (Confusion Matrix, Tree Impurity, GBM vs RF)](https://trueinterview.io/questions/codesignal-ml-rs-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Coding | Hard | New grad | Machine Learning Engineer | CodeSignal | - |
 | [Equalize Server Latency](https://trueinterview.io/questions/bytedance-equalize-server-latency?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 25, 2025 | Coding | Hard | Mid | Software Engineer | - | - |
+| [Changing Username](https://trueinterview.io/questions/bytedance-changing-username?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 9, 2025 | Coding | Hard | Mid, Senior | Software Engineer | - | - |
+| [Playlist Partitioning](https://trueinterview.io/questions/bytedance-playlist-partitioning?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 9, 2025 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
+| [TikTok Twin Pairs](https://trueinterview.io/questions/bytedance-tiktok-twin-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2025 | Coding | Easy | Intern, New grad | Software Engineer | - | - |
+| [TikTok Server Network Optimization](https://trueinterview.io/questions/bytedance-tiktok-server-network-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 21, 2024 | Coding | Hard | Intern | Software Engineer | - | - |
+| [Tiktok Viral Challenge](https://trueinterview.io/questions/bytedance-tiktok-viral-challenge?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 22, 2024 | Coding | Hard | Intern | Software Engineer | - | - |
+| [TikTok Server Optimization](https://trueinterview.io/questions/bytedance-tiktok-server-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 21, 2024 | Coding | Medium | New grad | Software Engineer | - | - |
+| [Maximize Efficiency with TikTok](https://trueinterview.io/questions/bytedance-maximize-efficiency-with-tiktok?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 3, 2024 | Coding | Medium | Intern | Software Engineer | - | - |
+| [Number of Substrings Without Vowels](https://trueinterview.io/questions/bytedance-number-of-substrings-without-vowels?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 28, 2024 | Coding | Medium | Intern, New grad | Software Engineer | - | - |
+| [Minimum Days to Target Engagement](https://trueinterview.io/questions/bytedance-minimum-days-to-target-engagement?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 25, 2024 | Coding | Medium | Intern | Software Engineer | - | - |
 | [Find Pair with Maximum GCD](https://trueinterview.io/questions/tiktok-find-pair-with-maximum-gcd--7535357e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 23, 2024 | Coding | Medium | Intern, New grad | - | - | - |
+| [TikTok Metrics Analysis](https://trueinterview.io/questions/bytedance-tiktok-metrics-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 10, 2024 | Coding | Medium | Intern, New grad | Software Engineer | - | - |
+| [Eating Candies](https://trueinterview.io/questions/bytedance-eating-candies?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 9, 2024 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
+| [Server Investment](https://trueinterview.io/questions/bytedance-server-investment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 27, 2024 | Coding | Medium | New grad, Mid | Software Engineer | - | [Rippling](../rippling/README.md), [Snowflake](../snowflake/README.md) |
+| [Minimum Buckets](https://trueinterview.io/questions/bytedance-minimum-buckets?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 13, 2024 | Coding | Hard | Intern | Software Engineer | - | - |
+| [The Three Knights](https://trueinterview.io/questions/bytedance-the-three-knights?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 13, 2024 | Coding | Hard | Intern | Software Engineer | - | - |
+| [URL Hashing](https://trueinterview.io/questions/bytedance-url-hashing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 13, 2024 | Coding | Easy | Intern | Software Engineer | - | - |
+| [Longest Concave Subsequence](https://trueinterview.io/questions/bytedance-longest-concave-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2024 | Coding | Hard | New grad | Software Engineer | - | - |
 | [Minimum Inversions](https://trueinterview.io/questions/bytedance-minimum-inversions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2024 | Coding | Hard | New grad | Software Engineer | - | - |
+| [Spend it All](https://trueinterview.io/questions/bytedance-spend-it-all?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 14, 2024 | Coding | Hard | Intern, New grad | Software Engineer | - | - |
+| [Subsequences of Three](https://trueinterview.io/questions/bytedance-subsequences-of-three?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 14, 2024 | Coding | Medium | Intern, New grad | Software Engineer | - | - |
+| [Longest OR](https://trueinterview.io/questions/bytedance-longest-or?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2, 2024 | Coding | Medium | Intern, New grad | Software Engineer | - | - |
+| [Minimum Cycles](https://trueinterview.io/questions/bytedance-minimum-cycles?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2, 2024 | Coding | Medium | Intern, New grad | Software Engineer | - | - |
+| [Segment Queries](https://trueinterview.io/questions/bytedance-segment-queries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2, 2024 | Coding | Hard | Intern, New grad | Software Engineer | - | - |
 | [Count buggy vs non-buggy by employer](https://trueinterview.io/questions/count-buggy-vs-non-buggy-by-employer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | SQL | Medium | New grad, Mid, Senior | Data Scientist | - | - |
 
 ## Also asked at ByteDance

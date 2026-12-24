@@ -1,6 +1,7 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Minimum Meeting Rooms,Coding,,Medium,Intern; New grad; Mid; Senior,,2026-12-14,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Find Total Cost,Coding,HackerRank,Medium,Intern; New grad,,2026-10-26,https://trueinterview.io/questions/jpmorgan-find-total-cost--ed8be54a
+Choose a bit string with at most maxSet ones to maximize its XOR with x,Coding,,Medium,New grad,Software Engineer,2026-10-09,https://trueinterview.io/questions/choose-a-bit-string-with-at-most-maxset-ones-to-maximize-its-xor-with-x
 Efficient Tasks / Three-Server Difficulty Split,Coding,,Medium,New grad; Mid,Software Engineer,2026-10-08,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty
 Process Scheduler II,Coding,,Medium,Intern; New grad,Software Engineer,2026-10-04,https://trueinterview.io/questions/minimum-cpu-cores
 Maximum Game Score with Fixed Forward Jumps,Coding,,Medium,New grad,,2026-09-28,https://trueinterview.io/questions/stripe-maximum-game-score-fixed-jumps--a9d6cccc
@@ -28,10 +29,12 @@ Population Standard Deviation,Coding,HireVue,Easy,Intern,,2025-05-29,https://tru
 Ways to Decode,Coding,,Medium,Intern; Mid; Senior,,2025-05-29,https://trueinterview.io/questions/nutanix-ways-to-decode--23655571
 Tracks in Hackathon,Coding,HackerRank,Medium,Intern,,2025-03-13,https://trueinterview.io/questions/jpmorgan-count-teams--65448993
 Vowel Substring Game,Coding,,Hard,Intern; New grad,,2025-03-13,https://trueinterview.io/questions/akuna-vowel-substring-game--7d5e2c79
+Character Reprogramming,Coding,,Medium,Intern,Backend Engineer,2024-11-21,https://trueinterview.io/questions/canva-character-reprogramming
 Minimum Total Cost,Coding,HackerRank,Hard,Intern; Senior,,2024-09-10,https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03
 Slowest Key Press,Coding,,Easy,New grad,,2024-09-10,https://trueinterview.io/questions/roblox-slowest-key-press--0d1570c0
 Distinct Digit Numbers,Coding,HackerRank,Hard,Intern,,2024-09-05,https://trueinterview.io/questions/jpmorgan-count-numbers--4e37e479
 First Unique Element III,Coding,,Easy,Intern; New grad; Mid; Senior,Software Engineer,2024-09-05,https://trueinterview.io/questions/first-unique-character
+Get Final String,Coding,HackerEarth,Medium,Intern,Software Engineer,2024-09-05,https://trueinterview.io/questions/ibm-get-final-string
 Count Numbers Without Repeating Digits Data & Analytics,Coding,HackerRank,Medium,Intern,,2024-09-04,https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35
 Choosing a Fleet of Vehicles,Coding,HackerRank,Medium,New grad; Mid,,2024-08-15,https://trueinterview.io/questions/jpmorgan-choose-fleets--34bc0a3b
 Signal Filter,Coding,HackerRank,Easy,New grad; Mid; Senior,,2024-08-15,https://trueinterview.io/questions/jpmorgan-count-signals--601c589f

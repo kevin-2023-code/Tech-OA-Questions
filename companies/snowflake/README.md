@@ -4,7 +4,7 @@
 
 [Practice Snowflake OA questions on TrueInterview →](https://trueinterview.io/problems/company/snowflake?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-19 online assessment questions reported at Snowflake, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+28 online assessment questions reported at Snowflake, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 1
 
@@ -17,7 +17,9 @@
 | [Optimal Transfer](https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 12, 2026 | Coding | Hard | Intern | - | HackerRank | [Microsoft](../microsoft/README.md), [Visa](../visa/README.md), [Superhuman](../superhuman/README.md) |
 | [Wiki Page Shortest-Click Path](https://trueinterview.io/questions/wiki-page-shortest-path?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 4, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
 | [Minimum Height](https://trueinterview.io/questions/snowflake-minimum-height--9e5a1b1f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 1, 2026 | Coding | Hard | Intern | Software | - | - |
+| [Horizontal Pod Autoscaler](https://trueinterview.io/questions/snowflake-find-pod-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Medium | Intern, New grad | Platform Engineer | - | [Salesforce](../salesforce/README.md), [Rubrik](../rubrik/README.md) |
 | [Vowel Substring](https://trueinterview.io/questions/snowflake-vowel-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 29, 2026 | Coding | Easy | Intern | Software Engineer | HackerRank | - |
+| [Efficient Deployments](https://trueinterview.io/questions/snowflake-efficient-deployments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 18, 2026 | Coding | Hard | Intern, Mid | Software Engineer | - | [Meesho](../meesho/README.md) |
 | [Drawing Edge](https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 11, 2026 | Coding | Medium | Intern | - | - | [WeRide](../weride/README.md), [IBM](../ibm/README.md) |
 | [Max Element Indexes After Rotations](https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 1, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | [Chubb](../chubb/README.md) |
 | [Unequal Elements](https://trueinterview.io/questions/unequal-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2025 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
@@ -25,10 +27,17 @@
 | [Work Schedule](https://trueinterview.io/questions/work-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2025 | Coding | Medium | Intern, Mid | Software Engineer | HackerRank | [Nutanix](../nutanix/README.md) |
 | [Count Plank Length Pairs Within an Area Limit](https://trueinterview.io/questions/snowflake-count-plank-length-pairs-within-an-area-limit?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 11, 2025 | Coding | Medium | Intern | Software Engineer | - | [WeRide](../weride/README.md), [Roblox](../roblox/README.md) |
 | [Minimum Value Weight](https://trueinterview.io/questions/snowflake-minimum-value-weight?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 11, 2025 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
+| [Process Logs](https://trueinterview.io/questions/ibm-process-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 17, 2024 | Coding | Easy | Intern | Software Engineer | - | [IBM](../ibm/README.md) |
+| [String Search](https://trueinterview.io/questions/snowflake-string-search?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 19, 2024 | Coding | Medium | Intern | Software Engineer | - | - |
+| [Sequential String](https://trueinterview.io/questions/snowflake-sequential-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 8, 2024 | Coding | Medium | Intern | Software Engineer | - | - |
+| [Minimum Segments](https://trueinterview.io/questions/snowflake-minimum-segments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 26, 2024 | Coding | Hard | Intern | Software Engineer | - | - |
+| [Efficient Cost](https://trueinterview.io/questions/snowflake-efficient-cost?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2, 2024 | Coding | Hard | Intern | Software Engineer | - | - |
 | [Smallest Set Covering Intervals](https://trueinterview.io/questions/snowflake-smallest-set-covering-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 13, 2024 | Coding | Hard | Intern | Software Engineer | - | - |
 | [Get Perfect Pairs Count](https://trueinterview.io/questions/salesforce-get-perfect-pairs-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 12, 2024 | Coding | Medium | Mid, Senior | Software Engineer | HackerRank | [Adyen](../adyen/README.md), [Salesforce](../salesforce/README.md) |
 | [Maximum Order Volume](https://trueinterview.io/questions/snowflake-maximum-order-volume?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
+| [Maximum Substrings](https://trueinterview.io/questions/snowflake-maximum-substrings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | Intern | Software Engineer | - | [Fortinet](../fortinet/README.md) |
 | [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Software Engineer | - | [Uber](../uber/README.md), [Citadel](../citadel/README.md), [Two Sigma](../two-sigma/README.md) |
+| [Server Investment](https://trueinterview.io/questions/bytedance-server-investment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Software Engineer | - | [Rippling](../rippling/README.md), [ByteDance](../bytedance/README.md) |
 
 ## Also asked at Snowflake
 

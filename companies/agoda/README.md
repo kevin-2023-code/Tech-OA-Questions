@@ -4,21 +4,22 @@
 
 [Practice Agoda OA questions on TrueInterview →](https://trueinterview.io/problems/company/agoda?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-11 online assessment questions reported at Agoda, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+12 online assessment questions reported at Agoda, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Platform | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [TV Series in a Production Window](https://trueinterview.io/questions/agoda-tv-series-production-window--045783a5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 29, 2025 | SQL | Medium | Intern, New grad | HackerRank | - |
-| [Count One Groups by Size](https://trueinterview.io/questions/agoda-count-one-groups-by-size--6b0d1978?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2025 | Coding | Medium | New grad, Mid, Senior | - | - |
-| [Lexicographically Smallest Task Queue](https://trueinterview.io/questions/agoda-lexicographically-smallest-task-queue--846ba459?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2025 | Coding | Hard | New grad, Mid | - | - |
-| [Highest-Ranked University by Country](https://trueinterview.io/questions/agoda-highest-ranked-university-by-country--915caa4c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 17, 2025 | Coding | Medium | New grad, Mid | - | - |
-| [Jump Game with Prime-3 Steps](https://trueinterview.io/questions/agoda-jump-game-prime-3-steps--9aab6cd7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 17, 2025 | Coding | Hard | Mid, Senior | - | - |
-| [Count Numbers Without Repeating Digits Data & Analytics](https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2025 | Coding | Medium | Intern | HackerRank | [JPMorgan](../jpmorgan/README.md) |
-| [Team Formation](https://trueinterview.io/questions/agoda-team-formation--6b692335?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2025 | Coding | Hard | Intern | - | - |
-| [Two-Core Process Assignment](https://trueinterview.io/questions/agoda-two-core-process-assignment--94efb167?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2025 | Coding | Medium | Intern | - | - |
-| [Convert a Purchase at Its Historical Exchange Rate](https://trueinterview.io/questions/agoda-historical-purchase-exchange-rate--ee74b6e5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2023 | SQL | Medium | New grad, Mid | - | - |
-| [Process Airline Seat Requests](https://trueinterview.io/questions/agoda-airline-seat-requests--4b59ead8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2023 | SQL | Medium | New grad, Mid | - | - |
-| [Summarize Customer Records](https://trueinterview.io/questions/agoda-customer-csv-summary--98aa5810?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2023 | SQL | Medium | Intern, New grad | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [TV Series in a Production Window](https://trueinterview.io/questions/agoda-tv-series-production-window--045783a5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 29, 2025 | SQL | Medium | Intern, New grad | - | HackerRank | - |
+| [Count One Groups by Size](https://trueinterview.io/questions/agoda-count-one-groups-by-size--6b0d1978?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2025 | Coding | Medium | New grad, Mid, Senior | - | - | - |
+| [Lexicographically Smallest Task Queue](https://trueinterview.io/questions/agoda-lexicographically-smallest-task-queue--846ba459?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2025 | Coding | Hard | New grad, Mid | - | - | - |
+| [Highest-Ranked University by Country](https://trueinterview.io/questions/agoda-highest-ranked-university-by-country--915caa4c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 17, 2025 | Coding | Medium | New grad, Mid | - | - | - |
+| [Jump Game with Prime-3 Steps](https://trueinterview.io/questions/agoda-jump-game-prime-3-steps--9aab6cd7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 17, 2025 | Coding | Hard | Mid, Senior | - | - | - |
+| [Count Numbers Without Repeating Digits Data & Analytics](https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2025 | Coding | Medium | Intern | - | HackerRank | [JPMorgan](../jpmorgan/README.md) |
+| [Team Formation](https://trueinterview.io/questions/agoda-team-formation--6b692335?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2025 | Coding | Hard | Intern | - | - | - |
+| [Two-Core Process Assignment](https://trueinterview.io/questions/agoda-two-core-process-assignment--94efb167?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2025 | Coding | Medium | Intern | - | - | - |
+| [Get Process Time](https://trueinterview.io/questions/linkedin-get-process-time?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2024 | Coding | Hard | Intern | Software Engineer | - | [Salesforce](../salesforce/README.md), [LinkedIn](../linkedin/README.md) |
+| [Convert a Purchase at Its Historical Exchange Rate](https://trueinterview.io/questions/agoda-historical-purchase-exchange-rate--ee74b6e5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2023 | SQL | Medium | New grad, Mid | - | - | - |
+| [Process Airline Seat Requests](https://trueinterview.io/questions/agoda-airline-seat-requests--4b59ead8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2023 | SQL | Medium | New grad, Mid | - | - | - |
+| [Summarize Customer Records](https://trueinterview.io/questions/agoda-customer-csv-summary--98aa5810?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2023 | SQL | Medium | Intern, New grad | - | - | - |
 
 ## Also asked at Agoda
 

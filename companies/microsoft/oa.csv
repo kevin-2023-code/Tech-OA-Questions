@@ -10,6 +10,7 @@ Count Digit Replacements with No Equal Adjacent Digits,Coding,HackerRank,Medium,
 Minimum Capacity of Ship to Deliver Packages,Coding,,Medium,Senior,Software Engineer,2026-10-26,https://trueinterview.io/questions/meta-minimum-capacity-of-ship-to-deliver-packages
 Fixed-Size Least Recently Used Cache,OOD / LLD,,Medium,New grad; Mid; Senior; Staff+,,2026-10-17,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
 Balance a Chemical Equation,Coding,,Hard,Intern,,2026-10-15,https://trueinterview.io/questions/microsoft-balance-chemical-equation--2b5872a0
+Get Minimum Operation Count,Coding,,Medium,Intern; New grad,Software Engineer,2026-10-15,https://trueinterview.io/questions/ibm-get-minimum-operation-count
 Optimal Transfer,Coding,HackerRank,Hard,Intern,,2026-10-11,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
 Maximum Number of Occurrences of a Substring (LC 1297),Coding,HackerRank,Medium,Mid,Software Engineer,2026-10-06,https://trueinterview.io/questions/maximum-number-of-occurrences-of-a-substring
 Count Non-Decreasing Arrays with Target Digit Sums,Coding,,Hard,New grad,Software Engineer,2026-10-03,https://trueinterview.io/questions/non-decreasing-digit-sum-array-count
@@ -50,8 +51,17 @@ Most Frequent Letter with First-Appearance Ties,Coding,,Easy,Intern; New grad,,2
 Make Pixel Columns Strictly Increasing,Coding,,Medium,Intern,,2025-08-28,https://trueinterview.io/questions/microsoft-strictly-increasing-pixel-columns--d5bb6058
 Programmer Strings,Coding,,Medium,New grad; Mid; Senior,,2025-08-04,https://trueinterview.io/questions/microsoft-programmer-strings--e2e89926
 Find Common Free Days,Coding,,Medium,Mid,Software Engineer,2025-07-21,https://trueinterview.io/questions/find-common-free-days-2
+Valid Mixed Case Letters,Coding,,Medium,Intern; New grad,Software Engineer,2025-05-23,https://trueinterview.io/questions/microsoft-valid-mixed-case-letters
 Maximize Edge Sum in Graph,Coding,HackerRank,Medium,New grad; Mid; Senior,Software Engineer,2025-04-16,https://trueinterview.io/questions/microsoft-maximize-edge-sum-in-graph
+Max Square from Mixed Tiles,Coding,,Medium,Intern; New grad,Software Engineer,2025-02-08,https://trueinterview.io/questions/max-square-from-mixed-tiles
 Metro Fare With a Daily Cap,Coding,Codility,Medium,Intern,,2025-01-02,https://trueinterview.io/questions/microsoft-metro-daily-fare-cap--324057ca
+Maximum Number of Moves with Same Result,Coding,,Medium,Intern; New grad,Software Engineer,2024-11-11,https://trueinterview.io/questions/microsoft-maximum-number-of-moves-with-same-result
+Minimum Domino Removals,Coding,,Medium,New grad; Mid,Software Engineer,2024-08-30,https://trueinterview.io/questions/microsoft-minimum-domino-removals
+Optimal Path in a Grid,Coding,,Medium,Intern,Software Engineer,2024-08-25,https://trueinterview.io/questions/microsoft-optimal-path-in-a-grid
+Get Alphabetically Smallest String,Coding,Codility,Medium,Intern; New grad,Software Engineer,2024-06-17,https://trueinterview.io/questions/microsoft-get-alphabetically-smallest-string
+Maximum Cells,Coding,,Hard,Mid; Senior,Software Engineer,2024-06-12,https://trueinterview.io/questions/microsoft-maximum-cells
+Count Similar Substrings,Coding,,Medium,Intern; New grad,Software Engineer,2024-01-01,https://trueinterview.io/questions/microsoft-count-similar-substrings
+Find Array Uniqueness Median,Coding,,Hard,Mid; Senior,Software Engineer,2024-01-01,https://trueinterview.io/questions/microsoft-find-array-uniqueness-median
 Maximum Strength of Each Neuron in a Tree Network,Coding,,Hard,New grad,Software Engineer,,https://trueinterview.io/questions/microsoft-maximum-strength-of-each-neuron-in-a-tree-network
 Minimum Jump Cost,Coding,,Medium,New grad; Mid; Senior,,,https://trueinterview.io/questions/microsoft-minimum-jump-cost--d3b9f497
 Text Editor Operations,Coding,,Medium,Intern,,,https://trueinterview.io/questions/microsoft-text-editor-operations--97d10b8a

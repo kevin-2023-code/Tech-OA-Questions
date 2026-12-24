@@ -4,8 +4,9 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-1 online assessment question reported at HackerEarth, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+2 online assessment questions reported at HackerEarth, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Platform |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [The Prom](https://trueinterview.io/questions/hackerearth-the-prom--c634cce8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2024 | Coding | Medium | New grad, Mid, Senior | HackerEarth |
+| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Happy Neighborhood](https://trueinterview.io/questions/google-happy-neighborhood?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2024 | Coding | Medium | New grad, Mid | Software Engineer | - | [Google](../google/README.md) |
+| [The Prom](https://trueinterview.io/questions/hackerearth-the-prom--c634cce8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2024 | Coding | Medium | New grad, Mid, Senior | - | HackerEarth | - |

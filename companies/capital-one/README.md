@@ -4,7 +4,7 @@
 
 [Practice Capital One OA questions on TrueInterview →](https://trueinterview.io/problems/company/capital-one?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-71 online assessment questions reported at Capital One, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+73 online assessment questions reported at Capital One, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🔥 last 14 days: 1 · 🆕 last 45 days: 6
 
@@ -36,6 +36,7 @@
 | [Find Repeated-Value Patterns in a Matrix](https://trueinterview.io/questions/find-repeated-value-patterns-in-a-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 7, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
 | [Max Matrix Border Distinct Sum](https://trueinterview.io/questions/max-matrix-border-distinct-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Medium | Intern, New grad | Software Engineer | - | [eBay](../ebay/README.md) |
 | [Matrix Border Sort & Clockwise Fill](https://trueinterview.io/questions/matrix-border-sort-clockwise-fill?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 30, 2026 | Coding | Medium | New grad | Software Engineer | CodeSignal | [ByteDance](../bytedance/README.md) |
+| [Queue Check-in Simulation with Capacity Limit](https://trueinterview.io/questions/capital-one-queue-check-in-simulation-with-capacity-limit?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 30, 2026 | Coding | Medium | Intern, New grad | Software Engineer | - | - |
 | [Apply Leakage-Safe Imputation and Ordinal Encoding](https://trueinterview.io/questions/apply-leakage-safe-imputation-and-ordinal-encoding?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 20, 2026 | Machine learning | - | Mid, Senior | Data Scientist | - | - |
 | [Resolve a Mismatch Between Regression and Classification Metrics](https://trueinterview.io/questions/resolve-a-mismatch-between-regression-and-classification-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 20, 2026 | Machine learning | - | Mid, Senior | Data Scientist | - | - |
 | [W-D-L Outcome Reordering](https://trueinterview.io/questions/wdl-cyclic-reordering?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 19, 2026 | Coding | Easy | New grad | Software Engineer | - | - |
@@ -43,6 +44,7 @@
 | [Even Digit Count](https://trueinterview.io/questions/even-digit-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 31, 2026 | Coding | Easy | Mid | Software Engineer | - | [ByteDance](../bytedance/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
 | [House Segments After Deletions](https://trueinterview.io/questions/house-segments-after-deletions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 31, 2026 | Coding | Medium | New grad | Software Engineer | CodeSignal | [ByteDance](../bytedance/README.md) |
 | [Longest Same-Character Run](https://trueinterview.io/questions/longest-same-character-run?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 31, 2026 | Coding | Easy | New grad | Software Engineer | CodeSignal | [ZipRecruiter](../ziprecruiter/README.md) |
+| [Check Whether a Cyclic Shift Can Make the Array Strictly Descending](https://trueinterview.io/questions/capital-one-check-whether-a-cyclic-shift-can-make-the-array-strictly-descending?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 10, 2026 | Coding | Easy | Intern, New grad | Software Engineer | - | - |
 | [Tetris-Style Figure Placement](https://trueinterview.io/questions/tetris-figure-placement?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 29, 2026 | Coding | Medium | New grad | Software Engineer | CodeSignal | - |
 | [Beautify Houses to Strict Monotone](https://trueinterview.io/questions/beautify-houses-monotone?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2026 | Coding | Medium | New grad | Machine Learning Engineer | CodeSignal | - |
 | [Cumulative Views Reach Target Day](https://trueinterview.io/questions/cumulative-views-target-day?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2026 | Coding | Easy | New grad | Software Engineer | CodeSignal | - |

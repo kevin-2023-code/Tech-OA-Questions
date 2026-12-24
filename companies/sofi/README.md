@@ -19,4 +19,5 @@ Asked at SoFi in another round, or in a round the report does not name, and in t
 | :-- | :-- | :-- | :-- | :-- |
 | [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 13, 2026 | - | Coding | [Vanguard](../vanguard/README.md) |
 | [Anagram Sentence Substitutions](https://trueinterview.io/questions/anagram-sentence-substitutions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 25, 2025 | Phone screen | Coding | [Squarepoint](../squarepoint/README.md) |
+| [Get Triple Count](https://trueinterview.io/questions/ibm-get-triple-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 9, 2025 | - | Coding | [IBM](../ibm/README.md), [Point72](../point72/README.md), [Visa](../visa/README.md), [Rubrik](../rubrik/README.md), [AT&T](../at-and-t/README.md) |
 | [Swap Parity](https://trueinterview.io/questions/palantir-swap-parity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 9, 2025 | - | Coding | [Palantir](../palantir/README.md) |

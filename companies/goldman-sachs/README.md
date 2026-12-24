@@ -4,7 +4,7 @@
 
 [Practice Goldman Sachs OA questions on TrueInterview →](https://trueinterview.io/problems/company/goldman-sachs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-37 online assessment questions reported at Goldman Sachs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+38 online assessment questions reported at Goldman Sachs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 2
 
@@ -44,6 +44,7 @@
 | [Longest Subarray With Sum ≤ K](https://trueinterview.io/questions/longest-subarray-sum-at-most-k?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2024 | Coding | Medium | Intern, New grad, Mid | Software Engineer | HackerRank | [Google](../google/README.md) |
 | [Min × Max Product After Push / Pop](https://trueinterview.io/questions/min-max-product-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2024 | Coding | Hard | New grad | Software Engineer | HackerRank | - |
 | [Plus-Multiply Even / Odd Parity](https://trueinterview.io/questions/plus-multiply-even-odd-parity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2024 | Coding | Medium | New grad | Software Engineer | - | - |
+| [Find Niceness](https://trueinterview.io/questions/goldman-sachs-find-niceness?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 20, 2024 | Coding | Hard | Mid, Senior | Software Engineer | - | - |
 | [Preprocess Dates](https://trueinterview.io/questions/goldman-sachs-preprocess-dates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 9, 2024 | Coding | Easy | Intern | Software Engineer | HackerRank | [WeRide](../weride/README.md) |
 | [Lock Code](https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | New grad, Mid | - | - | [Visa](../visa/README.md) |
 | [Valid Binary Prefix](https://trueinterview.io/questions/goldman-valid-binary-prefix--5c080352?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Hard | Mid, Senior | - | - | - |
@@ -73,5 +74,6 @@ Asked at Goldman Sachs in another round, or in a round the report does not name,
 | [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 5, 2026 | Onsite | Coding | [Roblox](../roblox/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Vanguard](../vanguard/README.md) |
 | [Merge K Sorted Lists (incl. K = 3)](https://trueinterview.io/questions/merge-k-sorted-lists-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 9, 2025 | Phone screen, Onsite | Coding | [Disney](../disney/README.md) |
 | [String Compression III](https://trueinterview.io/questions/string-compression-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 6, 2025 | Phone screen, Onsite | Coding | [Salesforce](../salesforce/README.md) |
+| [Get Final String](https://trueinterview.io/questions/ibm-get-final-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2025 | - | Coding | [IBM](../ibm/README.md), [JPMorgan](../jpmorgan/README.md) |
 | [In-Flight Movie Pair (Two Sum Variant)](https://trueinterview.io/questions/in-flight-movie-pair-two-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 18, 2025 | - | Coding | [Amazon](../amazon/README.md) |
 | [Rod Cutting for Maximum Profit](https://trueinterview.io/questions/rod-cutting-max-profit?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2022 | - | Coding | [Roblox](../roblox/README.md) |

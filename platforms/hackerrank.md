@@ -2,7 +2,7 @@
 
 # HackerRank OA Questions (2026)
 
-383 online assessment questions reported on HackerRank, newest first. Back to [all questions](../README.md).
+384 online assessment questions reported on HackerRank, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 10 · 🆕 last 45 days: 37
 
@@ -316,6 +316,7 @@
 | [Wells Fargo](../companies/wells-fargo/README.md) | [Sum of Compressed Number for All Subarrays](https://trueinterview.io/questions/wellsfargo-sum-of-compressed-number-for-all-subarrays--00d76502?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 15, 2024 | Coding | Intern, New grad |
 | [JPMorgan](../companies/jpmorgan/README.md) | [Maximum Factor-Two Pair Count](https://trueinterview.io/questions/jpmorgan-factor-two-pair-count--88b531a1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 13, 2024 | Coding | Intern |
 | [Nutanix](../companies/nutanix/README.md) | [No Adjacent Characters](https://trueinterview.io/questions/nutanix-no-adjacent-characters--8a354d11?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 27, 2024 | Coding | Intern, New grad |
+| [IBM](../companies/ibm/README.md) | [Get Optimal String Length](https://trueinterview.io/questions/ibm-get-optimal-string-length?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 25, 2024 | Coding | New grad, Mid |
 | [D. E. Shaw](../companies/d-e-shaw/README.md) | [Maximum Size Subarray Sum](https://trueinterview.io/questions/deshaw-maximum-size-subarray-sum--dde65624?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 24, 2024 | Coding | Intern, New grad |
 | [Wayfair](../companies/wayfair/README.md), [Adobe](../companies/adobe/README.md) | [Smash The Bricks(NG)](https://trueinterview.io/questions/wayfair-smash-the-bricks--825d099c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2024 | Coding | New grad, Mid, Senior |
 | [Wayfair](../companies/wayfair/README.md) | [Validating Magical Binary Strings with RegEx (NG)](https://trueinterview.io/questions/wayfair-validating-magical-binary-strings-with-regex--6fcffd3f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2024 | Coding | Intern, New grad, Mid |

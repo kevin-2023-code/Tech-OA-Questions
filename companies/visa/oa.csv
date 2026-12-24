@@ -8,7 +8,9 @@ Minimum Operations to Reduce a Transaction Ledger,Coding,,Hard,Intern; New grad,
 Count Space-Separated Words Made Only of Letters and Basic Punctuation,Coding,,Easy,New grad,Software Engineer,2026-10-07,https://trueinterview.io/questions/count-space-separated-words-made-only-of-letters-and-basic-punctuation
 Count Valid Space-Delimited Words,Coding,,Medium,Intern; New grad; Mid,,2026-10-07,https://trueinterview.io/questions/visa-count-valid-space-delimited-words--e40fa88d
 Earliest K-Minute Meeting Start from Text Schedules with Inclusive Busy Times,Coding,,Medium,New grad,Software Engineer,2026-10-07,https://trueinterview.io/questions/earliest-k-minute-meeting-start-from-text-schedules-with-inclusive-busy-times
+Maximize Index-Weighted Array Sum When Each Element Swaps at Most Once,Coding,,Hard,New grad,Software Engineer,2026-10-07,https://trueinterview.io/questions/maximize-index-weighted-array-sum-when-each-element-swaps-at-most-once
 Maximum Equalized Substrings After One Adjacent Swap,Coding,HackerRank,Medium,Intern,,2026-09-30,https://trueinterview.io/questions/visa-maximum-equalized-substrings-after-one-adjacent-swap--f11f6fbe
+"Fewest Terms to Write an Integer as 1, 2 or 3 Plus Even Powers of Two",Coding,,Medium,New grad,Software Engineer,2026-09-27,https://trueinterview.io/questions/fewest-terms-to-write-an-integer-as-1-2-or-3-plus-even-powers-of-two
 Total Server Downtime,Coding,HackerRank,Medium,Intern; New grad,,2026-09-27,https://trueinterview.io/questions/visa-total-server-downtime--c18ae6c9
 Distinct Chapters Missed During a Cyclic Absence,Coding,HackerRank,Medium,Intern; New grad,,2026-09-25,https://trueinterview.io/questions/visa-distinct-chapters-missed-during-cyclic-absence--8f166c64
 Maximum Non-Decreasing Array Length,Coding,HackerRank,Hard,New grad,,2026-09-25,https://trueinterview.io/questions/visa-maximum-nondecreasing-array-length--9d8f64cf
@@ -16,6 +18,7 @@ Friend Recommendation System,Coding,,Medium,Intern; Mid; Senior,Software Enginee
 Minimum Power-of-Two Removal Operations,Coding,HackerRank,Hard,Mid; Senior,,2026-09-24,https://trueinterview.io/questions/ibm-minimum-power-of-two-removal-operations--cfe6d815
 Optimal Transfer,Coding,HackerRank,Hard,Intern,,2026-09-24,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
 Get Node To Remove,Coding,HackerRank,Hard,Mid; Senior,Software Engineer,2026-09-23,https://trueinterview.io/questions/salesforce-get-node-to-remove
+Shortest Prefix of a Digit String That Can Build Every Permutation of a Target,Coding,,Medium,New grad,Software Engineer,2026-09-22,https://trueinterview.io/questions/shortest-prefix-of-a-digit-string-that-can-build-every-permutation-of-a-target
 Minimum Unreachable Warehouses,Coding,,Hard,Intern,,2026-09-21,https://trueinterview.io/questions/visa-minimum-unreachable-warehouses--5c517f11
 Sum of Index-Ordered Pair Differences,Coding,HackerRank,Medium,Intern; New grad,,2026-09-21,https://trueinterview.io/questions/visa-sum-of-index-pair-differences--18e67812
 Minimum Anagram Period,Coding,,Medium,New grad,,2026-09-08,https://trueinterview.io/questions/visa-minimum-anagram-period--061fd99f
@@ -37,6 +40,7 @@ Three Non-Overlapping Subarrays (Variant),Coding,,Hard,Mid; Senior,Software Engi
 Minimum-Cost Team Selection Covering Two Skills,Coding,HackerRank,Hard,Mid,Software Engineer,2026-05-05,https://trueinterview.io/questions/oa-smallest-sufficient-team-two-skills
 Longest Non-Decreasing Subarray from Two Arrays,Coding,,Medium,New grad,Software Engineer,2026-04-27,https://trueinterview.io/questions/oa-longest-nondecreasing-from-two-arrays
 "Maximize Sum of min(a, b) with k Doublings",Coding,,Medium,New grad,Software Engineer,2026-04-27,https://trueinterview.io/questions/oa-min-a-double-b-sum
+Get Triple Count,Coding,,Medium,Intern; New grad,Software Engineer,2026-04-05,https://trueinterview.io/questions/ibm-get-triple-count
 Digit-Sum Grouping over a Number Range,Coding,,Hard,Mid; Senior,Software Engineer,2026-03-07,https://trueinterview.io/questions/oa-digit-sum-groups-large-range
 First Prefix Reaching a Target Score,Coding,,Easy,New grad,,2025-12-16,https://trueinterview.io/questions/bloomberg-minimum-prefix-index-reaching-target--e4aba3ae
 Format a Centered Newspaper Page,Coding,,Medium,Intern,,2025-12-16,https://trueinterview.io/questions/visa-format-newspaper-page--f1da9248

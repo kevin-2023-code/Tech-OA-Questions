@@ -4,7 +4,7 @@
 
 [Practice Wells Fargo OA questions on TrueInterview →](https://trueinterview.io/problems/company/wells-fargo?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-31 online assessment questions reported at Wells Fargo, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+32 online assessment questions reported at Wells Fargo, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 1
 
@@ -33,6 +33,7 @@
 | [Lexicographically Smallest School Assembly](https://trueinterview.io/questions/wellsfargo-lexicographically-smallest-school-assembly--60232c59?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 26, 2022 | Coding | Hard | Mid, Senior | - | - | - |
 | [Find Last Affected System](https://trueinterview.io/questions/wellsfargo-shot-on-mi-a3-ai-triple-camera--29a86d71?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 7, 2022 | Coding | Medium | New grad, Mid, Senior | - | HackerRank | - |
 | [Maximum Reservoir Power](https://trueinterview.io/questions/wellsfargo-maximum-reservoir-power--bcdf6111?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 18, 2021 | Coding | Medium | Mid, Senior | - | - | - |
+| [Count Teams](https://trueinterview.io/questions/ibm-count-teams?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2020 | Coding | Medium | New grad, Mid | Software Engineer | - | [IBM](../ibm/README.md) |
 | [Minimum Bonus Projects](https://trueinterview.io/questions/wellsfargo-minimum-bonus-projects--f008b948?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2020 | Coding | Hard | Intern, New grad | - | - | - |
 | [TV Tower Expansion](https://trueinterview.io/questions/wellsfargo-tv-tower-expansion--74014542?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2020 | Coding | Medium | New grad, Mid, Senior | - | - | - |
 | [Matrix Path Existence](https://trueinterview.io/questions/wellsfargo-matrix-path-existence--38e64f14?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 26, 2020 | Coding | Easy | Intern | - | - | - |

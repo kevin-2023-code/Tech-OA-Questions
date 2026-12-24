@@ -4,7 +4,7 @@
 
 [Practice Salesforce OA questions on TrueInterview →](https://trueinterview.io/problems/company/salesforce?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-49 online assessment questions reported at Salesforce, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+51 online assessment questions reported at Salesforce, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 3
 
@@ -19,6 +19,7 @@
 | [String Compression III](https://trueinterview.io/questions/string-compression-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 15, 2026 | Coding | Medium | New grad, Mid | Software Engineer | HackerRank | - |
 | [Maximum Requests in a Time Window](https://trueinterview.io/questions/maximum-requests-in-time-window?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2026 | Coding | Easy | New grad | Software Engineer | HackerRank | - |
 | [Determine Whether a Date Falls on a Weekend](https://trueinterview.io/questions/salesforce-determine-whether-a-date-falls-on-a-weekend?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2026 | Coding | Easy | New grad | Software Engineer | HackerRank | - |
+| [Horizontal Pod Autoscaler](https://trueinterview.io/questions/snowflake-find-pod-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Medium | Intern, New grad | Platform Engineer | - | [Snowflake](../snowflake/README.md), [Rubrik](../rubrik/README.md) |
 | [Minimum Removals to Balance Array](https://trueinterview.io/questions/salesforce-minimum-removals-to-balance-array--fb1c2ddd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Hard | Mid | - | - | - |
 | [TypeScript Test and Code Refactor](https://trueinterview.io/questions/typescript-refactor-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 25, 2026 | AI coding | Medium | Senior | Frontend Engineer | HackerRank | - |
 | [Campaign Cost Weekly Partition](https://trueinterview.io/questions/campaign-cost-weekly-partition?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 21, 2026 | Coding | Medium | Mid | Software Engineer | - | - |
@@ -42,6 +43,7 @@
 | [Find Words in String Not in Subsequence](https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 22, 2025 | Coding | Easy | New grad | Software Engineer | HackerRank | [Vanguard](../vanguard/README.md), [Airbnb](../airbnb/README.md) |
 | [Split Array into K Parts with Minimum Sum of Maxima](https://trueinterview.io/questions/salesforce-split-array-into-k-parts-with-minimum-sum-of-maxima?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 15, 2025 | Coding | Medium | Mid | Software Engineer | HackerRank | - |
 | [Tool Changer](https://trueinterview.io/questions/salesforce-tool-changer?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 22, 2024 | Coding | Easy | Intern, New grad, Mid | Software Engineer | HackerRank | - |
+| [Get Process Time](https://trueinterview.io/questions/linkedin-get-process-time?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 28, 2024 | Coding | Hard | Intern | Software Engineer | - | [LinkedIn](../linkedin/README.md), [Agoda](../agoda/README.md) |
 | [Get Max Efficiency](https://trueinterview.io/questions/salesforce-get-max-efficiency?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | - |
 | [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2024 | Coding | Medium | Mid | Software Engineer | HackerRank | [Adyen](../adyen/README.md), [Microsoft](../microsoft/README.md), [Canva](../canva/README.md) |
 | [Get Node To Remove](https://trueinterview.io/questions/salesforce-get-node-to-remove?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 3, 2024 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | [Visa](../visa/README.md), [Akuna Capital](../akuna-capital/README.md), [Flexport](../flexport/README.md) |
