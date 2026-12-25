@@ -8,6 +8,11 @@ Back to [the first page](../README.md).
 
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
+| [Akuna Capital](../companies/akuna-capital/README.md) | [Track Best Bid/Ask with Cancellations](https://trueinterview.io/questions/track-best-bid-ask-with-cancels?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 22, 2025 | OOD / LLD | New grad, Mid |
+| [IBM](../companies/ibm/README.md) | [Minimum Link Reallocation to Connect Repositories](https://trueinterview.io/questions/minimum-link-reallocation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 21, 2025 | Coding | New grad |
+| [IMC](../companies/imc/README.md) | [Minimum Space Wasted From Packaging](https://trueinterview.io/questions/imc-minimum-space-wasted-from-packaging--6c2db6d6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2025 | Coding | Mid, Senior |
+| [Goldman Sachs](../companies/goldman-sachs/README.md) | [Equalize Letter Frequencies With Add / Remove](https://trueinterview.io/questions/equalize-letter-frequencies?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 10, 2025 | Coding | New grad |
+| [GoTo](../companies/goto/README.md) | [Maximum Gold Path](https://trueinterview.io/questions/goto-maximum-gold-path--61c7e102?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 10, 2025 | Coding | New grad |
 | [IBM](../companies/ibm/README.md) | [Earliest Coordinate Reach with Optional Moves](https://trueinterview.io/questions/earliest-coordinate-reach-with-optional-moves?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 9, 2025 | Coding | Mid |
 | [Optiver](../companies/optiver/README.md) | [Hot Air Balloon Festival Simulation](https://trueinterview.io/questions/balloon-festival-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 9, 2025 | OOD / LLD | Intern, New grad, Mid |
 | [Microsoft](../companies/microsoft/README.md) | [Cut the Sticks](https://trueinterview.io/questions/microsoft-cut-sticks--90ddae95?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2025 | Coding | Intern |

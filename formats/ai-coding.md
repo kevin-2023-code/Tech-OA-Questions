@@ -2,15 +2,20 @@
 
 # AI coding OA Questions (2026)
 
-19 AI coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
+24 AI coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
-🆕 last 45 days: 3
+🔥 last 14 days: 2 · 🆕 last 45 days: 7
 
 | Company | OA question | Last reported | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
+| [Amazon](../companies/amazon/README.md) | [Fix the Recommended-for-You Feed in a Django Movie App](https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | Medium | Intern, New grad |
+| [Amazon](../companies/amazon/README.md) | [Debug a C++ Category and Region Product Search](https://trueinterview.io/questions/debug-a-cpp-category-and-region-product-search?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Medium | Intern, New grad |
+| [Amazon](../companies/amazon/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md) | [Debug Recurring Payments in a Django Wallet App](https://trueinterview.io/questions/debug-recurring-payments-in-a-django-wallet-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 2026 | Medium | Intern, New grad |
 | [Amazon](../companies/amazon/README.md) | [AI Assistant Repo Bug-Fix](https://trueinterview.io/questions/ai-assistant-repo-bug-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 26, 2026 | Medium | Intern, New grad, Mid |
 | [Walmart Labs](../companies/walmart-labs/README.md) | [AI-Assisted Full-Stack Project Debugging](https://trueinterview.io/questions/ai-assisted-fullstack-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 21, 2026 | Hard | Mid, Senior |
+| [Adobe](../companies/adobe/README.md) | [Debug the Ticket Hold Confirmation Flow in Django](https://trueinterview.io/questions/debug-the-ticket-hold-confirmation-flow-in-django?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | Medium | New grad |
 | [Pinterest](../companies/pinterest/README.md) | [Naive Bayes Implementation](https://trueinterview.io/questions/pinterest-naive-bayes-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Medium | New grad |
+| [Anthropic](../companies/anthropic/README.md) | [Implement a Token-Budget Scheduler for LLM Inference](https://trueinterview.io/questions/implement-a-token-budget-scheduler-for-llm-inference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Medium | New grad |
 | [Instacart](../companies/instacart/README.md) | [Full-Stack AI-Pairing Assessment](https://trueinterview.io/questions/full-stack-ai-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2026 | Hard | New grad, Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Fix a Buggy Spring Boot Movie Search Against Five Search Rules](https://trueinterview.io/questions/fix-a-buggy-spring-boot-movie-search-against-five-search-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 30, 2026 | Medium | New grad, Mid |
 | [Amazon](../companies/amazon/README.md) | [Debug Failing Tests in a Django Movie Search and Filter API](https://trueinterview.io/questions/debug-failing-tests-in-a-django-movie-search-and-filter-api?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 9, 2026 | Medium | Mid |

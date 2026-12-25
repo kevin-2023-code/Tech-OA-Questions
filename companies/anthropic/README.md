@@ -4,10 +4,11 @@
 
 [Practice Anthropic OA questions on TrueInterview →](https://trueinterview.io/problems/company/anthropic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-16 online assessment questions reported at Anthropic, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+17 online assessment questions reported at Anthropic, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Implement a Token-Budget Scheduler for LLM Inference](https://trueinterview.io/questions/implement-a-token-budget-scheduler-for-llm-inference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | AI coding | Medium | New grad | Platform Engineer | - | - |
 | [Bank System](https://trueinterview.io/questions/bank-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | OOD / LLD | Hard | New grad, Mid, Senior | Backend Engineer | - | [Coinbase](../coinbase/README.md) |
 | [Task Manager (TTL + Snapshot)](https://trueinterview.io/questions/oa-task-management?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 21, 2026 | OOD / LLD | Medium | New grad, Mid | Backend Engineer | CodeSignal | - |
 | [Task Management System II](https://trueinterview.io/questions/oa-task-management-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | OOD / LLD | Medium | New grad | Software Engineer | CodeSignal | [Ramp](../ramp/README.md) |

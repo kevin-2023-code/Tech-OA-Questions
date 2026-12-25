@@ -2,9 +2,9 @@
 
 # New grad OA Questions (2026)
 
-1,459 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
+1,464 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 15 · 🆕 last 45 days: 87
+🔥 last 14 days: 17 · 🆕 last 45 days: 91
 
 Page 1 of 2 · [Older →](new-grad-2.md)
 
@@ -13,8 +13,10 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [IBM](../companies/ibm/README.md) | [Count Pythagorean Distance Triples in a Tree](https://trueinterview.io/questions/ibm-count-pythagorean-distance-triples-in-a-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Coding | Medium |
 | [Infosys](../companies/infosys/README.md) | [Maximum Purchases with a Cooler-Bag Fee](https://trueinterview.io/questions/infosys-maximize-purchases-cooler-bag--d6eefe91?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Coding | Medium |
 | [Google](../companies/google/README.md) | [Email Checksum + Verification-String Lookup](https://trueinterview.io/questions/oa-email-checksum-verification-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | Coding | Easy |
+| [Amazon](../companies/amazon/README.md) | [Fix the Recommended-for-You Feed in a Django Movie App](https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | AI coding | Medium |
 | [Google](../companies/google/README.md) | [Count Evenings Needed to Finish Whole Chapters in Order](https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium |
 | [Google](../companies/google/README.md) | [Count Failing, Passing, and Honor-Roll Scores](https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Easy |
+| [Amazon](../companies/amazon/README.md) | [Debug a C++ Category and Region Product Search](https://trueinterview.io/questions/debug-a-cpp-category-and-region-product-search?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | AI coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Inventory Allocation by Bid Priority](https://trueinterview.io/questions/inventory-allocation-bid-priority?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium |
 | [Atlassian](../companies/atlassian/README.md), [BlackRock](../companies/blackrock/README.md) | [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Maximize Bitwise AND Under a Budget](https://trueinterview.io/questions/max-bitwise-and-k-elements-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Hard |
@@ -51,6 +53,7 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [SIG](../companies/sig/README.md) | [Probability of Reaching a Chip Target Under Bold Betting](https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Probability | - |
 | [SIG](../companies/sig/README.md) | [Spins Until Two Different Regions](https://trueinterview.io/questions/susquehanna-spinner-two-distinct-regions--50b35702?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Task Scheduling](https://trueinterview.io/questions/scale-ai-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium |
+| [Amazon](../companies/amazon/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md) | [Debug Recurring Payments in a Django Wallet App](https://trueinterview.io/questions/debug-recurring-payments-in-a-django-wallet-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 2026 | AI coding | Medium |
 | [Stripe](../companies/stripe/README.md) | [Request Routing System](https://trueinterview.io/questions/request-routing-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 30, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [AI Assistant Repo Bug-Fix](https://trueinterview.io/questions/ai-assistant-repo-bug-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 26, 2026 | AI coding | Medium |
 | [Optiver](../companies/optiver/README.md) | [Overheat Prevention Controller](https://trueinterview.io/questions/optiver-overheat-prevention-controller?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 26, 2026 | Coding | Hard |
@@ -69,6 +72,7 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Airbnb](../companies/airbnb/README.md) | [Recipe Management System](https://trueinterview.io/questions/oa-recipe-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | OOD / LLD | Medium |
 | [Airbnb](../companies/airbnb/README.md), [Coinbase](../companies/coinbase/README.md) | [Task Management System with Expiring Assignments and Overdue Tracking](https://trueinterview.io/questions/airbnb-task-management-system-with-expiring-assignments-and-overdue-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | OOD / LLD | Hard |
 | [IBM](../companies/ibm/README.md) | [Count Peaks and Valleys](https://trueinterview.io/questions/ibm-count-peaks-and-valleys--72581e50?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | Coding | Medium |
+| [Adobe](../companies/adobe/README.md) | [Debug the Ticket Hold Confirmation Flow in Django](https://trueinterview.io/questions/debug-the-ticket-hold-confirmation-flow-in-django?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | AI coding | Medium |
 | [Stripe](../companies/stripe/README.md), [JPMorgan](../companies/jpmorgan/README.md) | [Maximum Game Score with Fixed Forward Jumps](https://trueinterview.io/questions/stripe-maximum-game-score-fixed-jumps--a9d6cccc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | Coding | Medium |
 | [BNY Mellon](../companies/bny-mellon/README.md), [Nutanix](../companies/nutanix/README.md) | [Minimum Operations to Sort with Rotations Then Swaps](https://trueinterview.io/questions/bnymellon-min-operations-rotate-then-swap--6341d207?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 18, 2026 | Coding | Hard |
 | [Airbnb](../companies/airbnb/README.md), [Meta](../companies/meta/README.md) | [Progressive Banking System](https://trueinterview.io/questions/oa-banking-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 18, 2026 | OOD / LLD | Medium |
@@ -121,6 +125,7 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Abridge](../companies/abridge/README.md) | [Decode Three Interleaved Lines](https://trueinterview.io/questions/abridge-interleave-three-lines--05d1567f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Easy |
 | [IMC](../companies/imc/README.md) | [Earliest Meeting Start on a 24-Hour Clock](https://trueinterview.io/questions/imc-earliest-meeting-start-24-hour-clock--a4385eba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Hard |
 | [Abridge](../companies/abridge/README.md) | [Identification Number Check Digit](https://trueinterview.io/questions/abridge-identification-check-digit--2d9b4667?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Easy |
+| [Anthropic](../companies/anthropic/README.md) | [Implement a Token-Budget Scheduler for LLM Inference](https://trueinterview.io/questions/implement-a-token-budget-scheduler-for-llm-inference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | AI coding | Medium |
 | [Walmart Labs](../companies/walmart-labs/README.md), [Citadel](../companies/citadel/README.md) | [Most Employees Working at Once](https://trueinterview.io/questions/citadel-max-employees-working-at-once--e7ec93bd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium |
 | [Palantir](../companies/palantir/README.md) | [Optimize Coupon Selection Under a Twenty-Point Budget](https://trueinterview.io/questions/optimize-coupon-selection-under-a-twenty-point-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Hard |
 | [Scale AI](../companies/scale-ai/README.md) | [Part 1: The Narrowest Key](https://trueinterview.io/questions/scale-ai-lowest-common-ancestor-general-tree--1dee7a27?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium |
@@ -1310,10 +1315,5 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Deloitte](../companies/deloitte/README.md) | [Equal-Length Character Blocks](https://trueinterview.io/questions/deloitte-equal-length-blocks--e9434dd0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 28, 2022 | Coding | Medium |
 | [Unity](../companies/unity/README.md) | [Directed Path Existence](https://trueinterview.io/questions/unity-directed-path-existence--27326d32?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 7, 2022 | Coding | Easy |
 | [InMobi](../companies/inmobi/README.md) | [Employee Subordinates](https://trueinterview.io/questions/inmobi-employee-subordinates--f95a6a70?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 28, 2021 | Coding | Easy |
-| [Hudson River Trading](../companies/hudson-river-trading/README.md) | [Maximum Sum of a k-Node Downward Path](https://trueinterview.io/questions/hrt-max-sum-k-node-downward-path--1ffd1147?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2021 | Coding | Hard |
-| [Apple](../companies/apple/README.md) | [House Robber II (Circular)](https://trueinterview.io/questions/d-e-shaw-house-robber-ii-circular?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Medium |
-| [Hudson River Trading](../companies/hudson-river-trading/README.md) | [Longest Alternating a/b Path in a Tree](https://trueinterview.io/questions/hrt-longest-alternating-ab-tree-path--0601dac5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Hard |
-| [Hudson River Trading](../companies/hudson-river-trading/README.md) | [Remove AB and CD Pairs](https://trueinterview.io/questions/hrt-remove-ab-and-cd-pairs--9f921ddf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Medium |
-| [IMC](../companies/imc/README.md) | [Sum the Next Two Prime-Product Terms](https://trueinterview.io/questions/imc-sum-next-primorial-pair--a61ee03d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Medium |
 
 Page 1 of 2 · [Older →](new-grad-2.md)

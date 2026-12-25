@@ -4,15 +4,16 @@
 
 [Practice Adobe OA questions on TrueInterview →](https://trueinterview.io/problems/company/adobe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-43 online assessment questions reported at Adobe, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+44 online assessment questions reported at Adobe, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 3 · 🆕 last 45 days: 4
+🔥 last 14 days: 3 · 🆕 last 45 days: 5
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Closest Pairs in an Integer Array](https://trueinterview.io/questions/min-absolute-difference-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Easy | Mid | Software Engineer | - | - |
 | [Count Distinct Fixed-Length Substrings](https://trueinterview.io/questions/adobe-count-distinct-fixed-length-substrings--e03d85b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium | Intern | - | HackerRank | - |
 | [Maximum Reachable Value Within a Step Budget](https://trueinterview.io/questions/adobe-maximum-reachable-value--4c736d3f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | - |
+| [Debug the Ticket Hold Confirmation Flow in Django](https://trueinterview.io/questions/debug-the-ticket-hold-confirmation-flow-in-django?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | AI coding | Medium | New grad | Backend Engineer | - | - |
 | [Unit Conversion II](https://trueinterview.io/questions/apple-unit-conversion-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | Coding | Medium | Mid | Software Engineer | - | - |
 | [Rotate Array](https://trueinterview.io/questions/meta-rotate-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 23, 2026 | Coding | Medium | Mid, Senior | Software Engineer | - | - |
 | [Top-Funded Villages and Projects](https://trueinterview.io/questions/adobe-top-funded-village-and-project--f19b64ed?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 18, 2026 | Coding | Medium | New grad | - | - | - |

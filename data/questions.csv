@@ -26,6 +26,7 @@ Adobe,Count Events by Category,SQL,,Easy,New grad,,2026-08-09,https://trueinterv
 Adobe,Count Pair Sums in a Range,Coding,,Medium,New grad,,2022-09-12,https://trueinterview.io/questions/adobe-sum-in-range--2641aa74
 Adobe,Count Parent Nodes With a Target Sum,Coding,,Medium,New grad,,2026-08-10,https://trueinterview.io/questions/adobe-count-parent-nodes-with-target-sum--5f31b76e
 Adobe,Customer Order Fees,SQL,,Medium,Intern; New grad,,2024-02-05,https://trueinterview.io/questions/adobe-customer-order-fees--360e44a7
+Adobe,Debug the Ticket Hold Confirmation Flow in Django,AI coding,,Medium,New grad,Backend Engineer,2026-11-19,https://trueinterview.io/questions/debug-the-ticket-hold-confirmation-flow-in-django
 Adobe,GET Parameters and a JSON Result,Coding,HackerRank,Medium,New grad; Mid,,2021-06-13,https://trueinterview.io/questions/adobe-rest-get-json-result--b12b32bc
 Adobe,Graph Coloring Problem,Coding,,Medium,New grad,Software Engineer,2026-08-09,https://trueinterview.io/questions/weride-graph-coloring-problem
 Adobe,Group Every Third Linked-List Node,Coding,,Medium,Intern; New grad,,2025-07-11,https://trueinterview.io/questions/adobe-group-third-linked-list-nodes--a67991da
@@ -156,6 +157,7 @@ Amazon,Count Picked Items Less Than Queries,Coding,,Medium,Mid; Senior,,2025-08-
 Amazon,Count Promotional Periods,Coding,,Hard,Intern,,2026-06-09,https://trueinterview.io/questions/amazon-count-promotional-periods--08d53f91
 Amazon,Count Spikes,Coding,,Medium,New grad; Mid,Software Engineer,2023-08-31,https://trueinterview.io/questions/amazon-count-spikes
 Amazon,Customer Package Delivery Report,SQL,,Medium,Mid; Senior,,2026-07-16,https://trueinterview.io/questions/amazon-customer-package-delivery-report--2d08f7cf
+Amazon,Debug a C++ Category and Region Product Search,AI coding,hackerrank,Medium,Intern; New grad,Software Engineer,2026-12-14,https://trueinterview.io/questions/debug-a-cpp-category-and-region-product-search
 Amazon,Debug a Movie DB Watchlist Full-Stack Project,AI coding,,Medium,Intern; New grad; Mid; Senior,Frontend Engineer,2026-06-12,https://trueinterview.io/questions/amazon-debug-a-movie-db-watchlist-full-stack-project
 Amazon,"Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits",Coding,,Medium,Intern; New grad,Backend Engineer,2026-09-12,https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits
 Amazon,Debug Failing Tests in a Django Movie Search and Filter API,AI coding,,Medium,Mid,Backend Engineer,2026-09-09,https://trueinterview.io/questions/debug-failing-tests-in-a-django-movie-search-and-filter-api
@@ -185,6 +187,7 @@ Amazon,Find Redundant Substring,Coding,,Medium,New grad; Mid,Software Engineer,2
 Amazon,Find Unique Values,Coding,,Medium,Intern,Software Engineer,2024-05-12,https://trueinterview.io/questions/amazon-find-unique-values
 Amazon,Fix a Buggy Spring Boot Movie Search Against Five Search Rules,AI coding,,Medium,New grad; Mid,Backend Engineer,2026-09-30,https://trueinterview.io/questions/fix-a-buggy-spring-boot-movie-search-against-five-search-rules
 Amazon,Fix Django Post Creation API,AI coding,,Medium,New grad; Mid,Backend Engineer,2026-08-28,https://trueinterview.io/questions/amazon-fix-django-post-creation-api
+Amazon,Fix the Recommended-for-You Feed in a Django Movie App,AI coding,,Medium,Intern; New grad,Backend Engineer,2026-12-15,https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app
 Amazon,Fortune Telling,Coding,,Hard,Mid; Senior,Software Engineer,2024-02-09,https://trueinterview.io/questions/amazon-fortune-telling
 Amazon,Frequency-Priority Error Code Sort,Coding,HackerRank,Easy,New grad,Software Engineer,2026-03-24,https://trueinterview.io/questions/frequency-priority-error-code-sort
 Amazon,Frequently Bought Together,Coding,HackerRank,Medium,Intern,,2026-04-01,https://trueinterview.io/questions/amazon-frequently-bought-together--72b648b2
@@ -272,6 +275,7 @@ Amazon,VM Inventory Rental — Heap Simulation,Coding,,Medium,Intern,Software En
 Amazon,Warehouse Robots with Threshold,Coding,HackerRank,Hard,Intern,,2026-03-17,https://trueinterview.io/questions/amazon-warehouse-robots-with-threshold--37af53c3
 Amazon,Work Simulation & Work Style Assessment,Behavioral,,,Intern; New grad,Software Engineer,2026-11-26,https://trueinterview.io/questions/work-style-simulation-assessment
 Amazon; Braze,Shopping Cart Billing,Coding,HackerRank,Medium,Intern,,2026-11-12,https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3
+Amazon; Goldman Sachs,Debug Recurring Payments in a Django Wallet App,AI coding,,Medium,Intern; New grad,Backend Engineer,2026-12,https://trueinterview.io/questions/debug-recurring-payments-in-a-django-wallet-app
 Amazon; Hudson River Trading,Reversi Move Simulation,Coding,,Medium,Intern; New grad; Mid,Quantitative Finance,2026-09-28,https://trueinterview.io/questions/reversi-move-simulation-2
 Amazon; JPMorgan; Visa,First Unique Element III,Coding,,Easy,Intern; New grad; Mid; Senior,Software Engineer,2026-11-13,https://trueinterview.io/questions/first-unique-character
 AMD,Maximum Falling Path Sum,Coding,,Easy,New grad,,,https://trueinterview.io/questions/imc-maximum-falling-path-sum--993a5ec5
@@ -287,6 +291,7 @@ Anthropic,Bank System with Transfer/Accept and Merge,OOD / LLD,CodeSignal,Medium
 Anthropic,Banking System with Pending Transfer Acceptance,OOD / LLD,,Medium,Mid; Senior,,2024-07-20,https://trueinterview.io/questions/circle-banking-pending-transfers--c51d45ed
 Anthropic,"DNS Resolver (Fellows CodeSignal, Round 1)",OOD / LLD,CodeSignal,Hard,Mid,Software Engineer,2026-06,https://trueinterview.io/questions/oa-fellows-dns-resolver
 Anthropic,File Systems,OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-05-28,https://trueinterview.io/questions/oa-file-systems
+Anthropic,Implement a Token-Budget Scheduler for LLM Inference,AI coding,,Medium,New grad,Platform Engineer,2026-11-03,https://trueinterview.io/questions/implement-a-token-budget-scheduler-for-llm-inference
 Anthropic,In-Memory Database with Backup and Restore,OOD / LLD,,Medium,New grad; Senior,Backend Engineer,2026-07-18,https://trueinterview.io/questions/anthropic-in-memory-database-with-backup-and-restore
 Anthropic,Normalize a DNS Domain Name,Coding,,Easy,Intern,,2026-05-17,https://trueinterview.io/questions/anthropic-normalize-dns-name--94fa0796
 Anthropic,Task Manager (TTL + Snapshot),OOD / LLD,CodeSignal,Medium,New grad; Mid,Backend Engineer,2026-08-21,https://trueinterview.io/questions/oa-task-management
