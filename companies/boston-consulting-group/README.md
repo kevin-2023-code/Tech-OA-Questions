@@ -6,7 +6,7 @@
 
 15 online assessment questions reported at Boston Consulting Group, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 6 · 🆕 last 45 days: 8
+🔥 last 14 days: 6
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -16,8 +16,8 @@
 | [Robot Stops Left or Right (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-robot-stops-left-or-right--ae36b5ff?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Easy | New grad, Mid | - | - |
 | [Summarize Taxi Drivers and Rides](https://trueinterview.io/questions/boston-consulting-group-driver-and-ride-summary--7b3f2c13?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium | Intern | - | - |
 | [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium | Mid | Software Engineer | [Capital One](../capital-one/README.md), [Persona](../persona/README.md), [Autodesk](../autodesk/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
-| [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard | New grad, Mid | - | [ByteDance](../bytedance/README.md) |
-| [Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard | New grad, Mid | - | [ZipRecruiter](../ziprecruiter/README.md) |
+| [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard | New grad, Mid | - | [ByteDance](../bytedance/README.md) |
+| [Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard | New grad, Mid | - | [ZipRecruiter](../ziprecruiter/README.md) |
 | [Even-Position Monotonicity](https://trueinterview.io/questions/boston-consulting-group-even-position-monotonicity--bc998e92?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 28, 2026 | Coding | Easy | Intern, New grad | - | - |
 | [Achieve 0.95 precision via thresholding](https://trueinterview.io/questions/achieve-0-95-precision-via-thresholding?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior | Data Scientist | - |
 | [Build and evaluate imbalanced binary classifier](https://trueinterview.io/questions/build-and-evaluate-imbalanced-binary-classifier?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Machine learning | - | Mid, Senior, Staff+ | Data Scientist | - |

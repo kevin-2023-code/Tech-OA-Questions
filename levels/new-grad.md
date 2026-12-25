@@ -4,7 +4,7 @@
 
 1,459 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 15 · 🆕 last 45 days: 92
+🔥 last 14 days: 15 · 🆕 last 45 days: 87
 
 Page 1 of 2 · [Older →](new-grad-2.md)
 
@@ -97,11 +97,11 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Coding | Hard |
 | [SpaceX](../companies/spacex/README.md) | [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Coding | Hard |
 | [IBM](../companies/ibm/README.md) | [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 10, 2026 | Coding | Easy |
-| [Boston Consulting Group](../companies/boston-consulting-group/README.md), [ByteDance](../companies/bytedance/README.md) | [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard |
-| [Akuna Capital](../companies/akuna-capital/README.md) | [Match Orders by Price and Arrival Time](https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard |
-| [Akuna Capital](../companies/akuna-capital/README.md) | [Maximum Remaining Drone Power](https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Medium |
-| [Citadel](../companies/citadel/README.md) | [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard |
-| [Boston Consulting Group](../companies/boston-consulting-group/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard |
+| [Boston Consulting Group](../companies/boston-consulting-group/README.md), [ByteDance](../companies/bytedance/README.md) | [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
+| [Akuna Capital](../companies/akuna-capital/README.md) | [Match Orders by Price and Arrival Time](https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
+| [Akuna Capital](../companies/akuna-capital/README.md) | [Maximum Remaining Drone Power](https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium |
+| [Citadel](../companies/citadel/README.md) | [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
+| [Boston Consulting Group](../companies/boston-consulting-group/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
 | [Salesforce](../companies/salesforce/README.md), [C3 AI](../companies/c3-ai/README.md) | [Drop Recent Duplicate Messages](https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 8, 2026 | Coding | Medium |
 | [TabaPay](../companies/tabapay/README.md) | [Find Words That Can Be Formed by Characters](https://trueinterview.io/questions/tabapay-find-words-formed-by-characters--11ff9877?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 7, 2026 | Coding | Easy |
 | [IBM](../companies/ibm/README.md) | [Count Servers With No Requests in a Time Window](https://trueinterview.io/questions/ibm-count-zero-request-servers--5e79db0a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | Medium |

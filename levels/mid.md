@@ -4,7 +4,7 @@
 
 1,013 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 11 · 🆕 last 45 days: 75
+🔥 last 14 days: 11 · 🆕 last 45 days: 70
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
@@ -78,11 +78,11 @@
 | [Amazon](../companies/amazon/README.md) | [In-Flight Movie Pair (Two Sum Variant)](https://trueinterview.io/questions/in-flight-movie-pair-two-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Coding | Easy |
 | [Capstone Investment Advisors](../companies/capstone-investment-advisors/README.md) | [Students Scoring Above Average](https://trueinterview.io/questions/capstone-students-scoring-above-average--0b9780e2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | SQL | Easy |
 | [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Behavioral | - |
-| [Boston Consulting Group](../companies/boston-consulting-group/README.md), [ByteDance](../companies/bytedance/README.md) | [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard |
-| [Akuna Capital](../companies/akuna-capital/README.md) | [Delivery Management System (QR Intern)](https://trueinterview.io/questions/akuna-capital-delivery-management-system-qr-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Medium |
-| [Snowflake](../companies/snowflake/README.md) | [Safest Shortest Path Through a Grid](https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard |
-| [Citadel](../companies/citadel/README.md) | [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard |
-| [Boston Consulting Group](../companies/boston-consulting-group/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard |
+| [Boston Consulting Group](../companies/boston-consulting-group/README.md), [ByteDance](../companies/bytedance/README.md) | [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
+| [Akuna Capital](../companies/akuna-capital/README.md) | [Delivery Management System (QR Intern)](https://trueinterview.io/questions/akuna-capital-delivery-management-system-qr-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium |
+| [Snowflake](../companies/snowflake/README.md) | [Safest Shortest Path Through a Grid](https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
+| [Citadel](../companies/citadel/README.md) | [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
+| [Boston Consulting Group](../companies/boston-consulting-group/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
 | [TabaPay](../companies/tabapay/README.md) | [Find Words That Can Be Formed by Characters](https://trueinterview.io/questions/tabapay-find-words-formed-by-characters--11ff9877?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 7, 2026 | Coding | Easy |
 | [IBM](../companies/ibm/README.md) | [Count Servers With No Requests in a Time Window](https://trueinterview.io/questions/ibm-count-zero-request-servers--5e79db0a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | Medium |
 | [Fivetran](../companies/fivetran/README.md) | [Reschedule Meetings for Maximum Free Time](https://trueinterview.io/questions/fivetran-reschedule-meetings-for-maximum-free-time--83477459?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | Hard |

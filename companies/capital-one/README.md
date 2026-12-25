@@ -6,11 +6,11 @@
 
 73 online assessment questions reported at Capital One, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 6
+🆕 last 45 days: 6
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 10, 2026 | Coding | Medium | Mid | Software Engineer | - | [Boston Consulting Group](../boston-consulting-group/README.md), [Persona](../persona/README.md), [Autodesk](../autodesk/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
+| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 10, 2026 | Coding | Medium | Mid | Software Engineer | - | [Boston Consulting Group](../boston-consulting-group/README.md), [Persona](../persona/README.md), [Autodesk](../autodesk/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
 | [Lowest Number in an Open Range](https://trueinterview.io/questions/capital-one-lowest-number-in-open-range--db97a5c1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 23, 2026 | Coding | Easy | Intern, New grad | - | - | - |
 | [Count Pairs Matchable by One Digit Swap](https://trueinterview.io/questions/capital-one-count-pairs-matchable-by-one-digit-swap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 22, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
 | [Earliest K-Minute Meeting Start from Text Schedules with Inclusive Busy Times](https://trueinterview.io/questions/earliest-k-minute-meeting-start-from-text-schedules-with-inclusive-busy-times?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | Coding | Medium | New grad | Software Engineer | - | [Visa](../visa/README.md) |

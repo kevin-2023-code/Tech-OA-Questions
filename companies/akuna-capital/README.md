@@ -6,13 +6,11 @@
 
 36 online assessment questions reported at Akuna Capital, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 3
-
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Delivery Management System (QR Intern)](https://trueinterview.io/questions/akuna-capital-delivery-management-system-qr-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Medium | Mid | Quantitative Finance | HackerRank | - |
-| [Match Orders by Price and Arrival Time](https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard | New grad | - | - | - |
-| [Maximum Remaining Drone Power](https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Medium | Intern, New grad | - | - | - |
+| [Delivery Management System (QR Intern)](https://trueinterview.io/questions/akuna-capital-delivery-management-system-qr-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium | Mid | Quantitative Finance | HackerRank | - |
+| [Match Orders by Price and Arrival Time](https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard | New grad | - | - | - |
+| [Maximum Remaining Drone Power](https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium | Intern, New grad | - | - | - |
 | [Rolling Metrics](https://trueinterview.io/questions/akuna-rolling-metrics--0cae505f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 14, 2026 | Coding | Hard | Intern | - | HackerRank | - |
 | [Vowel Substring Game](https://trueinterview.io/questions/akuna-vowel-substring-game--7d5e2c79?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 14, 2026 | Coding | Hard | Intern, New grad | - | - | [JPMorgan](../jpmorgan/README.md) |
 | [Competitive Foraging](https://trueinterview.io/questions/akuna-competitive-foraging--3762f516?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2026 | Coding | Hard | Intern, New grad | - | HackerRank | - |

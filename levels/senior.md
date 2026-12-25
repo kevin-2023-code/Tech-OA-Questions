@@ -4,7 +4,7 @@
 
 581 online assessment questions reported at Senior level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 5 · 🆕 last 45 days: 39
+🔥 last 14 days: 5 · 🆕 last 45 days: 37
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
@@ -45,8 +45,8 @@
 | [Amazon](../companies/amazon/README.md), [JPMorgan](../companies/jpmorgan/README.md), [Visa](../companies/visa/README.md) | [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Coding | Easy |
 | [Amazon](../companies/amazon/README.md) | [In-Flight Movie Pair (Two Sum Variant)](https://trueinterview.io/questions/in-flight-movie-pair-two-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Coding | Easy |
 | [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Behavioral | - |
-| [Snowflake](../companies/snowflake/README.md) | [Safest Shortest Path Through a Grid](https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard |
-| [Citadel](../companies/citadel/README.md) | [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard |
+| [Snowflake](../companies/snowflake/README.md) | [Safest Shortest Path Through a Grid](https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
+| [Citadel](../companies/citadel/README.md) | [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
 | [TabaPay](../companies/tabapay/README.md) | [Find Words That Can Be Formed by Characters](https://trueinterview.io/questions/tabapay-find-words-formed-by-characters--11ff9877?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 7, 2026 | Coding | Easy |
 | [MathWorks](../companies/mathworks/README.md), [Google](../companies/google/README.md) | [Find Minimum Possible Diameter](https://trueinterview.io/questions/google-find-minimum-possible-diameter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Hard |
 | [Snowflake](../companies/snowflake/README.md), [Arista](../companies/arista/README.md) | [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | OOD / LLD | Hard |

@@ -6,11 +6,9 @@
 
 28 online assessment questions reported at Snowflake, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 1
-
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Safest Shortest Path Through a Grid](https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Hard | Mid, Senior | - | - | - |
+| [Safest Shortest Path Through a Grid](https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard | Mid, Senior | - | - | - |
 | [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | OOD / LLD | Hard | New grad, Mid, Senior, Staff+ | Software Engineer | - | [Arista](../arista/README.md) |
 | [Minimum Distance Between People and Cakes](https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Easy | Mid | Software Engineer | - | - |
 | [Minimum Node Deletions to Limit N-ary Tree Height](https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Hard | Intern, Mid | Software Engineer | - | - |

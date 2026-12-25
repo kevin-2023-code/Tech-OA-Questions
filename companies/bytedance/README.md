@@ -6,13 +6,13 @@
 
 54 online assessment questions reported at ByteDance, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 3
+🔥 last 14 days: 1
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Recursively Expanded Shell Command Counts](https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium | New grad | - | - | [Hudson River Trading](../hudson-river-trading/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
-| [Center of the Largest Perfect X-Shape](https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Medium | Intern | - | - | [ZipRecruiter](../ziprecruiter/README.md) |
-| [Count Suffix Word Pairs](https://trueinterview.io/questions/tiktok-count-suffix-word-pairs--6c437539?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Medium | Intern | - | - | [ZipRecruiter](../ziprecruiter/README.md) |
+| [Center of the Largest Perfect X-Shape](https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium | Intern | - | - | [ZipRecruiter](../ziprecruiter/README.md) |
+| [Count Suffix Word Pairs](https://trueinterview.io/questions/tiktok-count-suffix-word-pairs--6c437539?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium | Intern | - | - | [ZipRecruiter](../ziprecruiter/README.md) |
 | [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Hard | New grad, Mid | - | - | [Boston Consulting Group](../boston-consulting-group/README.md) |
 | [Maximum Concurrent Processes / Meeting Rooms](https://trueinterview.io/questions/maximum-concurrent-processes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | [IBM](../ibm/README.md), [Amazon](../amazon/README.md), [Google](../google/README.md) |
 | [Convert Identifier Naming in Docstrings](https://trueinterview.io/questions/bytedance-convert-identifier-naming-in-docstrings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 10, 2026 | Coding | Medium | New grad | Software Engineer | - | [ZipRecruiter](../ziprecruiter/README.md) |

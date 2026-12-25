@@ -4,7 +4,7 @@
 
 384 online assessment questions reported on HackerRank, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 10 · 🆕 last 45 days: 37
+🔥 last 14 days: 10 · 🆕 last 45 days: 36
 
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -44,7 +44,7 @@
 | [Amazon](../companies/amazon/README.md), [Braze](../companies/braze/README.md) | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Intern |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Coding | Intern, New grad |
 | [IBM](../companies/ibm/README.md) | [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 10, 2026 | Coding | New grad |
-| [Akuna Capital](../companies/akuna-capital/README.md) | [Delivery Management System (QR Intern)](https://trueinterview.io/questions/akuna-capital-delivery-management-system-qr-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Mid |
+| [Akuna Capital](../companies/akuna-capital/README.md) | [Delivery Management System (QR Intern)](https://trueinterview.io/questions/akuna-capital-delivery-management-system-qr-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Mid |
 | [Salesforce](../companies/salesforce/README.md), [C3 AI](../companies/c3-ai/README.md) | [Drop Recent Duplicate Messages](https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 8, 2026 | Coding | New grad |
 | [Fivetran](../companies/fivetran/README.md) | [Reschedule Meetings for Maximum Free Time](https://trueinterview.io/questions/fivetran-reschedule-meetings-for-maximum-free-time--83477459?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | New grad, Mid |
 | [IBM](../companies/ibm/README.md) | [Maximum Easy Tasks After Rearranging](https://trueinterview.io/questions/ibm-maximum-easy-tasks-after-rearranging--b3a2ac83?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Intern |

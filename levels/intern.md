@@ -4,7 +4,7 @@
 
 757 online assessment questions reported at Intern level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 12 · 🆕 last 45 days: 57
+🔥 last 14 days: 12 · 🆕 last 45 days: 54
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
@@ -62,9 +62,9 @@
 | [Amazon](../companies/amazon/README.md), [Braze](../companies/braze/README.md) | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Behavioral | - |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Coding | Hard |
-| [ByteDance](../companies/bytedance/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Center of the Largest Perfect X-Shape](https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Medium |
-| [ByteDance](../companies/bytedance/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Count Suffix Word Pairs](https://trueinterview.io/questions/tiktok-count-suffix-word-pairs--6c437539?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Medium |
-| [Akuna Capital](../companies/akuna-capital/README.md) | [Maximum Remaining Drone Power](https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 9, 2026 | Coding | Medium |
+| [ByteDance](../companies/bytedance/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Center of the Largest Perfect X-Shape](https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium |
+| [ByteDance](../companies/bytedance/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Count Suffix Word Pairs](https://trueinterview.io/questions/tiktok-count-suffix-word-pairs--6c437539?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium |
+| [Akuna Capital](../companies/akuna-capital/README.md) | [Maximum Remaining Drone Power](https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium |
 | [IBM](../companies/ibm/README.md) | [Maximum Easy Tasks After Rearranging](https://trueinterview.io/questions/ibm-maximum-easy-tasks-after-rearranging--b3a2ac83?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Medium |
 | [Snowflake](../companies/snowflake/README.md) | [Minimum Node Deletions to Limit N-ary Tree Height](https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Hard |
 | [Palantir](../companies/palantir/README.md) | [Apply Item Coupons with Exact Per-Item Cent Rounding](https://trueinterview.io/questions/apply-item-coupons-with-exact-per-item-cent-rounding?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium |
