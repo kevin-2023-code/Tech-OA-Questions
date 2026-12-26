@@ -4,7 +4,7 @@
 
 1,464 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 17 · 🆕 last 45 days: 91
+🔥 last 14 days: 17 · 🆕 last 45 days: 90
 
 Page 1 of 2 · [Older →](new-grad-2.md)
 
@@ -100,7 +100,7 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Behavioral | - |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Coding | Hard |
 | [SpaceX](../companies/spacex/README.md) | [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Coding | Hard |
-| [IBM](../companies/ibm/README.md) | [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 10, 2026 | Coding | Easy |
+| [IBM](../companies/ibm/README.md) | [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 10, 2026 | Coding | Easy |
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md), [ByteDance](../companies/bytedance/README.md) | [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Match Orders by Price and Arrival Time](https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Maximum Remaining Drone Power](https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium |

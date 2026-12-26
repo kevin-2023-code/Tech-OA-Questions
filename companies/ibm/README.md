@@ -6,7 +6,7 @@
 
 70 online assessment questions reported at IBM, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 7
+🔥 last 14 days: 1 · 🆕 last 45 days: 6
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -16,7 +16,7 @@
 | [Minimum Halvings for Alternating Parity](https://trueinterview.io/questions/ibm-minimum-halvings-for-alternating-parity--f976ac08?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 5, 2026 | Coding | Medium | New grad | - | HackerRank | - |
 | [Missing Intervals](https://trueinterview.io/questions/ibm-missing-intervals--3900594b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 21, 2026 | Coding | Easy | New grad | - | - | - |
 | [Count Peaks and Valleys](https://trueinterview.io/questions/ibm-count-peaks-and-valleys--72581e50?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | Coding | Medium | Intern, New grad | - | - | - |
-| [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 10, 2026 | Coding | Easy | New grad | - | HackerRank | - |
+| [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 10, 2026 | Coding | Easy | New grad | - | HackerRank | - |
 | [Count Servers With No Requests in a Time Window](https://trueinterview.io/questions/ibm-count-zero-request-servers--5e79db0a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Coding | Medium | New grad, Mid | - | - | - |
 | [Maximum Easy Tasks After Rearranging](https://trueinterview.io/questions/ibm-maximum-easy-tasks-after-rearranging--b3a2ac83?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Medium | Intern | - | HackerRank | - |
 | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2, 2026 | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | - | [Ramp](../ramp/README.md), [General Motors](../general-motors/README.md), [Roblox](../roblox/README.md) |
