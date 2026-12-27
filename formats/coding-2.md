@@ -2,16 +2,12 @@
 
 # Coding OA Questions (2026)
 
-1,944 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
+1,940 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
 [← Newer](coding.md) · Page 2 of 2
 
 | Company | OA question | Last reported | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [ZipRecruiter](../companies/ziprecruiter/README.md) | [Coordinate Removals with Column Gravity](https://trueinterview.io/questions/ziprecruiter-coordinate-removals-with-gravity--fb84a096?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 24, 2024 | Medium | New grad |
-| [ZipRecruiter](../companies/ziprecruiter/README.md), [The Trade Desk](../companies/the-trade-desk/README.md) | [Smallest String After One Prefix or Suffix Reversal](https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 24, 2024 | Medium | Intern, New grad |
-| [LSEG](../companies/lseg/README.md) | [Return the Sentence with the Most Words](https://trueinterview.io/questions/lseg-sentence-with-most-words--edf7f17e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 23, 2024 | Easy | Intern, New grad |
-| [Salesforce](../companies/salesforce/README.md) | [Closest Subsequence Sum](https://trueinterview.io/questions/salesforce-closest-subsequence-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 22, 2024 | Hard | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Get Operations](https://trueinterview.io/questions/amazon-get-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 22, 2024 | Hard | Mid, Senior |
 | [ByteDance](../companies/bytedance/README.md) | [Tiktok Viral Challenge](https://trueinterview.io/questions/bytedance-tiktok-viral-challenge?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 22, 2024 | Hard | Intern |
 | [ZipRecruiter](../companies/ziprecruiter/README.md) | [Count Case-Insensitive Key Changes](https://trueinterview.io/questions/ziprecruiter-count-case-insensitive-key-changes--617ef046?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 21, 2024 | Easy | New grad |

@@ -159,7 +159,7 @@ Amazon,Count Spikes,Coding,,Medium,New grad; Mid,Software Engineer,2023-08-31,ht
 Amazon,Customer Package Delivery Report,SQL,,Medium,Mid; Senior,,2026-07-16,https://trueinterview.io/questions/amazon-customer-package-delivery-report--2d08f7cf
 Amazon,Debug a C++ Category and Region Product Search,AI coding,hackerrank,Medium,Intern; New grad,Software Engineer,2026-12-14,https://trueinterview.io/questions/debug-a-cpp-category-and-region-product-search
 Amazon,Debug a Movie DB Watchlist Full-Stack Project,AI coding,,Medium,Intern; New grad; Mid; Senior,Frontend Engineer,2026-06-12,https://trueinterview.io/questions/amazon-debug-a-movie-db-watchlist-full-stack-project
-Amazon,"Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits",Coding,,Medium,Intern; New grad,Backend Engineer,2026-09-12,https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits
+Amazon,"Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits",System design,,Medium,Intern; New grad,Backend Engineer,2026-09-12,https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits
 Amazon,Debug Failing Tests in a Django Movie Search and Filter API,AI coding,,Medium,Mid,Backend Engineer,2026-09-09,https://trueinterview.io/questions/debug-failing-tests-in-a-django-movie-search-and-filter-api
 Amazon,Delivery-Center Grid — Minimum Inconvenience,Coding,,Hard,New grad; Mid,Software Engineer,2026-11,https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience
 Amazon,Design a Food Order and Delivery Tracking System,System design,,Medium,Mid; Senior,Backend Engineer,2026-10-15,https://trueinterview.io/questions/design-a-food-order-and-delivery-tracking-system
@@ -1775,7 +1775,6 @@ Sentry,Wildcard Bad-Word Filter,Coding,,Medium,Intern; New grad,,2022-08-27,http
 Sentry,Word Wrap with Even Justification,Coding,HackerRank,Medium,Intern; New grad,,2025-12-17,https://trueinterview.io/questions/sentry-word-wrap-justification--b7ba8afc
 ServiceNow,Find Max Minimum Value Using K Elements 🐴,Coding,HackerRank,Medium,New grad; Mid,,2024-03-15,https://trueinterview.io/questions/service-now-find-max-minimum-value-using-k-elements--c16c5507
 ServiceNow,Maximum Sum of Balanced Subsequence,Coding,HackerRank,Hard,Mid; Senior,,2024-03-15,https://trueinterview.io/questions/service-now-maximum-sum-of-balanced-subsequence--c217ee6e
-Shopify,"Dynamic programming, ~45 min, any language",Coding,,Medium,Intern; New grad; Mid,Software Engineer,2025-08,https://trueinterview.io/questions/swe-intern-coding-oa-dynamic-programming-45-min-any-language
 Shopify,Filter Words Containing a Letter,Coding,CoderPad,Easy,Intern,,2025-08-22,https://trueinterview.io/questions/shopify-filter-words-containing-letter--fd0a2f41
 Shopify,Find the Compromised Server,Coding,CoderPad,Medium,Intern,,2025-04-09,https://trueinterview.io/questions/shopify-find-compromised-server--45358f79
 Shopify,Fix the First Robot Instruction,Coding,CoderPad,Medium,New grad; Mid; Senior,,2024-12-25,https://trueinterview.io/questions/shopify-fix-first-robot-instruction--568d6322
@@ -1869,7 +1868,6 @@ Stripe,Financial Account Ledger,Coding,HackerRank,Medium,New grad,Software Engin
 Stripe,Implement Dataset Join Operation,Coding,,Medium,New grad; Mid,Software Engineer,2026-04-09,https://trueinterview.io/questions/dataset-join
 Stripe,Jupyter / WebSocket Load Balancer,Coding,HackerRank,Medium,Intern; New grad; Mid,Backend Engineer,2026-09-20,https://trueinterview.io/questions/jupyter-load-balancer-oa
 Stripe,Merchant Fraud Risk Scoring,Coding,HackerRank,Medium,Intern; New grad,,2026-09-23,https://trueinterview.io/questions/stripe-merchant-fraud-risk-scoring--913eb5c2
-Stripe,Merchant Fraud Score,Coding,,Medium,Intern; New grad,Backend Engineer,2026-07-25,https://trueinterview.io/questions/merchant-fraud-score-oa
 Stripe,Merchant Fraud Thresholds and Disputes,Coding,HackerRank,Medium,Intern,,2025-11-12,https://trueinterview.io/questions/stripe-mcc-fraud-thresholds-and-disputes--27686d54
 Stripe,Navigate an ambiguous take-home assessment,Product case,,,Mid; Senior,Data Scientist,,https://trueinterview.io/questions/navigate-an-ambiguous-take-home-assessment
 Stripe,Parse and Filter Chargeback Disputes,Coding,HackerRank,Medium,Intern; New grad,,2024-09-25,https://trueinterview.io/questions/stripe-chargeback-dispute-parser--a9615531
@@ -1944,7 +1942,6 @@ Two Sigma,Prediction task,Coding,,Medium,New grad; Mid; Senior,Data & AI,2026-04
 Two Sigma,Similarity analysis,Coding,,Medium,New grad,Data & AI,2026-04-21,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-similarity-analysis
 Two Sigma,Split Drainage Tree,Coding,HackerRank,Medium,New grad; Mid,Quantitative Finance,2026-09-18,https://trueinterview.io/questions/swe-oa-sewer-tree-partition
 Two Sigma,Univariate OLS Regression Through Origin,Coding,,Medium,New grad; Mid,Data Scientist,2026-09-09,https://trueinterview.io/questions/qr-oa-efficient-univariate-ols
-Two Sigma,Volatility analysis,Coding,,Medium,New grad,Data & AI,2026-04-21,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-volatility-analysis
 Typesafe AI,Basic Calculator I / II,Coding,,Medium,Mid; Senior; Staff+,Software Engineer,2026-11-23,https://trueinterview.io/questions/basic-calculator-i-ii
 Typesafe AI; Microsoft,Fixed-Size Least Recently Used Cache,OOD / LLD,,Medium,New grad; Mid; Senior; Staff+,,2026-11-23,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
 Uber,Check if each prefix forms 1..k permutation,Coding,,Medium,New grad,Software Engineer,2026-02-19,https://trueinterview.io/questions/check-if-each-prefix-forms-1-k-permutation

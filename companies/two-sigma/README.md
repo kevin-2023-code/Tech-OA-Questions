@@ -4,7 +4,7 @@
 
 [Practice Two Sigma OA questions on TrueInterview →](https://trueinterview.io/problems/company/two-sigma?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-18 online assessment questions reported at Two Sigma, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+17 online assessment questions reported at Two Sigma, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -20,7 +20,6 @@
 | [Greedy feature selection](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-greedy-feature-selection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 21, 2026 | Coding | Medium | New grad | Data & AI | - | - |
 | [Prediction task](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 21, 2026 | Coding | Medium | New grad, Mid, Senior | Data & AI | - | - |
 | [Similarity analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-similarity-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 21, 2026 | Coding | Medium | New grad | Data & AI | - | - |
-| [Volatility analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-volatility-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 21, 2026 | Coding | Medium | New grad | Data & AI | - | - |
 | [Minimum Operations to Reduce to Zero](https://trueinterview.io/questions/minimum-operations-to-reduce-to-zero?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 21, 2026 | Coding | Hard | New grad, Mid, Senior | Quantitative Finance | - | - |
 | [Evaluate piecewise linear function at x](https://trueinterview.io/questions/evaluate-piecewise-linear-function-at-x?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 1, 2026 | Coding | Medium | New grad | Quantitative Finance | - | - |
 | [Calculate y/x using Patch](https://trueinterview.io/questions/two-sigma-calculate-y-x-using-patch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2025 | Coding | Easy | Senior | Quantitative Finance | HackerRank | - |

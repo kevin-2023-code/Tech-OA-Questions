@@ -2,7 +2,7 @@
 
 # New grad OA Questions (2026)
 
-1,464 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
+1,461 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 17 · 🆕 last 45 days: 87
 
@@ -341,7 +341,7 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Lenskart](../companies/lenskart/README.md) | [Most Recent Active User Per Department](https://trueinterview.io/questions/lenskart-most-recent-active-user-per-department--06b0b3e6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2026 | SQL | Medium |
 | [Lenskart](../companies/lenskart/README.md) | [Test Execution Success Rate](https://trueinterview.io/questions/lenskart-test-execution-success-rate--1b292c77?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2026 | SQL | Medium |
 | [Akuna Capital](../companies/akuna-capital/README.md), [Point72](../companies/point72/README.md), [C3 AI](../companies/c3-ai/README.md) | [Array Frequency Sort](https://trueinterview.io/questions/array-frequency-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2026 | Coding | Easy |
-| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2026 | Coding | Medium |
+| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2026 | System design | Medium |
 | [SquadStack.ai](../companies/squadstack-ai/README.md) | [Find the Dominant Seller](https://trueinterview.io/questions/squadstack-dominant-seller--8bfcb39d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2026 | SQL | Medium |
 | [Amazon](../companies/amazon/README.md) | [Max Money from K Consecutive Bags](https://trueinterview.io/questions/amazon-max-money-from-k-consecutive-bags?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2026 | Coding | Medium |
 | [Morgan Stanley](../companies/morgan-stanley/README.md), [IBM](../companies/ibm/README.md) | [Maximum Concurrent Processes from Intervals](https://trueinterview.io/questions/max-concurrent-processes-sweep-line?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2026 | Coding | Medium |
@@ -521,7 +521,6 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Upstart](../companies/upstart/README.md) | [Lexicographic Word Frequencies](https://trueinterview.io/questions/upstart-lexicographic-word-frequencies--f10edc0a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2026 | Coding | Easy |
 | [Jump Trading](../companies/jump-trading/README.md) | [Most Frequent Equal Fraction](https://trueinterview.io/questions/oa-most-frequent-equal-fraction?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2026 | Coding | Easy |
 | [Jump Trading](../companies/jump-trading/README.md) | [Stack Machine Emulator](https://trueinterview.io/questions/oa-stack-machine-emulator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2026 | Coding | Easy |
-| [Stripe](../companies/stripe/README.md) | [Merchant Fraud Score](https://trueinterview.io/questions/merchant-fraud-score-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 25, 2026 | Coding | Medium |
 | [Tekion](../companies/tekion/README.md) | [Longest Balanced Substring After One Swap](https://trueinterview.io/questions/tekion-longest-balanced-substring-after-one-swap--596737d3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 22, 2026 | Coding | Hard |
 | [Microsoft](../companies/microsoft/README.md) | [Minimum Effort Task Schedule](https://trueinterview.io/questions/microsoft-minimum-effort-task-schedule--0286a996?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 22, 2026 | Coding | Medium |
 | [DRW](../companies/drw/README.md) | [Knockout Tournament Match Counts](https://trueinterview.io/questions/solve-three-algorithmic-oa-problems-knockout-tournament-match-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 21, 2026 | Coding | Medium |
@@ -652,7 +651,6 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Two Sigma](../companies/two-sigma/README.md) | [Greedy feature selection](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-greedy-feature-selection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 21, 2026 | Coding | Medium |
 | [Two Sigma](../companies/two-sigma/README.md) | [Prediction task](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 21, 2026 | Coding | Medium |
 | [Two Sigma](../companies/two-sigma/README.md) | [Similarity analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-similarity-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 21, 2026 | Coding | Medium |
-| [Two Sigma](../companies/two-sigma/README.md) | [Volatility analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-volatility-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 21, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Stable Robot Configurations](https://trueinterview.io/questions/amazon-stable-robot-configurations--7a527e3c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 20, 2026 | Coding | Hard |
 | [Tesla](../companies/tesla/README.md) | [Fuel Station Queue Simulation](https://trueinterview.io/questions/fuel-station-queue-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 18, 2026 | Coding | Medium |
 | [Meta](../companies/meta/README.md) | [Solve Subarray Sum and Local Minimum](https://trueinterview.io/questions/solve-subarray-sum-and-local-minimum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 15, 2026 | Coding | Medium |
@@ -885,7 +883,6 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Amazon](../companies/amazon/README.md) | [Minimize Binary Subsequence Cost](https://trueinterview.io/questions/amazon-minimize-binary-subsequence-cost--264ea731?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 3, 2025 | Coding | Hard |
 | [Roblox](../companies/roblox/README.md) | [Minimum Height Difference Between Distant Peaks](https://trueinterview.io/questions/minimum-height-difference-between-distant-peaks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2025 | Coding | Medium |
 | [Roblox](../companies/roblox/README.md) | [Phone Battery Discharge Scheduling](https://trueinterview.io/questions/phone-battery-discharge-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2025 | Coding | Medium |
-| [Shopify](../companies/shopify/README.md) | [Dynamic programming, ~45 min, any language](https://trueinterview.io/questions/swe-intern-coding-oa-dynamic-programming-45-min-any-language?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2025 | Coding | Medium |
 | [Shopify](../companies/shopify/README.md) | [Valid Parentheses](https://trueinterview.io/questions/swe-intern-coding-oa-c-only-10-min?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2025 | Coding | Easy |
 | [Agoda](../companies/agoda/README.md) | [Count One Groups by Size](https://trueinterview.io/questions/agoda-count-one-groups-by-size--6b0d1978?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2025 | Coding | Medium |
 | [Agoda](../companies/agoda/README.md) | [Lexicographically Smallest Task Queue](https://trueinterview.io/questions/agoda-lexicographically-smallest-task-queue--846ba459?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2025 | Coding | Hard |
@@ -1315,5 +1312,7 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Deloitte](../companies/deloitte/README.md) | [Equal-Length Character Blocks](https://trueinterview.io/questions/deloitte-equal-length-blocks--e9434dd0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 28, 2022 | Coding | Medium |
 | [Unity](../companies/unity/README.md) | [Directed Path Existence](https://trueinterview.io/questions/unity-directed-path-existence--27326d32?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 7, 2022 | Coding | Easy |
 | [InMobi](../companies/inmobi/README.md) | [Employee Subordinates](https://trueinterview.io/questions/inmobi-employee-subordinates--f95a6a70?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 28, 2021 | Coding | Easy |
+| [Hudson River Trading](../companies/hudson-river-trading/README.md) | [Maximum Sum of a k-Node Downward Path](https://trueinterview.io/questions/hrt-max-sum-k-node-downward-path--1ffd1147?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2021 | Coding | Hard |
+| [Apple](../companies/apple/README.md) | [House Robber II (Circular)](https://trueinterview.io/questions/d-e-shaw-house-robber-ii-circular?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Medium |
 
 Page 1 of 2 · [Older →](new-grad-2.md)

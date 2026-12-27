@@ -2,11 +2,12 @@
 
 # System design OA Questions (2026)
 
-12 System design questions reported in online assessments, newest first. Back to [all questions](../README.md).
+13 System design questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
 | Company | OA question | Last reported | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
 | [Amazon](../companies/amazon/README.md) | [Design a Food Order and Delivery Tracking System](https://trueinterview.io/questions/design-a-food-order-and-delivery-tracking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | Medium | Mid, Senior |
+| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2026 | Medium | Intern, New grad |
 | [Roblox](../companies/roblox/README.md) | [Design Real-time Like Interation System](https://trueinterview.io/questions/design-like-unlike-favorite-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2026 | Medium | Senior, Staff+ |
 | [Roblox](../companies/roblox/README.md) | [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 2026 | Medium | Mid, Senior |
 | [JPMorgan](../companies/jpmorgan/README.md) | [Shopping Cart Latency and Inventory](https://trueinterview.io/questions/shopping-cart-latency-and-inventory?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 9, 2026 | Hard | Senior |

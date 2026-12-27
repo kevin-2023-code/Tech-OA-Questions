@@ -2,7 +2,7 @@
 
 # Intern OA Questions (2026)
 
-760 online assessment questions reported at Intern level, newest first. Back to [all questions](../README.md).
+758 online assessment questions reported at Intern level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 14 · 🆕 last 45 days: 55
 
@@ -176,7 +176,7 @@
 | [Google](../companies/google/README.md) | [Find Optimal Moves](https://trueinterview.io/questions/find-optimal-moves?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2026 | Coding | Medium |
 | [Lenskart](../companies/lenskart/README.md) | [Test Execution Success Rate](https://trueinterview.io/questions/lenskart-test-execution-success-rate--1b292c77?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2026 | SQL | Medium |
 | [Akuna Capital](../companies/akuna-capital/README.md), [Point72](../companies/point72/README.md), [C3 AI](../companies/c3-ai/README.md) | [Array Frequency Sort](https://trueinterview.io/questions/array-frequency-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2026 | Coding | Easy |
-| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2026 | Coding | Medium |
+| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2026 | System design | Medium |
 | [Hudson River Trading](../companies/hudson-river-trading/README.md) | [Most Items Within Budget from a Start Index](https://trueinterview.io/questions/hrt-max-items-from-start-within-budget--3e6a9561?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2026 | Coding | Hard |
 | [Kickdrum](../companies/kickdrum/README.md) | [Students and Instructors for Database Systems](https://trueinterview.io/questions/kickdrum-students-and-instructors-for-database-systems--07159eee?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2026 | SQL | Easy |
 | [Kickdrum](../companies/kickdrum/README.md) | [Undo/Redo Timeline State Engine](https://trueinterview.io/questions/kickdrum-undo-redo-timeline-state-engine--18b0d84e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2026 | Coding | Medium |
@@ -264,7 +264,6 @@
 | [Upstart](../companies/upstart/README.md) | [Minimum Absolute Difference](https://trueinterview.io/questions/microsoft-minimum-absolute-difference--bd7a9db6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2026 | Coding | Easy |
 | [Jump Trading](../companies/jump-trading/README.md) | [Most Frequent Equal Fraction](https://trueinterview.io/questions/oa-most-frequent-equal-fraction?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2026 | Coding | Easy |
 | [Jump Trading](../companies/jump-trading/README.md) | [Stack Machine Emulator](https://trueinterview.io/questions/oa-stack-machine-emulator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2026 | Coding | Easy |
-| [Stripe](../companies/stripe/README.md) | [Merchant Fraud Score](https://trueinterview.io/questions/merchant-fraud-score-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 25, 2026 | Coding | Medium |
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Profitable Project Pairs](https://trueinterview.io/questions/akuna-profitable-project-pairs--6be25a10?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2026 | Coding | Medium |
 | [Tekion](../companies/tekion/README.md) | [Longest Balanced Substring After One Swap](https://trueinterview.io/questions/tekion-longest-balanced-substring-after-one-swap--596737d3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 22, 2026 | Coding | Hard |
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Array Challenge: Left-Comparison Running Counter](https://trueinterview.io/questions/left-comparison-running-counter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2026 | Coding | Medium |
@@ -405,7 +404,6 @@
 | [Optiver](../companies/optiver/README.md) | [Satellite Message Propagation](https://trueinterview.io/questions/satellite-message-propagation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 5, 2025 | OOD / LLD | Medium |
 | [Rippling](../companies/rippling/README.md) | [Distributed System Recovery](https://trueinterview.io/questions/rippling-distributed-system-recovery--3308c0c4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 3, 2025 | Coding | Medium |
 | [Roblox](../companies/roblox/README.md) | [Minimum Height Difference Between Distant Peaks](https://trueinterview.io/questions/minimum-height-difference-between-distant-peaks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2025 | Coding | Medium |
-| [Shopify](../companies/shopify/README.md) | [Dynamic programming, ~45 min, any language](https://trueinterview.io/questions/swe-intern-coding-oa-dynamic-programming-45-min-any-language?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2025 | Coding | Medium |
 | [Shopify](../companies/shopify/README.md) | [Valid Parentheses](https://trueinterview.io/questions/swe-intern-coding-oa-c-only-10-min?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2025 | Coding | Easy |
 | [Arcesium](../companies/arcesium/README.md) | [City Infection Number](https://trueinterview.io/questions/arcesium-city-infection-number--5e37fb6b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Hard |
 | [Rippling](../companies/rippling/README.md) | [Count Numbers with a Prime Digit Sum](https://trueinterview.io/questions/rippling-prime-digit-sum-range--3c5e0be0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2025 | Coding | Hard |

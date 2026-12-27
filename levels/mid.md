@@ -2,7 +2,7 @@
 
 # Mid OA Questions (2026)
 
-1,013 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
+1,012 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 11 · 🆕 last 45 days: 69
 
@@ -631,7 +631,6 @@
 | [Microsoft](../companies/microsoft/README.md) | [Programmer Strings](https://trueinterview.io/questions/microsoft-programmer-strings--e2e89926?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 4, 2025 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Minimize Binary Subsequence Cost](https://trueinterview.io/questions/amazon-minimize-binary-subsequence-cost--264ea731?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 3, 2025 | Coding | Hard |
 | [Roblox](../companies/roblox/README.md) | [Phone Battery Discharge Scheduling](https://trueinterview.io/questions/phone-battery-discharge-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2025 | Coding | Medium |
-| [Shopify](../companies/shopify/README.md) | [Dynamic programming, ~45 min, any language](https://trueinterview.io/questions/swe-intern-coding-oa-dynamic-programming-45-min-any-language?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2025 | Coding | Medium |
 | [Shopify](../companies/shopify/README.md) | [Valid Parentheses](https://trueinterview.io/questions/swe-intern-coding-oa-c-only-10-min?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2025 | Coding | Easy |
 | [JPMorgan](../companies/jpmorgan/README.md) | [Circular Active Computers Window](https://trueinterview.io/questions/circular-active-computers-window?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2025 | Coding | Medium |
 | [JPMorgan](../companies/jpmorgan/README.md) | [Delete-One-Character Positions](https://trueinterview.io/questions/delete-one-character-positions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2025 | Coding | Easy |

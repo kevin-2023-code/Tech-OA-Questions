@@ -4,7 +4,7 @@
 
 [Practice Stripe OA questions on TrueInterview →](https://trueinterview.io/problems/company/stripe?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-42 online assessment questions reported at Stripe, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+41 online assessment questions reported at Stripe, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🔥 last 14 days: 1 · 🆕 last 45 days: 9
 
@@ -28,7 +28,6 @@
 | [Jupyter / WebSocket Load Balancer](https://trueinterview.io/questions/jupyter-load-balancer-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 20, 2026 | Coding | Medium | Intern, New grad, Mid | Backend Engineer | HackerRank | - |
 | [Show Senior Engineering Leadership Through a Past Project](https://trueinterview.io/questions/show-senior-engineering-leadership-through-a-past-project?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 10, 2026 | Behavioral | - | Mid, Senior | Software Engineer | - | - |
 | [Subtract Blocked Periods from Allowed Deployment Windows](https://trueinterview.io/questions/subtract-blocked-periods-from-allowed-deployment-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 4, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
-| [Merchant Fraud Score](https://trueinterview.io/questions/merchant-fraud-score-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 25, 2026 | Coding | Medium | Intern, New grad | Backend Engineer | - | - |
 | [Six Degrees of Collusion](https://trueinterview.io/questions/six-degrees-of-collusion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 24, 2026 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
 | [Count Valid Bitwise Pairs](https://trueinterview.io/questions/stripe-count-valid-bitwise-pairs--2ea92255?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 6, 2026 | Coding | Hard | New grad | - | - | - |
 | [Account Balance Processor](https://trueinterview.io/questions/account-balance-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 12, 2026 | Coding | Medium | Mid, Senior | Backend Engineer | - | - |

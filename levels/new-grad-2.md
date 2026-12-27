@@ -2,14 +2,12 @@
 
 # New grad OA Questions (2026)
 
-1,464 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
+1,461 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
 [← Newer](new-grad.md) · Page 2 of 2
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
-| [Hudson River Trading](../companies/hudson-river-trading/README.md) | [Maximum Sum of a k-Node Downward Path](https://trueinterview.io/questions/hrt-max-sum-k-node-downward-path--1ffd1147?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2021 | Coding | Hard |
-| [Apple](../companies/apple/README.md) | [House Robber II (Circular)](https://trueinterview.io/questions/d-e-shaw-house-robber-ii-circular?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Medium |
 | [Hudson River Trading](../companies/hudson-river-trading/README.md) | [Longest Alternating a/b Path in a Tree](https://trueinterview.io/questions/hrt-longest-alternating-ab-tree-path--0601dac5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Hard |
 | [Hudson River Trading](../companies/hudson-river-trading/README.md) | [Remove AB and CD Pairs](https://trueinterview.io/questions/hrt-remove-ab-and-cd-pairs--9f921ddf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Medium |
 | [IMC](../companies/imc/README.md) | [Sum the Next Two Prime-Product Terms](https://trueinterview.io/questions/imc-sum-next-primorial-pair--a61ee03d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2021 | Coding | Medium |

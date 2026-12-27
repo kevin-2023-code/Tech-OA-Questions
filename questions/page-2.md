@@ -8,8 +8,6 @@ Back to [the first page](../README.md).
 
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Akuna Capital](../companies/akuna-capital/README.md) | [Track Best Bid/Ask with Cancellations](https://trueinterview.io/questions/track-best-bid-ask-with-cancels?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 22, 2025 | OOD / LLD | New grad, Mid |
-| [IBM](../companies/ibm/README.md) | [Minimum Link Reallocation to Connect Repositories](https://trueinterview.io/questions/minimum-link-reallocation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 21, 2025 | Coding | New grad |
 | [IMC](../companies/imc/README.md) | [Minimum Space Wasted From Packaging](https://trueinterview.io/questions/imc-minimum-space-wasted-from-packaging--6c2db6d6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2025 | Coding | Mid, Senior |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Equalize Letter Frequencies With Add / Remove](https://trueinterview.io/questions/equalize-letter-frequencies?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 10, 2025 | Coding | New grad |
 | [GoTo](../companies/goto/README.md) | [Maximum Gold Path](https://trueinterview.io/questions/goto-maximum-gold-path--61c7e102?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 10, 2025 | Coding | New grad |
@@ -52,7 +50,6 @@ Back to [the first page](../README.md).
 | [Amazon](../companies/amazon/README.md) | [Minimize Binary Subsequence Cost](https://trueinterview.io/questions/amazon-minimize-binary-subsequence-cost--264ea731?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 3, 2025 | Coding | New grad, Mid |
 | [Roblox](../companies/roblox/README.md) | [Minimum Height Difference Between Distant Peaks](https://trueinterview.io/questions/minimum-height-difference-between-distant-peaks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2025 | Coding | Intern, New grad |
 | [Roblox](../companies/roblox/README.md) | [Phone Battery Discharge Scheduling](https://trueinterview.io/questions/phone-battery-discharge-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2025 | Coding | New grad, Mid, Senior |
-| [Shopify](../companies/shopify/README.md) | [Dynamic programming, ~45 min, any language](https://trueinterview.io/questions/swe-intern-coding-oa-dynamic-programming-45-min-any-language?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2025 | Coding | Intern, New grad, Mid |
 | [Shopify](../companies/shopify/README.md) | [Valid Parentheses](https://trueinterview.io/questions/swe-intern-coding-oa-c-only-10-min?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2025 | Coding | Intern, New grad, Mid |
 | [JPMorgan](../companies/jpmorgan/README.md) | [Circular Active Computers Window](https://trueinterview.io/questions/circular-active-computers-window?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2025 | Coding | Mid, Senior |
 | [JPMorgan](../companies/jpmorgan/README.md) | [Delete-One-Character Positions](https://trueinterview.io/questions/delete-one-character-positions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2025 | Coding | Mid |
