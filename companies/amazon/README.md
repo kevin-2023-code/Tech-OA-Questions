@@ -6,7 +6,7 @@
 
 141 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 6 · 🆕 last 45 days: 17
+🔥 last 14 days: 6 · 🆕 last 45 days: 16
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -26,7 +26,7 @@
 | [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | - | [JPMorgan](../jpmorgan/README.md), [Visa](../visa/README.md) |
 | [In-Flight Movie Pair (Two Sum Variant)](https://trueinterview.io/questions/in-flight-movie-pair-two-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Coding | Easy | Intern, Mid, Senior | Software Engineer | - | - |
 | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Medium | Intern | - | HackerRank | [Braze](../braze/README.md) |
-| [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Behavioral | - | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | - | - |
+| [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Behavioral | - | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | - | - |
 | [Lexicographically Smallest Special String](https://trueinterview.io/questions/amazon-lexicographically-smallest-special-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | Mid | Software Engineer | HackerRank | - |
 | [Make Array Bitonic](https://trueinterview.io/questions/make-array-bitonic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 1, 2026 | Coding | Hard | Intern, New grad, Mid | Software Engineer | HackerRank | - |
 | [Delivery-Center Grid — Minimum Inconvenience](https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2026 | Coding | Hard | New grad, Mid | Software Engineer | - | - |

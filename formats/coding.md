@@ -4,7 +4,7 @@
 
 1,944 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 25 · 🆕 last 45 days: 116
+🔥 last 14 days: 25 · 🆕 last 45 days: 114
 
 Page 1 of 2 · [Older →](coding-2.md)
 
@@ -124,8 +124,8 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [SIG](../companies/sig/README.md) | [Is a Popular Story Fake?](https://trueinterview.io/questions/susquehanna-popular-story-fake-news--4253d1cf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Medium | Intern |
 | [SIG](../companies/sig/README.md) | [Knights, Knaves and Their Statements](https://trueinterview.io/questions/susquehanna-knights-and-knaves-statements--2e806521?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Medium | Intern |
 | [Amazon](../companies/amazon/README.md), [Braze](../companies/braze/README.md) | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Medium | Intern |
-| [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Hard | Intern, New grad |
-| [SpaceX](../companies/spacex/README.md) | [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Hard | New grad |
+| [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Hard | Intern, New grad |
+| [SpaceX](../companies/spacex/README.md) | [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Hard | New grad |
 | [IBM](../companies/ibm/README.md) | [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 10, 2026 | Easy | New grad |
 | [ByteDance](../companies/bytedance/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Center of the Largest Perfect X-Shape](https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Medium | Intern |
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md), [ByteDance](../companies/bytedance/README.md) | [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Hard | New grad, Mid |

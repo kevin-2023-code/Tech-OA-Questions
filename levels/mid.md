@@ -4,7 +4,7 @@
 
 1,013 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 11 · 🆕 last 45 days: 70
+🔥 last 14 days: 11 · 🆕 last 45 days: 69
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
@@ -77,7 +77,7 @@
 | [Amazon](../companies/amazon/README.md), [JPMorgan](../companies/jpmorgan/README.md), [Visa](../companies/visa/README.md) | [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Coding | Easy |
 | [Amazon](../companies/amazon/README.md) | [In-Flight Movie Pair (Two Sum Variant)](https://trueinterview.io/questions/in-flight-movie-pair-two-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Coding | Easy |
 | [Capstone Investment Advisors](../companies/capstone-investment-advisors/README.md) | [Students Scoring Above Average](https://trueinterview.io/questions/capstone-students-scoring-above-average--0b9780e2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | SQL | Easy |
-| [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Behavioral | - |
+| [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Behavioral | - |
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md), [ByteDance](../companies/bytedance/README.md) | [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Delivery Management System (QR Intern)](https://trueinterview.io/questions/akuna-capital-delivery-management-system-qr-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium |
 | [Snowflake](../companies/snowflake/README.md) | [Safest Shortest Path Through a Grid](https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard |

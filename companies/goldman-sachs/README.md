@@ -6,13 +6,13 @@
 
 39 online assessment questions reported at Goldman Sachs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 3
+🆕 last 45 days: 2
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Debug Recurring Payments in a Django Wallet App](https://trueinterview.io/questions/debug-recurring-payments-in-a-django-wallet-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 2026 | AI coding | Medium | Intern, New grad | Backend Engineer | - | [Amazon](../amazon/README.md) |
 | [Implement a HashMap Without Built-in Libraries](https://trueinterview.io/questions/amazon-implement-a-hashmap-without-built-in-libraries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 30, 2026 | OOD / LLD | Medium | Senior | Software Engineer | - | - |
-| [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Coding | Hard | Intern, New grad | - | HackerRank | - |
+| [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Coding | Hard | Intern, New grad | - | HackerRank | - |
 | [Longest Palindromic Subsequence](https://trueinterview.io/questions/amazon-longest-palindromic-subsequence--eb6e28d4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 17, 2026 | Coding | Medium | Intern | - | - | - |
 | [Count Redundant File Backups](https://trueinterview.io/questions/goldman-sachs-count-redundant-file-backups--a34b5831?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 14, 2026 | Coding | Medium | Intern | - | - | - |
 | [Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes](https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 14, 2026 | Coding | Medium | Intern, New grad | Software Engineer | HackerRank | [Chubb](../chubb/README.md) |

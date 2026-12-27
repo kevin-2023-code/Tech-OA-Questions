@@ -4,7 +4,7 @@
 
 760 online assessment questions reported at Intern level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 14 · 🆕 last 45 days: 57
+🔥 last 14 days: 14 · 🆕 last 45 days: 55
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
@@ -63,8 +63,8 @@
 | [SIG](../companies/sig/README.md) | [Is a Popular Story Fake?](https://trueinterview.io/questions/susquehanna-popular-story-fake-news--4253d1cf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Medium |
 | [SIG](../companies/sig/README.md) | [Knights, Knaves and Their Statements](https://trueinterview.io/questions/susquehanna-knights-and-knaves-statements--2e806521?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md), [Braze](../companies/braze/README.md) | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Medium |
-| [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Behavioral | - |
-| [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Coding | Hard |
+| [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Behavioral | - |
+| [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Coding | Hard |
 | [ByteDance](../companies/bytedance/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Center of the Largest Perfect X-Shape](https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium |
 | [ByteDance](../companies/bytedance/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Count Suffix Word Pairs](https://trueinterview.io/questions/tiktok-count-suffix-word-pairs--6c437539?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium |
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Maximum Remaining Drone Power](https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Medium |

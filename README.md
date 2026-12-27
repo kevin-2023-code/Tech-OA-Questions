@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions reported at tech companies, with the date each was last reported. One row per question, with every company that asked it.
 
-**2,243 OA questions from 258 companies. Updated Dec 26, 2026.**
+**2,243 OA questions from 258 companies. Updated Dec 27, 2026.**
 
 **Company:** [Amazon](companies/amazon/README.md) 141 · [Intuit](companies/intuit/README.md) 94 · [ZipRecruiter](companies/ziprecruiter/README.md) 91 · [Capital One](companies/capital-one/README.md) 73 · [IBM](companies/ibm/README.md) 70 · [Microsoft](companies/microsoft/README.md) 66 · [Visa](companies/visa/README.md) 66 · [Google](companies/google/README.md) 56 · [ByteDance](companies/bytedance/README.md) 54 · [JPMorgan](companies/jpmorgan/README.md) 54 · [Salesforce](companies/salesforce/README.md) 51 · [Expedia](companies/expedia/README.md) 48 · [Adobe](companies/adobe/README.md) 44 · [Atlassian](companies/atlassian/README.md) 44 · [Stripe](companies/stripe/README.md) 42
 
@@ -29,7 +29,7 @@ Phone screen, onsite and take-home questions are in [Tech-Interview-Questions](h
 
 A date without a day means only the month is known. `-` means no date is known.
 
-🔥 last 14 days: 27 · 🆕 last 45 days: 139
+🔥 last 14 days: 27 · 🆕 last 45 days: 136
 
 Page 1 of 2 · [Older →](questions/page-2.md)
 
@@ -171,9 +171,9 @@ Page 1 of 2 · [Older →](questions/page-2.md)
 | [SIG](companies/sig/README.md) | [Is a Popular Story Fake?](https://trueinterview.io/questions/susquehanna-popular-story-fake-news--4253d1cf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Intern |
 | [SIG](companies/sig/README.md) | [Knights, Knaves and Their Statements](https://trueinterview.io/questions/susquehanna-knights-and-knaves-statements--2e806521?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Intern |
 | [Amazon](companies/amazon/README.md), [Braze](companies/braze/README.md) | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Intern |
-| [Amazon](companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Behavioral | Intern, New grad, Mid, Senior, Staff+ |
-| [Goldman Sachs](companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Coding | Intern, New grad |
-| [SpaceX](companies/spacex/README.md) | [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 11, 2026 | Coding | New grad |
+| [Amazon](companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Behavioral | Intern, New grad, Mid, Senior, Staff+ |
+| [Goldman Sachs](companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Coding | Intern, New grad |
+| [SpaceX](companies/spacex/README.md) | [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Coding | New grad |
 | [IBM](companies/ibm/README.md) | [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 10, 2026 | Coding | New grad |
 | [ByteDance](companies/bytedance/README.md), [ZipRecruiter](companies/ziprecruiter/README.md) | [Center of the Largest Perfect X-Shape](https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Intern |
 | [Boston Consulting Group](companies/boston-consulting-group/README.md), [ByteDance](companies/bytedance/README.md) | [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | New grad, Mid |
