@@ -6,7 +6,7 @@
 
 25 online assessment questions reported at SIG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 16
+🆕 last 45 days: 14
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -24,8 +24,8 @@
 | [Spins Until Two Different Regions](https://trueinterview.io/questions/susquehanna-spinner-two-distinct-regions--50b35702?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | Intern, New grad | - | - |
 | [Survey Table: Group Given an Answer](https://trueinterview.io/questions/susquehanna-survey-group-given-answer--0f022fea?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Easy | Intern | - | - |
 | [Catch Fish with Reusable Baits](https://trueinterview.io/questions/susquehanna-catch-fish-with-reusable-baits--e020847f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Medium | New grad, Mid | - | - |
-| [Is a Popular Story Fake?](https://trueinterview.io/questions/susquehanna-popular-story-fake-news--4253d1cf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Medium | Intern | - | - |
-| [Knights, Knaves and Their Statements](https://trueinterview.io/questions/susquehanna-knights-and-knaves-statements--2e806521?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Medium | Intern | - | - |
+| [Is a Popular Story Fake?](https://trueinterview.io/questions/susquehanna-popular-story-fake-news--4253d1cf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2026 | Coding | Medium | Intern | - | - |
+| [Knights, Knaves and Their Statements](https://trueinterview.io/questions/susquehanna-knights-and-knaves-statements--2e806521?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2026 | Coding | Medium | Intern | - | - |
 | [Expected Pairs in a Dealt Hand](https://trueinterview.io/questions/susquehanna-expected-pairs-in-dealt-hand--23b4bc57?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 29, 2026 | Coding | Medium | New grad | - | - |
 | [Expected Spins of an Unequal Spinner to Land in K Distinct Regions](https://trueinterview.io/questions/expected-spins-of-an-unequal-spinner-to-land-in-k-distinct-regions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 19, 2026 | Probability | - | Mid, Senior | Quantitative Finance | - |
 | [Probability Limited Stock Covers Every Customer in a Queue](https://trueinterview.io/questions/probability-limited-stock-covers-every-customer-in-a-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 19, 2026 | Probability | - | New grad, Mid | Quantitative Finance | - |

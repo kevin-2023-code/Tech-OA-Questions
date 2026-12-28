@@ -4,7 +4,7 @@
 
 384 online assessment questions reported on HackerRank, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 10 · 🆕 last 45 days: 34
+🔥 last 14 days: 7 · 🆕 last 45 days: 32
 
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -15,9 +15,9 @@
 | [Amazon](../companies/amazon/README.md) | [Maximize Bitwise AND Under a Budget](https://trueinterview.io/questions/max-bitwise-and-k-elements-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | New grad, Mid |
 | [Adobe](../companies/adobe/README.md) | [Maximum Reachable Value Within a Step Budget](https://trueinterview.io/questions/adobe-maximum-reachable-value--4c736d3f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Intern, New grad |
 | [Microsoft](../companies/microsoft/README.md) | [Minimum Round Trip Lengths](https://trueinterview.io/questions/microsoft-minimum-round-trip-lengths--3e8f01c7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Mid, Senior |
-| [Amazon](../companies/amazon/README.md) | [Maximize Shipment Order](https://trueinterview.io/questions/amazon-maximize-shipment-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | New grad |
-| [Amazon](../companies/amazon/README.md) | [Maximum Equal-Bit Pairs in a Subsequence](https://trueinterview.io/questions/amazon-maximum-equal-bit-pairs--090d6454?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Intern |
-| [Stripe](../companies/stripe/README.md) | [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Intern, New grad |
+| [Amazon](../companies/amazon/README.md) | [Maximize Shipment Order](https://trueinterview.io/questions/amazon-maximize-shipment-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 13, 2026 | Coding | New grad |
+| [Amazon](../companies/amazon/README.md) | [Maximum Equal-Bit Pairs in a Subsequence](https://trueinterview.io/questions/amazon-maximum-equal-bit-pairs--090d6454?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 13, 2026 | Coding | Intern |
+| [Stripe](../companies/stripe/README.md) | [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 13, 2026 | Coding | Intern, New grad |
 | [Stripe](../companies/stripe/README.md) | [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | New grad |
 | [Amazon](../companies/amazon/README.md) | [Minimum Conflicts in Merging Two Branches](https://trueinterview.io/questions/amazon-minimum-conflicts-in-merging-two-branches?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 7, 2026 | Coding | Intern, Mid |
 | [Stripe](../companies/stripe/README.md) | [Asynchronous Event Processing](https://trueinterview.io/questions/stripe-asynchronous-payment-event-processing--889702f4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 6, 2026 | Coding | Intern, New grad |
@@ -40,8 +40,8 @@
 | [Rubrik](../companies/rubrik/README.md) | [Delete K Subsets for Maximum Score](https://trueinterview.io/questions/rubrik-delete-k-subsets-maximum-score--6a73ab42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Intern |
 | [Capstone Investment Advisors](../companies/capstone-investment-advisors/README.md) | [Capping Portfolio Weights](https://trueinterview.io/questions/capstone-capping-portfolio-weights--4e48ba1a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Coding | New grad, Mid |
 | [Capstone Investment Advisors](../companies/capstone-investment-advisors/README.md) | [Students Scoring Above Average](https://trueinterview.io/questions/capstone-students-scoring-above-average--0b9780e2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | SQL | New grad, Mid |
-| [Salesforce](../companies/salesforce/README.md) | [Delete One Character Type, Minimize Unique-Character Segments](https://trueinterview.io/questions/delete-character-minimize-unique-segments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | New grad |
-| [Amazon](../companies/amazon/README.md), [Braze](../companies/braze/README.md) | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Intern |
+| [Salesforce](../companies/salesforce/README.md) | [Delete One Character Type, Minimize Unique-Character Segments](https://trueinterview.io/questions/delete-character-minimize-unique-segments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2026 | Coding | New grad |
+| [Amazon](../companies/amazon/README.md), [Braze](../companies/braze/README.md) | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2026 | Coding | Intern |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Coding | Intern, New grad |
 | [IBM](../companies/ibm/README.md) | [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 10, 2026 | Coding | New grad |
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Delivery Management System (QR Intern)](https://trueinterview.io/questions/akuna-capital-delivery-management-system-qr-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Mid |

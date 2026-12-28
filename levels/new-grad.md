@@ -4,7 +4,7 @@
 
 1,461 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 17 · 🆕 last 45 days: 87
+🔥 last 14 days: 15 · 🆕 last 45 days: 86
 
 Page 1 of 2 · [Older →](new-grad-2.md)
 
@@ -25,8 +25,8 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Predict Driver Class](https://trueinterview.io/questions/capital-one-predict-driver-class?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium |
 | [ByteDance](../companies/bytedance/README.md), [Hudson River Trading](../companies/hudson-river-trading/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Recursively Expanded Shell Command Counts](https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium |
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Robot Stops Left or Right (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-robot-stops-left-or-right--ae36b5ff?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Easy |
-| [Amazon](../companies/amazon/README.md) | [Maximize Shipment Order](https://trueinterview.io/questions/amazon-maximize-shipment-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Hard |
-| [Stripe](../companies/stripe/README.md) | [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Medium |
+| [Amazon](../companies/amazon/README.md) | [Maximize Shipment Order](https://trueinterview.io/questions/amazon-maximize-shipment-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 13, 2026 | Coding | Hard |
+| [Stripe](../companies/stripe/README.md) | [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 13, 2026 | Coding | Medium |
 | [Upstart](../companies/upstart/README.md) | [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Easy |
 | [Stripe](../companies/stripe/README.md) | [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Medium |
 | [Upstart](../companies/upstart/README.md) | [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Easy |
@@ -96,7 +96,7 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Amazon](../companies/amazon/README.md), [JPMorgan](../companies/jpmorgan/README.md), [Visa](../companies/visa/README.md) | [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Coding | Easy |
 | [Pinterest](../companies/pinterest/README.md) | [Naive Bayes Implementation](https://trueinterview.io/questions/pinterest-naive-bayes-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | AI coding | Medium |
 | [Capstone Investment Advisors](../companies/capstone-investment-advisors/README.md) | [Students Scoring Above Average](https://trueinterview.io/questions/capstone-students-scoring-above-average--0b9780e2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | SQL | Easy |
-| [Salesforce](../companies/salesforce/README.md) | [Delete One Character Type, Minimize Unique-Character Segments](https://trueinterview.io/questions/delete-character-minimize-unique-segments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Medium |
+| [Salesforce](../companies/salesforce/README.md) | [Delete One Character Type, Minimize Unique-Character Segments](https://trueinterview.io/questions/delete-character-minimize-unique-segments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Behavioral | - |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Coding | Hard |
 | [SpaceX](../companies/spacex/README.md) | [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Coding | Hard |

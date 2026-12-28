@@ -6,7 +6,7 @@
 
 141 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 6 · 🆕 last 45 days: 16
+🔥 last 14 days: 4 · 🆕 last 45 days: 15
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -14,8 +14,8 @@
 | [Debug a C++ Category and Region Product Search](https://trueinterview.io/questions/debug-a-cpp-category-and-region-product-search?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | AI coding | Medium | Intern, New grad | Software Engineer | hackerrank | - |
 | [Inventory Allocation by Bid Priority](https://trueinterview.io/questions/inventory-allocation-bid-priority?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
 | [Maximize Bitwise AND Under a Budget](https://trueinterview.io/questions/max-bitwise-and-k-elements-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Hard | New grad, Mid | Software Engineer | HackerRank | - |
-| [Maximize Shipment Order](https://trueinterview.io/questions/amazon-maximize-shipment-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Hard | New grad | Software Engineer | HackerRank | - |
-| [Maximum Equal-Bit Pairs in a Subsequence](https://trueinterview.io/questions/amazon-maximum-equal-bit-pairs--090d6454?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 13, 2026 | Coding | Medium | Intern | - | HackerRank | - |
+| [Maximize Shipment Order](https://trueinterview.io/questions/amazon-maximize-shipment-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 13, 2026 | Coding | Hard | New grad | Software Engineer | HackerRank | - |
+| [Maximum Equal-Bit Pairs in a Subsequence](https://trueinterview.io/questions/amazon-maximum-equal-bit-pairs--090d6454?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 13, 2026 | Coding | Medium | Intern | - | HackerRank | - |
 | [Minimum Conflicts in Merging Two Branches](https://trueinterview.io/questions/amazon-minimum-conflicts-in-merging-two-branches?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 7, 2026 | Coding | Hard | Intern, Mid | Software Engineer | HackerRank | - |
 | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | Mid, Senior | Software Engineer | - | - |
 | [Task Scheduling](https://trueinterview.io/questions/scale-ai-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | - | - |
@@ -25,7 +25,7 @@
 | [Minimum Cost of Left and Right Propagation](https://trueinterview.io/questions/amazon-minimum-left-right-propagation-cost--a96d16fa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | Medium | Intern | - | HackerRank | - |
 | [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | - | [JPMorgan](../jpmorgan/README.md), [Visa](../visa/README.md) |
 | [In-Flight Movie Pair (Two Sum Variant)](https://trueinterview.io/questions/in-flight-movie-pair-two-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 13, 2026 | Coding | Easy | Intern, Mid, Senior | Software Engineer | - | - |
-| [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 12, 2026 | Coding | Medium | Intern | - | HackerRank | [Braze](../braze/README.md) |
+| [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2026 | Coding | Medium | Intern | - | HackerRank | [Braze](../braze/README.md) |
 | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Behavioral | - | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | - | - |
 | [Lexicographically Smallest Special String](https://trueinterview.io/questions/amazon-lexicographically-smallest-special-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | Mid | Software Engineer | HackerRank | - |
 | [Make Array Bitonic](https://trueinterview.io/questions/make-array-bitonic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 1, 2026 | Coding | Hard | Intern, New grad, Mid | Software Engineer | HackerRank | - |
