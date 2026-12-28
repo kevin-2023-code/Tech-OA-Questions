@@ -12,5 +12,4 @@ Asked at GEICO in another round, or in a round the report does not name, and in 
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 11, 2026 | Phone screen | OOD / LLD | [Typesafe AI](../typesafe-ai/README.md), [Microsoft](../microsoft/README.md) |
 | [Coin Change (LC 322)](https://trueinterview.io/questions/coin-change?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2025 | - | Coding | [Accenture](../accenture/README.md), [MulticoreWare](../multicoreware/README.md), [Disney](../disney/README.md) |

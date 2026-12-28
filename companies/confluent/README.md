@@ -4,7 +4,7 @@
 
 [Practice Confluent OA questions on TrueInterview →](https://trueinterview.io/problems/company/confluent?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-12 online assessment questions reported at Confluent, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+10 online assessment questions reported at Confluent, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 2
 
@@ -19,8 +19,6 @@
 | [Rank Songs by Popularity](https://trueinterview.io/questions/expedia-rank-songs-by-popularity?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 30, 2025 | Coding | Medium | New grad, Mid | Software Engineer | HackerRank | [Expedia](../expedia/README.md) |
 | [Duplicate Message Filter](https://trueinterview.io/questions/oa-duplicate-message-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2025 | Coding | Easy | New grad | Software Engineer | - | - |
 | [Minimum Value to Get Positive Step by Step Sum](https://trueinterview.io/questions/confluent-minimum-value-to-get-positive-step-by-step-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2025 | Coding | Easy | New grad | Software Engineer | - | - |
-| [Array Left / Right Duplicate Check (Binary Strings)](https://trueinterview.io/questions/array-left-right-duplicate-check?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2025 | Coding | Easy | New grad, Senior | Software Engineer | - | [Salesforce](../salesforce/README.md) |
-| [Office Chair Purchases from Staff Events](https://trueinterview.io/questions/office-chairs-minimum-purchase?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Easy | Intern, New grad | Software Engineer | - | - |
 | [Starting Health to Survive a Rank-Based Gauntlet](https://trueinterview.io/questions/min-health-kth-strongest-opponent?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Software Engineer | - | - |
 
 ## Also asked at Confluent
@@ -29,5 +27,4 @@ Asked at Confluent in another round, or in a round the report does not name, and
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 18, 2025 | Onsite | OOD / LLD | [Typesafe AI](../typesafe-ai/README.md), [Microsoft](../microsoft/README.md) |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 17, 2024 | Onsite | OOD / LLD | [Snowflake](../snowflake/README.md), [Arista](../arista/README.md) |
+| [Chairs / Restaurant Order Simulation](https://trueinterview.io/questions/chairs-restaurant-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Goldman Sachs](../goldman-sachs/README.md) |

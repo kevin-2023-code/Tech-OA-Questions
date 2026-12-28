@@ -11,7 +11,7 @@
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | Mid | Software Engineer | HackerRank | [IBM](../ibm/README.md), [Palantir](../palantir/README.md), [Salesforce](../salesforce/README.md), [Akuna Capital](../akuna-capital/README.md) |
-| [Sliding-Window Means with IEEE Special Values](https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | Mid, Senior | - | - | - |
+| [Sliding-Window Means with IEEE Special Values](https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | Mid | Software Engineer | - | - |
 | [Disaster Recovery](https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 22, 2026 | Coding | Hard | Mid, Senior | - | HackerRank | - |
 | [Range Sum Queries With Prefix Sums](https://trueinterview.io/questions/adobe-range-sum-queries--bccd2c24?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2026 | Coding | Easy | Intern, Mid | - | - | [Intuit](../intuit/README.md) |
 | [Job Runner Chain Reports](https://trueinterview.io/questions/headlands-job-runner--c7cf40ff?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2026 | Coding | Medium | New grad | - | HackerRank | - |
@@ -23,6 +23,6 @@ Asked at Headlands in another round, or in a round the report does not name, and
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Closest Pairs in an Integer Array](https://trueinterview.io/questions/min-absolute-difference-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2026 | - | Coding | [Adobe](../adobe/README.md) |
 | [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 5, 2024 | Phone screen, Onsite | Coding | [FlexTrade](../flextrade/README.md), [Expedia](../expedia/README.md) |
-| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 5, 2024 | Onsite | Coding | [Micro1](../micro1/README.md), [JPMorgan](../jpmorgan/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
+| [Merge Intervals](https://trueinterview.io/questions/merge-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Apple](../apple/README.md) |
+| [Minimum Absolute Difference Pairs](https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Akuna Capital](../akuna-capital/README.md) |

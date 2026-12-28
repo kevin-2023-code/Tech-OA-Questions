@@ -4,11 +4,10 @@
 
 [Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-4 online assessment questions reported at Pinecone, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+3 online assessment questions reported at Pinecone, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Binary String Length After Pair Removals](https://trueinterview.io/questions/pinecone-minimum-binary-string-after-removals--71b765a6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2024 | Coding | Medium | Intern, New grad | - | - |
-| [Nodes Visible When Viewing a Binary Tree From One Side](https://trueinterview.io/questions/binary-tree-right-side-view-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2024 | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [ByteDance](../bytedance/README.md) |
-| [Set Matrix Zeroes (Zero out rows and columns containing a 0)](https://trueinterview.io/questions/meta-set-matrix-zeroes-zero-out-rows-and-columns-containing-a-0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
-| [Tic-Tac-Toe Board Status](https://trueinterview.io/questions/pinecone-tic-tac-toe-status--9c564cf6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2024 | Coding | Easy | New grad, Mid | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Minimum Binary String Length After Pair Removals](https://trueinterview.io/questions/pinecone-minimum-binary-string-after-removals--71b765a6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2024 | Coding | Medium | Intern, New grad | - |
+| [Set Matrix Zeroes (Zero out rows and columns containing a 0)](https://trueinterview.io/questions/meta-set-matrix-zeroes-zero-out-rows-and-columns-containing-a-0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Tic-Tac-Toe Board Status](https://trueinterview.io/questions/pinecone-tic-tac-toe-status--9c564cf6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2024 | Coding | Easy | New grad, Mid | - |

@@ -16,7 +16,6 @@ Asked at Zscaler in another round, or in a round the report does not name, and i
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Asteroid Collision (IMC Sydney 🐚)](https://trueinterview.io/questions/imc-asteroid-game--81c68d71?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Onsite | Coding | [Microsoft](../microsoft/README.md), [IMC](../imc/README.md) |
 | [Count Vowels Permutation](https://trueinterview.io/questions/mathworks-count-vowels-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Onsite | Coding | [C3 AI](../c3-ai/README.md) |
 | [Merging Palindromes](https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Phone screen | Coding | [Old Mission](../old-mission/README.md), [Atlassian](../atlassian/README.md) |
 | [Longest Common Subsequence](https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 22, 2024 | Onsite | Coding | [Morgan Stanley](../morgan-stanley/README.md) |

@@ -12,5 +12,4 @@ Asked at Siemens in another round, or in a round the report does not name, and i
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Asteroid Collision (IMC Sydney 🐚)](https://trueinterview.io/questions/imc-asteroid-game--81c68d71?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2026 | Phone screen | Coding | [Microsoft](../microsoft/README.md), [IMC](../imc/README.md) |
 | [Longest Palindromic Substring](https://trueinterview.io/questions/longest-palindromic-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2026 | Phone screen | Coding | [Cisco](../cisco/README.md), [Expedia](../expedia/README.md) |

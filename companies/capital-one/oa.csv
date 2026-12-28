@@ -1,5 +1,7 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
 Team Ranking Based on Scores and Goal Difference,Coding,,Medium,Mid,Software Engineer,2026-12-10,https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference
+Best Square Window by Border Sum and Distinct Border Values,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-11-24,https://trueinterview.io/questions/matrix-frame-max-border-sum
+Count Overlapping 2x2 Squares,Coding,,Hard,New grad,Software Engineer,2026-11-24,https://trueinterview.io/questions/ramp-count-overlapping-2x2-squares
 Lowest Number in an Open Range,Coding,,Easy,Intern; New grad,,2026-11-23,https://trueinterview.io/questions/capital-one-lowest-number-in-open-range--db97a5c1
 Count Pairs Matchable by One Digit Swap,Coding,,Medium,New grad,Software Engineer,2026-11-22,https://trueinterview.io/questions/capital-one-count-pairs-matchable-by-one-digit-swap
 Earliest K-Minute Meeting Start from Text Schedules with Inclusive Busy Times,Coding,,Medium,New grad,Software Engineer,2026-11-20,https://trueinterview.io/questions/earliest-k-minute-meeting-start-from-text-schedules-with-inclusive-busy-times
@@ -23,7 +25,6 @@ Count Subarrays with k Disjoint Equal Pairs,Coding,,Medium,New grad,Software Eng
 Wait Time for the Next Bus,Coding,,Easy,New grad,Software Engineer,2026-09-10,https://trueinterview.io/questions/capital-one-wait-time-for-the-next-bus
 Check Whether a Board Fits Between Blockers,Coding,,Medium,New grad,Software Engineer,2026-09-07,https://trueinterview.io/questions/capital-one-check-whether-a-board-fits-between-blockers
 Find Repeated-Value Patterns in a Matrix,Coding,,Medium,New grad,Software Engineer,2026-09-07,https://trueinterview.io/questions/find-repeated-value-patterns-in-a-matrix
-Max Matrix Border Distinct Sum,Coding,,Medium,Intern; New grad,Software Engineer,2026-09,https://trueinterview.io/questions/max-matrix-border-distinct-sum
 Matrix Border Sort & Clockwise Fill,Coding,CodeSignal,Medium,New grad,Software Engineer,2026-08-30,https://trueinterview.io/questions/matrix-border-sort-clockwise-fill
 Queue Check-in Simulation with Capacity Limit,Coding,,Medium,Intern; New grad,Software Engineer,2026-08-30,https://trueinterview.io/questions/capital-one-queue-check-in-simulation-with-capacity-limit
 Apply Leakage-Safe Imputation and Ordinal Encoding,Machine learning,,,Mid; Senior,Data Scientist,2026-08-20,https://trueinterview.io/questions/apply-leakage-safe-imputation-and-ordinal-encoding

@@ -4,7 +4,7 @@
 
 [Practice JPMorgan OA questions on TrueInterview →](https://trueinterview.io/problems/company/jpmorgan?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-54 online assessment questions reported at JPMorgan, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+52 online assessment questions reported at JPMorgan, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🔥 last 14 days: 1
 
@@ -14,15 +14,13 @@
 | [Find Total Cost](https://trueinterview.io/questions/jpmorgan-find-total-cost--ed8be54a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | - |
 | [Choose a bit string with at most maxSet ones to maximize its XOR with x](https://trueinterview.io/questions/choose-a-bit-string-with-at-most-maxset-ones-to-maximize-its-xor-with-x?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2026 | Coding | Medium | New grad | Software Engineer | - | [IBM](../ibm/README.md) |
 | [Efficient Tasks / Three-Server Difficulty Split](https://trueinterview.io/questions/efficient-tasks-three-server-difficulty?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 8, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | [Goldman Sachs](../goldman-sachs/README.md) |
-| [Process Scheduler II](https://trueinterview.io/questions/minimum-cpu-cores?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 4, 2026 | Coding | Medium | Intern, New grad | Software Engineer | - | [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [IBM](../ibm/README.md) |
 | [Maximum Game Score with Fixed Forward Jumps](https://trueinterview.io/questions/stripe-maximum-game-score-fixed-jumps--a9d6cccc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Medium | New grad | - | - | [Stripe](../stripe/README.md) |
 | [Minimum Steps to Make Two Halves Anagram (Numeric String)](https://trueinterview.io/questions/jpmorgan-minimum-steps-to-make-two-halves-anagram-numeric-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 24, 2026 | Coding | Easy | New grad, Mid, Senior | Software Engineer | - | - |
 | [Invert Ad Visibility Bits](https://trueinterview.io/questions/jpmorgan-invert-ad-visibility--f9e41973?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 19, 2026 | Coding | Easy | Intern | - | - | - |
 | [Maximum of Minimums of Every Window](https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 19, 2026 | Coding | Medium | Mid, Staff+ | Platform Engineer | - | [Roblox](../roblox/README.md) |
+| [Minimum Machines for Task Scheduling](https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2026 | Coding | Medium | Mid | Software Engineer | - | [Expedia](../expedia/README.md), [Google](../google/README.md), [Goldman Sachs](../goldman-sachs/README.md), [IBM](../ibm/README.md) |
 | [Course Schedule](https://trueinterview.io/questions/course-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 23, 2026 | Coding | Medium | Intern, New grad, Mid, Senior | Software | - | [Intuit](../intuit/README.md) |
-| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 23, 2026 | Coding | Medium | Intern, New grad, Mid, Senior | - | - | [Micro1](../micro1/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
 | [Minimize Operations to Balance Shipments](https://trueinterview.io/questions/minimize-operations-to-balance-shipments?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 4, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
-| [Interval Consolidation](https://trueinterview.io/questions/interval-consolidation-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Medium | Senior | Software Engineer | - | - |
 | [Minimum Flips for Even Binary Runs](https://trueinterview.io/questions/jpmorgan-minimum-flips-for-even-binary-runs--34b54c57?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 20, 2026 | Coding | Hard | Intern | - | - | - |
 | [Server Selection](https://trueinterview.io/questions/point72-server-selection--0691b230?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 20, 2026 | Coding | Medium | Intern, New grad | - | - | [Point72](../point72/README.md) |
 | [Minimum Anagram Edits](https://trueinterview.io/questions/minimum-anagram-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 18, 2026 | Coding | Hard | Mid | Software Engineer | - | - |
@@ -71,12 +69,9 @@ Asked at JPMorgan in another round, or in a round the report does not name, and 
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Onsite | OOD / LLD | [Snowflake](../snowflake/README.md), [Arista](../arista/README.md) |
 | [Discuss proudest project and conflict handling](https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 30, 2026 | Onsite | Behavioral | [DoorDash](../doordash/README.md) |
 | [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 30, 2026 | - | Coding | [Vanguard](../vanguard/README.md), [Capital One](../capital-one/README.md) |
 | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 24, 2026 | Onsite | Coding | [Straive](../straive/README.md), [Cisco](../cisco/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
 | [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 5, 2026 | Phone screen | Coding | [FlexTrade](../flextrade/README.md), [Expedia](../expedia/README.md) |
 | [Find Words in String Not in Subsequence](https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2023 | Onsite | Coding | [Vanguard](../vanguard/README.md), [Salesforce](../salesforce/README.md), [Airbnb](../airbnb/README.md) |
-| [Median of Two Sorted Arrays](https://trueinterview.io/questions/median-of-two-sorted-arrays-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 9, 2022 | Onsite | Coding | [Rippling](../rippling/README.md), [Airbnb](../airbnb/README.md) |
-| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 7, 2019 | Onsite | Coding | [Disney](../disney/README.md) |
-| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | OOD / LLD | [Typesafe AI](../typesafe-ai/README.md), [Microsoft](../microsoft/README.md) |
+| [Merge Intervals](https://trueinterview.io/questions/merge-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Apple](../apple/README.md) |

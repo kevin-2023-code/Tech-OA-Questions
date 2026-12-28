@@ -4,7 +4,7 @@
 
 [Practice MathWorks OA questions on TrueInterview →](https://trueinterview.io/problems/company/mathworks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-11 online assessment questions reported at MathWorks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+10 online assessment questions reported at MathWorks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -18,7 +18,6 @@
 | [Investable Periods](https://trueinterview.io/questions/mathworks-investable-periods?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 17, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HireVue | - |
 | [Find Minimum Possible Size](https://trueinterview.io/questions/mathworks-find-minimum-possible-size?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 4, 2024 | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | HireVue | - |
 | [Maximum Even Sum Subsequence](https://trueinterview.io/questions/mathworks-maximum-even-sum-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 4, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HireVue | [Expedia](../expedia/README.md) |
-| [Good Strings](https://trueinterview.io/questions/mathworks-good-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 6, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HireVue | [Moveworks](../moveworks/README.md) |
 
 ## Also asked at MathWorks
 

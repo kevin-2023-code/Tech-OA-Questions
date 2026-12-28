@@ -4,7 +4,7 @@
 
 [Practice Airbnb OA questions on TrueInterview →](https://trueinterview.io/problems/company/airbnb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-34 online assessment questions reported at Airbnb, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+33 online assessment questions reported at Airbnb, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 6
 
@@ -35,7 +35,6 @@
 | [Cheapest Flight with Its Path](https://trueinterview.io/questions/airbnb-cheapest-flight-with-path--6be83aca?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 18, 2022 | Coding | Hard | Intern | - | - | - |
 | [Fraction to Recurring Decimal](https://trueinterview.io/questions/airbnb-fraction-to-recurring-decimal--5484e922?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 18, 2022 | Coding | Medium | Intern, Mid, Senior | - | - | - |
 | [Most Booked Origin-Destination Route](https://trueinterview.io/questions/airbnb-most-booked-origin-destination--cd7d6bb4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2022 | SQL | Medium | New grad, Mid | - | HackerRank | - |
-| [Median of Two Sorted Arrays](https://trueinterview.io/questions/median-of-two-sorted-arrays-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2022 | Coding | Hard | Intern, New grad, Mid, Senior | Software Engineer | - | [Rippling](../rippling/README.md) |
 | [Module Rebuild Costs](https://trueinterview.io/questions/airbnb-module-rebuild-costs--45688767?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 1, 2021 | Coding | Medium | Intern | - | - | - |
 | [Common Prefix Length](https://trueinterview.io/questions/airbnb-common-prefix-length--c8070b27?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 20, 2021 | Coding | Medium | Intern | - | HackerRank | [Roblox](../roblox/README.md) |
 | [Consecutive Sum (Financial Engineer Intern)](https://trueinterview.io/questions/bloomberg-consecutive-sum-financial-engineer-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 20, 2021 | Coding | Medium | Mid | Software Engineer | - | [Bloomberg](../bloomberg/README.md) |
@@ -56,3 +55,4 @@ Asked at Airbnb in another round, or in a round the report does not name, and in
 | [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 12, 2026 | Onsite | Behavioral | [Meta](../meta/README.md) |
 | [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 1, 2019 | Phone screen | Coding | [BlackRock](../blackrock/README.md), [Vanguard](../vanguard/README.md), [Shopify](../shopify/README.md), [JPMorgan](../jpmorgan/README.md), [Bank of America](../bank-of-america/README.md)<details><summary>+2 more</summary>[Expedia](../expedia/README.md), [Indeed](../indeed/README.md)</details> |
 | [Longest Common Subsequence](https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 1, 2017 | Phone screen | Coding | [Morgan Stanley](../morgan-stanley/README.md) |
+| [Banking System with Payments and Account Merging](https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | OOD / LLD | [Instacart](../instacart/README.md), [HubSpot](../hubspot/README.md), [Ramp](../ramp/README.md), [Anthropic](../anthropic/README.md), [Coinbase](../coinbase/README.md) |

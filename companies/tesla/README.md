@@ -4,14 +4,13 @@
 
 [Practice Tesla OA questions on TrueInterview →](https://trueinterview.io/problems/company/tesla?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-6 online assessment questions reported at Tesla, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+5 online assessment questions reported at Tesla, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Count Zero-Sum Fragments](https://trueinterview.io/questions/tesla-count-zero-sum-fragments--0f6be6c9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 4, 2026 | Coding | Medium | Intern, New grad | - | Codility | - |
 | [Maximum Insertions Without Three Consecutive A](https://trueinterview.io/questions/tesla-maximum-insertions-without-three-consecutive-a--00c7e5d7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 4, 2026 | Coding | Medium | Intern, New grad, Mid | - | Codility | - |
-| [Largest Subset with Positive Bitwise AND](https://trueinterview.io/questions/oa-largest-positive-and-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 1, 2026 | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | Codility | [Jump Trading](../jump-trading/README.md) |
-| [Find Size of Largest Subset](https://trueinterview.io/questions/find-size-of-largest-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
+| [Find Size of Largest Subset](https://trueinterview.io/questions/find-size-of-largest-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | [Jump Trading](../jump-trading/README.md), [Microsoft](../microsoft/README.md) |
 | [Fuel Station Queue Simulation](https://trueinterview.io/questions/fuel-station-queue-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 18, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
 | [Maximum Even-Sum Neighboring Pairs](https://trueinterview.io/questions/drw-maximum-even-sum-neighboring-pairs--b8f82319?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 17, 2021 | Coding | Hard | Mid, Senior | - | - | [DRW](../drw/README.md) |
 
@@ -23,5 +22,5 @@ Asked at Tesla in another round, or in a round the report does not name, and in 
 | :-- | :-- | :-- | :-- | :-- |
 | [Decode Ways / Alphanumeric Combination](https://trueinterview.io/questions/decode-ways?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 25, 2026 | - | Coding | [Goldman Sachs](../goldman-sachs/README.md) |
 | [Discuss proudest project and conflict handling](https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 3, 2026 | Onsite | Behavioral | [DoorDash](../doordash/README.md) |
-| [Closest Pairs in an Integer Array](https://trueinterview.io/questions/min-absolute-difference-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 18, 2026 | Onsite | Coding | [Adobe](../adobe/README.md) |
 | [Course Schedule](https://trueinterview.io/questions/course-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2024 | Phone screen | Coding | [JPMorgan](../jpmorgan/README.md), [Intuit](../intuit/README.md) |
+| [Minimum Absolute Difference Pairs](https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Akuna Capital](../akuna-capital/README.md) |

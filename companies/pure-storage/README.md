@@ -14,3 +14,11 @@
 | [Early-Career OA: Systems Multiple-Choice Set](https://trueinterview.io/questions/oa-systems-multiple-choice?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2025 | CS fundamentals | - | Intern, New grad | Platform Engineer | - | - |
 | [Find Doubles](https://trueinterview.io/questions/purestorage-find-doubles--1bc7c642?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 21, 2024 | Coding | Medium | Intern | - | HackerRank | - |
 | [Find Repetitions](https://trueinterview.io/questions/purestorage-find-repetitions--86be0031?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 20, 2023 | Coding | Medium | Intern | - | HackerRank | - |
+
+## Also asked at Pure Storage
+
+Asked at Pure Storage in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Contiguous Memory Allocator II](https://trueinterview.io/questions/memory-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | OOD / LLD | [ByteDance](../bytedance/README.md) |

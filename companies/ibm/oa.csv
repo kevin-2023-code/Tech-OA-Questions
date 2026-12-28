@@ -13,7 +13,6 @@ Minimum Power-of-Two Removal Operations,Coding,HackerRank,Hard,Mid; Senior,,2026
 Get Triple Count,Coding,,Medium,Intern; New grad,Software Engineer,2026-10-08,https://trueinterview.io/questions/ibm-get-triple-count
 Query Type Frequency Window,Coding,HackerRank,Medium,Intern,,2026-10-08,https://trueinterview.io/questions/ibm-query-type-frequency-window--89dc4b87
 Customers with High Average Resource Usage,SQL,,Easy,New grad,Data Scientist,2026-10-05,https://trueinterview.io/questions/sql-high-average-resource-usage
-Maximum Concurrent Processes / Meeting Rooms,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
 Delete and Earn (LC 740),Coding,HackerRank,Medium,Intern; New grad; Mid,Software Engineer,2026-09-26,https://trueinterview.io/questions/delete-and-earn
 "Six Timed Behavioral Prompts: AI Tools, Debugging, Teamwork, Explaining, Goals, Quality",Behavioral,,,New grad; Mid,Software Engineer,2026-09-18,https://trueinterview.io/questions/six-timed-behavioral-prompts-ai-tools-debugging-teamwork-explaining-goals-quality
 Minimum Insertions to Form Repeated abc Pattern,Coding,,Easy,New grad,Software Engineer,2026-09-16,https://trueinterview.io/questions/minimum-insertions-to-abc-pattern
@@ -31,6 +30,7 @@ Minimum Steps on a Circular Letter Dial,Coding,HackerRank,Easy,Intern,,2026-08-1
 Count Digit Holes,Coding,HackerRank,Easy,New grad,,2026-08-09,https://trueinterview.io/questions/ibm-count-digit-holes--11fb0c7f
 Maximize Consecutive XOR,Coding,HackerRank,Hard,New grad,,2026-08-09,https://trueinterview.io/questions/ibm-maximize-consecutive-xor--907748da
 Count Strictly Increasing Subsequences of Length 3,Coding,,Medium,New grad; Mid; Senior,,2026-07-14,https://trueinterview.io/questions/ibm-count-increasing-subsequences-length-three--e23a4153
+Minimum Machines for Task Scheduling,Coding,,Medium,Mid,Software Engineer,2026-07,https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling
 Count 3^x * 5^y Numbers and Decreasing Subarrays,Coding,HackerRank,Medium,New grad,Software Engineer,2026-06-12,https://trueinterview.io/questions/dotnet-number-and-decreasing-subarray-oa
 Count strictly decreasing-by-1 subarrays of length at least 2,Coding,HackerRank,Easy,New grad,Software Engineer,2026-04-26,https://trueinterview.io/questions/ibm-count-strictly-decreasing-by-1-subarrays-of-length-at-least-2
 Maximum Concurrent Processes from Intervals,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-02-26,https://trueinterview.io/questions/max-concurrent-processes-sweep-line
@@ -60,7 +60,6 @@ Minimum Operations to Make All Array Elements Equal,Coding,,Medium,New grad; Mid
 Minimum Operations Required,Coding,,Easy,Intern,Software Engineer,2024-09-19,https://trueinterview.io/questions/ibm-minimum-operations-required
 Process Logs,Coding,,Easy,Intern,Software Engineer,2024-09-18,https://trueinterview.io/questions/ibm-process-logs
 Count Teams,Coding,,Medium,New grad; Mid,Software Engineer,2024-09-15,https://trueinterview.io/questions/ibm-count-teams
-Process Scheduler II,Coding,,Medium,Intern; New grad,Software Engineer,2024-08-28,https://trueinterview.io/questions/minimum-cpu-cores
 Minimum Add to Make Parentheses Valid,Coding,,Medium,Mid; Senior,Software Engineer,2024-07-20,https://trueinterview.io/questions/meta-minimum-add-to-make-parentheses-valid
 Get Optimal String Length,Coding,HackerRank,Medium,New grad; Mid,Software Engineer,2024-04-25,https://trueinterview.io/questions/ibm-get-optimal-string-length
 Table of Contents from Markdown Headings II,Coding,,Easy,New grad,Software Engineer,2024-03-13,https://trueinterview.io/questions/markdown-table-of-contents

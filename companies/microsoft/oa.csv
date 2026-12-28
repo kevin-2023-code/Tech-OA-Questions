@@ -1,4 +1,5 @@
 Title,Format,Platform,Difficulty,Level,Role,Last Reported,Link
+Largest Team Built Around a Core Employee,Coding,HackerRank,Medium,New grad,Quantitative Finance,2026-12-17,https://trueinterview.io/questions/interval-overlap-max-team
 Minimum Round Trip Lengths,Coding,HackerRank,Hard,Mid; Senior,,2026-12-14,https://trueinterview.io/questions/microsoft-minimum-round-trip-lengths--3e8f01c7
 Jump Game Prime,Coding,,Medium,New grad; Mid,Software Engineer,2026-12-01,https://trueinterview.io/questions/jump-game-prime
 Minimum Vulnerability of Non-Adjacent Servers,Coding,HackerRank,Medium,Mid,Software Engineer,2026-12-01,https://trueinterview.io/questions/microsoft-minimum-vulnerability-of-non-adjacent-servers
@@ -8,7 +9,6 @@ Delete and Earn (LC 740),Coding,HackerRank,Medium,Intern; New grad; Mid,Software
 Find Available Meeting Rooms,Coding,,Medium,Intern,,2026-10-28,https://trueinterview.io/questions/microsoft-find-available-meeting-rooms--f145636b
 Count Digit Replacements with No Equal Adjacent Digits,Coding,HackerRank,Medium,Intern; New grad,,2026-10-26,https://trueinterview.io/questions/microsoft-count-digit-replacements-with-no-equal-adjacent-digits--4d6d560d
 Minimum Capacity of Ship to Deliver Packages,Coding,,Medium,Senior,Software Engineer,2026-10-26,https://trueinterview.io/questions/meta-minimum-capacity-of-ship-to-deliver-packages
-Fixed-Size Least Recently Used Cache,OOD / LLD,,Medium,New grad; Mid; Senior; Staff+,,2026-10-17,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
 Balance a Chemical Equation,Coding,,Hard,Intern,,2026-10-15,https://trueinterview.io/questions/microsoft-balance-chemical-equation--2b5872a0
 Get Minimum Operation Count,Coding,,Medium,Intern; New grad,Software Engineer,2026-10-15,https://trueinterview.io/questions/ibm-get-minimum-operation-count
 Optimal Transfer,Coding,HackerRank,Hard,Intern,,2026-10-11,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
@@ -21,10 +21,10 @@ Top K Recent Unique Values,Coding,,Easy,New grad; Mid,,2026-10-01,https://truein
 Final Prices With a Special Discount in a Shop,Coding,,Easy,New grad,Software Engineer,2026-09-28,https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop
 Grid Paths with Override Passes,Coding,HackerRank,Medium,Intern; New grad,,2026-09-25,https://trueinterview.io/questions/imc-grid-paths-with-override-passes--18468c35
 Weighted LFU Cache,Coding,HackerRank,Hard,Mid; Senior,,2026-09-25,https://trueinterview.io/questions/microsoft-weighted-lfu-cache--0aed5a1c
-Asteroid Collision (IMC Sydney 🐚),Coding,HackerRank,Medium,Intern; Mid; Senior,,2026-09-17,https://trueinterview.io/questions/imc-asteroid-game--81c68d71
 Minimize Adjacent Squared-Difference Cost with One Insertion,Coding,HackerRank,Hard,Intern,,2026-09-17,https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1
 Longest Substring with At Most K Distinct Characters,Coding,,Medium,Intern; Mid; Senior,Software Engineer,2026-09-06,https://trueinterview.io/questions/longest-substring-k-distinct
 Maximum Decrypted Score,Coding,,Medium,New grad,,2026-09-04,https://trueinterview.io/questions/microsoft-maximum-decrypted-score--3fcac41d
+Minimum Length Subarray with K Distinct Numbers,Coding,,Medium,New grad,Software Engineer,2026-08-27,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
 Prefix-Length Letter Shifts,Coding,,Medium,New grad; Mid; Senior,,2026-08-27,https://trueinterview.io/questions/chewy-prefix-length-letter-shifts--c083a502
 Minimum Fuel Cost Across a Road Network,Coding,,Hard,New grad,Software Engineer,2026-08-23,https://trueinterview.io/questions/minimum-fuel-cost-road-network
 Maximum XOR Product,Coding,,Medium,New grad,Software Engineer,2026-07-31,https://trueinterview.io/questions/microsoft-maximum-xor-product
@@ -32,6 +32,7 @@ Valid Time Combinations,Coding,,Medium,New grad; Mid,Software Engineer,2026-07-3
 Minimum Effort Task Schedule,Coding,,Medium,New grad,,2026-07-22,https://trueinterview.io/questions/microsoft-minimum-effort-task-schedule--0286a996
 Alphabetically Smallest Palindrome,Coding,,Medium,Intern; New grad,,2026-07-16,https://trueinterview.io/questions/ibm-alphabetically-smallest-palindrome--72384e54
 Minimum Starting Coins to Buy All Products,Coding,HackerRank,Hard,Intern,,2026-06-09,https://trueinterview.io/questions/microsoft-minimum-starting-coins-to-buy-all-products--905cf5c2
+Find Size of Largest Subset,Coding,,Medium,New grad; Mid; Senior,Software Engineer,2026-06,https://trueinterview.io/questions/find-size-of-largest-subset
 Longest Subsequence of X That Is a Substring of Y,Coding,HackerRank,Medium,Mid; Senior,Software Engineer,2026-05-30,https://trueinterview.io/questions/longest-subsequence-substring
 Temporal Key-Value Store,Coding,CoderPad,Hard,New grad; Mid,Software Engineer,2026-05-21,https://trueinterview.io/questions/temporal-key-value-store-online-assessment
 Check Prefix Permutation,Coding,,Easy,New grad; Mid,Software Engineer,2026-03-26,https://trueinterview.io/questions/oa-permutation-prefix-balanced

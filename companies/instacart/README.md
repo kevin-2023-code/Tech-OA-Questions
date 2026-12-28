@@ -26,7 +26,6 @@ Asked at Instacart in another round, or in a round the report does not name, and
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
 | [Worker Management with Promotions and Double-Paid Time](https://trueinterview.io/questions/instacart-worker-management-double-paid-intervals--f7d22cf6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 18, 2026 | Onsite | Coding | [Anthropic](../anthropic/README.md) |
-| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 4, 2026 | Phone screen | Coding | [Abridge](../abridge/README.md) |
 | [Basic Calculator I / II](https://trueinterview.io/questions/basic-calculator-i-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 24, 2026 | - | Coding | [Typesafe AI](../typesafe-ai/README.md) |
 | [Task Management System III](https://trueinterview.io/questions/task-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | OOD / LLD | [Coinbase](../coinbase/README.md) |
 | [Task Management System with Expiring Assignments and Overdue Tracking](https://trueinterview.io/questions/airbnb-task-management-system-with-expiring-assignments-and-overdue-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | OOD / LLD | [Airbnb](../airbnb/README.md), [Coinbase](../coinbase/README.md) |

@@ -4,7 +4,7 @@
 
 [Practice Atlassian OA questions on TrueInterview →](https://trueinterview.io/problems/company/atlassian?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-44 online assessment questions reported at Atlassian, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+42 online assessment questions reported at Atlassian, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🔥 last 14 days: 1
 
@@ -20,7 +20,6 @@
 | [Evaluate Reverse Polish Notation](https://trueinterview.io/questions/stripe-evaluate-reverse-polish-notation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
 | [Find Leaves of a Binary Tree](https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Medium | New grad, Mid, Staff+ | - | - | - |
 | [Generate all permutations of a list](https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Easy | Senior | Software Engineer | - | [Roblox](../roblox/README.md) |
-| [Generate Every Letter String a Phone Keypad Digit Sequence Can Spell](https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Easy | Senior | Software | - | - |
 | [Greatest Common Divisor of Strings](https://trueinterview.io/questions/atlassian-greatest-common-divisor-of-strings--d6e33ff0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Medium | New grad, Mid | - | Karat | - |
 | [K-Second Message Suppression](https://trueinterview.io/questions/microsoft-k-second-message-suppression--b45dc260?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Easy | Mid | - | - | - |
 | [Leaf-Similar Trees](https://trueinterview.io/questions/atlassian-leaf-similar-trees--59d06b57?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Medium | Intern, New grad | - | Karat | - |
@@ -31,7 +30,6 @@
 | [Peeking Iterator](https://trueinterview.io/questions/atlassian-peeking-iterator--390bcb30?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Easy | New grad, Mid, Senior | - | - | - |
 | [Rank Teams by Votes](https://trueinterview.io/questions/atlassian-rank-teams-by-votes--9524fced?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Medium | Mid, Senior, Staff+ | - | Karat | - |
 | [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | OOD / LLD | Medium | New grad, Mid, Senior | Software Engineer | - | [Perplexity](../perplexity/README.md), [Coalition](../coalition/README.md) |
-| [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 27, 2023 | Coding | Medium | Intern, New grad, Mid, Senior | Software | - | - |
 | [Make the Array Positive](https://trueinterview.io/questions/atlassian-make-array-positive--85864e51?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2023 | Coding | Hard | New grad, Mid | - | HackerRank | - |
 | [Timed Coin Collection in a 2×N Grid](https://trueinterview.io/questions/atlassian-timed-coin-collection--ee5fd4d8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2023 | Coding | Hard | New grad, Mid | - | Karat | - |
 | [Maximum Satisfied Customers](https://trueinterview.io/questions/atlassian-maximum-satisfied-customers--7534c4bc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2023 | Coding | Hard | Intern, New grad | - | Karat | - |

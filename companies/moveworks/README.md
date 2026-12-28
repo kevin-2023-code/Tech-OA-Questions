@@ -4,9 +4,8 @@
 
 [Practice Moveworks OA questions on TrueInterview →](https://trueinterview.io/problems/company/moveworks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-2 online assessment questions reported at Moveworks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+1 online assessment question reported at Moveworks, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2024 | Coding | Medium | Intern | Software Engineer | - | [Rubrik](../rubrik/README.md) |
-| [Good Strings](https://trueinterview.io/questions/mathworks-good-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2024 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HireVue | [MathWorks](../mathworks/README.md) |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2024 | Coding | Medium | Intern | Software Engineer | [Rubrik](../rubrik/README.md) |

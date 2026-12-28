@@ -13,4 +13,3 @@ Asked at Blinkit in another round, or in a round the report does not name, and i
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
 | [Search in Rotated Sorted Array](https://trueinterview.io/questions/search-in-rotated-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2026 | Phone screen | Coding | [Expedia](../expedia/README.md) |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 10, 2026 | Onsite | OOD / LLD | [Snowflake](../snowflake/README.md), [Arista](../arista/README.md) |

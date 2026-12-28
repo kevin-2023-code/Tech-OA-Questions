@@ -2,18 +2,17 @@
 
 # Staff+ OA Questions (2026)
 
-37 online assessment questions reported at Staff+ level, newest first. Back to [all questions](../README.md).
+35 online assessment questions reported at Staff+ level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 1 · 🆕 last 45 days: 4
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
 | [Atlassian](../companies/atlassian/README.md), [BlackRock](../companies/blackrock/README.md) | [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium |
+| [SIG](../companies/sig/README.md) | [Rotate Matrix Over Diagonals](https://trueinterview.io/questions/capital-one-rotate-matrix-over-diagonals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 7, 2026 | Coding | Medium |
 | [Typesafe AI](../companies/typesafe-ai/README.md) | [Basic Calculator I / II](https://trueinterview.io/questions/basic-calculator-i-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 23, 2026 | Coding | Medium |
-| [Typesafe AI](../companies/typesafe-ai/README.md), [Microsoft](../companies/microsoft/README.md) | [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 23, 2026 | OOD / LLD | Medium |
 | [Capital One](../companies/capital-one/README.md) | [Find the Branch with the Most Files](https://trueinterview.io/questions/capital-one-find-the-branch-with-the-most-files?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | Coding | Easy |
 | [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Behavioral | - |
-| [Snowflake](../companies/snowflake/README.md), [Arista](../companies/arista/README.md) | [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | OOD / LLD | Hard |
 | [IBM](../companies/ibm/README.md), [Ramp](../companies/ramp/README.md), [General Motors](../companies/general-motors/README.md), [Roblox](../companies/roblox/README.md) | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2, 2026 | Coding | Easy |
 | [Rokt](../companies/rokt/README.md), [Uber](../companies/uber/README.md) | [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Behavioral | - |
 | [Straive](../companies/straive/README.md), [Cisco](../companies/cisco/README.md), [Morgan Stanley](../companies/morgan-stanley/README.md) | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Medium |
@@ -27,7 +26,6 @@
 | [TCS](../companies/tcs/README.md) | [Rank Transform an Array](https://trueinterview.io/questions/agoda-array-rank-transform--2649419c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 7, 2026 | Coding | Medium |
 | [Visa](../companies/visa/README.md) | [Count Distinct Movement Subsequences on a Number Line](https://trueinterview.io/questions/visa-count-distinct-movement-subsequences-on-a-number-line?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2, 2026 | Coding | Hard |
 | [Visa](../companies/visa/README.md) | [Minimize Maximum of Array](https://trueinterview.io/questions/visa-minimize-maximum-of-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 2, 2026 | Coding | Hard |
-| [ByteDance](../companies/bytedance/README.md), [Pinecone](../companies/pinecone/README.md) | [Nodes Visible When Viewing a Binary Tree From One Side](https://trueinterview.io/questions/binary-tree-right-side-view-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 11, 2026 | Coding | Medium |
 | [Microsoft](../companies/microsoft/README.md) | [Design a replicated key-value store with quorums](https://trueinterview.io/questions/design-a-replicated-key-value-store-with-quorums?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 17, 2025 | System design | Medium |
 | [Microsoft](../companies/microsoft/README.md) | [Design device telemetry pipeline for real-time and batch](https://trueinterview.io/questions/design-device-telemetry-pipeline-for-real-time-and-batch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 17, 2025 | System design | Hard |
 | [Visa](../companies/visa/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Digit-Wise Concatenated Sum of Two Number Strings](https://trueinterview.io/questions/oa-digit-wise-string-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2025 | Coding | Easy |

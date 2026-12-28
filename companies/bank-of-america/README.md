@@ -28,7 +28,6 @@ Asked at Bank of America in another round, or in a round the report does not nam
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
 | [Longest Substring Without Repeating Characters II](https://trueinterview.io/questions/longest-substring-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 28, 2025 | Onsite | Coding | [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md) |
-| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 1, 2023 | Onsite | Coding | [Disney](../disney/README.md) |
 | [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 13, 2023 | Onsite | Coding | [MulticoreWare](../multicoreware/README.md) |
 | [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 8, 2020 | Onsite | Coding | [Disney](../disney/README.md) |
 | [Sort Integers With Heapsort or Quicksort](https://trueinterview.io/questions/expedia-heap-and-quick-sort--177ed03d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 8, 2020 | Onsite | Coding | [Rippling](../rippling/README.md) |

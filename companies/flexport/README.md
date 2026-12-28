@@ -24,4 +24,3 @@ Asked at Flexport in another round, or in a round the report does not name, and 
 | :-- | :-- | :-- | :-- | :-- |
 | [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 6, 2026 | Phone screen | Coding | [Gecko Robotics](../gecko-robotics/README.md), [Intuit](../intuit/README.md) |
 | [Distinct Moves](https://trueinterview.io/questions/meesho-distinct-moves--29fd875b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Meesho](../meesho/README.md) |
-| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Onsite | Coding | [Abridge](../abridge/README.md) |

@@ -2,7 +2,7 @@
 
 # CodeSignal OA Questions (2026)
 
-51 online assessment questions reported on CodeSignal, newest first. Back to [all questions](../README.md).
+50 online assessment questions reported on CodeSignal, newest first. Back to [all questions](../README.md).
 
 🆕 last 45 days: 1
 
@@ -34,7 +34,7 @@
 | [Coinbase](../companies/coinbase/README.md), [Anthropic](../companies/anthropic/README.md), [HubSpot](../companies/hubspot/README.md), [Ramp](../companies/ramp/README.md) | [Recipe Manager](https://trueinterview.io/questions/recipe-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2026 | OOD / LLD | New grad, Mid, Senior |
 | [Capital One](../companies/capital-one/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Longest Same-Character Run](https://trueinterview.io/questions/longest-same-character-run?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 31, 2026 | Coding | New grad |
 | [Anthropic](../companies/anthropic/README.md) | [File Systems](https://trueinterview.io/questions/oa-file-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 28, 2026 | OOD / LLD | New grad, Mid |
-| [Anthropic](../companies/anthropic/README.md) | [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 10, 2026 | OOD / LLD | New grad, Senior, Manager |
+| [Anthropic](../companies/anthropic/README.md), [The Trade Desk](../companies/the-trade-desk/README.md) | [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 10, 2026 | OOD / LLD | New grad, Senior, Manager |
 | [Coinbase](../companies/coinbase/README.md) | [Worker Salary](https://trueinterview.io/questions/worker-salary-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 6, 2026 | OOD / LLD | Senior |
 | [Capital One](../companies/capital-one/README.md) | [Tetris-Style Figure Placement](https://trueinterview.io/questions/tetris-figure-placement?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 29, 2026 | Coding | New grad |
 | [Coinbase](../companies/coinbase/README.md) | [In-Memory Database](https://trueinterview.io/questions/in-memory-database?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 28, 2026 | OOD / LLD | New grad, Mid, Senior |
@@ -44,7 +44,6 @@
 | [Instacart](../companies/instacart/README.md) | [In-Memory Key-Value Store](https://trueinterview.io/questions/oa-in-memory-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 23, 2026 | OOD / LLD | Mid, Senior |
 | [Capital One](../companies/capital-one/README.md) | [Pair Concatenation to Target](https://trueinterview.io/questions/pair-concatenation-to-target?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 8, 2026 | Coding | Intern, New grad |
 | [Capital One](../companies/capital-one/README.md) | [Warehouse Round-Robin Allocation with Closures](https://trueinterview.io/questions/warehouse-round-robin-allocation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 8, 2026 | Coding | New grad |
-| [xAI](../companies/xai/README.md) | [In-Memory Database — Levels 1–4 (TTL + Backup/Restore)](https://trueinterview.io/questions/in-memory-database-ttl-backup?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 1, 2026 | OOD / LLD | New grad, Mid, Senior |
 | [ByteDance](../companies/bytedance/README.md) | [Aligned Memory Allocator and Related Tasks](https://trueinterview.io/questions/codesignal-swe-oa-spring-2026?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 17, 2026 | Coding | New grad, Mid |
 | [Coinbase](../companies/coinbase/README.md) | [Render Blog Posts (Multi-Stage CodeSignal)](https://trueinterview.io/questions/fe-render-blog-posts-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 9, 2026 | AI coding | New grad |
 | [Meta](../companies/meta/README.md) | [In-Memory Database with Record CRUD and Lock/Unlock](https://trueinterview.io/questions/meta-in-memory-database-with-record-crud-and-lock-unlock?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 8, 2026 | OOD / LLD | New grad, Mid |

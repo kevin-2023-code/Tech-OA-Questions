@@ -28,6 +28,5 @@ Asked at D. E. Shaw in another round, or in a round the report does not name, an
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [House Robber II (Circular)](https://trueinterview.io/questions/d-e-shaw-house-robber-ii-circular?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 24, 2026 | - | Coding | [Apple](../apple/README.md) |
 | [Smallest Number After Removing k Digits](https://trueinterview.io/questions/adobe-remove-k-digits--bbd59c55?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2026 | Onsite | Coding | [Nutanix](../nutanix/README.md) |
 | [Ways to Decode](https://trueinterview.io/questions/nutanix-ways-to-decode--23655571?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2026 | Phone screen | Coding | [JPMorgan](../jpmorgan/README.md), [Bank of America](../bank-of-america/README.md) |

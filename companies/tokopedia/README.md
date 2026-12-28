@@ -12,6 +12,5 @@ Asked at Tokopedia in another round, or in a round the report does not name, and
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 6, 2021 | Onsite | Coding | [Atlassian](../atlassian/README.md) |
 | [Rotate Any m×n 2D Matrix](https://trueinterview.io/questions/rotate-matrix-rectangle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2021 | Phone screen | Coding | [Visa](../visa/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
 | [Rotate a Matrix by 90 Degrees In Place](https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Cisco](../cisco/README.md) |

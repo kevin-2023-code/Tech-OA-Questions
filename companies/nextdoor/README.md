@@ -12,6 +12,5 @@ Asked at Nextdoor in another round, or in a round the report does not name, and 
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Generate Every Letter String a Phone Keypad Digit Sequence Can Spell](https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Onsite | Coding | [Atlassian](../atlassian/README.md) |
 | [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Phone screen | Coding | [Gecko Robotics](../gecko-robotics/README.md), [Intuit](../intuit/README.md) |
 | [Nested In-Memory Database Transactions](https://trueinterview.io/questions/drw-nested-database-transactions--dbb8e347?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [DRW](../drw/README.md) |

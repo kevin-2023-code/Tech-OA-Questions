@@ -27,9 +27,7 @@ Asked at DocuSign in another round, or in a round the report does not name, and 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
 | [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 13, 2026 | Phone screen, Onsite | Coding | [Vanguard](../vanguard/README.md), [Capital One](../capital-one/README.md) |
-| [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 12, 2026 | Phone screen | Coding | [Zolo](../zolo/README.md), [Google](../google/README.md) |
 | [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 13, 2026 | Onsite | Coding | [FlexTrade](../flextrade/README.md) |
-| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2022 | Phone screen, Onsite | Coding | [Disney](../disney/README.md) |
 | [Reverse a String](https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2022 | Phone screen, Onsite | Coding | [FlexTrade](../flextrade/README.md), [Capital One](../capital-one/README.md) |
 | [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2020 | Onsite | Coding | [Disney](../disney/README.md) |
 | [How Many Primes Up to N](https://trueinterview.io/questions/expedia-count-primes--06e4ba67?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 21, 2018 | Phone screen | Coding | [Expedia](../expedia/README.md) |

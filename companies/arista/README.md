@@ -4,12 +4,11 @@
 
 [Practice Arista OA questions on TrueInterview →](https://trueinterview.io/problems/company/arista?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-5 online assessment questions reported at Arista, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+4 online assessment questions reported at Arista, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Missing Number (Not Starting From 0, Binary Search Variant)](https://trueinterview.io/questions/arista-missing-number-not-starting-from-0-binary-search-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 27, 2026 | OOD / LLD | Hard | New grad, Mid, Senior, Staff+ | Software Engineer | [Snowflake](../snowflake/README.md) |
-| [Fewest Adjacent-Sum Merges to Turn an Array Into a Palindrome](https://trueinterview.io/questions/fewest-adjacent-sum-merges-to-turn-an-array-into-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
-| [Split Tasks Into Contiguous Server Blocks to Maximize the Total of Top-m Times](https://trueinterview.io/questions/split-tasks-into-contiguous-server-blocks-to-maximize-the-total-of-top-m-times?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2026 | Coding | Hard | Mid, Senior | Software Engineer | - |
-| [Generate Matrix B](https://trueinterview.io/questions/arista-generate-matrix-b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 21, 2021 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
+| OA question | Last reported | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Missing Number (Not Starting From 0, Binary Search Variant)](https://trueinterview.io/questions/arista-missing-number-not-starting-from-0-binary-search-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | Coding | Medium | New grad, Mid | Software Engineer |
+| [Fewest Adjacent-Sum Merges to Turn an Array Into a Palindrome](https://trueinterview.io/questions/fewest-adjacent-sum-merges-to-turn-an-array-into-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Split Tasks Into Contiguous Server Blocks to Maximize the Total of Top-m Times](https://trueinterview.io/questions/split-tasks-into-contiguous-server-blocks-to-maximize-the-total-of-top-m-times?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 15, 2026 | Coding | Hard | Mid, Senior | Software Engineer |
+| [Generate Matrix B](https://trueinterview.io/questions/arista-generate-matrix-b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 21, 2021 | Coding | Medium | New grad, Mid, Senior | Software Engineer |

@@ -2,7 +2,7 @@
 
 # HireVue OA Questions (2026)
 
-14 online assessment questions reported on HireVue, newest first. Back to [all questions](../README.md).
+13 online assessment questions reported on HireVue, newest first. Back to [all questions](../README.md).
 
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -14,7 +14,6 @@
 | [Bank of America](../companies/bank-of-america/README.md) | [Wildcard Substring Match](https://trueinterview.io/questions/bank-of-america-wildcard-substring-match--f21a6922?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 7, 2025 | Coding | New grad |
 | [JPMorgan](../companies/jpmorgan/README.md) | [Population Standard Deviation](https://trueinterview.io/questions/jpmorgan-population-standard-deviation--575004bf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 29, 2025 | Coding | Intern |
 | [Morgan Stanley](../companies/morgan-stanley/README.md) | [Get Patch Sequence](https://trueinterview.io/questions/stanley-get-sequence--9eae9150?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 25, 2025 | Coding | Intern, New grad |
-| [Moveworks](../companies/moveworks/README.md), [MathWorks](../companies/mathworks/README.md) | [Good Strings](https://trueinterview.io/questions/mathworks-good-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2024 | Coding | New grad, Mid, Senior |
 | [MathWorks](../companies/mathworks/README.md) | [Investable Periods](https://trueinterview.io/questions/mathworks-investable-periods?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 17, 2024 | Coding | New grad, Mid, Senior |
 | [MathWorks](../companies/mathworks/README.md) | [Find Minimum Possible Size](https://trueinterview.io/questions/mathworks-find-minimum-possible-size?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 4, 2024 | Coding | New grad, Mid, Senior |
 | [MathWorks](../companies/mathworks/README.md), [Expedia](../companies/expedia/README.md) | [Maximum Even Sum Subsequence](https://trueinterview.io/questions/mathworks-maximum-even-sum-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 4, 2024 | Coding | New grad, Mid, Senior |

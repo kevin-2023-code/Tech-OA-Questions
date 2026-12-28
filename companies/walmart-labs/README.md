@@ -4,7 +4,7 @@
 
 [Practice Walmart Labs OA questions on TrueInterview →](https://trueinterview.io/problems/company/walmart-labs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-11 online assessment questions reported at Walmart Labs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+12 online assessment questions reported at Walmart Labs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 2
 
@@ -19,6 +19,7 @@
 | [Minimum Cost to Make Array Equal](https://trueinterview.io/questions/walmart-minimum-cost-to-make-array-equal--aab1aead?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2026 | Coding | Medium | Mid | - | - | - |
 | [Minimum Total Manhattan Travel to a Shared Meeting Cell](https://trueinterview.io/questions/best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
 | [Longest Even-Length Word](https://trueinterview.io/questions/longest-even-length-word?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 5, 2026 | Coding | Easy | New grad | Software Engineer | - | - |
+| [Minimize Path Value](https://trueinterview.io/questions/palantir-minimize-path-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Hard | Mid, Senior | Software Engineer | Karat | [Palantir](../palantir/README.md), [Salesforce](../salesforce/README.md) |
 | [Minimum Talent-Complete Team from Every Start](https://trueinterview.io/questions/minimum-talent-complete-team-from-each-start?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 7, 2026 | Coding | Medium | Mid | Software Engineer | - | - |
 | [Permutation Maximizing Σ B\[i\] where B\[i\] > A\[i\]](https://trueinterview.io/questions/permutation-max-greater-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 7, 2026 | Coding | Easy | New grad | Software Engineer | - | - |
 

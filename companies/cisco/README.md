@@ -4,7 +4,7 @@
 
 [Practice Cisco OA questions on TrueInterview →](https://trueinterview.io/problems/company/cisco?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-26 online assessment questions reported at Cisco, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+25 online assessment questions reported at Cisco, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -13,7 +13,6 @@
 | [Add Two Reversed Digit Lists](https://trueinterview.io/questions/add-two-reversed-digit-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 6, 2025 | Coding | Easy | Intern, New grad, Mid | Software Engineer | HackerRank | - |
 | [Linked List Binary to Decimal](https://trueinterview.io/questions/linked-list-binary-to-decimal?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 6, 2025 | Coding | Easy | Intern, New grad | Software Engineer | - | - |
 | [Minimum Insertions / Deletions Password Update](https://trueinterview.io/questions/minimum-insertions-deletions-password-update?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 6, 2025 | Coding | Medium | Mid | Software Engineer | HackerRank | - |
-| [Alternating String Merge](https://trueinterview.io/questions/alternating-string-merge?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 4, 2025 | Coding | Easy | Intern, New grad, Mid | Software Engineer | - | - |
 | [Minimum Swaps for Even / Odd Partition](https://trueinterview.io/questions/minimum-swaps-even-odd-partition?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 4, 2025 | Coding | Easy | Intern, New grad | Software Engineer | - | - |
 | [Row Maximum / Column Minimum](https://trueinterview.io/questions/cisco-row-maximum-column-minimum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 4, 2025 | Coding | Easy | Senior | Software Engineer | HackerRank | - |
 | [Compress Consecutive Ranges](https://trueinterview.io/questions/compress-consecutive-ranges?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 26, 2025 | Coding | Easy | Mid | Software Engineer | - | - |
@@ -41,7 +40,6 @@ Asked at Cisco in another round, or in a round the report does not name, and in 
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Phone screen | Coding | [Disney](../disney/README.md) |
 | [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Phone screen | Coding | [Disney](../disney/README.md) |
 | [Reverse a String In Place (LC 344)](https://trueinterview.io/questions/reverse-string-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Phone screen | Coding | [Disney](../disney/README.md) |
 | [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Phone screen | Coding | [BlackRock](../blackrock/README.md), [Vanguard](../vanguard/README.md), [Shopify](../shopify/README.md), [JPMorgan](../jpmorgan/README.md), [Bank of America](../bank-of-america/README.md)<details><summary>+2 more</summary>[Expedia](../expedia/README.md), [Indeed](../indeed/README.md)</details> |

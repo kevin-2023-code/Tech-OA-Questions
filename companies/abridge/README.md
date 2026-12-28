@@ -4,7 +4,7 @@
 
 [Practice Abridge OA questions on TrueInterview →](https://trueinterview.io/problems/company/abridge?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-10 online assessment questions reported at Abridge, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+9 online assessment questions reported at Abridge, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -12,9 +12,8 @@
 | [Decode Three Interleaved Lines](https://trueinterview.io/questions/abridge-interleave-three-lines--05d1567f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Easy | Intern, New grad | - | CoderPad | - |
 | [Identification Number Check Digit](https://trueinterview.io/questions/abridge-identification-check-digit--2d9b4667?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Easy | Intern, New grad | - | CoderPad | - |
 | [Possible ABO Parent Genotypes](https://trueinterview.io/questions/upstart-possible-abo-parent-genotypes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | Mid | Software Engineer | - | [Upstart](../upstart/README.md) |
-| [Return Word Frequencies in Alphabetical Word Order](https://trueinterview.io/questions/return-word-frequencies-in-alphabetical-word-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Easy | Intern, New grad | Software Engineer | CoderPad | - |
+| [Return Word Frequencies in Alphabetical Word Order](https://trueinterview.io/questions/return-word-frequencies-in-alphabetical-word-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Easy | New grad | Software Engineer | CoderPad | - |
 | [Tennis Game Score](https://trueinterview.io/questions/abridge-tennis-game-score--be167533?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | New grad, Mid | - | CoderPad | - |
-| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
-| [Flip, Invert, and Smooth a Binary Image](https://trueinterview.io/questions/abridge-flip-invert-and-smooth-image--662d3b7e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Medium | Intern, New grad, Mid | - | CoderPad | - |
+| [Flip, Invert, and Smooth a Binary Image](https://trueinterview.io/questions/abridge-flip-invert-and-smooth-image--662d3b7e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Medium | New grad | Software Engineer | CoderPad | - |
 | [Run-Length Compress a Character List With Multi-Digit Counts](https://trueinterview.io/questions/run-length-compress-a-character-list-with-multi-digit-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | CoderPad | - |
-| [Sum of Integers Up to n Divisible by 3, 5, or 7](https://trueinterview.io/questions/sum-of-integers-up-to-n-divisible-by-3-5-or-7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Easy | Intern, New grad | Software Engineer | CoderPad | - |
+| [Sum of Integers Up to n Divisible by 3, 5, or 7](https://trueinterview.io/questions/sum-of-integers-up-to-n-divisible-by-3-5-or-7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 28, 2026 | Coding | Easy | New grad | Software Engineer | CoderPad | - |

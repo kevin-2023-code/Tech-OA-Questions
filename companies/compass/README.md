@@ -17,5 +17,4 @@ Asked at Compass in another round, or in a round the report does not name, and i
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 30, 2026 | Phone screen | Coding | [Abridge](../abridge/README.md) |
 | [Word Path Moving Only Right or Down](https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 20, 2022 | Phone screen | Coding | [Intuit](../intuit/README.md) |

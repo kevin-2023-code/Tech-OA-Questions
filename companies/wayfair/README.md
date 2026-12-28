@@ -4,12 +4,11 @@
 
 [Practice Wayfair OA questions on TrueInterview →](https://trueinterview.io/problems/company/wayfair?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-10 online assessment questions reported at Wayfair, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+9 online assessment questions reported at Wayfair, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Map Letters to Distinct Values to Minimize XOR](https://trueinterview.io/questions/oa-letter-mapping-min-xor?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2026 | Coding | Hard | Senior | Software Engineer | HackerRank | - |
-| [Maximum Score from Two Array Indices](https://trueinterview.io/questions/wayfair-maximum-score-from-two-array-indices?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 11, 2026 | Coding | Medium | Senior | Software Engineer | - | - |
 | [Solve SQL and Python Tasks](https://trueinterview.io/questions/solve-sql-and-python-oa-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 16, 2026 | SQL | Medium | New grad, Mid, Senior | Data Scientist | - | - |
 | [DFS Subsequences of a String (For MLE)](https://trueinterview.io/questions/coindcx-generate-all-string-subsequences--d4e2a52a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 27, 2024 | Coding | Easy | Senior | - | - | - |
 | [Smash The Bricks(NG)](https://trueinterview.io/questions/wayfair-smash-the-bricks--825d099c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2024 | Coding | Hard | New grad, Mid, Senior | - | HackerRank | [Adobe](../adobe/README.md) |

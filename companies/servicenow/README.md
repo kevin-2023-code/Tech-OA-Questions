@@ -17,5 +17,4 @@ Asked at ServiceNow in another round, or in a round the report does not name, an
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 20, 2026 | Phone screen, Onsite | OOD / LLD | [Typesafe AI](../typesafe-ai/README.md), [Microsoft](../microsoft/README.md) |
 | [Subarray Sum Equals K](https://trueinterview.io/questions/subarray-sum-equals-k?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 20, 2026 | Onsite | Coding | [Indeed](../indeed/README.md) |

@@ -4,21 +4,20 @@
 
 [Practice Disney OA questions on TrueInterview →](https://trueinterview.io/problems/company/disney?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-11 online assessment questions reported at Disney, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+10 online assessment questions reported at Disney, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-| OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Coin Change (LC 322)](https://trueinterview.io/questions/coin-change?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | [Accenture](../accenture/README.md), [MulticoreWare](../multicoreware/README.md) |
-| [Enumerate All Balanced Bracket Strings for N Pairs](https://trueinterview.io/questions/generate-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Medium | Mid, Senior | Software Engineer | - | [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md), [InMobi](../inmobi/README.md) |
-| [Merge K Sorted Lists (incl. K = 3)](https://trueinterview.io/questions/merge-k-sorted-lists-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Medium | Intern, New grad, Mid, Senior | Software | - | - |
-| [Merge Two Sorted Lists](https://trueinterview.io/questions/merge-two-sorted-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Easy | New grad, Mid, Senior | Software Engineer | - | - |
-| [Minimum Meeting Rooms](https://trueinterview.io/questions/ramp-minimum-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Medium | Intern, New grad, Mid, Senior | - | - | [JPMorgan](../jpmorgan/README.md), [Wise](../wise/README.md) |
-| [Next Greater Element III](https://trueinterview.io/questions/the-walt-disney-company-next-greater-element-iii--e52f6fea?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Medium | Senior | - | - | - |
-| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Easy | Mid, Senior | Quantitative Finance | HackerRank | - |
-| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | - | - |
-| [Reverse a String In Place (LC 344)](https://trueinterview.io/questions/reverse-string-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Easy | Mid, Senior | Software Engineer | - | - |
-| [Two Sum Existence](https://trueinterview.io/questions/hudson-river-trading-two-sum-existence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Easy | Mid | Quantitative Finance | - | - |
-| [Python Basics, Moving Points, Naive Bayes Spam Classifier](https://trueinterview.io/questions/mle-oa-python-moving-points-naive-bayes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 18, 2025 | Coding | Hard | New grad | Machine Learning Engineer | - | - |
+| OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Coin Change (LC 322)](https://trueinterview.io/questions/coin-change?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Accenture](../accenture/README.md), [MulticoreWare](../multicoreware/README.md) |
+| [Enumerate All Balanced Bracket Strings for N Pairs](https://trueinterview.io/questions/generate-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Medium | Mid, Senior | Software Engineer | [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md), [InMobi](../inmobi/README.md) |
+| [Merge K Sorted Lists (incl. K = 3)](https://trueinterview.io/questions/merge-k-sorted-lists-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Medium | Intern, New grad, Mid, Senior | Software | - |
+| [Merge Two Sorted Lists](https://trueinterview.io/questions/merge-two-sorted-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Easy | New grad, Mid, Senior | Software Engineer | - |
+| [Minimum Meeting Rooms](https://trueinterview.io/questions/ramp-minimum-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Medium | Intern, New grad, Mid, Senior | - | [JPMorgan](../jpmorgan/README.md), [Wise](../wise/README.md) |
+| [Next Greater Element III](https://trueinterview.io/questions/the-walt-disney-company-next-greater-element-iii--e52f6fea?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Medium | Senior | - | - |
+| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | - |
+| [Reverse a String In Place (LC 344)](https://trueinterview.io/questions/reverse-string-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Easy | Mid, Senior | Software Engineer | - |
+| [Two Sum Existence](https://trueinterview.io/questions/hudson-river-trading-two-sum-existence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 19, 2026 | Coding | Easy | Mid | Quantitative Finance | - |
+| [Python Basics, Moving Points, Naive Bayes Spam Classifier](https://trueinterview.io/questions/mle-oa-python-moving-points-naive-bayes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 18, 2025 | Coding | Hard | New grad | Machine Learning Engineer | - |
 
 ## Also asked at Disney
 
@@ -26,7 +25,6 @@ Asked at Disney in another round, or in a round the report does not name, and in
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 12, 2026 | Onsite | OOD / LLD | [Typesafe AI](../typesafe-ai/README.md), [Microsoft](../microsoft/README.md) |
 | [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 22, 2025 | Onsite | Coding | [AT&T](../at-and-t/README.md) |
 | [Longest Substring Without Repeating Characters II](https://trueinterview.io/questions/longest-substring-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 18, 2024 | Phone screen | Coding | [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md) |
 | [Number of Islands (LC 200)](https://trueinterview.io/questions/number-of-islands-4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 16, 2024 | Phone screen | Coding | [Visa](../visa/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Amazon](../amazon/README.md) |

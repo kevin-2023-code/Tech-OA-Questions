@@ -4,7 +4,7 @@
 
 [Practice NVIDIA OA questions on TrueInterview →](https://trueinterview.io/problems/company/nvidia?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-16 online assessment questions reported at NVIDIA, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+17 online assessment questions reported at NVIDIA, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -24,6 +24,7 @@
 | [Decision Tree Regression from Scratch](https://trueinterview.io/questions/nvidia-decision-tree-regression--67f8b7b0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2020 | Coding | Hard | New grad | - | - | - |
 | [Generate Uniform rand3 from rand10](https://trueinterview.io/questions/nvidia-uniform-rand3-from-rand10--ab47aeba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2020 | Coding | Medium | New grad | - | - | - |
 | [Maximum Number of Palindromic Strings](https://trueinterview.io/questions/maximum-palindromic-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid | Software Engineer | HackerRank | [Salesforce](../salesforce/README.md), [IBM](../ibm/README.md), [Squarepoint](../squarepoint/README.md) |
+| [Reach a Target Pair by Repeatedly Adding One Coordinate to the Other](https://trueinterview.io/questions/reach-a-target-pair-by-repeatedly-adding-one-coordinate-to-the-other?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | - | [Virtu Financial](../virtu-financial/README.md) |
 
 ## Also asked at NVIDIA
 
@@ -31,16 +32,13 @@ Asked at NVIDIA in another round, or in a round the report does not name, and in
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | Phone screen | OOD / LLD | [Snowflake](../snowflake/README.md), [Arista](../arista/README.md) |
 | [Reverse a String](https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2026 | Onsite | Coding | [FlexTrade](../flextrade/README.md), [Capital One](../capital-one/README.md) |
 | [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 14, 2026 | Phone screen | Coding | [Disney](../disney/README.md) |
 | [Merge K Sorted Lists (incl. K = 3)](https://trueinterview.io/questions/merge-k-sorted-lists-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 11, 2026 | Phone screen | Coding | [Disney](../disney/README.md) |
-| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2026 | Phone screen | OOD / LLD | [Typesafe AI](../typesafe-ai/README.md), [Microsoft](../microsoft/README.md) |
 | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 3, 2026 | Phone screen | Coding | [Amazon](../amazon/README.md) |
 | [Longest Substring Without Repeating Characters II](https://trueinterview.io/questions/longest-substring-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 8, 2026 | - | Coding | [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md) |
 | [Number of Islands (LC 200)](https://trueinterview.io/questions/number-of-islands-4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 15, 2025 | Phone screen | Coding | [Visa](../visa/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Amazon](../amazon/README.md) |
 | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 23, 2025 | Onsite | Coding | [IBM](../ibm/README.md), [Ramp](../ramp/README.md), [General Motors](../general-motors/README.md), [Roblox](../roblox/README.md) |
 | [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 14, 2025 | - | Coding | [AT&T](../at-and-t/README.md) |
 | [Search in Rotated Sorted Array](https://trueinterview.io/questions/search-in-rotated-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 19, 2025 | Phone screen | Coding | [Expedia](../expedia/README.md) |
-| [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 20, 2019 | Phone screen | Coding | [Atlassian](../atlassian/README.md) |
 | [Largest Binary Number by Concatenation](https://trueinterview.io/questions/adobe-largest-binary-number-by-concatenation--817f63ba?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Adobe](../adobe/README.md) |

@@ -4,12 +4,11 @@
 
 [Practice Snowflake OA questions on TrueInterview →](https://trueinterview.io/problems/company/snowflake?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-28 online assessment questions reported at Snowflake, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+27 online assessment questions reported at Snowflake, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Safest Shortest Path Through a Grid](https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 9, 2026 | Coding | Hard | Mid, Senior | - | - | - |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | OOD / LLD | Hard | New grad, Mid, Senior, Staff+ | Software Engineer | - | [Arista](../arista/README.md) |
 | [Minimum Distance Between People and Cakes](https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Easy | Mid | Software Engineer | - | - |
 | [Minimum Node Deletions to Limit N-ary Tree Height](https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Hard | Intern, Mid | Software Engineer | - | - |
 | [Optimal Transfer](https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 12, 2026 | Coding | Hard | Intern | - | HackerRank | [Microsoft](../microsoft/README.md), [Visa](../visa/README.md), [Superhuman](../superhuman/README.md) |
@@ -60,3 +59,4 @@ Asked at Snowflake in another round, or in a round the report does not name, and
 | [Modified Knapsack Problem](https://trueinterview.io/questions/snowflake-modified-knapsack-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 2025 | - | Coding | [Chubb](../chubb/README.md) |
 | [Distributed Rate Limiter](https://trueinterview.io/questions/distributed-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Atlassian](../atlassian/README.md) |
 | [Maximize Pipeline Throughput](https://trueinterview.io/questions/oa-pipeline-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Uber](../uber/README.md) |
+| [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | OOD / LLD | [Perplexity](../perplexity/README.md), [Coalition](../coalition/README.md), [Atlassian](../atlassian/README.md) |

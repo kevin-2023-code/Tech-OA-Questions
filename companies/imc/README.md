@@ -4,7 +4,7 @@
 
 [Practice IMC OA questions on TrueInterview →](https://trueinterview.io/problems/company/imc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-36 online assessment questions reported at IMC, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+35 online assessment questions reported at IMC, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -23,7 +23,6 @@
 | [One-Mismatch Consensus String](https://trueinterview.io/questions/imc-one-mismatch-consensus-string--b0c5c07a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2024 | Coding | Hard | New grad, Mid, Senior | - | - | - |
 | [Grid Exploration](https://trueinterview.io/questions/imc-grid-exploration--16d2ffc5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 1, 2024 | Coding | Medium | New grad | - | - | - |
 | [Adding Stack 2.0](https://trueinterview.io/questions/imc-adding-stack-2-0--be30cf52?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 16, 2024 | Coding | Medium | Intern, New grad | - | HackerRank | - |
-| [Asteroid Collision (IMC Sydney 🐚)](https://trueinterview.io/questions/imc-asteroid-game--81c68d71?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 12, 2024 | Coding | Medium | Intern, Mid, Senior | - | HackerRank | [Microsoft](../microsoft/README.md) |
 | [Avoiding the Obstacles (IMC Sydney 🦪)](https://trueinterview.io/questions/imc-find-best-path--42fd80a3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 11, 2024 | Coding | Hard | Intern, New grad | - | HackerRank | [Wells Fargo](../wells-fargo/README.md) |
 | [Bus Station Seat Allotment](https://trueinterview.io/questions/inmobi-bus-station-seat-allotment--673b37b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 29, 2024 | Coding | Medium | New grad, Mid, Senior | - | - | - |
 | [House Valuation](https://trueinterview.io/questions/imc-house-valuation--46340d3c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 7, 2023 | Coding | Hard | New grad | - | - | - |

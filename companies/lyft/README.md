@@ -18,6 +18,5 @@ Asked at Lyft in another round, or in a round the report does not name, and in t
 | :-- | :-- | :-- | :-- | :-- |
 | [Minimum Window Substring](https://trueinterview.io/questions/minimum-window-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 27, 2026 | Phone screen, Onsite | Coding | [Expedia](../expedia/README.md) |
 | [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 12, 2026 | Onsite | Behavioral | [Meta](../meta/README.md) |
-| [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 19, 2026 | Phone screen, Onsite | Coding | [Atlassian](../atlassian/README.md) |
 | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 30, 2026 | - | Coding | [Amazon](../amazon/README.md) |
 | [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | System design | [Roblox](../roblox/README.md) |

@@ -4,13 +4,14 @@
 
 [Practice SIG OA questions on TrueInterview →](https://trueinterview.io/problems/company/sig?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-25 online assessment questions reported at SIG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+26 online assessment questions reported at SIG, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 14
+🆕 last 45 days: 15
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Finite Weighted Outcome Expectation](https://trueinterview.io/questions/susquehanna-finite-weighted-outcome-expectation--b27aad12?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 9, 2026 | Coding | Easy | Intern, New grad | - | - |
+| [Rotate Matrix Over Diagonals](https://trueinterview.io/questions/capital-one-rotate-matrix-over-diagonals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 7, 2026 | Coding | Medium | Staff+ | Software Engineer | - |
 | [Calculate Expected Payoff from Two Dice](https://trueinterview.io/questions/calculate-expected-payoff-from-two-dice?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Probability | - | Intern, New grad, Mid | Quantitative Finance | - |
 | [Cats, Truth and Who Has More](https://trueinterview.io/questions/susquehanna-cats-truth-by-listener--d5aefb33?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Hard | Intern | - | - |
 | [Count Cookie Flavor Combinations](https://trueinterview.io/questions/count-cookie-flavor-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Probability | - | Intern, New grad, Mid | Software Engineer | - |

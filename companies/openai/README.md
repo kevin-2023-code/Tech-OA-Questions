@@ -37,5 +37,4 @@ Asked at OpenAI in another round, or in a round the report does not name, and in
 | :-- | :-- | :-- | :-- | :-- |
 | [Contiguous Memory Allocator II](https://trueinterview.io/questions/memory-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 8, 2026 | Phone screen, Onsite | OOD / LLD | [ByteDance](../bytedance/README.md) |
 | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 2025 | - | Coding | [Amazon](../amazon/README.md) |
-| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | Onsite | OOD / LLD | [Typesafe AI](../typesafe-ai/README.md), [Microsoft](../microsoft/README.md) |
 | [Rotting Oranges](https://trueinterview.io/questions/rotting-oranges?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Lyft](../lyft/README.md) |

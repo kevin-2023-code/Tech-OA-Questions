@@ -8,7 +8,7 @@
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Max Matrix Border Distinct Sum](https://trueinterview.io/questions/max-matrix-border-distinct-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2026 | Coding | Medium | Intern, New grad | Software Engineer | [Capital One](../capital-one/README.md) |
+| [Best Square Window by Border Sum and Distinct Border Values](https://trueinterview.io/questions/matrix-frame-max-border-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Capital One](../capital-one/README.md), [The Trade Desk](../the-trade-desk/README.md) |
 | [Circular Storage Allocator](https://trueinterview.io/questions/circular-storage-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | OOD / LLD | Medium | Mid | Software Engineer | - |
 | [Count and Flip Binary Operations](https://trueinterview.io/questions/count-and-flip-binary-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - |
 | [Find Matching Skeletons](https://trueinterview.io/questions/find-matching-skeletons?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Medium | Intern, New grad | Software Engineer | [ZipRecruiter](../ziprecruiter/README.md) |
@@ -31,6 +31,5 @@ Asked at eBay in another round, or in a round the report does not name, and in t
 | [Longest Palindromic Substring](https://trueinterview.io/questions/longest-palindromic-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 26, 2026 | Phone screen | Coding | [Cisco](../cisco/README.md), [Expedia](../expedia/README.md) |
 | [Search in Rotated Sorted Array](https://trueinterview.io/questions/search-in-rotated-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 30, 2026 | Phone screen | Coding | [Expedia](../expedia/README.md) |
 | [Topological Sort / Course Schedule for Ads](https://trueinterview.io/questions/topological-sort-course-schedule-ads?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 4, 2026 | - | Coding | [Amazon](../amazon/README.md) |
-| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2025 | Phone screen | Coding | [Abridge](../abridge/README.md) |
 | [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | System design | [Roblox](../roblox/README.md) |
 | [In-Flight Movie Pair (Two Sum Variant)](https://trueinterview.io/questions/in-flight-movie-pair-two-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Amazon](../amazon/README.md) |

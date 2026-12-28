@@ -2,7 +2,7 @@
 
 # Illumio OA Questions
 
-[Practice Illumio OA questions on TrueInterview →](https://trueinterview.io/problems/company/illumio?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+[Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
 No question has been reported from the Illumio online assessment yet. Back to [all companies](../../README.md).
 
@@ -13,5 +13,4 @@ Asked at Illumio in another round, or in a round the report does not name, and i
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
 | [Topological Sorting of a Directed Graph](https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 21, 2026 | Phone screen | Coding | [Intuit](../intuit/README.md) |
-| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 21, 2026 | Phone screen | OOD / LLD | [Typesafe AI](../typesafe-ai/README.md), [Microsoft](../microsoft/README.md) |
 | [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 24, 2026 | Onsite | OOD / LLD | [Perplexity](../perplexity/README.md), [Coalition](../coalition/README.md), [Atlassian](../atlassian/README.md) |

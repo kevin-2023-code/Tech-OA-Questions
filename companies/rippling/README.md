@@ -4,7 +4,7 @@
 
 [Practice Rippling OA questions on TrueInterview →](https://trueinterview.io/problems/company/rippling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-32 online assessment questions reported at Rippling, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+31 online assessment questions reported at Rippling, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -19,7 +19,6 @@
 | [IPv4 Address Classification](https://trueinterview.io/questions/rippling-ipv4-address-classification--ad16a034?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2026 | Coding | Easy | New grad, Mid, Senior | - | HackerRank | - |
 | [TV Shows Produced During a Period](https://trueinterview.io/questions/rippling-tv-shows-produced-during-period--26a7957a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2026 | Coding | Medium | New grad, Mid, Senior | - | HackerRank | - |
 | [Maximize Amount After Two Days of Conversions](https://trueinterview.io/questions/maximize-amount-after-two-days-of-conversions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 13, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |
-| [Median of Two Sorted Arrays](https://trueinterview.io/questions/median-of-two-sorted-arrays-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 1, 2026 | Coding | Hard | Intern, New grad, Mid, Senior | Software Engineer | - | [Airbnb](../airbnb/README.md) |
 | [Steps to the Next Higher Value in a Circle](https://trueinterview.io/questions/rippling-circular-steps-to-next-higher--a2185518?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 14, 2026 | Coding | Medium | New grad, Mid, Senior | - | HackerRank | - |
 | [DSA Multiple Choice and Costliest Chocolate](https://trueinterview.io/questions/intern-oa-fixed-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2025 | CS fundamentals | - | Mid | Software Engineer | - | - |
 | [Validate a DFS Traversal Order](https://trueinterview.io/questions/rippling-valid-dfs-order--d90fd99c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2025 | Coding | Medium | New grad | - | - | - |
@@ -48,7 +47,6 @@ Asked at Rippling in another round, or in a round the report does not name, and 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
 | [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Phone screen | Behavioral | [Rokt](../rokt/README.md), [Uber](../uber/README.md) |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 28, 2026 | Phone screen, Onsite | OOD / LLD | [Snowflake](../snowflake/README.md), [Arista](../arista/README.md) |
 | [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2026 | Phone screen | Coding | [BlackRock](../blackrock/README.md), [Vanguard](../vanguard/README.md), [Shopify](../shopify/README.md), [JPMorgan](../jpmorgan/README.md), [Bank of America](../bank-of-america/README.md)<details><summary>+2 more</summary>[Expedia](../expedia/README.md), [Indeed](../indeed/README.md)</details> |
 | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 10, 2026 | Phone screen | Coding | [IBM](../ibm/README.md), [Ramp](../ramp/README.md), [General Motors](../general-motors/README.md), [Roblox](../roblox/README.md) |
 | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 1, 2026 | Phone screen, Onsite | Coding | [Amazon](../amazon/README.md) |

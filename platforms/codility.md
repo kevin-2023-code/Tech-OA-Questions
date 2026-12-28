@@ -2,7 +2,7 @@
 
 # Codility OA Questions (2026)
 
-40 online assessment questions reported on Codility, newest first. Back to [all questions](../README.md).
+39 online assessment questions reported on Codility, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 3
 
@@ -18,7 +18,6 @@
 | [DRW](../companies/drw/README.md) | [Count Balanced Nodes in a Rooted Tree](https://trueinterview.io/questions/drw-count-balanced-tree-nodes--483c4831?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2026 | Coding | Intern, New grad |
 | [HSBC](../companies/hsbc/README.md) | [Minimum Cleaning Robot Runs](https://trueinterview.io/questions/hsbc-minimum-cleaning-robot-runs--daa4e1dc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 8, 2026 | Coding | New grad |
 | [DRW](../companies/drw/README.md) | [Shortest Path Around Rectangular Obstacles](https://trueinterview.io/questions/drw-shortest-path-rectangular-obstacles--305547c3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 2, 2026 | Coding | New grad |
-| [Jump Trading](../companies/jump-trading/README.md), [Tesla](../companies/tesla/README.md) | [Largest Subset with Positive Bitwise AND](https://trueinterview.io/questions/oa-largest-positive-and-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2026 | Coding | New grad, Mid, Senior |
 | [Jump Trading](../companies/jump-trading/README.md) | [Most Frequent Equal Fraction](https://trueinterview.io/questions/oa-most-frequent-equal-fraction?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2026 | Coding | Intern, New grad |
 | [Tesla](../companies/tesla/README.md) | [Count Zero-Sum Fragments](https://trueinterview.io/questions/tesla-count-zero-sum-fragments--0f6be6c9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 4, 2026 | Coding | Intern, New grad |
 | [Tesla](../companies/tesla/README.md) | [Maximum Insertions Without Three Consecutive A](https://trueinterview.io/questions/tesla-maximum-insertions-without-three-consecutive-a--00c7e5d7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 4, 2026 | Coding | Intern, New grad, Mid |

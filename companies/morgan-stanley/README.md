@@ -4,7 +4,7 @@
 
 [Practice Morgan Stanley OA questions on TrueInterview →](https://trueinterview.io/problems/company/morgan-stanley?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-22 online assessment questions reported at Morgan Stanley, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+21 online assessment questions reported at Morgan Stanley, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -17,7 +17,6 @@
 | [Get Patch Sequence](https://trueinterview.io/questions/stanley-get-sequence--9eae9150?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 25, 2025 | Coding | Hard | Intern, New grad | - | HireVue | - |
 | [String Subsequences 🐳](https://trueinterview.io/questions/stanley-get-subsequence-count--0f87dd12?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 16, 2024 | Coding | Medium | Intern | - | HireVue | - |
 | [Binary Tree Level Order Traversal](https://trueinterview.io/questions/microsoft-binary-tree-level-order-traversal--e72be29b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 15, 2024 | Coding | Easy | Intern, Mid, Senior | - | - | [Atlassian](../atlassian/README.md) |
-| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 15, 2024 | Coding | Medium | Intern, New grad, Mid, Senior | - | - | [Micro1](../micro1/README.md), [JPMorgan](../jpmorgan/README.md) |
 | [Format Chemical Symbols](https://trueinterview.io/questions/morgan-stanley-format-chemical-symbols--c35e3db7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 10, 2023 | Coding | Easy | Intern | - | - | - |
 | [All-Pairs Shortest Paths](https://trueinterview.io/questions/morgan-stanley-all-pairs-shortest-paths--4fbf99f6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2022 | Coding | Medium | Intern | - | HackerRank | - |
 | [Longest Common Subsequence](https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2021 | Coding | Medium | Intern, Mid | - | - | - |
@@ -42,5 +41,5 @@ Asked at Morgan Stanley in another round, or in a round the report does not name
 | [Smallest Number After Removing k Digits](https://trueinterview.io/questions/adobe-remove-k-digits--bbd59c55?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 11, 2025 | Onsite | Coding | [Nutanix](../nutanix/README.md) |
 | [Next Permutation (Array In-Place)](https://trueinterview.io/questions/meta-next-permutation-array-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 17, 2025 | Onsite | Coding | [Atlassian](../atlassian/README.md) |
 | [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 30, 2024 | Phone screen | Coding | [Vanguard](../vanguard/README.md), [Capital One](../capital-one/README.md) |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 18, 2023 | Onsite | OOD / LLD | [Snowflake](../snowflake/README.md), [Arista](../arista/README.md) |
 | [Rotate Any m×n 2D Matrix](https://trueinterview.io/questions/rotate-matrix-rectangle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 19, 2022 | Onsite | Coding | [Visa](../visa/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
+| [Merge Intervals](https://trueinterview.io/questions/merge-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Apple](../apple/README.md) |

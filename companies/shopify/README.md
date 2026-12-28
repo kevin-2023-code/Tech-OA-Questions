@@ -4,7 +4,7 @@
 
 [Practice Shopify OA questions on TrueInterview →](https://trueinterview.io/problems/company/shopify?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-8 online assessment questions reported at Shopify, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+7 online assessment questions reported at Shopify, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -12,7 +12,14 @@
 | [Ruby only, ~10 min](https://trueinterview.io/questions/swe-intern-coding-oa-ruby-only-10-min?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2025 | Coding | Easy | Intern, New grad | Software Engineer | - | - |
 | [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2025 | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | - | [BlackRock](../blackrock/README.md), [Vanguard](../vanguard/README.md), [JPMorgan](../jpmorgan/README.md), [Bank of America](../bank-of-america/README.md), [Expedia](../expedia/README.md), [Indeed](../indeed/README.md) |
 | [Filter Words Containing a Letter](https://trueinterview.io/questions/shopify-filter-words-containing-letter--fd0a2f41?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 22, 2025 | Coding | Easy | Intern | - | CoderPad | - |
-| [Valid Parentheses](https://trueinterview.io/questions/swe-intern-coding-oa-c-only-10-min?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2025 | Coding | Easy | Intern, New grad, Mid | Software Engineer | - | - |
 | [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 5, 2025 | Coding | Medium | New grad, Mid | - | CoderPad | [OpenAI](../openai/README.md), [Atlassian](../atlassian/README.md), [Apple](../apple/README.md) |
 | [Find the Compromised Server](https://trueinterview.io/questions/shopify-find-compromised-server--45358f79?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 9, 2025 | Coding | Medium | Intern | - | CoderPad | - |
 | [Fix the First Robot Instruction](https://trueinterview.io/questions/shopify-fix-first-robot-instruction--568d6322?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 25, 2024 | Coding | Medium | New grad, Mid, Senior | - | CoderPad | - |
+
+## Also asked at Shopify
+
+Asked at Shopify in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Valid Parentheses](https://trueinterview.io/questions/valid-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [NVIDIA](../nvidia/README.md) |

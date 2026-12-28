@@ -12,4 +12,4 @@ Asked at SeekOut in another round, or in a round the report does not name, and i
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 28, 2026 | Onsite | Coding | [Micro1](../micro1/README.md), [JPMorgan](../jpmorgan/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
+| [Merge Intervals](https://trueinterview.io/questions/merge-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Apple](../apple/README.md) |

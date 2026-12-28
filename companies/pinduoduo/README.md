@@ -12,7 +12,6 @@ Asked at Pinduoduo in another round, or in a round the report does not name, and
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 4, 2026 | - | Coding | [Atlassian](../atlassian/README.md) |
 | [Binary Search — Rightmost Index of Duplicate](https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 21, 2026 | - | Coding | [Jefferies](../jefferies/README.md) |
 | [Longest Substring Without Repeating Characters II](https://trueinterview.io/questions/longest-substring-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 18, 2026 | Onsite | Coding | [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md) |
 | [Valid Parentheses](https://trueinterview.io/questions/valid-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 14, 2026 | - | Coding | [NVIDIA](../nvidia/README.md) |

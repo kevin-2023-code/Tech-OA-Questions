@@ -4,7 +4,7 @@
 
 [Practice Squarepoint OA questions on TrueInterview →](https://trueinterview.io/problems/company/squarepoint?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-13 online assessment questions reported at Squarepoint, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+12 online assessment questions reported at Squarepoint, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -14,7 +14,6 @@
 | [Maximize revenue by selling items with diminishing price](https://trueinterview.io/questions/squarepoint-maximize-revenue-by-selling-items-with-diminishing-price?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 13, 2026 | Coding | Medium | New grad | Quantitative Finance | - | - |
 | [Anagram Sentence Substitutions](https://trueinterview.io/questions/anagram-sentence-substitutions?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2026 | Coding | Medium | Mid | Software Engineer | - | - |
 | [Generate Unique Usernames](https://trueinterview.io/questions/squarepoint-generate-unique-usernames?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
-| [Minimum Idleness After K Flips](https://trueinterview.io/questions/minimum-idleness-after-k-flips?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 11, 2026 | Coding | Hard | New grad, Mid, Senior | Software Engineer | - | [Salesforce](../salesforce/README.md) |
 | [Solve two coding assessment tasks](https://trueinterview.io/questions/solve-two-coding-assessment-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 23, 2026 | Coding | Medium | Intern, New grad, Mid | Quantitative Finance | - | - |
 | [Parse payroll file and answer queries](https://trueinterview.io/questions/parse-payroll-file-and-answer-queries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 8, 2025 | Coding | Hard | New grad, Mid, Senior | Quantitative Finance | - | - |
 | [Match an XOR-Adjusted Sum](https://trueinterview.io/questions/squarepoint-match-xor-adjusted-sum--f595c2f2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 5, 2025 | Coding | Medium | New grad | - | - | - |
@@ -28,7 +27,7 @@ Asked at Squarepoint in another round, or in a round the report does not name, a
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Length Subarray with K Distinct Numbers](https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Phone screen | Coding | [Google](../google/README.md), [Uber](../uber/README.md), [IBM](../ibm/README.md) |
+| [Minimum Length Subarray with K Distinct Numbers](https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Phone screen | Coding | [Microsoft](../microsoft/README.md), [Google](../google/README.md), [Uber](../uber/README.md), [IBM](../ibm/README.md) |
 | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 8, 2026 | Onsite | Coding | [Straive](../straive/README.md), [Cisco](../cisco/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
 | [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2026 | Phone screen | Coding | [Vanguard](../vanguard/README.md) |
 | [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 28, 2025 | - | Coding | [FlexTrade](../flextrade/README.md) |
