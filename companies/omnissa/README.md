@@ -13,7 +13,6 @@ Asked at Omnissa in another round, or in a round the report does not name, and i
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
 | [Maximal Square (LeetCode 221)](https://trueinterview.io/questions/maximal-square?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 4, 2026 | Onsite | Coding | [OpenAI](../openai/README.md) |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 4, 2026 | Onsite | Coding | [Straive](../straive/README.md), [Cisco](../cisco/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
 | [Coin Change (LC 322)](https://trueinterview.io/questions/coin-change?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 9, 2026 | Onsite | Coding | [Accenture](../accenture/README.md), [MulticoreWare](../multicoreware/README.md), [Disney](../disney/README.md) |
 | [Longest Substring Without Repeating Characters II](https://trueinterview.io/questions/longest-substring-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 9, 2026 | Onsite | Coding | [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md) |
 | [Rotate Array](https://trueinterview.io/questions/meta-rotate-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 9, 2026 | Onsite | Coding | [Adobe](../adobe/README.md) |

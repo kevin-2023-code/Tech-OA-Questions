@@ -12,7 +12,6 @@ Asked at MyGate in another round, or in a round the report does not name, and in
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 26, 2026 | Phone screen | Coding | [Straive](../straive/README.md), [Cisco](../cisco/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
 | [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 26, 2026 | Phone screen | Coding | [Disney](../disney/README.md) |
 | [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 11, 2024 | Phone screen | Coding | [Vanguard](../vanguard/README.md), [Capital One](../capital-one/README.md) |
 | [Rotate Any m×n 2D Matrix](https://trueinterview.io/questions/rotate-matrix-rectangle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 27, 2023 | Phone screen | Coding | [Visa](../visa/README.md), [ZipRecruiter](../ziprecruiter/README.md) |

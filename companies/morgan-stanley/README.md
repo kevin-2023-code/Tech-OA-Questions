@@ -4,7 +4,7 @@
 
 [Practice Morgan Stanley OA questions on TrueInterview →](https://trueinterview.io/problems/company/morgan-stanley?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-21 online assessment questions reported at Morgan Stanley, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+20 online assessment questions reported at Morgan Stanley, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -21,7 +21,6 @@
 | [All-Pairs Shortest Paths](https://trueinterview.io/questions/morgan-stanley-all-pairs-shortest-paths--4fbf99f6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 28, 2022 | Coding | Medium | Intern | - | HackerRank | - |
 | [Longest Common Subsequence](https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 20, 2021 | Coding | Medium | Intern, Mid | - | - | - |
 | [Slope of a Nonvertical Line](https://trueinterview.io/questions/morgan-stanley-slope-of-a-line--6b4891a8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 23, 2021 | Coding | Easy | Intern | - | - | - |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 11, 2018 | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | - | [Straive](../straive/README.md), [Cisco](../cisco/README.md) |
 | [Maximum Meetings from Start Times and Durations](https://trueinterview.io/questions/morgan-stanley-maximum-meetings--3dff2a63?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2015 | Coding | Medium | New grad, Mid | - | - | - |
 | [Numbers Without Consecutive Binary Ones](https://trueinterview.io/questions/morgan-stanley-numbers-without-consecutive-ones--5dcf1775?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 10, 2015 | Coding | Medium | Intern, New grad | - | - | - |
 | [Count Palindromic Substrings of Length at Least Two](https://trueinterview.io/questions/morgan-stanley-count-palindromic-substrings--92dee80e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 14, 2014 | Coding | Medium | New grad, Mid, Senior | - | - | - |

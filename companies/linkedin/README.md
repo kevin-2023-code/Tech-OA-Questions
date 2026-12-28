@@ -19,7 +19,6 @@ Asked at LinkedIn in another round, or in a round the report does not name, and 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
 | [Find Leaves of a Binary Tree](https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 19, 2026 | Onsite | Coding | [Atlassian](../atlassian/README.md) |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 19, 2026 | Phone screen, Onsite | Coding | [Straive](../straive/README.md), [Cisco](../cisco/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
 | [Merge Two Sorted Lists](https://trueinterview.io/questions/merge-two-sorted-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 19, 2026 | Phone screen | Coding | [Disney](../disney/README.md) |
 | [Minimum Window Substring](https://trueinterview.io/questions/minimum-window-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 4, 2026 | Onsite | Coding | [Expedia](../expedia/README.md) |
 | [Search in Rotated Sorted Array](https://trueinterview.io/questions/search-in-rotated-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 4, 2026 | - | Coding | [Expedia](../expedia/README.md) |

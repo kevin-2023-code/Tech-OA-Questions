@@ -2,7 +2,7 @@
 
 # Staff+ OA Questions (2026)
 
-35 online assessment questions reported at Staff+ level, newest first. Back to [all questions](../README.md).
+34 online assessment questions reported at Staff+ level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 1 · 🆕 last 45 days: 4
 
@@ -15,7 +15,6 @@
 | [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Behavioral | - |
 | [IBM](../companies/ibm/README.md), [Ramp](../companies/ramp/README.md), [General Motors](../companies/general-motors/README.md), [Roblox](../companies/roblox/README.md) | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2, 2026 | Coding | Easy |
 | [Rokt](../companies/rokt/README.md), [Uber](../companies/uber/README.md) | [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Behavioral | - |
-| [Straive](../companies/straive/README.md), [Cisco](../companies/cisco/README.md), [Morgan Stanley](../companies/morgan-stanley/README.md) | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Medium |
 | [FlexTrade](../companies/flextrade/README.md), [Expedia](../companies/expedia/README.md) | [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 4, 2026 | Coding | Easy |
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Minimum Absolute Difference Pairs](https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 1, 2026 | Coding | Medium |
 | [JPMorgan](../companies/jpmorgan/README.md), [Roblox](../companies/roblox/README.md) | [Maximum of Minimums of Every Window](https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 19, 2026 | Coding | Medium |

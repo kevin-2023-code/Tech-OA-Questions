@@ -2,7 +2,7 @@
 
 # Senior OA Questions (2026)
 
-554 online assessment questions reported at Senior level, newest first. Back to [all questions](../README.md).
+553 online assessment questions reported at Senior level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 5 · 🆕 last 45 days: 34
 
@@ -58,7 +58,6 @@
 | [Rokt](../companies/rokt/README.md), [Uber](../companies/uber/README.md) | [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Behavioral | - |
 | [Microsoft](../companies/microsoft/README.md) | [Minimum Capacity of Ship to Deliver Packages](https://trueinterview.io/questions/meta-minimum-capacity-of-ship-to-deliver-packages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Coding | Medium |
 | [AT&T](../companies/at-and-t/README.md) | [Count Proper Prefix Matches](https://trueinterview.io/questions/att-count-proper-prefix-matches--d0ba962f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Medium |
-| [Straive](../companies/straive/README.md), [Cisco](../companies/cisco/README.md), [Morgan Stanley](../companies/morgan-stanley/README.md) | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Medium |
 | [AQR](../companies/aqr/README.md) | [Autopilot for a Flappy Bird-Style Game Across Maps with Varying Pipe Gaps](https://trueinterview.io/questions/autopilot-for-a-flappy-bird-style-game-across-maps-with-varying-pipe-gaps?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 17, 2026 | Coding | Hard |
 | [Cresta](../companies/cresta/README.md) | [Decode Words with Anagram Keys](https://trueinterview.io/questions/cresta-anagram-message-decoding--4952e36c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 16, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Design a Food Order and Delivery Tracking System](https://trueinterview.io/questions/design-a-food-order-and-delivery-tracking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | System design | Medium |

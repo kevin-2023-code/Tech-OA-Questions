@@ -2,14 +2,12 @@
 
 # Coding OA Questions (2026)
 
-1,916 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
+1,915 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
 [← Newer](coding.md) · Page 2 of 2
 
 | Company | OA question | Last reported | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [LinkedIn](../companies/linkedin/README.md) | [Find the Substring](https://trueinterview.io/questions/linkedin-find-the-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Medium | Intern |
-| [BNP Paribas](../companies/bnp-paribas/README.md) | [Good Binary Strings](https://trueinterview.io/questions/bnp-largest-good--f605364f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Hard | Intern, New grad |
 | [ZipRecruiter](../companies/ziprecruiter/README.md) | [Match Panel Code Splits](https://trueinterview.io/questions/ziprecruiter-panel-code-splits--2bda44f3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Medium | New grad |
 | [ZipRecruiter](../companies/ziprecruiter/README.md) | [Pop Diagonal Bubbles with Gravity](https://trueinterview.io/questions/ziprecruiter-diagonal-bubbles-gravity--e99ebcf1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Medium | New grad |
 | [Zolo](../companies/zolo/README.md) | [Range Sum](https://trueinterview.io/questions/zolostays-range-sum--f1010e1d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Medium | Intern |

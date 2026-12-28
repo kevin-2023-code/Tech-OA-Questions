@@ -2,7 +2,7 @@
 
 # Intern OA Questions (2026)
 
-744 online assessment questions reported at Intern level, newest first. Back to [all questions](../README.md).
+743 online assessment questions reported at Intern level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 12 · 🆕 last 45 days: 52
 
@@ -97,7 +97,6 @@
 | [Nielsen](../companies/nielsen/README.md) | [Perfect Squares Matching a Pattern](https://trueinterview.io/questions/nielsen-pattern-matching-perfect-squares--54e86fd1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2026 | Coding | Medium |
 | [Nielsen](../companies/nielsen/README.md) | [Preorder of a Special Binary Tree](https://trueinterview.io/questions/nielsen-special-bst-preorder--72bddb46?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2026 | Coding | Medium |
 | [NVIDIA](../companies/nvidia/README.md), [Amazon](../companies/amazon/README.md) | [Select Least Resource Tasks](https://trueinterview.io/questions/amazon-select-least-resource-tasks--e901c424?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2026 | Coding | Medium |
-| [Straive](../companies/straive/README.md), [Cisco](../companies/cisco/README.md), [Morgan Stanley](../companies/morgan-stanley/README.md) | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Medium |
 | [Scale AI](../companies/scale-ai/README.md) | [Build Sessions from Unordered Events (Part 1)](https://trueinterview.io/questions/scale-ai-build-sessions-from-events--45ed1955?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Medium |
 | [NVIDIA](../companies/nvidia/README.md) | [Generate Bit Mask](https://trueinterview.io/questions/nvidia-generate-bit-mask--05b2966c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Easy |
 | [IMC](../companies/imc/README.md), [Microsoft](../companies/microsoft/README.md) | [Grid Paths with Override Passes](https://trueinterview.io/questions/imc-grid-paths-with-override-passes--18468c35?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Medium |

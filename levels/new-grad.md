@@ -2,7 +2,7 @@
 
 # New grad OA Questions (2026)
 
-1,440 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
+1,439 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 16 · 🆕 last 45 days: 86
 
@@ -161,7 +161,6 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [AT&T](../companies/at-and-t/README.md), [Verisk](../companies/verisk/README.md) | [Companies with Average Salary Above 40000](https://trueinterview.io/questions/att-companies-with-average-salary-above-40000--a218f491?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | SQL | Easy |
 | [AT&T](../companies/at-and-t/README.md) | [Count Proper Prefix Matches](https://trueinterview.io/questions/att-count-proper-prefix-matches--d0ba962f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Medium |
 | [Straive](../companies/straive/README.md) | [Department Employee Counts and Running Total](https://trueinterview.io/questions/straive-department-employee-running-counts--14229bee?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | SQL | Medium |
-| [Straive](../companies/straive/README.md), [Cisco](../companies/cisco/README.md), [Morgan Stanley](../companies/morgan-stanley/README.md) | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Minimum Cost Path with Teleportations](https://trueinterview.io/questions/amazon-minimum-cost-path-with-teleportations--4fdf9be4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Hard |
 | [AT&T](../companies/at-and-t/README.md), [Rubrik](../companies/rubrik/README.md), [Amazon](../companies/amazon/README.md) | [Minimum Swaps to Make Palindrome](https://trueinterview.io/questions/amazon-minimum-swaps-to-make-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Hard |
 | [Scale AI](../companies/scale-ai/README.md) | [Build Sessions from Unordered Events (Part 1)](https://trueinterview.io/questions/scale-ai-build-sessions-from-events--45ed1955?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Medium |
@@ -1314,5 +1313,6 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Adobe](../companies/adobe/README.md) | [Longest Happy String with a Stable Tie Rule](https://trueinterview.io/questions/adobe-longest-happy-string--257aacd7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 28, 2021 | Coding | Medium |
 | [Expedia](../companies/expedia/README.md) | [Maximum Coin Tower Height](https://trueinterview.io/questions/expedia-maximum-coin-tower-height--e7de56fb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 19, 2021 | Coding | Hard |
 | [Expedia](../companies/expedia/README.md) | [Minimum Labels after Removing Boxes](https://trueinterview.io/questions/expedia-minimum-distinct-labels--5c5bbffd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 18, 2021 | Coding | Medium |
+| [Expedia](../companies/expedia/README.md), [Roblox](../companies/roblox/README.md) | [Run-Length Encode Consecutive Letter Runs](https://trueinterview.io/questions/morgan-stanley-run-length-encoding--0667baa4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 18, 2021 | Coding | Easy |
 
 Page 1 of 2 · [Older →](new-grad-2.md)

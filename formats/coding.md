@@ -2,7 +2,7 @@
 
 # Coding OA Questions (2026)
 
-1,916 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
+1,915 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 22 · 🆕 last 45 days: 112
 
@@ -208,7 +208,6 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [Nielsen](../companies/nielsen/README.md) | [Preorder of a Special Binary Tree](https://trueinterview.io/questions/nielsen-special-bst-preorder--72bddb46?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2026 | Medium | Intern |
 | [NVIDIA](../companies/nvidia/README.md), [Amazon](../companies/amazon/README.md) | [Select Least Resource Tasks](https://trueinterview.io/questions/amazon-select-least-resource-tasks--e901c424?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 25, 2026 | Medium | Intern, New grad |
 | [AT&T](../companies/at-and-t/README.md) | [Count Proper Prefix Matches](https://trueinterview.io/questions/att-count-proper-prefix-matches--d0ba962f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Medium | New grad, Mid, Senior |
-| [Straive](../companies/straive/README.md), [Cisco](../companies/cisco/README.md), [Morgan Stanley](../companies/morgan-stanley/README.md) | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Medium | Intern, New grad, Mid, Senior, Staff+ |
 | [Amazon](../companies/amazon/README.md) | [Minimum Cost Path with Teleportations](https://trueinterview.io/questions/amazon-minimum-cost-path-with-teleportations--4fdf9be4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Hard | New grad |
 | [AT&T](../companies/at-and-t/README.md), [Rubrik](../companies/rubrik/README.md), [Amazon](../companies/amazon/README.md) | [Minimum Swaps to Make Palindrome](https://trueinterview.io/questions/amazon-minimum-swaps-to-make-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Hard | New grad |
 | [Scale AI](../companies/scale-ai/README.md) | [Build Sessions from Unordered Events (Part 1)](https://trueinterview.io/questions/scale-ai-build-sessions-from-events--45ed1955?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Medium | Intern, New grad |
@@ -1283,5 +1282,7 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [Odoo](../companies/odoo/README.md) | [Compare Character Arrays with Backspaces](https://trueinterview.io/questions/odoo-compare-character-arrays-with-backspaces--3b9126b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Easy | New grad |
 | [Odoo](../companies/odoo/README.md) | [Evaluate a Python Integer Expression](https://trueinterview.io/questions/odoo-evaluate-python-integer-expression--9c399bc2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Hard | New grad |
 | [ZipRecruiter](../companies/ziprecruiter/README.md) | [Filtered Even- Minus Odd-Index Sums](https://trueinterview.io/questions/ziprecruiter-filtered-parity-sum-difference--23ef74f8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Easy | New grad |
+| [LinkedIn](../companies/linkedin/README.md) | [Find the Substring](https://trueinterview.io/questions/linkedin-find-the-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Medium | Intern |
+| [BNP Paribas](../companies/bnp-paribas/README.md) | [Good Binary Strings](https://trueinterview.io/questions/bnp-largest-good--f605364f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Hard | Intern, New grad |
 
 Page 1 of 2 · [Older →](coding-2.md)

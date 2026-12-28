@@ -28,7 +28,6 @@ Asked at Squarepoint in another round, or in a round the report does not name, a
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
 | [Minimum Length Subarray with K Distinct Numbers](https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2026 | Phone screen | Coding | [Microsoft](../microsoft/README.md), [Google](../google/README.md), [Uber](../uber/README.md), [IBM](../ibm/README.md) |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 8, 2026 | Onsite | Coding | [Straive](../straive/README.md), [Cisco](../cisco/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
 | [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 16, 2026 | Phone screen | Coding | [Vanguard](../vanguard/README.md) |
 | [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 28, 2025 | - | Coding | [FlexTrade](../flextrade/README.md) |
 | [Reverse a String](https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 9, 2024 | Phone screen | Coding | [FlexTrade](../flextrade/README.md), [Capital One](../capital-one/README.md) |

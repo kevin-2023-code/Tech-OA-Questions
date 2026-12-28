@@ -33,11 +33,3 @@
 | [Solve Reported Coding Problems](https://trueinterview.io/questions/solve-reported-oa-coding-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 5, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
 | [Decode an anagram sentence using vocabulary constraints](https://trueinterview.io/questions/decode-an-anagram-sentence-using-vocabulary-constraints?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 7, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - |
 | [Solve Remembered Coding Tasks](https://trueinterview.io/questions/solve-remembered-oa-coding-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 20, 2026 | Coding | Medium | Intern, New grad, Mid | Software Engineer | - |
-
-## Also asked at Upstart
-
-Asked at Upstart in another round, or in a round the report does not name, and in the online assessment of the companies listed.
-
-| Question | Last reported | Round | Format | OA reported at |
-| :-- | :-- | :-- | :-- | :-- |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | Onsite | Coding | [Straive](../straive/README.md), [Cisco](../cisco/README.md), [Morgan Stanley](../morgan-stanley/README.md) |

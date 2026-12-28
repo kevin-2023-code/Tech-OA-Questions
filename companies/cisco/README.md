@@ -4,7 +4,7 @@
 
 [Practice Cisco OA questions on TrueInterview →](https://trueinterview.io/problems/company/cisco?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-25 online assessment questions reported at Cisco, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+24 online assessment questions reported at Cisco, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -21,7 +21,6 @@
 | [Matrix Zig-Zag Traversal](https://trueinterview.io/questions/matrix-zig-zag-traversal?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 25, 2025 | Coding | Medium | New grad | Software Engineer | - | - |
 | [Maximum Drop Points in One Line](https://trueinterview.io/questions/maximum-drop-points-in-one-line?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 17, 2025 | Coding | Easy | Intern, New grad | Software Engineer | HackerRank | - |
 | [Maximum Non-Adjacent Chocolates](https://trueinterview.io/questions/cisco-maximum-non-adjacent-chocolates?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 17, 2025 | Coding | Medium | Intern, New grad, Mid | Software Engineer | HackerRank | - |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 17, 2025 | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | - | [Straive](../straive/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
 | [Word Search in Rows and Columns](https://trueinterview.io/questions/word-search-rows-columns?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 17, 2025 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
 | [Longest Palindromic Substring](https://trueinterview.io/questions/longest-palindromic-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 19, 2025 | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | - | [Expedia](../expedia/README.md) |
 | [Count Numbers with Sum of Digits](https://trueinterview.io/questions/cisco-count-numbers-with-sum-of-digits?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 13, 2025 | Coding | Easy | Intern, New grad | Software Engineer | HackerRank | - |

@@ -2,13 +2,12 @@
 
 # New grad OA Questions (2026)
 
-1,440 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
+1,439 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
 [← Newer](new-grad.md) · Page 2 of 2
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
-| [Expedia](../companies/expedia/README.md), [Roblox](../companies/roblox/README.md) | [Run-Length Encode Consecutive Letter Runs](https://trueinterview.io/questions/morgan-stanley-run-length-encoding--0667baa4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 18, 2021 | Coding | Easy |
 | [Adobe](../companies/adobe/README.md) | [Integer Map Using a Vector](https://trueinterview.io/questions/adobe-integer-map-using-vector--99a0bbb6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 12, 2021 | Coding | Easy |
 | [Intuit](../companies/intuit/README.md) | [Topological Sorting of a Directed Graph](https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 8, 2021 | Coding | Medium |
 | [Intuit](../companies/intuit/README.md) | [Array Reduction: Possible Final Positions](https://trueinterview.io/questions/intuit-array-reduction-final-positions--b1ab2883?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 29, 2021 | Coding | Hard |

@@ -2,7 +2,7 @@
 
 # Mid OA Questions (2026)
 
-988 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
+987 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 10 · 🆕 last 45 days: 68
 
@@ -120,7 +120,6 @@
 | [Rokt](../companies/rokt/README.md) | [A Time Your First Technical Approach Failed and How You Changed Course](https://trueinterview.io/questions/a-time-your-first-technical-approach-failed-and-how-you-changed-course?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Behavioral | - |
 | [AT&T](../companies/at-and-t/README.md), [Verisk](../companies/verisk/README.md) | [Companies with Average Salary Above 40000](https://trueinterview.io/questions/att-companies-with-average-salary-above-40000--a218f491?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | SQL | Easy |
 | [AT&T](../companies/at-and-t/README.md) | [Count Proper Prefix Matches](https://trueinterview.io/questions/att-count-proper-prefix-matches--d0ba962f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Medium |
-| [Straive](../companies/straive/README.md), [Cisco](../companies/cisco/README.md), [Morgan Stanley](../companies/morgan-stanley/README.md) | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 24, 2026 | Coding | Medium |
 | [NVIDIA](../companies/nvidia/README.md), [Marshall Wace](../companies/marshall-wace/README.md) | [Construct Distinct Integers Summing to Zero](https://trueinterview.io/questions/marshall-wace-distinct-zero-sum-array--337323e2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | Easy |
 | [Google](../companies/google/README.md) | [Assign Locker](https://trueinterview.io/questions/google-assign-locker?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 18, 2026 | Coding | Medium |
 | [AQR](../companies/aqr/README.md) | [Autopilot for a Flappy Bird-Style Game Across Maps with Varying Pipe Gaps](https://trueinterview.io/questions/autopilot-for-a-flappy-bird-style-game-across-maps-with-varying-pipe-gaps?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 17, 2026 | Coding | Hard |
