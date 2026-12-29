@@ -4,11 +4,11 @@
 
 34 online assessment questions reported at Staff+ level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 4
+🆕 last 45 days: 4
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
-| [Atlassian](../companies/atlassian/README.md), [BlackRock](../companies/blackrock/README.md) | [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium |
+| [Atlassian](../companies/atlassian/README.md), [BlackRock](../companies/blackrock/README.md) | [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Medium |
 | [SIG](../companies/sig/README.md) | [Rotate Matrix Over Diagonals](https://trueinterview.io/questions/capital-one-rotate-matrix-over-diagonals?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 7, 2026 | Coding | Medium |
 | [Typesafe AI](../companies/typesafe-ai/README.md) | [Basic Calculator I / II](https://trueinterview.io/questions/basic-calculator-i-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 23, 2026 | Coding | Medium |
 | [Capital One](../companies/capital-one/README.md) | [Find the Branch with the Most Files](https://trueinterview.io/questions/capital-one-find-the-branch-with-the-most-files?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | Coding | Easy |

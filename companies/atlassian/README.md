@@ -6,11 +6,11 @@
 
 42 online assessment questions reported at Atlassian, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 1
+🆕 last 45 days: 1
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | - | [BlackRock](../blackrock/README.md) |
+| [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | - | [BlackRock](../blackrock/README.md) |
 | [Minimum Sorted Erasure Operations](https://trueinterview.io/questions/atlassian-minimum-sorted-erasure-operations--253d9d5c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 15, 2024 | Coding | Hard | Mid, Senior | - | Karat | - |
 | [Count Analogous Arrays](https://trueinterview.io/questions/atlassian-count-analogous-arrays--7a6251a1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 28, 2024 | Coding | Medium | Intern, New grad | - | - | - |
 | [Get Maximum Score](https://trueinterview.io/questions/atlassian-get-maximum-score--204a7198?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2024 | Coding | Medium | Mid, Senior | - | - | - |

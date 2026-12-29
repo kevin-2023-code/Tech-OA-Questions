@@ -6,11 +6,11 @@
 
 52 online assessment questions reported at JPMorgan, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 1
+🆕 last 45 days: 1
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Meeting Rooms](https://trueinterview.io/questions/ramp-minimum-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Medium | Intern, New grad, Mid, Senior | - | - | [Wise](../wise/README.md), [Disney](../disney/README.md) |
+| [Minimum Meeting Rooms](https://trueinterview.io/questions/ramp-minimum-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Medium | Intern, New grad, Mid, Senior | - | - | [Wise](../wise/README.md), [Disney](../disney/README.md) |
 | [Find Total Cost](https://trueinterview.io/questions/jpmorgan-find-total-cost--ed8be54a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | - |
 | [Choose a bit string with at most maxSet ones to maximize its XOR with x](https://trueinterview.io/questions/choose-a-bit-string-with-at-most-maxset-ones-to-maximize-its-xor-with-x?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2026 | Coding | Medium | New grad | Software Engineer | - | [IBM](../ibm/README.md) |
 | [Efficient Tasks / Three-Server Difficulty Split](https://trueinterview.io/questions/efficient-tasks-three-server-difficulty?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 8, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | [Goldman Sachs](../goldman-sachs/README.md) |

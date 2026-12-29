@@ -4,13 +4,13 @@
 
 39 online assessment questions reported on Codility, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 3
+🔥 last 14 days: 1 · 🆕 last 45 days: 3
 
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
 | [Barclays](../companies/barclays/README.md) | [Find a String Within One Mismatch of All](https://trueinterview.io/questions/barclays-string-within-one-mismatch-of-all--a6942b33?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Coding | Intern |
-| [Google](../companies/google/README.md) | [Count Evenings Needed to Finish Whole Chapters in Order](https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | New grad, Mid |
-| [Google](../companies/google/README.md) | [Count Failing, Passing, and Honor-Roll Scores](https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 14, 2026 | Coding | Intern, New grad |
+| [Google](../companies/google/README.md) | [Count Evenings Needed to Finish Whole Chapters in Order](https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | New grad, Mid |
+| [Google](../companies/google/README.md) | [Count Failing, Passing, and Honor-Roll Scores](https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Intern, New grad |
 | [HSBC](../companies/hsbc/README.md) | [Minimum Deletion Cost for Distinct Adjacent Characters](https://trueinterview.io/questions/hsbc-minimum-deletion-cost-for-distinct-adjacent-characters--e700bd19?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 30, 2026 | Coding | New grad, Mid |
 | [NVIDIA](../companies/nvidia/README.md), [Marshall Wace](../companies/marshall-wace/README.md) | [Construct Distinct Integers Summing to Zero](https://trueinterview.io/questions/marshall-wace-distinct-zero-sum-array--337323e2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 22, 2026 | Coding | New grad, Mid |
 | [Jefferies](../companies/jefferies/README.md) | [Maximum Income from Asset Trading](https://trueinterview.io/questions/jefferies-maximum-income-from-asset-trading--e71555fd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2026 | Coding | Mid, Senior |
