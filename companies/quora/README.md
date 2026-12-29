@@ -10,3 +10,11 @@
 | :-- | :-- | :-- | :-- | :-- |
 | [Count Powers of K (MLE)](https://trueinterview.io/questions/quora-count-powers-of-k--8bc139cf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 5, 2024 | Coding | Easy | Intern |
 | [Determine the Elimination Order (MLE)](https://trueinterview.io/questions/quora-determine-the-elimination-order--e5f95670?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 5, 2024 | Coding | Medium | Intern |
+
+## Also asked at Quora
+
+Asked at Quora in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Capital One](../capital-one/README.md), [Hudson River Trading](../hudson-river-trading/README.md) |

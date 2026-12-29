@@ -2,12 +2,13 @@
 
 # Mid OA Questions (2026)
 
-987 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
+988 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 64
+🔥 last 14 days: 2 · 🆕 last 45 days: 65
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
+| [Amazon](../companies/amazon/README.md) | [Lexicographically Largest Identifier](https://trueinterview.io/questions/amazon-lexicographically-largest-identifier?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | Coding | Hard |
 | [WeRide](../companies/weride/README.md) | [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | Coding | Hard |
 | [Google](../companies/google/README.md) | [Count Evenings Needed to Finish Whole Chapters in Order](https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Inventory Allocation by Bid Priority](https://trueinterview.io/questions/inventory-allocation-bid-priority?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Medium |

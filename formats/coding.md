@@ -2,9 +2,9 @@
 
 # Coding OA Questions (2026)
 
-1,915 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
+1,917 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 6 · 🆕 last 45 days: 109
+🔥 last 14 days: 7 · 🆕 last 45 days: 110
 
 Page 1 of 2 · [Older →](coding-2.md)
 
@@ -15,6 +15,7 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [Infosys](../companies/infosys/README.md) | [Maximum Purchases with a Cooler-Bag Fee](https://trueinterview.io/questions/infosys-maximize-purchases-cooler-bag--d6eefe91?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Medium | New grad |
 | [Microsoft](../companies/microsoft/README.md), [Citadel](../companies/citadel/README.md) | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 17, 2026 | Medium | New grad |
 | [Google](../companies/google/README.md) | [Email Checksum + Verification-String Lookup](https://trueinterview.io/questions/oa-email-checksum-verification-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | Easy | Intern, New grad |
+| [Amazon](../companies/amazon/README.md) | [Lexicographically Largest Identifier](https://trueinterview.io/questions/amazon-lexicographically-largest-identifier?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | Hard | Mid |
 | [WeRide](../companies/weride/README.md) | [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | Hard | Mid, Senior |
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Build Taxi Driver Performance Features](https://trueinterview.io/questions/boston-consulting-group-build-taxi-driver-features--4345ed2a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Medium | Intern |
 | [Adobe](../companies/adobe/README.md) | [Count Distinct Fixed-Length Substrings](https://trueinterview.io/questions/adobe-count-distinct-fixed-length-substrings--e03d85b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Medium | Intern |
@@ -127,6 +128,7 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [SIG](../companies/sig/README.md) | [Knights, Knaves and Their Statements](https://trueinterview.io/questions/susquehanna-knights-and-knaves-statements--2e806521?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2026 | Medium | Intern |
 | [Amazon](../companies/amazon/README.md), [Braze](../companies/braze/README.md) | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2026 | Medium | Intern |
 | [StubHub](../companies/stubhub/README.md) | [BouncyCosmo: Flappy Bird Jump Planning](https://trueinterview.io/questions/stubhub-bouncycosmo-flappy-bird-jump-planning?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Hard | New grad |
+| [Amazon](../companies/amazon/README.md) | [Maximize Longest Run of Healthy Service Logs After One Maintenance](https://trueinterview.io/questions/amazon-maximize-longest-run-of-healthy-service-logs-after-one-maintenance?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Hard | Intern |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Hard | Intern, New grad |
 | [SpaceX](../companies/spacex/README.md) | [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Hard | New grad |
 | [IBM](../companies/ibm/README.md) | [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 10, 2026 | Easy | New grad |
@@ -1281,8 +1283,5 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [ZipRecruiter](../companies/ziprecruiter/README.md) | [Align Wrapped Paragraph Lines](https://trueinterview.io/questions/ziprecruiter-align-wrapped-paragraph-lines--13d47b11?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Medium | New grad |
 | [Odoo](../companies/odoo/README.md) | [Compare Character Arrays with Backspaces](https://trueinterview.io/questions/odoo-compare-character-arrays-with-backspaces--3b9126b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Easy | New grad |
 | [Odoo](../companies/odoo/README.md) | [Evaluate a Python Integer Expression](https://trueinterview.io/questions/odoo-evaluate-python-integer-expression--9c399bc2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Hard | New grad |
-| [ZipRecruiter](../companies/ziprecruiter/README.md) | [Filtered Even- Minus Odd-Index Sums](https://trueinterview.io/questions/ziprecruiter-filtered-parity-sum-difference--23ef74f8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Easy | New grad |
-| [LinkedIn](../companies/linkedin/README.md) | [Find the Substring](https://trueinterview.io/questions/linkedin-find-the-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Medium | Intern |
-| [BNP Paribas](../companies/bnp-paribas/README.md) | [Good Binary Strings](https://trueinterview.io/questions/bnp-largest-good--f605364f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Hard | Intern, New grad |
 
 Page 1 of 2 · [Older →](coding-2.md)

@@ -4,13 +4,14 @@
 
 [Practice Amazon OA questions on TrueInterview →](https://trueinterview.io/problems/company/amazon?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-138 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+140 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 13
+🔥 last 14 days: 2 · 🆕 last 45 days: 14
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Fix the Recommended-for-You Feed in a Django Movie App](https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | AI coding | Medium | Intern, New grad | Backend Engineer | - | - |
+| [Lexicographically Largest Identifier](https://trueinterview.io/questions/amazon-lexicographically-largest-identifier?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | Coding | Hard | Mid | Software Engineer | HackerRank | - |
 | [Debug a C++ Category and Region Product Search](https://trueinterview.io/questions/debug-a-cpp-category-and-region-product-search?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | AI coding | Medium | Intern, New grad | Software Engineer | hackerrank | - |
 | [Inventory Allocation by Bid Priority](https://trueinterview.io/questions/inventory-allocation-bid-priority?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
 | [Maximize Bitwise AND Under a Budget](https://trueinterview.io/questions/max-bitwise-and-k-elements-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Hard | New grad, Mid | Software Engineer | HackerRank | - |
@@ -27,6 +28,7 @@
 | [In-Flight Movie Pair (Two Sum Variant)](https://trueinterview.io/questions/in-flight-movie-pair-two-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 13, 2026 | Coding | Easy | Intern, Mid, Senior | Software Engineer | - | - |
 | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2026 | Coding | Medium | Intern | - | HackerRank | [Braze](../braze/README.md) |
 | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Behavioral | - | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | - | - |
+| [Maximize Longest Run of Healthy Service Logs After One Maintenance](https://trueinterview.io/questions/amazon-maximize-longest-run-of-healthy-service-logs-after-one-maintenance?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Coding | Hard | Intern | Software Engineer | - | - |
 | [Lexicographically Smallest Special String](https://trueinterview.io/questions/amazon-lexicographically-smallest-special-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Medium | Mid | Software Engineer | HackerRank | - |
 | [Make Array Bitonic](https://trueinterview.io/questions/make-array-bitonic?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 1, 2026 | Coding | Hard | Intern, New grad, Mid | Software Engineer | HackerRank | - |
 | [Delivery-Center Grid — Minimum Inconvenience](https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2026 | Coding | Hard | New grad, Mid | Software Engineer | - | - |
@@ -201,7 +203,10 @@ Asked at Amazon in another round, or in a round the report does not name, and in
 | [Max Chunks to Make Sorted](https://trueinterview.io/questions/bloomberg-max-chunks-to-make-sorted--74a9137c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 10, 2025 | Phone screen | Coding | [Rippling](../rippling/README.md) |
 | [Maximum Value in an Array](https://trueinterview.io/questions/maximum-value-in-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 2025 | - | Coding | [Sierra](../sierra/README.md) |
 | [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 22, 2021 | - | Coding | [MulticoreWare](../multicoreware/README.md) |
+| [Basic Calculator I / II](https://trueinterview.io/questions/basic-calculator-i-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Typesafe AI](../typesafe-ai/README.md) |
+| [Bus Station Seat Allotment](https://trueinterview.io/questions/inmobi-bus-station-seat-allotment--673b37b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [IMC](../imc/README.md) |
 | [Find Array Uniqueness Median](https://trueinterview.io/questions/microsoft-find-array-uniqueness-median?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Microsoft](../microsoft/README.md) |
 | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [IBM](../ibm/README.md), [Ramp](../ramp/README.md), [General Motors](../general-motors/README.md), [Roblox](../roblox/README.md) |
+| [Per-Domain Request Limiter](https://trueinterview.io/questions/expedia-domain-request-limiter--07ab1281?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [PayPal](../paypal/README.md), [Expedia](../expedia/README.md) |
 | [Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection](https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Chainalysis](../chainalysis/README.md), [Nutanix](../nutanix/README.md) |
 | [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | OOD / LLD | [Perplexity](../perplexity/README.md), [Coalition](../coalition/README.md), [Atlassian](../atlassian/README.md) |

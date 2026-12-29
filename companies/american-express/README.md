@@ -15,3 +15,11 @@
 | [Crop Text at a Whole-Word Boundary](https://trueinterview.io/questions/american-express-crop-words--8b88f6a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 12, 2026 | Coding | Easy | Intern, New grad | - | - |
 | [Leveling Piles Down to the Shortest Height](https://trueinterview.io/questions/piles-of-boxes-equalize?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 12, 2026 | Coding | Medium | Mid | Software Engineer | [BNP Paribas](../bnp-paribas/README.md), [Roblox](../roblox/README.md) |
 | [Minimum Parking Roof Length](https://trueinterview.io/questions/american-express-minimum-parking-roof-length--57308746?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 12, 2026 | Coding | Medium | Intern, New grad | - | - |
+
+## Also asked at American Express
+
+Asked at American Express in another round, or in a round the report does not name, and in the online assessment of the companies listed.
+
+| Question | Last reported | Round | Format | OA reported at |
+| :-- | :-- | :-- | :-- | :-- |
+| [Count Subarrays with Sum Divisible by K](https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [InMobi](../inmobi/README.md), [Visa](../visa/README.md) |

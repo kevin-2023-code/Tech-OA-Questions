@@ -8,6 +8,8 @@ Back to [the first page](../README.md).
 
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
+| [Microsoft](../companies/microsoft/README.md), [Roblox](../companies/roblox/README.md) | [Most Frequent Letter with First-Appearance Ties](https://trueinterview.io/questions/roblox-most-frequent-letter-first-appearance--cbfedbc6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2025 | Coding | Intern, New grad |
+| [Shopify](../companies/shopify/README.md) | [Paint House](https://trueinterview.io/questions/swe-intern-coding-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2025 | Coding | Intern, New grad |
 | [Shopify](../companies/shopify/README.md) | [Ruby only, ~10 min](https://trueinterview.io/questions/swe-intern-coding-oa-ruby-only-10-min?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 29, 2025 | Coding | Intern, New grad |
 | [Visa](../companies/visa/README.md) | [Count Subarrays with at Least K Distinct Values](https://trueinterview.io/questions/visa-count-subarrays-with-at-least-k-distinct--64f4b3d9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 28, 2025 | Coding | Intern |
 | [Microsoft](../companies/microsoft/README.md) | [Make Pixel Columns Strictly Increasing](https://trueinterview.io/questions/microsoft-strictly-increasing-pixel-columns--d5bb6058?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 28, 2025 | Coding | Intern |

@@ -2,7 +2,7 @@
 
 # Fireworks OA Questions
 
-[Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+[Practice Fireworks OA questions on TrueInterview →](https://trueinterview.io/problems/company/fireworks?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
 No question has been reported from the Fireworks online assessment yet. Back to [all companies](../../README.md).
 

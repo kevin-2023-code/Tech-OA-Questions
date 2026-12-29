@@ -2,7 +2,7 @@
 
 # Patreon OA Questions
 
-[Practice OA questions on TrueInterview →](https://trueinterview.io/problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
+[Practice Patreon OA questions on TrueInterview →](https://trueinterview.io/problems/company/patreon?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
 1 online assessment question reported at Patreon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
@@ -16,4 +16,6 @@ Asked at Patreon in another round, or in a round the report does not name, and i
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
+| [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Ramp](../ramp/README.md) |
 | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [IBM](../ibm/README.md), [Ramp](../ramp/README.md), [General Motors](../general-motors/README.md), [Roblox](../roblox/README.md) |
+| [Undo/Redo Timeline State Engine](https://trueinterview.io/questions/kickdrum-undo-redo-timeline-state-engine--18b0d84e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | - | - | Coding | [Kickdrum](../kickdrum/README.md) |
