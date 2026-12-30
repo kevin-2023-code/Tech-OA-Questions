@@ -4,11 +4,11 @@
 
 553 online assessment questions reported at Senior level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 32
+🆕 last 45 days: 27
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
-| [WeRide](../companies/weride/README.md) | [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | Coding | Hard |
+| [WeRide](../companies/weride/README.md) | [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 15, 2026 | Coding | Hard |
 | [Atlassian](../companies/atlassian/README.md), [BlackRock](../companies/blackrock/README.md) | [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Medium |
 | [JPMorgan](../companies/jpmorgan/README.md), [Wise](../companies/wise/README.md), [Disney](../companies/disney/README.md) | [Minimum Meeting Rooms](https://trueinterview.io/questions/ramp-minimum-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Medium |
 | [Microsoft](../companies/microsoft/README.md) | [Minimum Round Trip Lengths](https://trueinterview.io/questions/microsoft-minimum-round-trip-lengths--3e8f01c7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Hard |
@@ -35,11 +35,11 @@
 | [AuxoAI](../companies/auxoai/README.md) | [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Medium |
 | [AuxoAI](../companies/auxoai/README.md) | [Largest Consistent Visiting Group](https://trueinterview.io/questions/auxoai-largest-consistent-visiting-group--901d361d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Hard |
 | [AuxoAI](../companies/auxoai/README.md) | [Sliding Window Median](https://trueinterview.io/questions/auxoai-sliding-window-median--9dc1b4bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Hard |
-| [Infosys](../companies/infosys/README.md) | [Cherry Pickup](https://trueinterview.io/questions/infosys-cherry-pickup--dd35dd01?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Hard |
-| [Infosys](../companies/infosys/README.md) | [Minimum Rounds to Complete All Tasks](https://trueinterview.io/questions/infosys-minimum-rounds-to-complete-all-tasks--1d25f58a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Easy |
-| [Visa](../companies/visa/README.md) | [Minimum-Sum Tree Fill with Unit Steps](https://trueinterview.io/questions/visa-minimum-sum-unit-step-tree-fill--f4dd416a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Hard |
-| [Perplexity](../companies/perplexity/README.md) | [Out-of-Order Bank Ledger Balances](https://trueinterview.io/questions/perplexity-ai-out-of-order-bank-ledger--f03d02a5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Medium |
-| [Perplexity](../companies/perplexity/README.md), [Coalition](../companies/coalition/README.md), [Atlassian](../companies/atlassian/README.md) | [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | OOD / LLD | Medium |
+| [Infosys](../companies/infosys/README.md) | [Cherry Pickup](https://trueinterview.io/questions/infosys-cherry-pickup--dd35dd01?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Hard |
+| [Infosys](../companies/infosys/README.md) | [Minimum Rounds to Complete All Tasks](https://trueinterview.io/questions/infosys-minimum-rounds-to-complete-all-tasks--1d25f58a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Easy |
+| [Visa](../companies/visa/README.md) | [Minimum-Sum Tree Fill with Unit Steps](https://trueinterview.io/questions/visa-minimum-sum-unit-step-tree-fill--f4dd416a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Hard |
+| [Perplexity](../companies/perplexity/README.md) | [Out-of-Order Bank Ledger Balances](https://trueinterview.io/questions/perplexity-ai-out-of-order-bank-ledger--f03d02a5?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium |
+| [Perplexity](../companies/perplexity/README.md), [Coalition](../companies/coalition/README.md), [Atlassian](../companies/atlassian/README.md) | [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | OOD / LLD | Medium |
 | [Amazon](../companies/amazon/README.md), [JPMorgan](../companies/jpmorgan/README.md), [Visa](../companies/visa/README.md) | [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 13, 2026 | Coding | Easy |
 | [Amazon](../companies/amazon/README.md) | [In-Flight Movie Pair (Two Sum Variant)](https://trueinterview.io/questions/in-flight-movie-pair-two-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 13, 2026 | Coding | Easy |
 | [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Behavioral | - |

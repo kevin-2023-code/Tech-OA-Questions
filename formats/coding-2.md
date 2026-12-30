@@ -8,7 +8,6 @@
 
 | Company | OA question | Last reported | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [ZipRecruiter](../companies/ziprecruiter/README.md) | [Filtered Even- Minus Odd-Index Sums](https://trueinterview.io/questions/ziprecruiter-filtered-parity-sum-difference--23ef74f8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Easy | New grad |
 | [LinkedIn](../companies/linkedin/README.md) | [Find the Substring](https://trueinterview.io/questions/linkedin-find-the-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Medium | Intern |
 | [BNP Paribas](../companies/bnp-paribas/README.md) | [Good Binary Strings](https://trueinterview.io/questions/bnp-largest-good--f605364f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Hard | Intern, New grad |
 | [ZipRecruiter](../companies/ziprecruiter/README.md) | [Match Panel Code Splits](https://trueinterview.io/questions/ziprecruiter-panel-code-splits--2bda44f3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Medium | New grad |

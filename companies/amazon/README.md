@@ -6,12 +6,12 @@
 
 140 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 14
+🆕 last 45 days: 14
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Fix the Recommended-for-You Feed in a Django Movie App](https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | AI coding | Medium | Intern, New grad | Backend Engineer | - | - |
-| [Lexicographically Largest Identifier](https://trueinterview.io/questions/amazon-lexicographically-largest-identifier?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | Coding | Hard | Mid | Software Engineer | HackerRank | - |
+| [Fix the Recommended-for-You Feed in a Django Movie App](https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 15, 2026 | AI coding | Medium | Intern, New grad | Backend Engineer | - | - |
+| [Lexicographically Largest Identifier](https://trueinterview.io/questions/amazon-lexicographically-largest-identifier?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 15, 2026 | Coding | Hard | Mid | Software Engineer | HackerRank | - |
 | [Debug a C++ Category and Region Product Search](https://trueinterview.io/questions/debug-a-cpp-category-and-region-product-search?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | AI coding | Medium | Intern, New grad | Software Engineer | hackerrank | - |
 | [Inventory Allocation by Bid Priority](https://trueinterview.io/questions/inventory-allocation-bid-priority?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | - |
 | [Maximize Bitwise AND Under a Budget](https://trueinterview.io/questions/max-bitwise-and-k-elements-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Hard | New grad, Mid | Software Engineer | HackerRank | - |

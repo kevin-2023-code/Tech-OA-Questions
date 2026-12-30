@@ -6,11 +6,11 @@
 
 54 online assessment questions reported at Google, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 4
+🆕 last 45 days: 4
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Email Checksum + Verification-String Lookup](https://trueinterview.io/questions/oa-email-checksum-verification-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 15, 2026 | Coding | Easy | Intern, New grad | Software Engineer | HackerRank | - |
+| [Email Checksum + Verification-String Lookup](https://trueinterview.io/questions/oa-email-checksum-verification-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 15, 2026 | Coding | Easy | Intern, New grad | Software Engineer | HackerRank | - |
 | [Count Evenings Needed to Finish Whole Chapters in Order](https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Medium | New grad, Mid | Software Engineer | Codility | - |
 | [Count Failing, Passing, and Honor-Roll Scores](https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Easy | Intern, New grad | Software Engineer | Codility | - |
 | [Minimum Cars to Satisfy Rental Requests + Assignment Records](https://trueinterview.io/questions/google-minimum-cars-to-satisfy-rental-requests-assignment-records?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 30, 2026 | Coding | Medium | Mid, Senior | Backend Engineer | - | - |

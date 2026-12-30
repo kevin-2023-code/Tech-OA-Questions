@@ -6,11 +6,9 @@
 
 32 online assessment questions reported at Wells Fargo, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 1
-
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Server Upgrade Planning](https://trueinterview.io/questions/rippling-server-upgrade-planning--76f7bce8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Medium | Intern, New grad | - | - | [Rippling](../rippling/README.md) |
+| [Server Upgrade Planning](https://trueinterview.io/questions/rippling-server-upgrade-planning--76f7bce8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium | Intern, New grad | - | - | [Rippling](../rippling/README.md) |
 | [Student and Course Enrollment](https://trueinterview.io/questions/wellsfargo-student-course-enrollment--a450b3b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 1, 2026 | OOD / LLD | Easy | Intern | - | HackerRank | - |
 | [Bond Interest Summary Above 3%](https://trueinterview.io/questions/wellsfargo-bond-interest-summary--2da38b9d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 31, 2026 | SQL | Medium | Intern | - | HackerRank | - |
 | [Count Phrases Formed by Anagram Replacement](https://trueinterview.io/questions/wellsfargo-count-anagram-phrases--e16eb4eb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 31, 2026 | Coding | Medium | Intern | - | HackerRank | - |

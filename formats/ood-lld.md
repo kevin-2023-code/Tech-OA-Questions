@@ -4,7 +4,7 @@
 
 94 OOD / LLD questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
-🆕 last 45 days: 8
+🆕 last 45 days: 7
 
 | Company | OA question | Last reported | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -15,7 +15,7 @@
 | [Airbnb](../companies/airbnb/README.md), [Coinbase](../companies/coinbase/README.md) | [Task Management System with Expiring Assignments and Overdue Tracking](https://trueinterview.io/questions/airbnb-task-management-system-with-expiring-assignments-and-overdue-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | Hard | New grad, Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Bank Accounts with Balance History](https://trueinterview.io/questions/meta-bank-accounts-with-balance-history--4420a445?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | Medium | Mid, Senior |
 | [Airbnb](../companies/airbnb/README.md), [Meta](../companies/meta/README.md) | [Progressive Banking System](https://trueinterview.io/questions/oa-banking-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 18, 2026 | Medium | New grad, Mid |
-| [Perplexity](../companies/perplexity/README.md), [Coalition](../companies/coalition/README.md), [Atlassian](../companies/atlassian/README.md) | [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Medium | New grad, Mid, Senior |
+| [Perplexity](../companies/perplexity/README.md), [Coalition](../companies/coalition/README.md), [Atlassian](../companies/atlassian/README.md) | [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Medium | New grad, Mid, Senior |
 | [Airbnb](../companies/airbnb/README.md) | [Banking System with Scheduled Transfers, Account Merging, and Historical Balances](https://trueinterview.io/questions/airbnb-banking-system-with-scheduled-transfers-account-merging-and-historical?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Hard | New grad, Mid |
 | [Wells Fargo](../companies/wells-fargo/README.md) | [Student and Course Enrollment](https://trueinterview.io/questions/wellsfargo-student-course-enrollment--a450b3b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 1, 2026 | Easy | Intern |
 | [Rippling](../companies/rippling/README.md) | [Expense System](https://trueinterview.io/questions/expense-rules-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 29, 2026 | Medium | Mid, Senior |

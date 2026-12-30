@@ -4,11 +4,9 @@
 
 23 online assessment questions reported on CoderPad, newest first. Back to [all questions](../README.md).
 
-🆕 last 45 days: 1
-
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Perplexity](../companies/perplexity/README.md), [Microsoft](../companies/microsoft/README.md) | [Temporal Key-Value Store](https://trueinterview.io/questions/temporal-key-value-store-online-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | New grad, Mid |
+| [Perplexity](../companies/perplexity/README.md), [Microsoft](../companies/microsoft/README.md) | [Temporal Key-Value Store](https://trueinterview.io/questions/temporal-key-value-store-online-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | New grad, Mid |
 | [Abridge](../companies/abridge/README.md) | [Decode Three Interleaved Lines](https://trueinterview.io/questions/abridge-interleave-three-lines--05d1567f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Intern, New grad |
 | [Abridge](../companies/abridge/README.md) | [Identification Number Check Digit](https://trueinterview.io/questions/abridge-identification-check-digit--2d9b4667?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | Intern, New grad |
 | [Abridge](../companies/abridge/README.md) | [Return Word Frequencies in Alphabetical Word Order](https://trueinterview.io/questions/return-word-frequencies-in-alphabetical-word-order?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 3, 2026 | Coding | New grad |

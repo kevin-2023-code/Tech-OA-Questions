@@ -6,7 +6,7 @@
 
 23 online assessment questions reported at Infosys, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 10
+🔥 last 14 days: 1 · 🆕 last 45 days: 5
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -15,11 +15,11 @@
 | [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Medium | Mid, Senior | - | - | - |
 | [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Hard | New grad, Mid, Senior | - | - | - |
 | [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Medium | Senior | Software | - | [AuxoAI](../auxoai/README.md), [LinkedIn](../linkedin/README.md) |
-| [Cherry Pickup](https://trueinterview.io/questions/infosys-cherry-pickup--dd35dd01?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Hard | Mid, Senior | - | - | - |
-| [Lexicographically Smallest Grid Path with One Letter Change](https://trueinterview.io/questions/infosys-lexicographically-smallest-grid-path-one-change--8a0cf76a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Medium | New grad, Mid | - | - | - |
-| [Minimum Cost to Tile a Strip with Widths 1, 2, and 3](https://trueinterview.io/questions/infosys-minimum-cost-tiling-widths-one-two-three--43944f5c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Medium | Intern, New grad | - | - | - |
-| [Minimum Rounds to Complete All Tasks](https://trueinterview.io/questions/infosys-minimum-rounds-to-complete-all-tasks--1d25f58a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Easy | New grad, Mid, Senior | - | - | - |
-| [Water Supply With Wells and Pipes](https://trueinterview.io/questions/nutanix-water-supply-with-wells-and-pipes--904e9420?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 14, 2026 | Coding | Medium | Intern | - | - | - |
+| [Cherry Pickup](https://trueinterview.io/questions/infosys-cherry-pickup--dd35dd01?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Hard | Mid, Senior | - | - | - |
+| [Lexicographically Smallest Grid Path with One Letter Change](https://trueinterview.io/questions/infosys-lexicographically-smallest-grid-path-one-change--8a0cf76a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium | New grad, Mid | - | - | - |
+| [Minimum Cost to Tile a Strip with Widths 1, 2, and 3](https://trueinterview.io/questions/infosys-minimum-cost-tiling-widths-one-two-three--43944f5c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium | Intern, New grad | - | - | - |
+| [Minimum Rounds to Complete All Tasks](https://trueinterview.io/questions/infosys-minimum-rounds-to-complete-all-tasks--1d25f58a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Easy | New grad, Mid, Senior | - | - | - |
+| [Water Supply With Wells and Pipes](https://trueinterview.io/questions/nutanix-water-supply-with-wells-and-pipes--904e9420?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium | Intern | - | - | - |
 | [Lift Total Travel](https://trueinterview.io/questions/infosys-lift-total-travel--02b0afb6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 1, 2026 | Coding | Easy | New grad, Mid | - | - | - |
 | [Count Equal-Distinct Character Partitions](https://trueinterview.io/questions/infosys-count-equal-distinct-character-partitions--4f5552eb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2026 | Coding | Hard | New grad | - | - | - |
 | [Maximum Alternating-Index Packet Value](https://trueinterview.io/questions/infosys-maximum-alternating-index-packet-value--e1a3a65f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 9, 2026 | Coding | Medium | New grad | - | - | - |

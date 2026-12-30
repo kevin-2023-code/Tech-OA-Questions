@@ -8,7 +8,6 @@
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
-| [Adobe](../companies/adobe/README.md) | [Integer Map Using a Vector](https://trueinterview.io/questions/adobe-integer-map-using-vector--99a0bbb6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 12, 2021 | Coding | Easy |
 | [Intuit](../companies/intuit/README.md) | [Topological Sorting of a Directed Graph](https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 8, 2021 | Coding | Medium |
 | [Intuit](../companies/intuit/README.md) | [Array Reduction: Possible Final Positions](https://trueinterview.io/questions/intuit-array-reduction-final-positions--b1ab2883?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 29, 2021 | Coding | Hard |
 | [Intuit](../companies/intuit/README.md) | [Friends and Candies](https://trueinterview.io/questions/intuit-friends-and-candies--3a200dfd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 29, 2021 | Coding | Hard |
