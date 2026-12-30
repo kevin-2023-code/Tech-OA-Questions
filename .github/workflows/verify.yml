@@ -17,3 +17,18 @@ jobs:
           python-version: "3.12"
       - name: Unit tests
         run: python3 -m unittest discover -s scripts -p "test_*.py" -v
+      - name: Render a made-up catalog
+        # The command the hourly sync runs, in a copy, so these rows are never
+        # mistaken for the real ones. It replaces every generated file there, and
+        # refuses a page over its byte budget or a link to a file that is not there.
+        run: |
+          cp -r . "$RUNNER_TEMP/render-check"
+          cd "$RUNNER_TEMP/render-check"
+          python3 scripts/sync.py --catalog-file scripts/fixtures/catalog-sample.json --today 2026-10-11
+      - name: Render it again, which must change nothing
+        # A second process on purpose. Python orders a set differently in each one,
+        # so an order nobody fixed shows here and not inside one test run. On main
+        # it would stop the hourly sync.
+        run: |
+          cd "$RUNNER_TEMP/render-check"
+          python3 scripts/sync.py --catalog-file scripts/fixtures/catalog-sample.json --today 2026-10-11 --check
