@@ -52,5 +52,4 @@ Asked at Akuna Capital in another round, or in a round the report does not name,
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
 | [Search in Rotated Sorted Array](https://trueinterview.io/questions/search-in-rotated-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 8, 2022 | Phone screen | Coding | [Expedia](../expedia/README.md) |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 13, 2021 | Onsite | Coding | [Roblox](../roblox/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Vanguard](../vanguard/README.md) |
 | [Number of Islands (LC 200)](https://trueinterview.io/questions/number-of-islands-4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 27, 2020 | Phone screen | Coding | [Visa](../visa/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Amazon](../amazon/README.md) |

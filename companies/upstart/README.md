@@ -4,7 +4,7 @@
 
 [Practice Upstart OA questions on TrueInterview →](https://trueinterview.io/problems/company/upstart?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-23 online assessment questions reported at Upstart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+22 online assessment questions reported at Upstart, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 2
 
@@ -24,7 +24,6 @@
 | [Minimum Absolute Difference](https://trueinterview.io/questions/microsoft-minimum-absolute-difference--bd7a9db6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 26, 2026 | Coding | Easy | Intern | - | - |
 | [Bounding Rectangle of Points](https://trueinterview.io/questions/upstart-bounding-rectangle-of-points?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 11, 2026 | Coding | Easy | New grad | Software Engineer | - |
 | [Increase Exclamation Marks and Replace Periods](https://trueinterview.io/questions/upstart-increase-exclamation-marks-and-replace-periods?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 11, 2026 | Coding | Easy | New grad, Mid | Software Engineer | - |
-| [Quoted Comma Parser](https://trueinterview.io/questions/quoted-comma-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Medium | Mid | Software Engineer | - |
 | [Format Bytes into Human-Readable String (B/KB/MB)](https://trueinterview.io/questions/upstart-format-bytes-into-human-readable-string-b-kb-mb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 28, 2026 | Coding | Easy | Mid | Software Engineer | - |
 | [Find incorrect digit positions in a sum](https://trueinterview.io/questions/solve-five-oa-coding-tasks-find-incorrect-digit-positions-in-a-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 2, 2026 | Coding | Medium | New grad | Software | - |
 | [Find the Wrong Digit Index in a Sum](https://trueinterview.io/questions/upstart-find-wrong-digit-index-in-sum--014cd808?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 2, 2026 | Coding | Easy | Intern, New grad | - | - |

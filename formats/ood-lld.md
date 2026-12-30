@@ -2,14 +2,13 @@
 
 # OOD / LLD OA Questions (2026)
 
-94 OOD / LLD questions reported in online assessments, newest first. Back to [all questions](../README.md).
+93 OOD / LLD questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
-🆕 last 45 days: 7
+🆕 last 45 days: 6
 
 | Company | OA question | Last reported | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- |
 | [Airbnb](../companies/airbnb/README.md) | [Worker Management (Promotion Track), Part 4: Full-Shift Double Pay](https://trueinterview.io/questions/airbnb-worker-management-full-shift-grants--22e8ba7b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 4, 2026 | Hard | New grad |
-| [Goldman Sachs](../companies/goldman-sachs/README.md) | [Implement a HashMap Without Built-in Libraries](https://trueinterview.io/questions/amazon-implement-a-hashmap-without-built-in-libraries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 30, 2026 | Medium | Senior |
 | [Airbnb](../companies/airbnb/README.md), [The Trade Desk](../companies/the-trade-desk/README.md), [Coinbase](../companies/coinbase/README.md), [HubSpot](../companies/hubspot/README.md), [eBay](../companies/ebay/README.md) | [Cloud Storage System (4 Levels)](https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 23, 2026 | Hard | New grad, Mid, Senior |
 | [Airbnb](../companies/airbnb/README.md) | [Recipe Management System](https://trueinterview.io/questions/oa-recipe-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | Medium | New grad |
 | [Airbnb](../companies/airbnb/README.md), [Coinbase](../companies/coinbase/README.md) | [Task Management System with Expiring Assignments and Overdue Tracking](https://trueinterview.io/questions/airbnb-task-management-system-with-expiring-assignments-and-overdue-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | Hard | New grad, Mid, Senior |

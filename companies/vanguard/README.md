@@ -4,7 +4,7 @@
 
 [Practice Vanguard OA questions on TrueInterview →](https://trueinterview.io/problems/company/vanguard?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-11 online assessment questions reported at Vanguard, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+10 online assessment questions reported at Vanguard, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -17,5 +17,4 @@
 | [Minimum Moves Around a Circular Array](https://trueinterview.io/questions/vanguard-minimum-circular-array-moves--bd75dbad?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 10, 2022 | Coding | Easy | Intern | - | - | - |
 | [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 30, 2022 | Coding | Easy | New grad, Mid | Software Engineer | - | - |
 | [Picking Tickets](https://trueinterview.io/questions/vanguard-picking-tickets--181b3faf?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 30, 2022 | Coding | Medium | Intern, New grad | - | - | - |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 19, 2019 | Coding | Easy | New grad, Mid, Senior | Software Engineer | - | [Roblox](../roblox/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md) |
 | [Remove Later Anagrams From a List](https://trueinterview.io/questions/bloomberg-remove-later-anagrams--ba3f05f3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 16, 2019 | Coding | Medium | New grad, Mid, Senior | - | - | - |

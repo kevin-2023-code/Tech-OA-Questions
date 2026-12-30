@@ -2,9 +2,9 @@
 
 # Senior OA Questions (2026)
 
-553 online assessment questions reported at Senior level, newest first. Back to [all questions](../README.md).
+551 online assessment questions reported at Senior level, newest first. Back to [all questions](../README.md).
 
-🆕 last 45 days: 27
+🆕 last 45 days: 26
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
@@ -17,7 +17,6 @@
 | [Databricks](../companies/databricks/README.md) | [Find Optimal Commute](https://trueinterview.io/questions/find-optimal-commute?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 3, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium |
 | [Amazon](../companies/amazon/README.md) | [Task Scheduling](https://trueinterview.io/questions/scale-ai-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium |
-| [Goldman Sachs](../companies/goldman-sachs/README.md) | [Implement a HashMap Without Built-in Libraries](https://trueinterview.io/questions/amazon-implement-a-hashmap-without-built-in-libraries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 30, 2026 | OOD / LLD | Medium |
 | [Google](../companies/google/README.md) | [Minimum Cars to Satisfy Rental Requests + Assignment Records](https://trueinterview.io/questions/google-minimum-cars-to-satisfy-rental-requests-assignment-records?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 30, 2026 | Coding | Medium |
 | [Capital One](../companies/capital-one/README.md), [eBay](../companies/ebay/README.md), [The Trade Desk](../companies/the-trade-desk/README.md) | [Best Square Window by Border Sum and Distinct Border Values](https://trueinterview.io/questions/matrix-frame-max-border-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 24, 2026 | Coding | Medium |
 | [Salesforce](../companies/salesforce/README.md), [Microsoft](../companies/microsoft/README.md) | [Get Minimum Time](https://trueinterview.io/questions/salesforce-get-minimum-time?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 24, 2026 | Coding | Hard |
@@ -147,7 +146,6 @@
 | [Rippling](../companies/rippling/README.md) | [Cyber Beacon Detection](https://trueinterview.io/questions/rippling-cyber-beacon-detection--4578be8f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2026 | Coding | Medium |
 | [Rippling](../companies/rippling/README.md) | [IPv4 Address Classification](https://trueinterview.io/questions/rippling-ipv4-address-classification--ad16a034?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2026 | Coding | Easy |
 | [Rippling](../companies/rippling/README.md) | [TV Shows Produced During a Period](https://trueinterview.io/questions/rippling-tv-shows-produced-during-period--26a7957a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2026 | Coding | Medium |
-| [Roblox](../companies/roblox/README.md), [Amazon](../companies/amazon/README.md), [ByteDance](../companies/bytedance/README.md), [Vanguard](../companies/vanguard/README.md) | [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Easy |
 | [Walmart Labs](../companies/walmart-labs/README.md), [Palantir](../companies/palantir/README.md), [Salesforce](../companies/salesforce/README.md) | [Minimize Path Value](https://trueinterview.io/questions/palantir-minimize-path-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Hard |
 | [Point72](../companies/point72/README.md) | [Coins and Energy](https://trueinterview.io/questions/coins-and-energy?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2026 | Coding | Hard |
 | [Point72](../companies/point72/README.md) | [Count Maximum Borrowing Days](https://trueinterview.io/questions/count-maximum-borrowing-days?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 29, 2026 | Coding | Hard |

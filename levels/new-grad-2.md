@@ -2,13 +2,12 @@
 
 # New grad OA Questions (2026)
 
-1,439 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
+1,438 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
 [← Newer](new-grad.md) · Page 2 of 2
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
-| [Intuit](../companies/intuit/README.md) | [Topological Sorting of a Directed Graph](https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 8, 2021 | Coding | Medium |
 | [Intuit](../companies/intuit/README.md) | [Array Reduction: Possible Final Positions](https://trueinterview.io/questions/intuit-array-reduction-final-positions--b1ab2883?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 29, 2021 | Coding | Hard |
 | [Intuit](../companies/intuit/README.md) | [Friends and Candies](https://trueinterview.io/questions/intuit-friends-and-candies--3a200dfd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 29, 2021 | Coding | Hard |
 | [Intuit](../companies/intuit/README.md) | [Priority Graph: First Arrival Times](https://trueinterview.io/questions/intuit-priority-graph-arrival-times--afe5bc01?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 29, 2021 | Coding | Medium |

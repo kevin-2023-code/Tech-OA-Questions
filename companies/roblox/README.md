@@ -4,7 +4,7 @@
 
 [Practice Roblox OA questions on TrueInterview →](https://trueinterview.io/problems/company/roblox?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-39 online assessment questions reported at Roblox, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+38 online assessment questions reported at Roblox, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -13,7 +13,6 @@
 | [File Chunk Range Tracking](https://trueinterview.io/questions/file-chunks-consecutive-byte-ranges?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 9, 2026 | Coding | Medium | Mid | Software Engineer | CodeSignal | - |
 | [Handle Release Risks and Cross-Team Blockers](https://trueinterview.io/questions/handle-release-risks-and-cross-team-blockers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 30, 2026 | Behavioral | - | Mid, Senior | Software Engineer | - | - |
 | [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 12, 2026 | Coding | Medium | Intern, New grad | Software Engineer | - | [ByteDance](../bytedance/README.md) |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Easy | New grad, Mid, Senior | Software Engineer | - | [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Vanguard](../vanguard/README.md) |
 | [Design Real-time Like Interation System](https://trueinterview.io/questions/design-like-unlike-favorite-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 23, 2026 | System design | Medium | Senior, Staff+ | Software Engineer | - | - |
 | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 9, 2026 | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | - | [IBM](../ibm/README.md), [Ramp](../ramp/README.md), [General Motors](../general-motors/README.md) |
 | [Break a Palindrome](https://trueinterview.io/questions/nvidia-break-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 10, 2026 | Coding | Medium | Intern, New grad | Software Engineer | - | [AT&T](../at-and-t/README.md), [NVIDIA](../nvidia/README.md) |

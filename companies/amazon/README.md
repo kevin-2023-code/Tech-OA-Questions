@@ -4,7 +4,7 @@
 
 [Practice Amazon OA questions on TrueInterview →](https://trueinterview.io/problems/company/amazon?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-140 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+139 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 14
 
@@ -76,7 +76,6 @@
 | [Frequency-Priority Error Code Sort](https://trueinterview.io/questions/frequency-priority-error-code-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 24, 2026 | Coding | Easy | New grad | Software Engineer | HackerRank | - |
 | [Make Power Non-decreasing](https://trueinterview.io/questions/make-power-non-decreasing?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 23, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
 | [Lexicographically Minimal BoxIds via +1/9 Op](https://trueinterview.io/questions/lex-min-box-ids-plus-one-mod-nine?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 22, 2026 | Coding | Hard | Mid | Software Engineer | - | - |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 18, 2026 | Coding | Easy | New grad, Mid, Senior | Software Engineer | - | [Roblox](../roblox/README.md), [ByteDance](../bytedance/README.md), [Vanguard](../vanguard/README.md) |
 | [Design a TTL-Aware LRU Cache Without Full Expiration Scans](https://trueinterview.io/questions/design-a-ttl-aware-lru-cache-without-full-expiration-scans?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 18, 2026 | OOD / LLD | Medium | Mid, Senior | Software Engineer | - | - |
 | [Number of Islands (LC 200)](https://trueinterview.io/questions/number-of-islands-4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 18, 2026 | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | - | [Visa](../visa/README.md), [Goldman Sachs](../goldman-sachs/README.md) |
 | [Warehouse Robots with Threshold](https://trueinterview.io/questions/amazon-warehouse-robots-with-threshold--37af53c3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 17, 2026 | Coding | Hard | Intern | - | HackerRank | - |
@@ -195,7 +194,6 @@ Asked at Amazon in another round, or in a round the report does not name, and in
 | [Implement Scaled Dot-Product Attention](https://trueinterview.io/questions/meta-implement-scaled-dot-product-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 21, 2026 | Phone screen | Coding | [Meshy](../meshy/README.md) |
 | [Merge Two Sorted Arrays In-Place](https://trueinterview.io/questions/merge-sorted-arrays-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 7, 2026 | Phone screen, Onsite | Coding | [Atlassian](../atlassian/README.md) |
 | [Maximal Square (LeetCode 221)](https://trueinterview.io/questions/maximal-square?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 30, 2026 | - | Coding | [OpenAI](../openai/README.md) |
-| [Implement a HashMap Without Built-in Libraries](https://trueinterview.io/questions/amazon-implement-a-hashmap-without-built-in-libraries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 4, 2026 | - | OOD / LLD | [Goldman Sachs](../goldman-sachs/README.md) |
 | [Rotate a Matrix by 90 Degrees In Place](https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 28, 2026 | Onsite | Coding | [Cisco](../cisco/README.md) |
 | [Merge Two Sorted Lists](https://trueinterview.io/questions/merge-two-sorted-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 21, 2026 | - | Coding | [Disney](../disney/README.md) |
 | [Merge K Sorted Lists (incl. K = 3)](https://trueinterview.io/questions/merge-k-sorted-lists-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 14, 2026 | - | Coding | [Disney](../disney/README.md) |

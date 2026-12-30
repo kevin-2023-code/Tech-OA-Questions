@@ -2,7 +2,7 @@
 
 # Coding OA Questions (2026)
 
-1,917 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
+1,915 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 4 · 🆕 last 45 days: 95
 
@@ -605,7 +605,6 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [Rippling](../companies/rippling/README.md) | [TV Shows Produced During a Period](https://trueinterview.io/questions/rippling-tv-shows-produced-during-period--26a7957a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2026 | Medium | New grad, Mid, Senior |
 | [Texas Instruments](../companies/texas-instruments/README.md) | [Concatenate Non-Alphabetic Character Positions](https://trueinterview.io/questions/texas-instruments-nonalphabetic-index-concatenation--bcc7406d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2026 | Easy | New grad |
 | [Texas Instruments](../companies/texas-instruments/README.md) | [Maximum Weighted Sum After Left Rotations](https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2026 | Medium | New grad |
-| [Roblox](../companies/roblox/README.md), [Amazon](../companies/amazon/README.md), [ByteDance](../companies/bytedance/README.md), [Vanguard](../companies/vanguard/README.md) | [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Easy | New grad, Mid, Senior |
 | [Salesforce](../companies/salesforce/README.md), [Snowflake](../companies/snowflake/README.md), [Rubrik](../companies/rubrik/README.md) | [Horizontal Pod Autoscaler](https://trueinterview.io/questions/snowflake-find-pod-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Medium | Intern, New grad |
 | [Walmart Labs](../companies/walmart-labs/README.md), [Palantir](../companies/palantir/README.md), [Salesforce](../companies/salesforce/README.md) | [Minimize Path Value](https://trueinterview.io/questions/palantir-minimize-path-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Hard | Mid, Senior |
 | [Salesforce](../companies/salesforce/README.md) | [Minimum Removals to Balance Array](https://trueinterview.io/questions/salesforce-minimum-removals-to-balance-array--fb1c2ddd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Hard | Mid |
@@ -721,7 +720,6 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [Luma AI](../companies/luma-ai/README.md) | [Impute Missing Values and Normalize Columns](https://trueinterview.io/questions/luma-ai-impute-and-normalize-columns--dc85e2b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Easy | New grad, Mid, Senior |
 | [eBay](../companies/ebay/README.md) | [Match Cyclic Shift to Descending Sequence](https://trueinterview.io/questions/match-cyclic-shift-to-descending-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Easy | Intern, New grad |
 | [eBay](../companies/ebay/README.md) | [Obstacle Placement and Block Check](https://trueinterview.io/questions/obstacle-placement-and-block-check?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Hard | New grad, Mid, Senior |
-| [Upstart](../companies/upstart/README.md) | [Quoted Comma Parser](https://trueinterview.io/questions/quoted-comma-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Medium | Mid |
 | [Luma AI](../companies/luma-ai/README.md) | [Rotate a Flat Image Clockwise](https://trueinterview.io/questions/google-rotate-flat-image-clockwise--8f1c2288?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Easy | New grad, Mid, Senior |
 | [Luma AI](../companies/luma-ai/README.md) | [Triangle Flags from Adjacent Elements](https://trueinterview.io/questions/luma-ai-adjacent-triangle-flags--731aeb44?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Easy | New grad, Mid, Senior |
 | [Roblox](../companies/roblox/README.md), [AT&T](../companies/at-and-t/README.md), [NVIDIA](../companies/nvidia/README.md) | [Break a Palindrome](https://trueinterview.io/questions/nvidia-break-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 10, 2026 | Medium | Intern, New grad |
@@ -1284,5 +1282,7 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [Odoo](../companies/odoo/README.md) | [Compare Character Arrays with Backspaces](https://trueinterview.io/questions/odoo-compare-character-arrays-with-backspaces--3b9126b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Easy | New grad |
 | [Odoo](../companies/odoo/README.md) | [Evaluate a Python Integer Expression](https://trueinterview.io/questions/odoo-evaluate-python-integer-expression--9c399bc2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Hard | New grad |
 | [ZipRecruiter](../companies/ziprecruiter/README.md) | [Filtered Even- Minus Odd-Index Sums](https://trueinterview.io/questions/ziprecruiter-filtered-parity-sum-difference--23ef74f8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Easy | New grad |
+| [LinkedIn](../companies/linkedin/README.md) | [Find the Substring](https://trueinterview.io/questions/linkedin-find-the-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Medium | Intern |
+| [BNP Paribas](../companies/bnp-paribas/README.md) | [Good Binary Strings](https://trueinterview.io/questions/bnp-largest-good--f605364f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 17, 2024 | Hard | Intern, New grad |
 
 Page 1 of 2 · [Older →](coding-2.md)

@@ -2,7 +2,7 @@
 
 # Mid OA Questions (2026)
 
-988 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
+986 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
 
 🆕 last 45 days: 55
 
@@ -317,7 +317,6 @@
 | [Rippling](../companies/rippling/README.md) | [Cyber Beacon Detection](https://trueinterview.io/questions/rippling-cyber-beacon-detection--4578be8f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2026 | Coding | Medium |
 | [Rippling](../companies/rippling/README.md) | [IPv4 Address Classification](https://trueinterview.io/questions/rippling-ipv4-address-classification--ad16a034?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2026 | Coding | Easy |
 | [Rippling](../companies/rippling/README.md) | [TV Shows Produced During a Period](https://trueinterview.io/questions/rippling-tv-shows-produced-during-period--26a7957a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2, 2026 | Coding | Medium |
-| [Roblox](../companies/roblox/README.md), [Amazon](../companies/amazon/README.md), [ByteDance](../companies/bytedance/README.md), [Vanguard](../companies/vanguard/README.md) | [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Easy |
 | [Walmart Labs](../companies/walmart-labs/README.md), [Palantir](../companies/palantir/README.md), [Salesforce](../companies/salesforce/README.md) | [Minimize Path Value](https://trueinterview.io/questions/palantir-minimize-path-value?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Hard |
 | [Salesforce](../companies/salesforce/README.md) | [Minimum Removals to Balance Array](https://trueinterview.io/questions/salesforce-minimum-removals-to-balance-array--fb1c2ddd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Hard |
 | [Amazon](../companies/amazon/README.md) | [Minimum Robot and Human Fulfillment Time](https://trueinterview.io/questions/amazon-minimum-robot-human-fulfillment-time--73e097fb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 31, 2026 | Coding | Hard |
@@ -391,7 +390,6 @@
 | [eBay](../companies/ebay/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Fit Saved Rectangles in a Box](https://trueinterview.io/questions/fit-saved-rectangles-in-a-box?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Medium |
 | [Luma AI](../companies/luma-ai/README.md) | [Impute Missing Values and Normalize Columns](https://trueinterview.io/questions/luma-ai-impute-and-normalize-columns--dc85e2b8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Easy |
 | [eBay](../companies/ebay/README.md) | [Obstacle Placement and Block Check](https://trueinterview.io/questions/obstacle-placement-and-block-check?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Hard |
-| [Upstart](../companies/upstart/README.md) | [Quoted Comma Parser](https://trueinterview.io/questions/quoted-comma-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Medium |
 | [Luma AI](../companies/luma-ai/README.md) | [Rotate a Flat Image Clockwise](https://trueinterview.io/questions/google-rotate-flat-image-clockwise--8f1c2288?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Easy |
 | [Luma AI](../companies/luma-ai/README.md) | [Triangle Flags from Adjacent Elements](https://trueinterview.io/questions/luma-ai-adjacent-triangle-flags--731aeb44?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 12, 2026 | Coding | Easy |
 | [Uber](../companies/uber/README.md) | [Construct Quad Tree](https://trueinterview.io/questions/construct-quad-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 6, 2026 | Coding | Medium |

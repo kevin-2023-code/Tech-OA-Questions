@@ -4,14 +4,13 @@
 
 [Practice Goldman Sachs OA questions on TrueInterview →](https://trueinterview.io/problems/company/goldman-sachs?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-38 online assessment questions reported at Goldman Sachs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+37 online assessment questions reported at Goldman Sachs, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 2
+🆕 last 45 days: 1
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Debug Recurring Payments in a Django Wallet App](https://trueinterview.io/questions/debug-recurring-payments-in-a-django-wallet-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 2026 | AI coding | Medium | Intern, New grad | Backend Engineer | - | [Amazon](../amazon/README.md) |
-| [Implement a HashMap Without Built-in Libraries](https://trueinterview.io/questions/amazon-implement-a-hashmap-without-built-in-libraries?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 30, 2026 | OOD / LLD | Medium | Senior | Software Engineer | - | - |
 | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 11, 2026 | Coding | Hard | Intern, New grad | - | HackerRank | - |
 | [Count Redundant File Backups](https://trueinterview.io/questions/goldman-sachs-count-redundant-file-backups--a34b5831?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 14, 2026 | Coding | Medium | Intern | - | - | - |
 | [Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes](https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 14, 2026 | Coding | Medium | Intern, New grad | Software Engineer | HackerRank | [Chubb](../chubb/README.md) |
@@ -68,7 +67,6 @@ Asked at Goldman Sachs in another round, or in a round the report does not name,
 | [Longest Substring with At Most K Distinct Characters](https://trueinterview.io/questions/longest-substring-k-distinct?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 10, 2026 | Onsite | Coding | [Microsoft](../microsoft/README.md), [Airbnb](../airbnb/README.md) |
 | [Longest Substring Without Repeating Characters II](https://trueinterview.io/questions/longest-substring-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 10, 2026 | Phone screen, Onsite | Coding | [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md) |
 | [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 7, 2026 | Onsite | Coding | [Gecko Robotics](../gecko-robotics/README.md), [Intuit](../intuit/README.md) |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 5, 2026 | Onsite | Coding | [Roblox](../roblox/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Vanguard](../vanguard/README.md) |
 | [Merge K Sorted Lists (incl. K = 3)](https://trueinterview.io/questions/merge-k-sorted-lists-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 9, 2025 | Phone screen, Onsite | Coding | [Disney](../disney/README.md) |
 | [String Compression III](https://trueinterview.io/questions/string-compression-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 6, 2025 | Phone screen, Onsite | Coding | [Salesforce](../salesforce/README.md) |
 | [Get Final String](https://trueinterview.io/questions/ibm-get-final-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jun 2025 | - | Coding | [IBM](../ibm/README.md), [JPMorgan](../jpmorgan/README.md) |

@@ -12,7 +12,6 @@ Asked at London Stock Exchange in another round, or in a round the report does n
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Apr 2, 2020 | Onsite | Coding | [Roblox](../roblox/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Vanguard](../vanguard/README.md) |
 | [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 19, 2020 | Phone screen | Coding | [Atlassian](../atlassian/README.md), [BlackRock](../blackrock/README.md) |
 | [Palindrome Partitioning](https://trueinterview.io/questions/london-stock-exchange-palindrome-partitioning--ee510ed8?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 19, 2020 | Phone screen | Coding | [Expedia](../expedia/README.md) |
 | [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 19, 2020 | Phone screen | Coding | [Vanguard](../vanguard/README.md), [Capital One](../capital-one/README.md) |

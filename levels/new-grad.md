@@ -2,7 +2,7 @@
 
 # New grad OA Questions (2026)
 
-1,439 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
+1,438 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
 🔥 last 14 days: 3 · 🆕 last 45 days: 72
 
@@ -495,7 +495,6 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Wolverine Trading](../companies/wolverine-trading/README.md) | [Longest Cumulative Kitchen Delivery Time](https://trueinterview.io/questions/wolverine-trading-longest-kitchen-delivery-time--b25767d7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2026 | SQL | Medium |
 | [Texas Instruments](../companies/texas-instruments/README.md) | [Maximum Weighted Sum After Left Rotations](https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2026 | Coding | Medium |
 | [Wolverine Trading](../companies/wolverine-trading/README.md) | [Trade and Hedge Totals by Symbol](https://trueinterview.io/questions/wolverine-trading-symbol-trade-hedge-summary--f058e48e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 1, 2026 | SQL | Medium |
-| [Roblox](../companies/roblox/README.md), [Amazon](../companies/amazon/README.md), [ByteDance](../companies/bytedance/README.md), [Vanguard](../companies/vanguard/README.md) | [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Easy |
 | [Salesforce](../companies/salesforce/README.md), [Snowflake](../companies/snowflake/README.md), [Rubrik](../companies/rubrik/README.md) | [Horizontal Pod Autoscaler](https://trueinterview.io/questions/snowflake-find-pod-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | Coding | Medium |
 | [Anthropic](../companies/anthropic/README.md), [Ramp](../companies/ramp/README.md) | [Task Management System II](https://trueinterview.io/questions/oa-task-management-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Aug 2026 | OOD / LLD | Medium |
 | [Microsoft](../companies/microsoft/README.md) | [Maximum XOR Product](https://trueinterview.io/questions/microsoft-maximum-xor-product?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jul 31, 2026 | Coding | Medium |
@@ -1315,5 +1314,6 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Expedia](../companies/expedia/README.md) | [Minimum Labels after Removing Boxes](https://trueinterview.io/questions/expedia-minimum-distinct-labels--5c5bbffd?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 18, 2021 | Coding | Medium |
 | [Expedia](../companies/expedia/README.md), [Roblox](../companies/roblox/README.md) | [Run-Length Encode Consecutive Letter Runs](https://trueinterview.io/questions/morgan-stanley-run-length-encoding--0667baa4?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 18, 2021 | Coding | Easy |
 | [Adobe](../companies/adobe/README.md) | [Integer Map Using a Vector](https://trueinterview.io/questions/adobe-integer-map-using-vector--99a0bbb6?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 12, 2021 | Coding | Easy |
+| [Intuit](../companies/intuit/README.md) | [Topological Sorting of a Directed Graph](https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | May 8, 2021 | Coding | Medium |
 
 Page 1 of 2 · [Older →](new-grad-2.md)

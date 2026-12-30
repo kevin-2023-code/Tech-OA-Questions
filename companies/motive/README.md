@@ -12,7 +12,6 @@ Asked at Motive in another round, or in a round the report does not name, and in
 
 | Question | Last reported | Round | Format | OA reported at |
 | :-- | :-- | :-- | :-- | :-- |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 15, 2026 | Phone screen, Onsite | Coding | [Roblox](../roblox/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Vanguard](../vanguard/README.md) |
 | [Maximum Weighted Sum After Left Rotations](https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 15, 2026 | Onsite | Coding | [Texas Instruments](../texas-instruments/README.md) |
 | [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 23, 2025 | Onsite | Coding | [FlexTrade](../flextrade/README.md), [Expedia](../expedia/README.md) |
 | [Validate IP Address](https://trueinterview.io/questions/motive-validate-ip-address--8290b844?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Dec 19, 2025 | Onsite | Coding | [Postman](../postman/README.md), [Visa](../visa/README.md) |

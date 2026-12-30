@@ -4,7 +4,7 @@
 
 [Practice ByteDance OA questions on TrueInterview →](https://trueinterview.io/problems/company/bytedance?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions)
 
-51 online assessment questions reported at ByteDance, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
+50 online assessment questions reported at ByteDance, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
 🆕 last 45 days: 1
 
@@ -32,7 +32,6 @@
 | [Sawtooth (Alternating Parity) Subarray Count](https://trueinterview.io/questions/sawtooth-subarray-count?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 17, 2026 | Coding | Medium | New grad, Mid | Software Engineer | CodeSignal | [Hudson River Trading](../hudson-river-trading/README.md), [Capital One](../capital-one/README.md), [Visa](../visa/README.md) |
 | [Walking with Boost Stations (Greedy Simulation)](https://trueinterview.io/questions/bytedance-walking-with-boost-stations-greedy-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 10, 2026 | Coding | Medium | Mid | Software Engineer | - | - |
 | [Case-insensitive adjacent differences](https://trueinterview.io/questions/implement-several-oa-simulation-problems-case-insensitive-adjacent-differences?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Mar 5, 2026 | Coding | Easy | Intern, New grad, Mid | Data & AI | - | - |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Feb 11, 2026 | Coding | Easy | New grad, Mid, Senior | Software Engineer | - | [Roblox](../roblox/README.md), [Amazon](../amazon/README.md), [Vanguard](../vanguard/README.md) |
 | [Bagging from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-bagging-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Coding | Easy | New grad | Machine Learning Engineer | - | - |
 | [Local maximum on a 1-D stream](https://trueinterview.io/questions/codesignal-ml-rs-oa-local-maximum-on-a-1-d-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Coding | Medium | Intern, New grad, Mid | Software Engineer | - | - |
 | [ML Multiple-Choice + Coding OA (Confusion Matrix, Tree Impurity, GBM vs RF)](https://trueinterview.io/questions/codesignal-ml-rs-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Jan 4, 2026 | Coding | Hard | New grad | Machine Learning Engineer | CodeSignal | - |
