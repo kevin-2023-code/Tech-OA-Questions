@@ -140,11 +140,17 @@ def csv_row(q: Question, today: date) -> list[str]:
     return ["; ".join(r[key]) if isinstance(r[key], list) else r[key] for key in FIELDS]
 
 
+def csv_cell(value: object) -> object:
+    """A spreadsheet runs a cell that starts like a formula, and a title is whatever somebody
+    reported, so such a cell starts with an apostrophe: it is then text."""
+    return f"'{value}" if isinstance(value, str) and value[:1] in ("=", "+", "-", "@", "\t", "\r") else value
+
+
 def to_csv(header: tuple[str, ...], rows: list[list[str]]) -> str:
     buffer = io.StringIO()
     writer = csv.writer(buffer, lineterminator="\n")
     writer.writerow(header)
-    writer.writerows(rows)
+    writer.writerows([csv_cell(value) for value in row] for row in rows)
     return buffer.getvalue()
 
 

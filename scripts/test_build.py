@@ -158,6 +158,10 @@ class CompanyFiles(unittest.TestCase):
         self.assertEqual(rows[0], ["Title", "Format", "Platform", "Difficulty", "Level", "Role", "Last Reported", "Link"])
         self.assertEqual(rows[1], ["Order Book", "Coding", "HackerRank", "Hard", "Senior", "Quantitative Finance", "2026-10-01", "https://trueinterview.io/questions/order-book"])
 
+    def test_a_cell_that_starts_like_a_formula_is_text(self):
+        self.assertEqual(rows_of(build.to_csv(("Title",), [['=HYPERLINK("https://example.com")'], ["+1"], ["Two Sum"], [""]])),
+                         [["Title"], ['\'=HYPERLINK("https://example.com")'], ["'+1"], ["Two Sum"], [""]])
+
     def test_newest_first_in_table_and_csv(self):
         files = render()
         titles = [row[0] for row in rows_of(files["companies/amazon/oa.csv"])[1:]]
