@@ -6,7 +6,7 @@
 
 74 online assessment questions reported at Capital One, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 8
+🆕 last 45 days: 7
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -17,7 +17,7 @@
 | [Count Pairs Matchable by One Digit Swap](https://trueinterview.io/questions/capital-one-count-pairs-matchable-by-one-digit-swap?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 22, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
 | [Earliest K-Minute Meeting Start from Text Schedules with Inclusive Busy Times](https://trueinterview.io/questions/earliest-k-minute-meeting-start-from-text-schedules-with-inclusive-busy-times?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | Coding | Medium | New grad | Software Engineer | - | [Visa](../visa/README.md) |
 | [Find the Branch with the Most Files](https://trueinterview.io/questions/capital-one-find-the-branch-with-the-most-files?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | Coding | Easy | Staff+ | Software Engineer | - | - |
-| [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Medium | New grad | Software Engineer | - | [Hudson River Trading](../hudson-river-trading/README.md) |
+| [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Medium | New grad | Software Engineer | - | [Hudson River Trading](../hudson-river-trading/README.md) |
 | [Number of Subarrays That Match a Pattern I](https://trueinterview.io/questions/capital-one-number-of-subarrays-that-match-a-pattern-i?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 20, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
 | [Count Three-Digit Numbers With All-Distinct Digits in a Range](https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 16, 2026 | Coding | Easy | Intern, New grad | Software Engineer | - | [ZipRecruiter](../ziprecruiter/README.md) |
 | [Count Equal-Difference Triples After Each Add or Remove-All Operation](https://trueinterview.io/questions/count-equal-difference-triples-after-each-add-or-remove-all-operation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 14, 2026 | Coding | Hard | Mid, Senior | Software Engineer | - | [SIG](../sig/README.md) |

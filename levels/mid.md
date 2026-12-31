@@ -4,7 +4,7 @@
 
 986 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
 
-🆕 last 45 days: 55
+🆕 last 45 days: 52
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
@@ -60,9 +60,9 @@
 | [Stripe](../companies/stripe/README.md) | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Medium |
 | [Infosys](../companies/infosys/README.md) | [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Medium |
 | [Infosys](../companies/infosys/README.md) | [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Hard |
-| [AuxoAI](../companies/auxoai/README.md) | [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Medium |
-| [AuxoAI](../companies/auxoai/README.md) | [Largest Consistent Visiting Group](https://trueinterview.io/questions/auxoai-largest-consistent-visiting-group--901d361d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Hard |
-| [AuxoAI](../companies/auxoai/README.md) | [Sliding Window Median](https://trueinterview.io/questions/auxoai-sliding-window-median--9dc1b4bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Hard |
+| [AuxoAI](../companies/auxoai/README.md) | [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Medium |
+| [AuxoAI](../companies/auxoai/README.md) | [Largest Consistent Visiting Group](https://trueinterview.io/questions/auxoai-largest-consistent-visiting-group--901d361d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Hard |
+| [AuxoAI](../companies/auxoai/README.md) | [Sliding Window Median](https://trueinterview.io/questions/auxoai-sliding-window-median--9dc1b4bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Hard |
 | [SIG](../companies/sig/README.md) | [Catch Fish with Reusable Baits](https://trueinterview.io/questions/susquehanna-catch-fish-with-reusable-baits--e020847f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium |
 | [Infosys](../companies/infosys/README.md) | [Cherry Pickup](https://trueinterview.io/questions/infosys-cherry-pickup--dd35dd01?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Hard |
 | [Visa](../companies/visa/README.md) | [Count Prime Values in Subtrees](https://trueinterview.io/questions/visa-count-prime-values-in-subtrees--a34a2556?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium |

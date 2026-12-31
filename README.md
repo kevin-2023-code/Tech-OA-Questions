@@ -4,7 +4,7 @@
 
 Online assessment (OA) questions reported at tech companies, with the date each was last reported. One row per question, with every company that asked it.
 
-**2,211 OA questions from 259 companies. Updated Dec 30, 2026.**
+**2,211 OA questions from 259 companies. Updated Dec 31, 2026.**
 
 **Company:** [Amazon](companies/amazon/README.md) 139 · [Intuit](companies/intuit/README.md) 94 · [ZipRecruiter](companies/ziprecruiter/README.md) 91 · [Capital One](companies/capital-one/README.md) 74 · [IBM](companies/ibm/README.md) 69 · [Microsoft](companies/microsoft/README.md) 67 · [Visa](companies/visa/README.md) 66 · [Google](companies/google/README.md) 54 · [JPMorgan](companies/jpmorgan/README.md) 52 · [ByteDance](companies/bytedance/README.md) 50 · [Salesforce](companies/salesforce/README.md) 48 · [Expedia](companies/expedia/README.md) 47 · [Adobe](companies/adobe/README.md) 43 · [Atlassian](companies/atlassian/README.md) 42 · [Stripe](companies/stripe/README.md) 41
 
@@ -29,7 +29,7 @@ Phone screen, onsite and take-home questions are in [Tech-Interview-Questions](h
 
 A date without a day means only the month is known. `-` means no date is known.
 
-🔥 last 14 days: 4 · 🆕 last 45 days: 112
+🔥 last 14 days: 4 · 🆕 last 45 days: 108
 
 Page 1 of 2 · [Older →](questions/page-2.md)
 
@@ -143,10 +143,10 @@ Page 1 of 2 · [Older →](questions/page-2.md)
 | [Infosys](companies/infosys/README.md) | [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Mid, Senior |
 | [Infosys](companies/infosys/README.md) | [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | New grad, Mid, Senior |
 | [Infosys](companies/infosys/README.md), [AuxoAI](companies/auxoai/README.md), [LinkedIn](companies/linkedin/README.md) | [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Senior |
-| [Capital One](companies/capital-one/README.md), [Hudson River Trading](companies/hudson-river-trading/README.md) | [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | New grad |
-| [AuxoAI](companies/auxoai/README.md) | [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | New grad, Mid, Senior |
-| [AuxoAI](companies/auxoai/README.md) | [Largest Consistent Visiting Group](https://trueinterview.io/questions/auxoai-largest-consistent-visiting-group--901d361d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Mid, Senior |
-| [AuxoAI](companies/auxoai/README.md) | [Sliding Window Median](https://trueinterview.io/questions/auxoai-sliding-window-median--9dc1b4bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Mid, Senior |
+| [Capital One](companies/capital-one/README.md), [Hudson River Trading](companies/hudson-river-trading/README.md) | [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | New grad |
+| [AuxoAI](companies/auxoai/README.md) | [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | New grad, Mid, Senior |
+| [AuxoAI](companies/auxoai/README.md) | [Largest Consistent Visiting Group](https://trueinterview.io/questions/auxoai-largest-consistent-visiting-group--901d361d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Mid, Senior |
+| [AuxoAI](companies/auxoai/README.md) | [Sliding Window Median](https://trueinterview.io/questions/auxoai-sliding-window-median--9dc1b4bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Mid, Senior |
 | [SIG](companies/sig/README.md) | [Catch Fish with Reusable Baits](https://trueinterview.io/questions/susquehanna-catch-fish-with-reusable-baits--e020847f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | New grad, Mid |
 | [Infosys](companies/infosys/README.md) | [Cherry Pickup](https://trueinterview.io/questions/infosys-cherry-pickup--dd35dd01?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Mid, Senior |
 | [Visa](companies/visa/README.md) | [Count Prime Values in Subtrees](https://trueinterview.io/questions/visa-count-prime-values-in-subtrees--a34a2556?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | New grad, Mid |

@@ -4,7 +4,7 @@
 
 1,438 online assessment questions reported at New grad level, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 3 · 🆕 last 45 days: 72
+🔥 last 14 days: 3 · 🆕 last 45 days: 70
 
 Page 1 of 2 · [Older →](new-grad-2.md)
 
@@ -80,8 +80,8 @@ Page 1 of 2 · [Older →](new-grad-2.md)
 | [Ramp](../companies/ramp/README.md) | [Count Mentions in Chat Messages](https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | Easy |
 | [Microsoft](../companies/microsoft/README.md) | [Most Visited Position on a Sprint Track](https://trueinterview.io/questions/microsoft-most-visited-position-on-a-sprint-track?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | Medium |
 | [Infosys](../companies/infosys/README.md) | [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Hard |
-| [Capital One](../companies/capital-one/README.md), [Hudson River Trading](../companies/hudson-river-trading/README.md) | [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Medium |
-| [AuxoAI](../companies/auxoai/README.md) | [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 15, 2026 | Coding | Medium |
+| [Capital One](../companies/capital-one/README.md), [Hudson River Trading](../companies/hudson-river-trading/README.md) | [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Medium |
+| [AuxoAI](../companies/auxoai/README.md) | [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Medium |
 | [SIG](../companies/sig/README.md) | [Catch Fish with Reusable Baits](https://trueinterview.io/questions/susquehanna-catch-fish-with-reusable-baits--e020847f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium |
 | [Visa](../companies/visa/README.md) | [Count Prime Values in Subtrees](https://trueinterview.io/questions/visa-count-prime-values-in-subtrees--a34a2556?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium |
 | [Infosys](../companies/infosys/README.md) | [Lexicographically Smallest Grid Path with One Letter Change](https://trueinterview.io/questions/infosys-lexicographically-smallest-grid-path-one-change--8a0cf76a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium |
