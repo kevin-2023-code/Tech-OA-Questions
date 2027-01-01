@@ -4,7 +4,7 @@
 
 551 online assessment questions reported at Senior level, newest first. Back to [all questions](../README.md).
 
-🆕 last 45 days: 23
+🆕 last 45 days: 19
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
@@ -27,10 +27,10 @@
 | [Walmart Labs](../companies/walmart-labs/README.md) | [AI-Assisted Full-Stack Project Debugging](https://trueinterview.io/questions/ai-assisted-fullstack-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 21, 2026 | AI coding | Hard |
 | [Airbnb](../companies/airbnb/README.md), [Coinbase](../companies/coinbase/README.md) | [Task Management System with Expiring Assignments and Overdue Tracking](https://trueinterview.io/questions/airbnb-task-management-system-with-expiring-assignments-and-overdue-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | OOD / LLD | Hard |
 | [Meta](../companies/meta/README.md) | [Bank Accounts with Balance History](https://trueinterview.io/questions/meta-bank-accounts-with-balance-history--4420a445?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | OOD / LLD | Medium |
-| [Stripe](../companies/stripe/README.md) | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Medium |
-| [Infosys](../companies/infosys/README.md) | [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Medium |
-| [Infosys](../companies/infosys/README.md) | [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Hard |
-| [Infosys](../companies/infosys/README.md), [AuxoAI](../companies/auxoai/README.md), [LinkedIn](../companies/linkedin/README.md) | [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Medium |
+| [Stripe](../companies/stripe/README.md) | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Medium |
+| [Infosys](../companies/infosys/README.md) | [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Medium |
+| [Infosys](../companies/infosys/README.md) | [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Hard |
+| [Infosys](../companies/infosys/README.md), [AuxoAI](../companies/auxoai/README.md), [LinkedIn](../companies/linkedin/README.md) | [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Medium |
 | [AuxoAI](../companies/auxoai/README.md) | [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Medium |
 | [AuxoAI](../companies/auxoai/README.md) | [Largest Consistent Visiting Group](https://trueinterview.io/questions/auxoai-largest-consistent-visiting-group--901d361d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Hard |
 | [AuxoAI](../companies/auxoai/README.md) | [Sliding Window Median](https://trueinterview.io/questions/auxoai-sliding-window-median--9dc1b4bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Hard |

@@ -6,7 +6,7 @@
 
 41 online assessment questions reported at Stripe, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 9
+🆕 last 45 days: 8
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -18,7 +18,7 @@
 | [Card Range Obfuscation Part1](https://trueinterview.io/questions/stripe-card-range-obfuscation-part1?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 4, 2026 | Coding | Medium | New grad | Software Engineer | - | - |
 | [Request Routing System](https://trueinterview.io/questions/request-routing-system?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 30, 2026 | Coding | Medium | New grad, Mid | Software Engineer | HackerRank | - |
 | [Maximum Game Score with Fixed Forward Jumps](https://trueinterview.io/questions/stripe-maximum-game-score-fixed-jumps--a9d6cccc?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | Coding | Medium | New grad | - | - | [JPMorgan](../jpmorgan/README.md) |
-| [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Medium | Mid, Senior | Backend Engineer | HackerRank | - |
+| [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Medium | Mid, Senior | Backend Engineer | HackerRank | - |
 | [Transaction Logs — Trigger / Resolve](https://trueinterview.io/questions/transaction-logs-trigger-resolve?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 2, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | HackerRank | - |
 | [Evolving Merchant Clusters and Persistent Pins](https://trueinterview.io/questions/stripe-evolving-merchant-clusters--221cb82e?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 15, 2026 | Coding | Hard | Intern, New grad | - | - | - |
 | [Business Account Data Verification](https://trueinterview.io/questions/business-account-data-verification?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 4, 2026 | Coding | Medium | New grad, Mid, Senior | Software Engineer | - | - |

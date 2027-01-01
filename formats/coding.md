@@ -4,7 +4,7 @@
 
 1,915 Coding questions reported in online assessments, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 4 · 🆕 last 45 days: 91
+🔥 last 14 days: 3 · 🆕 last 45 days: 87
 
 Page 1 of 2 · [Older →](coding-2.md)
 
@@ -13,7 +13,7 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [IBM](../companies/ibm/README.md) | [Count Pythagorean Distance Triples in a Tree](https://trueinterview.io/questions/ibm-count-pythagorean-distance-triples-in-a-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Medium | New grad |
 | [Barclays](../companies/barclays/README.md) | [Find a String Within One Mismatch of All](https://trueinterview.io/questions/barclays-string-within-one-mismatch-of-all--a6942b33?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Medium | Intern |
 | [Infosys](../companies/infosys/README.md) | [Maximum Purchases with a Cooler-Bag Fee](https://trueinterview.io/questions/infosys-maximize-purchases-cooler-bag--d6eefe91?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Medium | New grad |
-| [Microsoft](../companies/microsoft/README.md), [Citadel](../companies/citadel/README.md) | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 17, 2026 | Medium | New grad |
+| [Microsoft](../companies/microsoft/README.md), [Citadel](../companies/citadel/README.md) | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 17, 2026 | Medium | New grad |
 | [Google](../companies/google/README.md) | [Email Checksum + Verification-String Lookup](https://trueinterview.io/questions/oa-email-checksum-verification-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 15, 2026 | Easy | Intern, New grad |
 | [Amazon](../companies/amazon/README.md) | [Lexicographically Largest Identifier](https://trueinterview.io/questions/amazon-lexicographically-largest-identifier?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 15, 2026 | Hard | Mid |
 | [WeRide](../companies/weride/README.md) | [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 15, 2026 | Hard | Mid, Senior |
@@ -97,10 +97,10 @@ Page 1 of 2 · [Older →](coding-2.md)
 | [Ramp](../companies/ramp/README.md) | [Count Mentions in Chat Messages](https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Easy | New grad |
 | [Amazon](../companies/amazon/README.md) | [Minimum Cost of Left and Right Propagation](https://trueinterview.io/questions/amazon-minimum-left-right-propagation-cost--a96d16fa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Medium | Intern |
 | [Microsoft](../companies/microsoft/README.md) | [Most Visited Position on a Sprint Track](https://trueinterview.io/questions/microsoft-most-visited-position-on-a-sprint-track?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Medium | New grad |
-| [Stripe](../companies/stripe/README.md) | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Medium | Mid, Senior |
-| [Infosys](../companies/infosys/README.md) | [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Medium | Mid, Senior |
-| [Infosys](../companies/infosys/README.md) | [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Hard | New grad, Mid, Senior |
-| [Infosys](../companies/infosys/README.md), [AuxoAI](../companies/auxoai/README.md), [LinkedIn](../companies/linkedin/README.md) | [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Medium | Senior |
+| [Stripe](../companies/stripe/README.md) | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Medium | Mid, Senior |
+| [Infosys](../companies/infosys/README.md) | [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Medium | Mid, Senior |
+| [Infosys](../companies/infosys/README.md) | [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Hard | New grad, Mid, Senior |
+| [Infosys](../companies/infosys/README.md), [AuxoAI](../companies/auxoai/README.md), [LinkedIn](../companies/linkedin/README.md) | [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Medium | Senior |
 | [Capital One](../companies/capital-one/README.md), [Hudson River Trading](../companies/hudson-river-trading/README.md) | [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Medium | New grad |
 | [AuxoAI](../companies/auxoai/README.md) | [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Medium | New grad, Mid, Senior |
 | [AuxoAI](../companies/auxoai/README.md) | [Largest Consistent Visiting Group](https://trueinterview.io/questions/auxoai-largest-consistent-visiting-group--901d361d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Hard | Mid, Senior |

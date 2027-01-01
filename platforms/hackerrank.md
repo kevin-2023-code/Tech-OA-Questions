@@ -4,12 +4,12 @@
 
 381 online assessment questions reported on HackerRank, newest first. Back to [all questions](../README.md).
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 29
+🔥 last 14 days: 1 · 🆕 last 45 days: 28
 
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
 | [IBM](../companies/ibm/README.md) | [Count Pythagorean Distance Triples in a Tree](https://trueinterview.io/questions/ibm-count-pythagorean-distance-triples-in-a-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Coding | New grad |
-| [Microsoft](../companies/microsoft/README.md), [Citadel](../companies/citadel/README.md) | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 17, 2026 | Coding | New grad |
+| [Microsoft](../companies/microsoft/README.md), [Citadel](../companies/citadel/README.md) | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 17, 2026 | Coding | New grad |
 | [Google](../companies/google/README.md) | [Email Checksum + Verification-String Lookup](https://trueinterview.io/questions/oa-email-checksum-verification-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 15, 2026 | Coding | Intern, New grad |
 | [Amazon](../companies/amazon/README.md) | [Lexicographically Largest Identifier](https://trueinterview.io/questions/amazon-lexicographically-largest-identifier?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 15, 2026 | Coding | Mid |
 | [WeRide](../companies/weride/README.md) | [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 15, 2026 | Coding | Mid, Senior |
@@ -36,7 +36,7 @@
 | [PayPal](../companies/paypal/README.md), [Expedia](../companies/expedia/README.md) | [Per-Domain Request Limiter](https://trueinterview.io/questions/expedia-domain-request-limiter--07ab1281?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 20, 2026 | Coding | Intern |
 | [Amazon](../companies/amazon/README.md) | [Minimum Cost of Left and Right Propagation](https://trueinterview.io/questions/amazon-minimum-left-right-propagation-cost--a96d16fa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | Intern |
 | [Microsoft](../companies/microsoft/README.md) | [Most Visited Position on a Sprint Track](https://trueinterview.io/questions/microsoft-most-visited-position-on-a-sprint-track?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | New grad |
-| [Stripe](../companies/stripe/README.md) | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Mid, Senior |
+| [Stripe](../companies/stripe/README.md) | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Mid, Senior |
 | [Rubrik](../companies/rubrik/README.md) | [Delete and Freeze Game](https://trueinterview.io/questions/rubrik-delete-and-freeze-game--d75ccd7a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Intern |
 | [Rubrik](../companies/rubrik/README.md) | [Delete K Subsets for Maximum Score](https://trueinterview.io/questions/rubrik-delete-k-subsets-maximum-score--6a73ab42?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Intern |
 | [Capstone Investment Advisors](../companies/capstone-investment-advisors/README.md) | [Capping Portfolio Weights](https://trueinterview.io/questions/capstone-capping-portfolio-weights--4e48ba1a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 13, 2026 | Coding | New grad, Mid |

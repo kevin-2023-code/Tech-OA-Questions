@@ -4,7 +4,7 @@
 
 986 online assessment questions reported at Mid level, newest first. Back to [all questions](../README.md).
 
-🆕 last 45 days: 52
+🆕 last 45 days: 49
 
 | Company | OA question | Last reported | Format | Difficulty |
 | :-- | :-- | :-- | :-- | :-- |
@@ -57,9 +57,9 @@
 | [Meta](../companies/meta/README.md) | [Bank Accounts with Balance History](https://trueinterview.io/questions/meta-bank-accounts-with-balance-history--4420a445?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | OOD / LLD | Medium |
 | [Adobe](../companies/adobe/README.md) | [Unit Conversion II](https://trueinterview.io/questions/apple-unit-conversion-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | Coding | Medium |
 | [Airbnb](../companies/airbnb/README.md), [Meta](../companies/meta/README.md) | [Progressive Banking System](https://trueinterview.io/questions/oa-banking-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 18, 2026 | OOD / LLD | Medium |
-| [Stripe](../companies/stripe/README.md) | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Medium |
-| [Infosys](../companies/infosys/README.md) | [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Medium |
-| [Infosys](../companies/infosys/README.md) | [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Hard |
+| [Stripe](../companies/stripe/README.md) | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Medium |
+| [Infosys](../companies/infosys/README.md) | [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Medium |
+| [Infosys](../companies/infosys/README.md) | [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Hard |
 | [AuxoAI](../companies/auxoai/README.md) | [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Medium |
 | [AuxoAI](../companies/auxoai/README.md) | [Largest Consistent Visiting Group](https://trueinterview.io/questions/auxoai-largest-consistent-visiting-group--901d361d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Hard |
 | [AuxoAI](../companies/auxoai/README.md) | [Sliding Window Median](https://trueinterview.io/questions/auxoai-sliding-window-median--9dc1b4bb?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 15, 2026 | Coding | Hard |

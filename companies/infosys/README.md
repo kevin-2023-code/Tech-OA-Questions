@@ -6,15 +6,15 @@
 
 23 online assessment questions reported at Infosys, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 5
+🔥 last 14 days: 1 · 🆕 last 45 days: 2
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Maximum Purchases with a Cooler-Bag Fee](https://trueinterview.io/questions/infosys-maximize-purchases-cooler-bag--d6eefe91?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Coding | Medium | New grad | - | - | - |
 | [Hiking Club Fastest Pace](https://trueinterview.io/questions/infosys-hiking-club-fastest-pace--83c0aa4f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 22, 2026 | Coding | Medium | New grad, Mid | - | - | - |
-| [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Medium | Mid, Senior | - | - | - |
-| [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Hard | New grad, Mid, Senior | - | - | - |
-| [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 16, 2026 | Coding | Medium | Senior | Software | - | [AuxoAI](../auxoai/README.md), [LinkedIn](../linkedin/README.md) |
+| [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Medium | Mid, Senior | - | - | - |
+| [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Hard | New grad, Mid, Senior | - | - | - |
+| [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Medium | Senior | Software | - | [AuxoAI](../auxoai/README.md), [LinkedIn](../linkedin/README.md) |
 | [Cherry Pickup](https://trueinterview.io/questions/infosys-cherry-pickup--dd35dd01?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Hard | Mid, Senior | - | - | - |
 | [Lexicographically Smallest Grid Path with One Letter Change](https://trueinterview.io/questions/infosys-lexicographically-smallest-grid-path-one-change--8a0cf76a?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium | New grad, Mid | - | - | - |
 | [Minimum Cost to Tile a Strip with Widths 1, 2, and 3](https://trueinterview.io/questions/infosys-minimum-cost-tiling-widths-one-two-three--43944f5c?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 14, 2026 | Coding | Medium | Intern, New grad | - | - | - |

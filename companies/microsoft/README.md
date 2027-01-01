@@ -6,11 +6,11 @@
 
 67 online assessment questions reported at Microsoft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 6
+🆕 last 45 days: 6
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 17, 2026 | Coding | Medium | New grad | Quantitative Finance | HackerRank | [Citadel](../citadel/README.md) |
+| [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 17, 2026 | Coding | Medium | New grad | Quantitative Finance | HackerRank | [Citadel](../citadel/README.md) |
 | [Minimum Round Trip Lengths](https://trueinterview.io/questions/microsoft-minimum-round-trip-lengths--3e8f01c7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Hard | Mid, Senior | - | HackerRank | - |
 | [Jump Game Prime](https://trueinterview.io/questions/jump-game-prime?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | [Uber](../uber/README.md) |
 | [Minimum Vulnerability of Non-Adjacent Servers](https://trueinterview.io/questions/microsoft-minimum-vulnerability-of-non-adjacent-servers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | Mid | Software Engineer | HackerRank | - |
