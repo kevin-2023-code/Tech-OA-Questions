@@ -6,12 +6,10 @@
 
 22 online assessment questions reported at Ramp, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 2
-
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Mentions in Chat Messages](https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | Easy | New grad | Software Engineer | CodeSignal | - |
-| [Count Overlapping 2x2 Squares](https://trueinterview.io/questions/ramp-count-overlapping-2x2-squares?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | Hard | New grad | Software Engineer | - | [Capital One](../capital-one/README.md) |
+| [Count Mentions in Chat Messages](https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2026 | Coding | Easy | New grad | Software Engineer | CodeSignal | - |
+| [Count Overlapping 2x2 Squares](https://trueinterview.io/questions/ramp-count-overlapping-2x2-squares?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2026 | Coding | Hard | New grad | Software Engineer | - | [Capital One](../capital-one/README.md) |
 | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 30, 2026 | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | - | [IBM](../ibm/README.md), [General Motors](../general-motors/README.md), [Roblox](../roblox/README.md) |
 | [Frontend Hidden URL and React Wordle](https://trueinterview.io/questions/frontend-challenge-dom-wordle?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 27, 2026 | OOD / LLD | Medium | New grad, Mid | Frontend Engineer | CodeSignal | - |
 | [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Sep 27, 2026 | Coding | Easy | New grad, Mid | Frontend Engineer | CodeSignal | - |

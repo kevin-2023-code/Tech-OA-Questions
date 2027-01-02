@@ -4,11 +4,9 @@
 
 Online assessment (OA) questions reported at tech companies, with the date each was last reported. One row per question, with every company that asked it.
 
-**2,211 OA questions from 259 companies. Updated Jan 1, 2027.**
+**2,211 OA questions from 259 companies. Updated Jan 2, 2027.**
 
 **Company:** [Amazon](companies/amazon/README.md) 139 · [Intuit](companies/intuit/README.md) 94 · [ZipRecruiter](companies/ziprecruiter/README.md) 91 · [Capital One](companies/capital-one/README.md) 74 · [IBM](companies/ibm/README.md) 69 · [Microsoft](companies/microsoft/README.md) 67 · [Visa](companies/visa/README.md) 66 · [Google](companies/google/README.md) 54 · [JPMorgan](companies/jpmorgan/README.md) 52 · [ByteDance](companies/bytedance/README.md) 50 · [Salesforce](companies/salesforce/README.md) 48 · [Expedia](companies/expedia/README.md) 47 · [Adobe](companies/adobe/README.md) 43 · [Atlassian](companies/atlassian/README.md) 42 · [Stripe](companies/stripe/README.md) 41
-
-**🔥 Last 14 days:** [Barclays](companies/barclays/README.md) 1 · [IBM](companies/ibm/README.md) 1 · [Infosys](companies/infosys/README.md) 1
 
 **Format:** [Coding](formats/coding.md) 1,915 · [SQL](formats/sql.md) 80 · [OOD / LLD](formats/ood-lld.md) 93 · [AI coding](formats/ai-coding.md) 24 · [System design](formats/system-design.md) 13 · [Debugging](formats/debugging.md) 2 · [Probability](formats/probability.md) 26 · [Statistics](formats/statistics.md) 7 · [Machine learning](formats/machine-learning.md) 9 · [CS fundamentals](formats/cs-fundamentals.md) 20 · [Product case](formats/product-case.md) 2 · [Behavioral](formats/behavioral.md) 20
 
@@ -29,15 +27,15 @@ Phone screen, onsite and take-home questions are in [Tech-Interview-Questions](h
 
 A date without a day means only the month is known. `-` means no date is known.
 
-🔥 last 14 days: 3 · 🆕 last 45 days: 104
+🆕 last 45 days: 101
 
 Page 1 of 2 · [Older →](questions/page-2.md)
 
 | Company | OA question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [IBM](companies/ibm/README.md) | [Count Pythagorean Distance Triples in a Tree](https://trueinterview.io/questions/ibm-count-pythagorean-distance-triples-in-a-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Coding | New grad |
-| [Barclays](companies/barclays/README.md) | [Find a String Within One Mismatch of All](https://trueinterview.io/questions/barclays-string-within-one-mismatch-of-all--a6942b33?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Coding | Intern |
-| [Infosys](companies/infosys/README.md) | [Maximum Purchases with a Cooler-Bag Fee](https://trueinterview.io/questions/infosys-maximize-purchases-cooler-bag--d6eefe91?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Coding | New grad |
+| [IBM](companies/ibm/README.md) | [Count Pythagorean Distance Triples in a Tree](https://trueinterview.io/questions/ibm-count-pythagorean-distance-triples-in-a-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 18, 2026 | Coding | New grad |
+| [Barclays](companies/barclays/README.md) | [Find a String Within One Mismatch of All](https://trueinterview.io/questions/barclays-string-within-one-mismatch-of-all--a6942b33?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 18, 2026 | Coding | Intern |
+| [Infosys](companies/infosys/README.md) | [Maximum Purchases with a Cooler-Bag Fee](https://trueinterview.io/questions/infosys-maximize-purchases-cooler-bag--d6eefe91?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 18, 2026 | Coding | New grad |
 | [Microsoft](companies/microsoft/README.md), [Citadel](companies/citadel/README.md) | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 17, 2026 | Coding | New grad |
 | [Google](companies/google/README.md) | [Email Checksum + Verification-String Lookup](https://trueinterview.io/questions/oa-email-checksum-verification-string?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 15, 2026 | Coding | Intern, New grad |
 | [Amazon](companies/amazon/README.md) | [Fix the Recommended-for-You Feed in a Django Movie App](https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 15, 2026 | AI coding | Intern, New grad |
@@ -136,9 +134,9 @@ Page 1 of 2 · [Older →](questions/page-2.md)
 | [Adobe](companies/adobe/README.md) | [Unit Conversion II](https://trueinterview.io/questions/apple-unit-conversion-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 19, 2026 | Coding | Mid |
 | [BNY Mellon](companies/bny-mellon/README.md), [Nutanix](companies/nutanix/README.md) | [Minimum Operations to Sort with Rotations Then Swaps](https://trueinterview.io/questions/bnymellon-min-operations-rotate-then-swap--6341d207?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 18, 2026 | Coding | New grad |
 | [Airbnb](companies/airbnb/README.md), [Meta](companies/meta/README.md) | [Progressive Banking System](https://trueinterview.io/questions/oa-banking-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 18, 2026 | OOD / LLD | New grad, Mid |
-| [Ramp](companies/ramp/README.md) | [Count Mentions in Chat Messages](https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | New grad |
-| [Amazon](companies/amazon/README.md) | [Minimum Cost of Left and Right Propagation](https://trueinterview.io/questions/amazon-minimum-left-right-propagation-cost--a96d16fa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | Intern |
-| [Microsoft](companies/microsoft/README.md) | [Most Visited Position on a Sprint Track](https://trueinterview.io/questions/microsoft-most-visited-position-on-a-sprint-track?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | New grad |
+| [Ramp](companies/ramp/README.md) | [Count Mentions in Chat Messages](https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2026 | Coding | New grad |
+| [Amazon](companies/amazon/README.md) | [Minimum Cost of Left and Right Propagation](https://trueinterview.io/questions/amazon-minimum-left-right-propagation-cost--a96d16fa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2026 | Coding | Intern |
+| [Microsoft](companies/microsoft/README.md) | [Most Visited Position on a Sprint Track](https://trueinterview.io/questions/microsoft-most-visited-position-on-a-sprint-track?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2026 | Coding | New grad |
 | [Stripe](companies/stripe/README.md) | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Mid, Senior |
 | [Infosys](companies/infosys/README.md) | [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | Mid, Senior |
 | [Infosys](companies/infosys/README.md) | [Minimum Leaf Path Sum over All Roots](https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 16, 2026 | Coding | New grad, Mid, Senior |

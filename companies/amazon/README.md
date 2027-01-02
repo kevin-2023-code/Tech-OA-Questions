@@ -6,7 +6,7 @@
 
 139 online assessment questions reported at Amazon, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 14
+🆕 last 45 days: 13
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -23,7 +23,7 @@
 | [Debug Recurring Payments in a Django Wallet App](https://trueinterview.io/questions/debug-recurring-payments-in-a-django-wallet-app?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 2026 | AI coding | Medium | Intern, New grad | Backend Engineer | - | [Goldman Sachs](../goldman-sachs/README.md) |
 | [AI Assistant Repo Bug-Fix](https://trueinterview.io/questions/ai-assistant-repo-bug-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 26, 2026 | AI coding | Medium | Intern, New grad, Mid | Software Engineer | - | - |
 | [Work Simulation & Work Style Assessment](https://trueinterview.io/questions/work-style-simulation-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 26, 2026 | Behavioral | - | Intern, New grad | Software Engineer | - | - |
-| [Minimum Cost of Left and Right Propagation](https://trueinterview.io/questions/amazon-minimum-left-right-propagation-cost--a96d16fa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | Medium | Intern | - | HackerRank | - |
+| [Minimum Cost of Left and Right Propagation](https://trueinterview.io/questions/amazon-minimum-left-right-propagation-cost--a96d16fa?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2026 | Coding | Medium | Intern | - | HackerRank | - |
 | [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 13, 2026 | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | - | [JPMorgan](../jpmorgan/README.md), [Visa](../visa/README.md) |
 | [In-Flight Movie Pair (Two Sum Variant)](https://trueinterview.io/questions/in-flight-movie-pair-two-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 13, 2026 | Coding | Easy | Intern, Mid, Senior | Software Engineer | - | - |
 | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 12, 2026 | Coding | Medium | Intern | - | HackerRank | [Braze](../braze/README.md) |

@@ -6,7 +6,7 @@
 
 67 online assessment questions reported at Microsoft, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🆕 last 45 days: 6
+🆕 last 45 days: 4
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -14,8 +14,8 @@
 | [Minimum Round Trip Lengths](https://trueinterview.io/questions/microsoft-minimum-round-trip-lengths--3e8f01c7?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 14, 2026 | Coding | Hard | Mid, Senior | - | HackerRank | - |
 | [Jump Game Prime](https://trueinterview.io/questions/jump-game-prime?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | New grad, Mid | Software Engineer | - | [Uber](../uber/README.md) |
 | [Minimum Vulnerability of Non-Adjacent Servers](https://trueinterview.io/questions/microsoft-minimum-vulnerability-of-non-adjacent-servers?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 1, 2026 | Coding | Medium | Mid | Software Engineer | HackerRank | - |
-| [Get Minimum Time](https://trueinterview.io/questions/salesforce-get-minimum-time?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | [Salesforce](../salesforce/README.md) |
-| [Most Visited Position on a Sprint Track](https://trueinterview.io/questions/microsoft-most-visited-position-on-a-sprint-track?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Nov 17, 2026 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
+| [Get Minimum Time](https://trueinterview.io/questions/salesforce-get-minimum-time?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2026 | Coding | Hard | Mid, Senior | Software Engineer | HackerRank | [Salesforce](../salesforce/README.md) |
+| [Most Visited Position on a Sprint Track](https://trueinterview.io/questions/microsoft-most-visited-position-on-a-sprint-track?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 17, 2026 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
 | [Delete and Earn (LC 740)](https://trueinterview.io/questions/delete-and-earn?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Nov 5, 2026 | Coding | Medium | Intern, New grad, Mid | Software Engineer | HackerRank | [Walmart Labs](../walmart-labs/README.md), [IBM](../ibm/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
 | [Find Available Meeting Rooms](https://trueinterview.io/questions/microsoft-find-available-meeting-rooms--f145636b?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 28, 2026 | Coding | Medium | Intern | - | - | - |
 | [Count Digit Replacements with No Equal Adjacent Digits](https://trueinterview.io/questions/microsoft-count-digit-replacements-with-no-equal-adjacent-digits--4d6d560d?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | Oct 26, 2026 | Coding | Medium | Intern, New grad | - | HackerRank | [Salesforce](../salesforce/README.md) |

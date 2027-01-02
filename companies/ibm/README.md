@@ -6,11 +6,11 @@
 
 69 online assessment questions reported at IBM, newest first. The same rows as data: [oa.csv](oa.csv). Back to [all companies](../../README.md).
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 6
+🆕 last 45 days: 6
 
 | OA question | Last reported | Format | Difficulty | Level | Role | Platform | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Pythagorean Distance Triples in a Tree](https://trueinterview.io/questions/ibm-count-pythagorean-distance-triples-in-a-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🔥 Dec 18, 2026 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
+| [Count Pythagorean Distance Triples in a Tree](https://trueinterview.io/questions/ibm-count-pythagorean-distance-triples-in-a-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 18, 2026 | Coding | Medium | New grad | Software Engineer | HackerRank | - |
 | [Count Strictly Increasing Contiguous Windows](https://trueinterview.io/questions/ibm-count-increasing-contiguous-windows--8201006f?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 5, 2026 | Coding | Easy | New grad, Mid | - | - | - |
 | [Maximum Bounded One-to-One Pairs](https://trueinterview.io/questions/ibm-maximum-bounded-one-to-one-pairs--b7233fd3?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 5, 2026 | Coding | Medium | New grad | - | HackerRank | - |
 | [Minimum Halvings for Alternating Parity](https://trueinterview.io/questions/ibm-minimum-halvings-for-alternating-parity--f976ac08?utm_source=github&utm_medium=repo&utm_campaign=tech-oa-questions) | 🆕 Dec 5, 2026 | Coding | Medium | New grad | - | HackerRank | - |
